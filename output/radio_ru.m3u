@@ -103,12 +103,12 @@ https://a2.radioheart.ru:8015/admin
 https://stream.1000hit.ru:8000/stream128
 #EXTINF:-1,1000 Пластинок
 https://listen7.myradio24.com/12818
-#EXTINF:-1,101 Fresh
-https://srv01.gpmradio.ru/stream/pro/aac/64/148
 #EXTINF:-1,101.RU - Дискотека СССР
 https://pub0201.101.ru/stream/pro/aac/64/144
 #EXTINF:-1,101.ru ABBA
 https://srv01.gpmradio.ru/stream/pro/aac/64/104
+#EXTINF:-1,101.ru ABBA
+http://pub0101.101.ru:8000/stream/pro/aac/64/104?
 #EXTINF:-1,101.ru Enigma
 https://srv01.gpmradio.ru/stream/pro/aac/64/175
 #EXTINF:-1,101.ru Ennio Morricone
@@ -119,12 +119,28 @@ https://srv01.gpmradio.ru/stream/pro/aac/64/161
 https://srv01.gpmradio.ru/stream/pro/aac/64/128
 #EXTINF:-1,101.ru Michael Jackson
 https://srv01.gpmradio.ru/stream/pro/aac/64/52
+#EXTINF:-1,101.ru Modern Talking
+https://srv01.gpmradio.ru/stream/pro/aac/64/115
+#EXTINF:-1,101.ru Mylene Farmer
+https://srv01.gpmradio.ru:8443/stream/pro/aac/64/166
+#EXTINF:-1,101.ru Neoclassical
+http://pub0101.101.ru:8000/stream/pro/aac/64/275?
+#EXTINF:-1,101.ru opéra
+https://srv01.gpmradio.ru/stream/pro/aac/64/96
+#EXTINF:-1,101.ru Robbie Williams
+https://srv01.gpmradio.ru/stream/pro/aac/64/138
 #EXTINF:-1,101.ru Sandra
 https://srv11.gpmradio.ru:8443/stream/pro/aac/64/179
+#EXTINF:-1,101.ru Sandra 
+https://srv01.gpmradio.ru/stream/pro/aac/64/179
 #EXTINF:-1,101.ru Scorpions
 https://srv01.gpmradio.ru/stream/pro/aac/64/113
 #EXTINF:-1,101.ru Trance
 http://pub0101.101.ru:8000/stream/trust/mp3/128/19?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpcCI6Ijc5LjI1My4xMy43MSIsInVzZXJhZ2VudCI6Ik1vemlsbGFcLzUuMCAoWDExOyBMaW51eCB4ODZfNjQ7IHJ2Ojk0LjApIEdlY2tvXC8yMDEwMDEwMSBGaXJlZm94XC85NC4wIiwidWlkX2NoYW5uZWwiOiIxOSIsInR5cGVfY2hhbm5lbCI6ImNoYW5uZWwiLCJleHAiOjE2MzY4ODYwMzJ9.0vfq2B5eNRtuEwE42pHUS9Sf_GosTmrQs0aHcPvbFj8
+#EXTINF:-1,101.ru World Music - Музыка Востока
+https://srv01.gpmradio.ru/stream/pro/aac/64/67
+#EXTINF:-1,101.ru Агата Кристи
+https://srv01.gpmradio.ru:8443/stream/pro/aac/64/139
 #EXTINF:-1,101.ru Алексей Брянцев
 https://pub0102.101.ru:8443/stream/personal/aacp/64/661332
 #EXTINF:-1,101.ru Алексей Брянцев
@@ -139,10 +155,14 @@ https://srv02.gpmradio.ru:8443/stream/personal/aacp/64/1786150
 https://pub0102.101.ru:8443/stream/personal/aacp/64/931360
 #EXTINF:-1,101.ru Музыка и песни из советских фильмов
 https://pub0102.101.ru:8443/stream/personal/aacp/64/661332?
+#EXTINF:-1,101.ru Муслим Магомаев
+https://srv01.gpmradio.ru/stream/pro/aac/64/156
 #EXTINF:-1,101.ru Парк Горького (Gorky Park)
 https://srv02.gpmradio.ru:8443/stream/pro/aac/64/182
 #EXTINF:-1,101.ru Сонная
 https://pub0201.101.ru:8443/stream/pro/aac/64/391
+#EXTINF:-1,101.ru Чайф
+https://srv01.gpmradio.ru:8443/stream/pro/aac/64/106
 #EXTINF:-1,106.9 FM
 https://online2.106i9fm.ru/106i9
 #EXTINF:-1,16Bit.FM B.T.M.
@@ -203,6 +223,8 @@ https://listen9.myradio24.com/77103
 http://79.120.39.202:8000/afrobeat
 #EXTINF:-1,AIST TV
 http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
+#EXTINF:-1,AK Laboratory
+http://anklab.ru/stream/sc.ogg
 #EXTINF:-1,Alex
 https://myradio24.org/walcon
 #EXTINF:-1,Alex - Best Lounge Music
@@ -341,8 +363,6 @@ https://listen4.myradio24.com/69846
 https://stream-152.zeno.fm/gyazcly9dfotv?zs=4n2MPkZJRImNtNA8HGWuFw
 #EXTINF:-1,Blues
 http://79.120.77.11:8000/blues
-#EXTINF:-1,Bolshoe Radio
-https://listen2.myradio24.com/8286
 #EXTINF:-1,Boney M
 https://stream.pcradio.ru/BoneyM-hi
 #EXTINF:-1,Book out loud
@@ -723,8 +743,6 @@ https://misato.ru-hoster.com:8022/stream
 https://stream.drugradio.ru:8010/stream128
 #EXTINF:-1,Ethno World Jazz Radio Caprice
 http://79.120.39.202:8004/ethnojazz
-#EXTINF:-1,Euro Hits 101
-https://srv01.gpmradio.ru/stream/pro/aac/64/82
 #EXTINF:-1,Eurodance 90's
 https://listen1.myradio24.com/5967
 #EXTINF:-1,EuroHit Russia Classics
@@ -1065,6 +1083,8 @@ http://79.120.77.11:8000/jazz
 https://nashe1.hostingradio.ru:80/jazz-128.mp3
 #EXTINF:-1,Jazz Manouche/Gypsy Jazz/Gypsy Swing - Radio Caprice
 http://79.120.77.11:8004/manouche
+#EXTINF:-1,Jazz Philarmonic Radio
+http://broad.jazz-hall.ru:8000/jphradio.mp3
 #EXTINF:-1,Jazztice
 http://aska.ru-hoster.com:8061/stream
 #EXTINF:-1,Joy
@@ -2275,6 +2295,8 @@ https://mc-mcbossa.hostingradio.ru/mcbossa96.aacp?listening-from-radio-garden=16
 http://montecarlo.hostingradio.ru/golfcup96.aacp
 #EXTINF:-1,Radio Muzyka Moyego Goroda
 https://webradio.mcm.fm:10443/hit128
+#EXTINF:-1,Radio Myata
+http://radio.dline-media.com/myata
 #EXTINF:-1,Radio Myata - Gold Hits
 https://radio.dline-media.com/gold
 #EXTINF:-1,Radio Myata XTRA
@@ -2673,8 +2695,6 @@ http://segenswelle.de:8000/russisch
 https://seva.ru/radio/stream
 #EXTINF:-1,Sevastopol FM
 http://air6.amgradio.ru/SFM
-#EXTINF:-1,Shanson TV / Шансон ТВ
-https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/playlist.m3u8
 #EXTINF:-1,Shoot`em Up Radio Station
 https://stream.shmupradio.com/320
 #EXTINF:-1,Sideline FM
@@ -2835,6 +2855,12 @@ http://93.92.207.107:8008/euro.opus
 https://air2.volna.top/VostokFM-MSK
 #EXTINF:-1,vtcradio 
 https://vtcradio.com:8005/stream
+#EXTINF:-1,Wave Anime Radio
+https://channel_1.waveani.fun/stream
+#EXTINF:-1,Wave Anime Radio
+https://channel_3.waveani.fun/stream
+#EXTINF:-1,Wave Anime Radio
+https://channel_2.waveani.fun/stream
 #EXTINF:-1,Western Swing Music - Caprice Radio
 http://79.120.12.130:8000/westernswing
 #EXTINF:-1,Witch House on WaveRadio
@@ -3029,6 +3055,8 @@ http://icecast.vgtrk.cdnvideo.ru/vestifm_nn
 http://radio.mediacdn.ru/vesti_don.mp3
 #EXTINF:-1,Вечеринка для старого
 https://listen2.myradio24.com/1054
+#EXTINF:-1,Вечная молодость
+http://misato.ru-hoster.com:8037/stream
 #EXTINF:-1,ВИА Синяя птица
 https://stream03.pcradio.app/via_sinyaya_ptica-hi
 #EXTINF:-1,ВИА СССР
@@ -3867,8 +3895,6 @@ http://online.radio-megapolis.ru:8000/megapolis
 http://online.radio-megapolis.ru:8000/megapolis_mp3
 #EXTINF:-1,Радио Мегаполис Самара 103.6 FM
 http://online2.radio-megapolis.ru:8000/megapolis
-#EXTINF:-1,Радио Мелодия
-http://stream64.melodiafm.spb.ru:8000/melodia64
 #EXTINF:-1,Радио Мелодия Воронеж 106.8 FM
 http://icecast.mediaalliance.cdnvideo.ru/mediaalliance
 #EXTINF:-1,Радио МИР
@@ -4279,8 +4305,6 @@ http://icecast-vgtrk.cdnvideo.ru/unost_mp3_192kbps
 https://icecast-vgtrk.cdnvideo.ru/unost_mp3_192kbps
 #EXTINF:-1,Радио333
 https://listen1.myradio24.com/63361
-#EXTINF:-1,Радиоканал Мелодия
-http://stream128.melodiafm.spb.ru:8000/melodia128
 #EXTINF:-1,РадиоКанск
 https://azura-cast.radiokansk.ru/listen/radiokansk/live
 #EXTINF:-1,РадиоЛАМПА.FM
@@ -4361,8 +4385,6 @@ https://rr-00.hostingradio.ru/rr0096.aacp
 https://rodpesni.amgradio.ru/rp
 #EXTINF:-1,Рок АРСЕНАЛ - Rock Arsenal
 http://online.rockarsenal.ru:8000/rockarsenal
-#EXTINF:-1,Рок Волна
-https://live.rock-wawe.ru:8001/RockWawe
 #EXTINF:-1,Рок ФМ 95.2
 https://nashe1.hostingradio.ru/rock32.aacp?radiostatistica=IRP_FMPlay
 #EXTINF:-1,Рок-Атака
@@ -4651,10 +4673,6 @@ http://chanson.hostingradio.ru:8041/chanson128.mp3
 https://shtorm.amgradio.ru/shtormfm
 #EXTINF:-1,Шура Каретный 18+ Радио
 https://stream03.pcradio.app/Shura_Karetniy-hi
-#EXTINF:-1,ЭкоРадио
-http://online.ekoradio.ru/stream.mp3
-#EXTINF:-1,Экорадио
-https://online.ekoradio.ru/stream.mp3
 #EXTINF:-1,Эльдорадио Санкт-Петербург 101.4 FM
 http://emgspb.hostingradio.ru/eldoradio128.mp3
 #EXTINF:-1,Эхо online

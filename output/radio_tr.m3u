@@ -55,6 +55,8 @@ https://cdn.akra.media/akracanli2/_definst_/livestream_aac/playlist.m3u8
 https://d3r5bwwuab2v60.cloudfront.net/akracanli2/_definst_/livestream_aac/playlist.m3u8
 #EXTINF:-1,AKTİF FM
 https://radyo.yayindakiler.com:3164/stream
+#EXTINF:-1,Alanya FM
+https://radyo.yayin.com.tr:5156/stream?
 #EXTINF:-1,Alem Fm
 https://turkmedya.radyotvonline.net/alemfmaac
 #EXTINF:-1,ALTIN SARKILAR
@@ -169,8 +171,6 @@ https://moondigitaledge2.radyotvonline.net/cnnturk/playlist.m3u8?listeningSessio
 https://ip169.ozelip.com/8432/stream
 #EXTINF:-1,CGTN Türk Radyo
 https://criturk.radyotvonline.net/
-#EXTINF:-1,ÇINAR FM
-https://sslyayin.netyayin.net:10992/
 #EXTINF:-1,CLASSICLAND TURKEY
 https://moondigitaledge.radyotvonline.net/classicland/playlist.m3u8
 #EXTINF:-1,Coastiva Radio
@@ -421,6 +421,8 @@ https://anadolu.liderhost.com.tr:10871/
 https://moondigitaledge.radyotvonline.net/houseland/playlist.m3u8
 #EXTINF:-1,https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
 https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
+#EXTINF:-1,İhya Fm
+https://radyo.yayin.com.tr:2727/stream
 #EXTINF:-1,imaj fm
 https://sslyayin.netyayin.net/imajfm/stream/;stream.mp3
 #EXTINF:-1,İmbat FM
@@ -609,6 +611,8 @@ http://46.20.3.207/listen.pls
 https://dijimedya.radyotvonline.net/turkrap
 #EXTINF:-1,NUR Radyo
 https://canli.hidayetradyolari.com/listen/radyo_nur/radio.mp3
+#EXTINF:-1,ODTÜ
+https://stream.radyoodtu.com.tr/canli
 #EXTINF:-1,OĞUZ FM
 https://radyo.yayin.com.tr:5892/
 #EXTINF:-1,OMÜ Radyo
@@ -801,8 +805,6 @@ https://moondigitaledge2.radyotvonline.net/radyo7turku/playlist.m3u8
 https://radyo.yayin.com.tr:5924/
 #EXTINF:-1,RADYO 75
 https://anadolu.liderhost.com.tr/8126/stream
-#EXTINF:-1,RADYO 80
-https://radyo.yayindakiler.com:4064/
 #EXTINF:-1,RADYO 9
 https://radyo.yayin.com.tr:4010/
 #EXTINF:-1,RADYO 90
@@ -847,8 +849,6 @@ https://anadolu.liderhost.com.tr:10966/
 https://anadolu.liderhost.com.tr:10964/
 #EXTINF:-1,Radyo Bozcaada
 http://23.88.71.53:4000/stream
-#EXTINF:-1,RADYO BU
-https://radyo.yayindakiler.com:8006/
 #EXTINF:-1,Radyo Can
 http://yayin2.yayindakiler.com:4174/;stream.mp3
 #EXTINF:-1,RADYO CLUBBİN

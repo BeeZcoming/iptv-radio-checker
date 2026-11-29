@@ -85,6 +85,8 @@ https://streaming01.shockmedia.com.ar:10801/stream?icy=http
 https://s3.netradiofm.com/p/9008/stream
 #EXTINF:-1,Antena 1 radio
 https://streaming.escuchanosonline.com/8268/stream
+#EXTINF:-1,Antena 98.9
+http://server1.veemesoft.com.ar:8064/live
 #EXTINF:-1,Antena Nueve 94.3 FM
 https://radios.solumedia.com:10918/;
 #EXTINF:-1,Antena Uno 92.3FM Posadas
@@ -103,6 +105,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/ASPEN.mp3
 http://24503.live.streamtheworld.com/ASPENAAC.aac
 #EXTINF:-1,Aspen 88.3 FM Bahía Blanca
 https://srv1.streamingradio.ar:7136/stream
+#EXTINF:-1,Aspen 93.7 Corrientes (AAC Stream)
+http://centova2.veemesoft.com.ar:8396/live
 #EXTINF:-1,Aspen Mar del Plata 89.3
 https://streaming.escuchanosonline.com:7320/stream
 #EXTINF:-1,Bar de Blues Radio
@@ -141,8 +145,6 @@ https://liveradio.mediainbox.net/radio3.mp3
 https://playerservices.streamtheworld.com/api/livestream-redirect/c3rosario.mp3
 #EXTINF:-1,Cadena AM 1470
 https://sonicpanel.hostradios.com/8060/stream%22%20streamType=%22mp3%22%20radioId=%22ar.cadena1470%22
-#EXTINF:-1,Cadena de los Andes Cholila 96.1 FM
-https://sonic.host-live.com:10860/;type=mp3
 #EXTINF:-1,Cadena Eco AM 1220
 https://node-35.zeno.fm/uyd6h9w162quv?rj-ttl=5&rj
 #EXTINF:-1,Cadena Eich Tandil 93.1
@@ -261,8 +263,6 @@ https://https.nvradios.com/radio/9372/radio.mp3
 https://stream.zeno.fm/uyd6h9w162quv
 #EXTINF:-1,ECO Medios AM 1220
 https://node-23.zeno.fm/uyd6h9w162quv?
-#EXTINF:-1,Eco Radio 92.3 FM
-https://https.nvradios.com/radio/9392/radio.mp3
 #EXTINF:-1,Ecos de mis Cerros
 https://masservidor.net:7163/;
 #EXTINF:-1,EDI RADIO
@@ -295,6 +295,8 @@ https://stream.zeno.fm/th2othplrestv
 http://argentina.republicahosting.com:8261/stream
 #EXTINF:-1,ESPACIAL 105.1 FM
 https://chino.republicahosting.com:2282/live
+#EXTINF:-1,Estacion 21 103.9 FM
+https://streaming01.shockmedia.com.ar:10557/stream?icy=http
 #EXTINF:-1,Estacion 95 91.5 FM
 https://streaming2.locucionar.com/proxy/estacion95?mp=/stream
 #EXTINF:-1,Estación del Sol Rock
@@ -385,6 +387,8 @@ https://ssl.veemesoft.com.ar/2e6f4b4334e33852ccb8
 https://server.laradio.online/proxy/fmangel?mp=/stream&1726491295158
 #EXTINF:-1,FM Anta 96.1
 https://stream.radioinfo.ar/p/8092/stream
+#EXTINF:-1,FM Armonía 105.1
+https://radiosar.com:9346/stream
 #EXTINF:-1,FM Atlantic 105.9
 http://server1.veemesoft.com.ar:26511/;
 #EXTINF:-1,FM Ayer 98.1
@@ -407,6 +411,8 @@ https://streaming.radiosenlinea.com.ar/9694/stream
 https://tolkien.republicahosting.net:2378/live
 #EXTINF:-1,FM Centro Basavilbaso 105.1
 https://streamconex.com:8030/stream
+#EXTINF:-1,Fm Che Junín de los Andes
+https://server.streamcasthd.com/8102/stream
 #EXTINF:-1,FM Cielo 103.3
 http://66.128.32.105:8006/;
 #EXTINF:-1,FM Cielo 88.7
@@ -433,8 +439,6 @@ https://liveradio.mediainbox.net/fmcordoba.mp3
 http://www.genexservicios.com:8068/;
 #EXTINF:-1,FM CRISTAL 97.7
 https://streaming.radiosenlinea.com.ar/8520/stream
-#EXTINF:-1,FM Cuasar Junín
-https://vps-c0159cbc.vps.ovh.ca/8008/;
 #EXTINF:-1,Fm Cumbiambera
 https://streaming1.locucionar.com/proxy/fmcumbiambera?mp=/stream
 #EXTINF:-1,FM Dale 91.1
@@ -451,8 +455,6 @@ https://streaming5.locucionar.com/proxy/fmdelacosta?mp=/stream
 https://streaming1.locucionar.com/proxy/fmisla911?mp=/stream
 #EXTINF:-1,FM de La Montaña 105.1
 https://radio.solumedia.com.ar:8824/stream
-#EXTINF:-1,FM del Bosque 104.1
-https://radio01.ferozo.com/proxy/ra01000983?mp=/stream
 #EXTINF:-1,FM Del Buen Ayre 105.3
 https://streaming.radiosenlinea.com.ar/8738/stream
 #EXTINF:-1,FM del este 100.5
@@ -473,8 +475,6 @@ https://streaming2.locucionar.com/proxy/solpehuajo?mp=/stream
 https://streaming.radiosenlinea.com.ar/9026/stream
 #EXTINF:-1,FM del Sol 91.1
 https://streaming.gostreaming.com.ar:10877/stream
-#EXTINF:-1,FM del Sur 103.7
-http://streaming.radiosenlinea.com.ar:8450/;
 #EXTINF:-1,FM DEL VALLE 99.9
 https://01.solumedia.com.ar:8764/stream
 #EXTINF:-1,FM Digital 100.1
@@ -485,6 +485,8 @@ https://streaming2.locucionar.com/proxy/fmdimension1003?mp=/stream
 https://streaming2.locucionar.com/proxy/fmeclipse905?mp=/stream
 #EXTINF:-1,FM EL CHUBUT
 https://radios.streamingdha.com.ar:9382/;
+#EXTINF:-1,FM El Portal 89.1
+https://streaming2.locucionar.com/proxy/fmelportal965?mp=/stream
 #EXTINF:-1,FM Emoción 98.1
 https://streaming.escuchanosonline.com:7229/;
 #EXTINF:-1,FM ESPERANZA 107.1 MHZ
@@ -511,8 +513,6 @@ https://ssl.radiosnethosting.com/?port=9072
 https://14223.live.streamtheworld.com/SAM06AAC243_SC
 #EXTINF:-1,FM Horizonte (revival 101.9)
 https://redirector.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/hztear/playlist/manifest/gotardisz/audio/now/livestream1.m3u8
-#EXTINF:-1,FM HORIZONTE 106.3
-https://streaming01.shockmedia.com.ar:10517/stream?icy=http
 #EXTINF:-1,Fm Ilusiones 95.3 Tres Arroyos
 https://streaming01.shockmedia.com.ar:10984/stream?icy=http
 #EXTINF:-1,FM Imagen 107.5 - Radio Comunitaria Garin
@@ -539,16 +539,12 @@ https://01.solumedia.com.ar:8290/stream?icy=http
 https://server4.hostradios.com:7085/live
 #EXTINF:-1,FM La Tribu 88.7
 https://icecast.zeclogiccloud.com.de/fmlatribu
-#EXTINF:-1,FM Laser
-https://streamconex.com:8076/stream/
 #EXTINF:-1,FM Latidos 95.1 - General Pico
 https://streamconex.com:8150/stream
 #EXTINF:-1,Fm Latina 92.5 Salta
 http://streaming.radiosenlinea.com.ar:9640/;
 #EXTINF:-1,FM Libertad 100.1 San Luis, Radio
 https://streaming.escuchanosonline.com:7141/stream
-#EXTINF:-1,FM Libra 94.5
-https://streaming.radiosenlinea.com.ar:10383/
 #EXTINF:-1,FM Libre 103.9 - Lima
 https://edge02.radiohdvivo.com/librelima
 #EXTINF:-1,FM Lider 98.1
@@ -577,10 +573,10 @@ https://s3.netradiofm.com/p/6042/stream
 https://server.streamcasthd.com:7371/
 #EXTINF:-1,FM Recuerdos 91.1
 https://server.streamcasthd.com/8744/stream
-#EXTINF:-1,FM Rio 107.5
-https://streaming01.shockmedia.com.ar:10543/stream?icy=http
 #EXTINF:-1,FM Rock 103.3 - Zarate
 https://sonic.host-live.com:10821/stream
+#EXTINF:-1,FM Santa María 106.1
+https://radios.solumedia.com:6464/stream?icy=http
 #EXTINF:-1,FM Santa Rosa 100.9
 https://radiosar.com:10982/stream
 #EXTINF:-1,FM Sapucai 89.5
@@ -635,8 +631,6 @@ http://streamlky.alsolnet.com:443/radiofmq
 https://streamlky.alsolnet.com/radiofmq
 #EXTINF:-1,FMSUR
 https://stream.fmsur.pro:8125/mobile.mp3
-#EXTINF:-1,Frecuencia 97
-https://frecuencia97.com.ar/stream
 #EXTINF:-1,Frecuencia Arena 98.3
 https://stream.serviciowebdigital.com/8854/stream
 #EXTINF:-1,Frecuencia Digital 99.1 FM
@@ -659,6 +653,8 @@ https://mdstrm.com/audio/5d9d019112cbbb45d6a50960/live.m3u8
 https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio/5942a3a05fa68cca2efb4264/5d9d019112cbbb45d6a50960/chunks.m3u8
 #EXTINF:-1,GLAM FM
 https://streaming2.locucionar.com/proxy/glam963?mp=/stream
+#EXTINF:-1,GOLANDPOP
+https://media.nexxisgroup.com.ar:8441/stream
 #EXTINF:-1,Golden Wings
 https://centova.servidoraweb.net:9079/stream
 #EXTINF:-1,Good Radio
@@ -777,8 +773,6 @@ https://server.laradio.online/proxy/laradio1047
 https://01.solumedia.com.ar:8494/stream
 #EXTINF:-1,La Radio A 105.7
 https://masservidor.net:7180/;
-#EXTINF:-1,La Radio de la Gente LU12 AM 680 Rio Gallegos 
-https://sa.mp3.icecast.magma.edge-access.net/LOA_LaOpinionAustral
 #EXTINF:-1,La Radio De Los Lentos
 https://01.solumedia.com.ar:7828/stream
 #EXTINF:-1,La Red Pampeana
@@ -793,8 +787,6 @@ https://stream-164.zeno.fm/0m2cjioahwjuv?
 https://audiopanel.com.ar:8000/radio.aac
 #EXTINF:-1,La Rocka 90
 https://audiopanel.com.ar:8020/radio.aac
-#EXTINF:-1,La Simple - FM 97.3 Campana
-https://sonic.host-live.com:8140/stream?icy=http
 #EXTINF:-1,La voz de VCI
 http://stream.zeno.fm/ke2bvwydmzzuv
 #EXTINF:-1,La Zona
@@ -881,8 +873,6 @@ https://sa.mp3.icecast.magma.edge-access.net/sc_rad59
 https://sa.mp3.icecast.magma.edge-access.net/sc_rad6
 #EXTINF:-1,LRA 7 Radio Nacional Córdoba
 https://sa.mp3.icecast.magma.edge-access.net/sc_rad7
-#EXTINF:-1,LRA 9 Radio Nacional Esquel
-https://sa.mp3.icecast.magma.edge-access.net/sc_rad9
 #EXTINF:-1,LRA1 Radio Nacional Argentina
 https://sa.mp3.icecast.magma.edge-access.net/sc_rad1
 #EXTINF:-1,LRH 713, La Radio 89.9
@@ -895,8 +885,6 @@ https://sa.mp3.icecast.magma.edge-access.net/sc_rad44
 https://01.solumedia.com.ar:7201/stream?icy=http
 #EXTINF:-1,LT+A Radio
 https://lta-radio.ideasdevops.com/listen/lta/radio.mp3
-#EXTINF:-1,LT10
-https://radio.arcast.net:1060/stream
 #EXTINF:-1,LT14 Nacional Gral. Urquiza AM 1260 - Paraná
 http://ea.mp3.icecast.magma.edge-access.net:7200/sc_rad44
 #EXTINF:-1,LT15-Radio del litoral
@@ -907,8 +895,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/LT3AAC.aac
 https://streaming1.locucionar.com/proxy/laradiodechivilcoy?mp=/stream
 #EXTINF:-1,LT39 Radio Victoria
 https://chino.republicahosting.com:2346/live
-#EXTINF:-1,LT39 Radio Victoria 90.3 FM
-https://chino.republicahosting.com:2347/live
 #EXTINF:-1,LT7 Radio Provincia de Corrientes
 http://turadioenvivo.com:11045/stream
 #EXTINF:-1,LT8 AM830
@@ -1045,8 +1031,6 @@ https://01.solumedia.com.ar:7345/stream
 https://stm18.voxhd.com.br:9438/stream
 #EXTINF:-1,onda261
 https://radio.godeano.vip/listen/onda261/live
-#EXTINF:-1,Otro Día Perfecto
-http://giss.tv:8000/odpradio.mp3
 #EXTINF:-1,Palacio Libertad (radio online)
 https://radio-ar1.cdnrad.com/hls/ministerio-de-cultura/aac.m3u8
 #EXTINF:-1,Panda NG
@@ -1073,8 +1057,6 @@ https://01.solumedia.com.ar:8096/stream
 http://fmplus.radio.rosario3.com:8006/fmplus
 #EXTINF:-1,Pobre Johnny
 https://stream4.suenas.net/pobrejohnny
-#EXTINF:-1,Pontiac Rock
-https://radios.solumedia.com/6268/stream
 #EXTINF:-1,Pop Life 107.7
 http://streaming1.locucionar.com:14835/stream/;stream/1
 #EXTINF:-1,Pop Radio 101.5
@@ -1131,8 +1113,6 @@ http://radio2.radio.rosario3.com:8000/prueba2
 https://streaming320tb.locucionar.com/proxy/radio2?mp=/stream
 #EXTINF:-1,Radio 2 AM 1230 Rosario
 https://streaming320tb.locucionar.com/proxy/radio2?mp=/stream/1/
-#EXTINF:-1,Radio 2 Jujuy
-http://181.177.20.20:8000/radio2
 #EXTINF:-1,Radio 2 Rock
 https://edge-st1-audio.masterhost.com.ar/listen/radio_2_fm/radio.mp3
 #EXTINF:-1,Radio 2: The Monday Revolution
@@ -1159,16 +1139,14 @@ https://streamall.alsolnet.com/radioactivahd
 https://streaming01.shockmedia.com.ar:10870/stream?icy=http
 #EXTINF:-1,Radio Activa FM 96.9 - Ing. Mashwitz
 http://streaming01.shockmedia.com.ar:9332/stream
-#EXTINF:-1,Radio Actual 93.5
-https://stream.zeno.fm/fh68vgu6echvv
 #EXTINF:-1,Radio Alas 101.7
 http://server.laradio.online:8741/live
-#EXTINF:-1,Radio Alto Alegre 105.5 FM
-http://sonicpanel.hostradios.com:8174/;
 #EXTINF:-1,Radio AM 750
 https://playerservices.streamtheworld.com/api/livestream-redirect/AM750AAC.aac
 #EXTINF:-1,Radio Amadeus - Cultura Musical
 https://usa3.fastcast4u.com/proxy/amadeusradio?mp=/stream/1/
+#EXTINF:-1,Radio Amanecer
+https://streaming2.locucionar.com/proxy/radioamanecer?mp=/stream
 #EXTINF:-1,Radio Ancasti
 https://streaming.gostreaming.com.ar:10957/;/;type=mp3
 #EXTINF:-1,Radio Argentina - AM 570
@@ -1243,8 +1221,6 @@ https://5cd577a3dd8ec.streamlock.net/radiocity/live_1/chunklist_w1831978817.m3u8
 https://streaming.gostreaming.com.ar:10939/
 #EXTINF:-1,Radio Ciudad 107.5 FM
 https://radios.solumedia.com:6624/;type=mp3
-#EXTINF:-1,Radio Ciudad 88.1 - Jujuy
-http://181.177.20.20:8000/radiociudad
 #EXTINF:-1,Radio Ciudad 91.1 FM
 https://vivo.solumedia.com:19360/radiociudad/radiociudad.m3u8
 #EXTINF:-1,Radio Ciudad AM 1110 
@@ -1273,6 +1249,8 @@ https://ohradio.cc:7010/stream
 https://streaming.tucumanradio.com.ar:7208/
 #EXTINF:-1,Radio Cool FM 103.7
 https://radios.solumedia.com:10805/stream/1/
+#EXTINF:-1,Radio Cristal 107.1
+https://stream.zeno.fm/2cg12xpx2e0vv
 #EXTINF:-1,Radio Cristiana 95.7
 http://genexservicios.com:8098/stream
 #EXTINF:-1,Radio Cristiana FM 88.3
@@ -1307,6 +1285,8 @@ https://streaming.escuchanosonline.com:7106/stream
 https://stream.hego.com.ar/listen/radio_del_sol/radio.mp3
 #EXTINF:-1,Radio Del Sol Formosa
 https://stmvideo7.livecastv.com/rds959/rds959/playlist.m3u8
+#EXTINF:-1,Radio Diario El Litoral Corrientes
+https://radios.solumedia.com/6446/stream
 #EXTINF:-1,Radio Digital San Luis
 https://streamconex.com:8062/stream
 #EXTINF:-1,Radio Digital San Luis 101.1 FM
@@ -1331,6 +1311,8 @@ https://01.solumedia.com.ar:8936/stream
 https://radios.solumedia.com/6396/stream
 #EXTINF:-1,Radio EduNeu 4: Rock & Pop de Argentina
 https://radio.eduneu.eu/hls/radio4/live.m3u8
+#EXTINF:-1,Radio el buen samaritano 101.7 FM
+https://radios.solumedia.com:10903/stream
 #EXTINF:-1,Radio El Faro
 https://tolkien.republicahosting.net:2374/live
 #EXTINF:-1,Radio El Mundo - AM 1070
@@ -1491,6 +1473,10 @@ https://streamconex.com:8174/stream
 https://streaming1.locucionar.com/proxy/radioeme?mp=/stream
 #EXTINF:-1,Radio Magic FM 100.9 Tigre
 https://radio01.ferozo.com/proxy/ra01000677/?mp=/stream
+#EXTINF:-1,Radio Mágica Digital
+https://01.solumedia.com.ar:8564/stream/
+#EXTINF:-1,Radio Mágica Digital
+https://01.solumedia.com.ar:8564/stream
 #EXTINF:-1,Radio Malena
 https://playerservices.streamtheworld.com/api/livestream-redirect/MALENAAAC.aac
 #EXTINF:-1,Radio Manantial De Vida
@@ -1535,6 +1521,8 @@ https://sonic.streamingchilenos.com:8138/
 http://streaming01.shockmedia.com.ar:9858/;
 #EXTINF:-1,Radio Municipal
 https://argentina.republicahosting.com:2100/live
+#EXTINF:-1,Radio Municipal  88.5 Pehuajó
+https://radios.solumedia.com:6324/stream
 #EXTINF:-1,Radio Municipal FM 97.5 - San Pedro de Jujuy
 https://01.solumedia.com.ar:8604/stream
 #EXTINF:-1,Radio nacional AM 870
@@ -1591,8 +1579,6 @@ https://01.solumedia.com.ar:8418/stream
 https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
 #EXTINF:-1,Radio Provincia AM 1270
 https://streaming.provinciaradio.com.ar:7008/am
-#EXTINF:-1,Radio Provincia de Santa Cruz AM 830 khz Rio Gallegos
-https://transmision-lu14.santacruz.gob.ar/lu14.mp3
 #EXTINF:-1,Radio Pueblo de Maria
 http://01.solumedia.com.ar:7018/;
 #EXTINF:-1,Radio RAE Argentina al Mundo
@@ -1641,8 +1627,6 @@ https://chino.republicahosting.com:2316/live
 https://01.solumedia.com.ar:8348/stream
 #EXTINF:-1,Radio Santa Lucia 99.7 FM
 https://streaming.radiosenlinea.com.ar:10740/
-#EXTINF:-1,Radio Satélite LRK 428 FM 90.7 MHz - San Pedro de Jujuy
-https://laradiodelaciudad.com.ar/escuchar.php
 #EXTINF:-1,Radio Scorpio - FM 98.9 Campana
 https://stream-179.surfernetwork.com/cvyeydb04x8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjdnlleWRiMDR4OHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiI0UzFNaDVkTlNzdWxQcllET2MxcDlRIiwiaWF0IjoxNzg1NTk3NjQ2LCJleHAiOjE3ODU1OTc3MDZ9._fbbFbvRM-D2jdwY1ohmcHtpR_P1mAXDwbaYlkueLkA
 #EXTINF:-1,radio seis 103.1 FM
@@ -1677,8 +1661,6 @@ https://stream-152.zeno.fm/6v6wmf2sivevv?zs=n7o6R7wmQQmLfi8nD1ADNA
 https://live-ar1.cdnrad.com/hls/radio-2075/live.m3u8
 #EXTINF:-1,Radio Trelew Noticias 96.9 FM
 https://radios.lu17.com:8400/rtn
-#EXTINF:-1,Radio U 96.5
-https://fm.uncu.edu.ar/
 #EXTINF:-1,Radio UBA 87.9
 https://radiostreaming.rec.uba.ar:8000/LiveRadioUBA
 #EXTINF:-1,Radio UNER FM 100.3 - Paraná
@@ -1697,8 +1679,6 @@ http://01.solumedia.com.ar:8336/
 http://streamall.alsolnet.com/latecno
 #EXTINF:-1,Radio Universidad - UNLP - AM 1390
 https://statics-v2.streema.com/static/audios/sample.ea78c3d52389.mp3
-#EXTINF:-1,Radio Universidad 94.7
-https://radio01.ferozo.com/proxy/ra01001156?mp=/stream;stream.mp3
 #EXTINF:-1,Radio Universidad AM580
 https://radios.solumedia.com:10976/stream
 #EXTINF:-1,Radio Uno 103.1 FM
@@ -1839,8 +1819,6 @@ https://strcdn.klm99.com:10982/sunrisecarilo
 https://node-25.zeno.fm/64h3nxg0rvduv?rj-ttl=5&amp;rj-tok=AAABczMYc1gAAwBvE1kddp5UjA
 #EXTINF:-1,The Musical Box Radio
 http://albireo.shoutca.st:9740/stream
-#EXTINF:-1,Tiempo 97.5 FM
-https://sc.host-live.com/8166/stream
 #EXTINF:-1,TMB The Musical Box
 https://tmbradio.radioca.st/stream
 #EXTINF:-1,TOXICAS HR [EVE07]
@@ -1877,14 +1855,6 @@ https://masservidor.net:7192/stream
 http://server.laradio.online:25492/stream
 #EXTINF:-1,Wox radio Rosario 88.3 FM
 https://vivo.solumedia.com:19360/woxfm/woxfm.m3u8
-#EXTINF:-1,X1 Radio 80s
-https://x1.xsminternet.com:58091/stream/2/
-#EXTINF:-1,X1 Radio Cachengue
-https://x1.xsminternet.com:58091/stream/4/
-#EXTINF:-1,X1 Radio Electro
-https://x1.xsminternet.com:58091/stream/3/
-#EXTINF:-1,X1 Radio POP
-https://x1.xsminternet.com:58091/stream/1/
 #EXTINF:-1,XRADIO 99.1 
 https://radios.streamingdha.com.ar/9826/;
 #EXTINF:-1,XRADIO Bariloche

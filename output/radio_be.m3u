@@ -259,8 +259,6 @@ https://stream.laclassica.be:18023/stream
 https://stream.laclassica.be:18023/stream2
 #EXTINF:-1,La Classica
 http://stream.laclassica.be:8023/stream
-#EXTINF:-1,La Première - Bruxelles
-http://radios.rtbf.be/laprem1erebxl-128.mp3
 #EXTINF:-1,Lazer Hot Hits
 https://streaming.servicehosting.eu/listen/lazer_hot_hits/radio.mp3
 #EXTINF:-1,Lehabs Radio
@@ -387,8 +385,14 @@ https://icecast-qmusicbe-cdp.triple-it.nl/q-allstars.aac
 http://serverkw.quran-uni.com:8238/;*.mp3
 #EXTINF:-1,R.O.L Oldies Jukebox Radio - Lanaken, be
 http://listen.openstream.co/4628/audio
+#EXTINF:-1,Radio 1
+https://icecast.vrtcdn.be/radio1-mid.mp3
 #EXTINF:-1,Radio 100%
 http://live2.radiostudio.be:8000/pros
+#EXTINF:-1,RADIO 2
+https://quantumcast.vrtcdn.be/ra2ant/mp3-128/quantumcast.vrtcdn.be/
+#EXTINF:-1,Radio 2 Bene Bene
+http://icecast.vrtcdn.be/radio2_benebene-high.mp3
 #EXTINF:-1,Radio 4910
 https://radio7.pro-fhi.net:19073/stream.mp3
 #EXTINF:-1,Radio 700
@@ -543,6 +547,8 @@ https://stream.radioparkies.com/listen/parkies/stream.mp3
 http://live.radiostudio.be/plus
 #EXTINF:-1,Radio Quartz
 http://manager2.streaming-ingenierie.fr:8026/;stream.mp3
+#EXTINF:-1,radio qui chifel
+http://5.39.80.55:8000/
 #EXTINF:-1,Radio Rand
 http://s44.myradiostream.com:8612/listen.m4a
 #EXTINF:-1,Radio Reflex
@@ -567,6 +573,8 @@ http://ks393340.kimsufi.com:8000/RadioStars-Ant
 http://stream.radiostars.be:9850/RadioStars.mka
 #EXTINF:-1,Radio Stars 98.5 FM & DAB+ (Belgium)
 http://stream.radiostars.be:8000/RadioStars.mka
+#EXTINF:-1,Radio Sud
+https://streaming.domainepublic.net/radiosud.mp3
 #EXTINF:-1,Radio Sunshine 97,5 Ostbelgien
 http://streamlive.syndicationradio.fr:8158/stream
 #EXTINF:-1,Radio Sunshine 97,5 Ostbelgien
@@ -631,6 +639,10 @@ http://streams.movemedia.eu:8440/
 http://server7.radio-streams.net:8157/stream
 #EXTINF:-1,Rowyna Music (nw.strm)
 https://server7.radio-streams.net/proxy/rowynamu/stream
+#EXTINF:-1,RTBF Classic 21
+http://radio.rtbf.be/c21/aac-128/fl
+#EXTINF:-1,RTBF Mix
+http://radio.rtbf.be/mix/aac-128/fl
 #EXTINF:-1,scorpio
 https://stream.radioscorpio.be/stream
 #EXTINF:-1,Slow Radio
@@ -681,6 +693,8 @@ https://caster05.streampakket.com/proxy/8692/stream
 http://cast3.my-control-panel.com:8170/stream
 #EXTINF:-1,The Funky Channel
 https://cast3.asurahosting.com/proxy/breakou1/stream
+#EXTINF:-1,Tipik à l'ancienne (RTBF)
+http://radio.rtbf.be/tipik-al/mp3-128/rb
 #EXTINF:-1,Tomorrowland - Daybreak Sessions
 http://playerservices.streamtheworld.com/api/livestream-redirect/OWR_DAYBREAK_ADP.aac
 #EXTINF:-1,Tomorrowland One World Radio - Anthems
