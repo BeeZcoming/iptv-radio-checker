@@ -27,6 +27,8 @@ https://stream.dagnysjukebox.se/dagny
 https://stream.dbmedia.se/dbkMP3
 #EXTINF:-1,DansBandsRadio.se
 https://sc.dansbandsradio.se/dbr64.aac
+#EXTINF:-1,DansBandsRadio.se
+https://sc.dansbandsradio.se/dbr96.aac
 #EXTINF:-1,delusions
 http://icy.aweradio.app/delusions/music
 #EXTINF:-1,Dunken FM
@@ -193,8 +195,6 @@ https://replaynewsse.ice.infomaniak.ch/replaynewsse-128.mp3
 http://retreatradio.out.airtime.pro:8000/retreatradio_b
 #EXTINF:-1,Retro FM Sverige
 https://stream.rcs.revma.com/25knctp5vepwv
-#EXTINF:-1,Rocket FM Rock Home of Stockholm
-http://stream.thsradio.se:8000/rocket_hi.mp3
 #EXTINF:-1,Roslagen Live
 https://radio.mediarosenqvist.com/listen/roslagen-live/radio.mp3
 #EXTINF:-1,Roxette
@@ -221,14 +221,8 @@ https://live1.sr.se/p4malm-mp3-96
 https://ljud1-cdn.sr.se/lc/p4malm.m3u8
 #EXTINF:-1,SR4- Sthlm
 https://live1.sr.se/p4sth-aac-32
-#EXTINF:-1,Stocholm Närradio FM 95.3
-http://live.narradio.se:8020/;stream.mp3
 #EXTINF:-1,Stockholm FM 88,0 Sweden
 http://radiostreamthree.mine.nu/18000
-#EXTINF:-1,Stockholm Närradio FM 101.1
-http://live.narradio.se:8030/;stream.mp3
-#EXTINF:-1,Stockholm Närradio FM 88.0
-http://live.narradio.se:8010/;stream.mp3
 #EXTINF:-1,Sveiges Radio - P4 Kristianstad
 https://live1.sr.se/p4krist-mp3-96
 #EXTINF:-1,Sveiges Radio - P4 Malmöhus
@@ -239,6 +233,8 @@ http://mediaserv38.live-streams.nl:8107/stream
 https://live1.sr.se/ekotdirekt-aac-320
 #EXTINF:-1,Sveriges Radio - P1
 https://live1.sr.se/p1-aac-320
+#EXTINF:-1,Sveriges Radio - P1
+http://sverigesradio.se/topsy/direkt/srapi/132-hi-aac-http
 #EXTINF:-1,Sveriges Radio - P2
 https://live1.sr.se/p2-aac-320
 #EXTINF:-1,Sveriges Radio - P2 Språk och musik
@@ -251,6 +247,8 @@ https://live1.sr.se/dingata-aac-320
 https://live1.sr.se/p4blek-mp3-96
 #EXTINF:-1,Sveriges Radio - P4 Plus
 https://live1.sr.se/p4plus-aac-320
+#EXTINF:-1,Sveriges Radio - P4 Sjuhärad
+https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3
 #EXTINF:-1,Sveriges Radio - P4 Väst
 https://live1.sr.se/p4vast-mp3-96
 #EXTINF:-1,Sveriges Radio - P6

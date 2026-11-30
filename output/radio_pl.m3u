@@ -35,16 +35,30 @@ https://an.cdn.eurozet.pl/ant-web.mp3?t=1713710188361
 https://n-4-4.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx
 #EXTINF:-1,Antyradio
 https://n-4-2.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx?audio=5
+#EXTINF:-1,Antyradio
+https://an02.cdn.eurozet.pl/ant-web.mp3
+#EXTINF:-1,Antyradio (Katowice)
+http://an01.cdn.eurozet.pl/ant-kat.mp3
+#EXTINF:-1,Antyradio Classic Rock
+https://an01.cdn.eurozet.pl/ANTCLA.mp3?redirected=01
 #EXTINF:-1,Antyradio Covers
 http://an.cdn.eurozet.pl/ANTCOV.mp3
+#EXTINF:-1,Antyradio Greatest
+https://an02.cdn.eurozet.pl/ANTGRE.mp3
 #EXTINF:-1,Antyradio Hard
 https://an05.cdn.eurozet.pl/ANTHAR.mp3
+#EXTINF:-1,Antyradio Hard
+https://an01.cdn.eurozet.pl/ANTHAR.mp3
+#EXTINF:-1,Antyradio Katowice
+https://ml02.cdn.eurozet.pl/ant-kat.mp3
 #EXTINF:-1,Antyradio Made In Poland
 https://an04.cdn.eurozet.pl/ANTPOL.mp3?t=1668748669557?redirected=04
 #EXTINF:-1,Antyradio Makak
 http://an.cdn.eurozet.pl/ANTMAK.mp3
 #EXTINF:-1,Antyradio Unplugged
 https://an05.cdn.eurozet.pl/ANTUNP.mp3
+#EXTINF:-1,Antyradio Warszawa
+https://an.cdn.eurozet.pl/ant-web.mp3?t=1703697029993
 #EXTINF:-1,AWANGARDA.FM
 https://stream.zeno.fm/mf9ewmbuaq8uv
 #EXTINF:-1,AwiroFM
@@ -89,6 +103,22 @@ https://streaming.bounce.radio/streamhd
 http://217.182.76.63:8000/bfmweb
 #EXTINF:-1,Chilli ZET
 https://n-4-1.dcs.redcdn.pl/sc/o2/Eurozet/live/chillizet.livx
+#EXTINF:-1,Chilli ZET Biega
+https://ch03.cdn.eurozet.pl/CHIRUN.mp3
+#EXTINF:-1,Chilli ZET Christmas
+https://ch03.cdn.eurozet.pl/CHISWI.mp3
+#EXTINF:-1,Chilli ZET Covers
+https://ch02.cdn.eurozet.pl/CHICOV.mp3
+#EXTINF:-1,Chilli ZET Deep
+http://ch02.cdn.eurozet.pl/CHIDEP.mp3
+#EXTINF:-1,Chilli ZET Ladies
+https://ch03.cdn.eurozet.pl/CHILAD.mp3
+#EXTINF:-1,Chilli ZET Salon polski
+https://ch03.cdn.eurozet.pl/CHIPOL.mp3
+#EXTINF:-1,Chilli ZET Soul
+https://zt02.cdn.eurozet.pl/CHISOU.mp3
+#EXTINF:-1,Chillizet Ladies -om
+https://ch01.cdn.eurozet.pl/CHILAD.mp3?t=1709721264195?redirected=01
 #EXTINF:-1,Chillout Radio
 http://panel.nadaje.com:9004/
 #EXTINF:-1,Cmp3
@@ -227,12 +257,16 @@ http://51.255.8.139:9090/stream
 https://s3.slotex.pl/shoutcast/7476/stream?sid=1
 #EXTINF:-1,House of Funk
 https://houseoffunk.eu:8443/live
+#EXTINF:-1,http://zt01.cdn.eurozet.pl/zet-old.mp3?redirected=01
+http://zt01.cdn.eurozet.pl/zet-old.mp3?redirected=01
 #EXTINF:-1,I Love Music
 https://s3.slotex.pl:7150/stream
 #EXTINF:-1,Idź Pod Prąd FM
 http://idzpodprad.out.airtime.pro:8000/idzpodprad_a
 #EXTINF:-1,Informatics Productions Radio
 http://radio.lttstore.pl:8000/radio
+#EXTINF:-1,Internetowe Radio Skoczow
+https://azuracast.radio.skoczow.pl/listen/radior1/radio.mp3
 #EXTINF:-1,Italo4you
 https://ssl-1.radiohost.pl:8018/stream
 #EXTINF:-1,Jazzkultura
@@ -293,12 +327,26 @@ https://stream-172.zeno.fm/h6af85mhunhvv
 http://stream4.nadaje.com:8624/mcradio
 #EXTINF:-1,Mega Radio
 https://stream.rcs.revma.com/q18ty3qhwzzuv
+#EXTINF:-1,Melo Radio Śląsk (Katowice)
+https://ml01.cdn.eurozet.pl/mel-ktw.mp3
+#EXTINF:-1,MELORADIO FAST SONGS
+http://ml02.cdn.eurozet.pl/MELFST.mp3
 #EXTINF:-1,Meloradio FM
 https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/meloradio.livx?audio=5
+#EXTINF:-1,MELORADIO HOT DANCE
+http://ml02.cdn.eurozet.pl/MELHDN.mp3
+#EXTINF:-1,Meloradio Kielce
+https://ml03.cdn.eurozet.pl/mel-klc.mp3
+#EXTINF:-1,Meloradio Opole
+https://ml02.cdn.eurozet.pl/mel-opl.mp3
+#EXTINF:-1,MELORADIO POZNAŃ 
+http://ml03.cdn.eurozet.pl/mel-poz.mp3
 #EXTINF:-1,Meloradio Tarnobrzeg
 https://ml.cdn.eurozet.pl/mel-trb.mp3
 #EXTINF:-1,Meloradio Wrocław
 https://ml.cdn.eurozet.pl/mel-wro.mp3
+#EXTINF:-1,Meloradio Wrocław
+https://ml02.cdn.eurozet.pl/mel-wro.mp3
 #EXTINF:-1,Metal Live Radio
 http://51.255.8.139:8738/stream
 #EXTINF:-1,Minimal Mix Radio
@@ -313,6 +361,14 @@ https://s1.slotex.pl:7592/;type=mp3
 http://radio.modules.pl:8500/;
 #EXTINF:-1,modules.pl
 http://radio.modules.pl:8500/;stream/1
+#EXTINF:-1,moje Radio 24
+http://stream.mojeradio24.pl:8000/stream
+#EXTINF:-1,moje Radio 24 ROCK
+https://stream.mojeradio24.pl/rock
+#EXTINF:-1,moje Radio 24 Święta
+https://stream.mojeradio24.pl/xmas
+#EXTINF:-1,moje Radio 24 Zabawa
+https://stream.mojeradio24.pl/zabawa
 #EXTINF:-1,MS RADIO 90
 http://audio.msradio.pl:8000/radio.mp3
 #EXTINF:-1,Ms Radio 90's Selected Polska
@@ -357,6 +413,8 @@ https://azuracast.paranormalium.pl/listen/radio_paranormalium/opus8
 https://sluchaj2.radiopark.biz.pl:8443/stream
 #EXTINF:-1,Pawarota
 https://pawarota-radio-c82a7d2e.radiocult.fm/stream
+#EXTINF:-1,PLANETA FM
+http://pl01.cdn.eurozet.pl/pla-net.mp3
 #EXTINF:-1,PLUS
 http://plus-gdansk-01.eurozet.pl:8500/
 #EXTINF:-1,Plus Radio  Legnica.FM
@@ -393,6 +451,8 @@ http://stream4.nadaje.com:8578/poznan
 https://stream13.polskieradio.pl/pr3/pr3.sdp/chunklist_w476233979.m3u8
 #EXTINF:-1,POP Radio 92,8 FM
 https://sluchaj.link:5443/popradio
+#EXTINF:-1,PR DWOJKA HLS
+https://stream12.polskieradio.pl/pr2/pr2.sdp/chunklist_w869575357.m3u8
 #EXTINF:-1,PR KIEROWCÓW 
 https://stream10.polskieradio.pl/prk/rdk.sdp/playlist.m3u8
 #EXTINF:-1,PR PRZEBOJE PRL
@@ -421,8 +481,6 @@ https://rs202-krk-cyfronet.rmfstream.pl/20LAT
 https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0
 #EXTINF:-1,Radio 357
 https://stream.radio357.pl/
-#EXTINF:-1,Radio 40plus Forty Plus
-https://s1.slotex.pl/shoutcast/7178/stream
 #EXTINF:-1,Radio 5
 https://streaming.radio5.com.pl:8888/radio5suwalki
 #EXTINF:-1,Radio 7
@@ -907,6 +965,8 @@ http://plus-warszawa-01.eurozet.pl:8500/listen.pls
 http://waw.ic.smcdn.pl/4990-1.aac
 #EXTINF:-1,RADIO PLUS 
 http://ic1.smcdn.pl/4990-1.mp3
+#EXTINF:-1,Radio Plus
+https://pl02.cdn.eurozet.pl/plu-waw.mp3?redirected=02
 #EXTINF:-1,Radio Plus 106.1 Kraków
 https://waw.ic.smcdn.pl/4070-1.mp3
 #EXTINF:-1,Radio Plus Bydgoszcz
@@ -1075,6 +1135,8 @@ http://stream3.nadaje.com:8200/szczecinfm
 https://radiotangouno-online.pl/radio/8000/radio.mp3
 #EXTINF:-1,Radio Tatry
 http://stream.radiotatry.com:6820/radiotatry.mp3
+#EXTINF:-1,Radio TCZEW
+http://195.191.180.5:8000/live
 #EXTINF:-1,Radio TEN
 https://s5.radio.co/s96abd7aaf/listen
 #EXTINF:-1,Radio ThomCarst
@@ -1137,10 +1199,14 @@ https://ssl-1.radiohost.pl:9078/live
 https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx?audio=5
 #EXTINF:-1,Radio ZET
 https://hub.radiostream.pl/stream.pls?radio=8400&type=none&dist=zet&app=none&coding=aac&redirect=true
+#EXTINF:-1,Radio ZET
+https://zt01.cdn.eurozet.pl/zet-net.mp3?redirected=01
 #EXTINF:-1,Radio ZET - 2000
 https://zt04.cdn.eurozet.pl/ZET200.mp3
 #EXTINF:-1,Radio ZET 128
 https://n-11-21.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx?audio=5
+#EXTINF:-1,Radio ZET 128 Kbps
+https://zt02.cdn.eurozet.pl/zet-old.mp3
 #EXTINF:-1,Radio ZET Kids
 http://zetkid-01.cdn.eurozet.pl:8434/listen.pls
 #EXTINF:-1,Radio Zet Love -om
@@ -1175,8 +1241,6 @@ http://stream4.nadaje.com:8052/
 https://stream.radiojar.com/q87xmtvrrg8uv
 #EXTINF:-1,Radio-Stacja
 https://s3.slotex.pl/shoutcast/7684/stream?sid=1
-#EXTINF:-1,Radio40plus
-http://s1.slotex.pl:7178/listen.xtl?sid=1
 #EXTINF:-1,Radio7 Mława
 http://stream.radio7.pl:443/radio7.mp3
 #EXTINF:-1,RadioBEST.pl
@@ -1689,6 +1753,10 @@ http://s1.slotex.pl:7650/stream
 https://media.wnet.fm/wnet.fm
 #EXTINF:-1,Zamek Nadaje
 http://uksoutha.streaming.broadcast.radio:15190/zameknadaje
+#EXTINF:-1,Zet 90s
+https://zt02.cdn.eurozet.pl/ZET090.mp3
+#EXTINF:-1,ZET DANCE 
+http://pl01.cdn.eurozet.pl/ZETDAN.mp3
 #EXTINF:-1,ZET Impreza
 https://zt.cdn.eurozet.pl/ZETPAR.mp3
 #EXTINF:-1,ZET Latino

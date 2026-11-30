@@ -59,6 +59,8 @@ http://mbsradio-ais.leanstream.co/CFQMFM-MP3?args=mobile_01&aw_0_req.gdpr=false&
 https://rogers-hls.leanstream.co/rogers/ott1061.stream/playlist.m3u8
 #EXTINF:-1,107.5 Kool FM
 https://cob.leanstream.co/CKMBFM-MP3?args=mobile_02
+#EXTINF:-1,1570 CKAN
+https://eagle.streemlion.com/proxy/robert12?mp=/stream
 #EXTINF:-1,24-7 Classic Rock
 http://82.145.63.122:4330/stream
 #EXTINF:-1,4lobos bollywood radio
@@ -533,6 +535,8 @@ http://nnb.leanstream.co/CFNRFM
 https://centova.radioservers.biz/proxy/cnv3/stream
 #EXTINF:-1,CFOB-FM "93.1 The Border" Fort Frances, ON
 https://ais-sa1.streamon.fm/7235_128k.aac/playlist.m3u8
+#EXTINF:-1,CFOI 104.1 "Foi FM" Québec City, Québec
+https://cfoi.sermon.net/20591220/controller/link/action/playhls/type/live/id/100500/.m3u8
 #EXTINF:-1,CFPL-AM 980 London, ON
 http://live.leanstream.co/CFPLAM-MP3
 #EXTINF:-1,CFPS -FM "97.9 The Bruce"  Port Elgin, ON (AAC Stream)
@@ -1447,6 +1451,8 @@ https://17813.live.streamtheworld.com/CKLKFMAAC_SC
 https://vistaradio.streamb.live/SB00090
 #EXTINF:-1,CKLN 97.1 "KIXX Country" Clarenville, NL
 http://newcap.leanstream.co/CKLNFM
+#EXTINF:-1,CKLO "Free 98.1" London, ON
+http://live.leanstream.co/CKLOFM
 #EXTINF:-1,CKLP 103.3 "Moose FM" Parry Sound, ON 
 https://vistaradio.streamb.live/SB00114
 #EXTINF:-1,CKLQ "Q Country" 880 & 91.5 Brandon, MB
@@ -1831,8 +1837,6 @@ http://158.69.227.214:8113/stream
 https://stream.halloweenradio.net/listen/happy_christmas_radio/mp3
 #EXTINF:-1,Happy Christmas Radio (AAC)
 http://radio1.streamserver.link/radio/8070/hcr-aac
-#EXTINF:-1,Harmony Beautiful Music
-http://173.208.177.90:13410/
 #EXTINF:-1,Heimat Beats Radio
 https://radio.heimatbeats.com/listen/heimat/radio.mp3
 #EXTINF:-1,Hits 93 Toronto
@@ -1931,6 +1935,8 @@ https://rogers-hls.leanstream.co/rogers/kin1057.stream/playlist.m3u8?environment
 https://stingray.leanstream.co/VOCMFM?args=web_01&uid=7be41d13-aefe-4a00-897f-bb1bcdf4ceb3&user_hash=WrTpTctZfd0OzP0fyM9fT4YTkv38e4aM&aw_0_req.gdpr=true&gdpr=true
 #EXTINF:-1,Kamloops Fire Rescue Scanner
 http://icecast0.scanbc.com/kamloops
+#EXTINF:-1,Kazanova Radio
+http://72.11.152.198:81/listen/kazanova_radio/radio.mp3
 #EXTINF:-1,KFM Contemporary
 https://us2.streamingpulse.com/ssl/KFM
 #EXTINF:-1,KFM Edge
@@ -2109,6 +2115,10 @@ https://rogers-hls.leanstream.co/rogers/ott1053.stream/48k/playlist.m3u8
 https://newcap.leanstream.co/CILVFM-MP3?args=web_03
 #EXTINF:-1,Party Dog Radio
 https://us9.streamingpulse.com/ssl/partydogradio
+#EXTINF:-1,Paskong Pinoy Radio
+https://77-216-152-19.sslip.io/listen/paskong_pinoy/radio.mp3
+#EXTINF:-1,Paskong Pinoy TV
+https://tv.77-216-152-19.sslip.io/public/1/live/stream.m3u8
 #EXTINF:-1,Peaceful Currents Radio
 http://cast1.torontocast.com:2660/stream
 #EXTINF:-1,pinop
@@ -2561,8 +2571,6 @@ https://str3.openstream.co/2342?aw_0_1st.collectionid%3D6266%26stationId%3D6266%
 https://stream.triplec.fm/stream.mp3
 #EXTINF:-1,Tripletail FM
 https://radio.blueberry.coffee/listen/tripletail/radio.mp3
-#EXTINF:-1,trixfm
-https://fm.trix.quest/desu
 #EXTINF:-1,Truck Stop Quebec
 http://canada1.reliastream.com:8052/live
 #EXTINF:-1,TruSkOOlBreAkz
@@ -2575,6 +2583,8 @@ https://stream.aiir.com/zzrrqgywgaptv
 https://tuneria.fm/flux/tuneria.mp3
 #EXTINF:-1,UMFM 101.5 (CJUM)
 http://live.umfm.com:8005/stream/2;
+#EXTINF:-1,Unknown Emo
+https://eu4.fastcast4u.com/proxy/cutttaaron/stream
 #EXTINF:-1,Uturn Radio - Drum & Bass 32kb/s
 http://listen.uturnradio.com/drum_and_bass_32
 #EXTINF:-1,Uturn Radio - Drum And Bass

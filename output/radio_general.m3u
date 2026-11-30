@@ -7,6 +7,8 @@ https://listen.reyfm.de/nightlife_192kbps.mp3
 http://stream.laut.fm/fallout
 #EXTINF:-1,[laut.fm] ruleofthree
 http://stream.laut.fm/ruleofthree
+#EXTINF:-1,1
+http://streaming2.locucionar.com:8312/stream
 #EXTINF:-1,100,5 Das Hitradio
 https://stream.dashitradio.de/dashitradio/mp3-128/stream.mp3
 #EXTINF:-1,100'5 Das Hitradio
@@ -115,52 +117,10 @@ http://streams.80s80s.de/party/mp3-192/streams.80s80s.de/
 http://regiocast.streamabc.net/regc-80s80sevent014441101-mp3-128-1407618?sABC=6o09304p%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1795764300
 #EXTINF:-1,80s80s Depeche mode
 http://regiocast.streamabc.net/regc-80s80sdm4383853-mp3-192-4947593?sABC=6o08osp4%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1795735492
-#EXTINF:-1,89.0 RTL
-https://stream.89.0rtl.de/live/mp3-128/surfmusik/
-#EXTINF:-1,89.0 RTL
-http://fhhalle.streamabc.net/fhhal-rtllive-mp3-256-6495671?sABC=6o0903n9%230%236q8s7o7o3p7411o9n0871834qs5r90so%23qverxgyvaxUC&aw_0_1st.playerid=direktlinkHP&amsparams=playerid:direktlinkHP;skey:1795752873
-#EXTINF:-1,89.0 RTL - 2000er
-http://stream.89.0rtl.de/2000er/mp3-256
-#EXTINF:-1,89.0 RTL - Chill Zone
-http://stream.89.0rtl.de/chill-zone/mp3-256
-#EXTINF:-1,89.0 RTL - Christmas
-http://stream.89.0rtl.de/christmas/mp3-256
-#EXTINF:-1,89.0 RTL - Club-EDM
-http://stream.89.0rtl.de/club-edm/mp3-256
-#EXTINF:-1,89.0 RTL - Deutsch Rap
-http://stream.89.0rtl.de/deutsch-rap/mp3-256
-#EXTINF:-1,89.0 RTL - Workout
-http://stream.89.0rtl.de/workout/mp3-256
+#EXTINF:-1,80s80s Wave
+http://streams.80s80s.de/wave/mp3-192/streams.80s80s.de/
 #EXTINF:-1,92.9 Radio Muelheim
 https://edge07.streamonkey.net/wf-radiomuelheim
-#EXTINF:-1,93,6 JAM FM 2010er
-http://stream.jam.fm/2010er/mp3-192
-#EXTINF:-1,93,6 JAM FM 90er
-http://stream.jam.fm/90er/mp3-192
-#EXTINF:-1,93,6 JAM FM Black Label
-http://stream.jam.fm/jamfm-bl/mp3-192
-#EXTINF:-1,93,6 JAM FM Charts
-http://stream.jam.fm/charts/mp3-192
-#EXTINF:-1,93,6 JAM FM Chill
-http://stream.jam.fm/chill/mp3-192
-#EXTINF:-1,93,6 JAM FM DJ Cooper
-http://stream.jam.fm/djcooper/mp3-192
-#EXTINF:-1,93,6 JAM FM Elektro
-http://stream.jam.fm/elektro/mp3-192
-#EXTINF:-1,93,6 JAM FM Live
-http://stream.jam.fm/jamfm-live/mp3-192
-#EXTINF:-1,93,6 JAM FM New Music
-http://stream.jam.fm/jamfm-nmr/mp3-192
-#EXTINF:-1,93,6 JAM FM Party
-http://stream.jam.fm/party/mp3-192
-#EXTINF:-1,93,6 JAM FM Rap
-http://stream.jam.fm/rap/mp3-192
-#EXTINF:-1,93,6 JAM FM Russkiye Khity
-http://stream.jam.fm/russkiye/mp3-192
-#EXTINF:-1,93,6 JAM FM Study
-http://stream.jam.fm/study/mp3-192
-#EXTINF:-1,93,6 JAM FM Workout
-http://stream.jam.fm/workout/mp3-192
 #EXTINF:-1,94,3 rs2 2000er
 https://stream.rs2.de/rs2-2000er/mp3-192
 #EXTINF:-1,94,3 rs2 Ed Sheeran
@@ -207,8 +167,6 @@ http://listen.57fm.com/toj
 http://streaming01.ib3radio.com:8000/ib3radio.mp3
 #EXTINF:-1,A15  RFI  BRASIL
 http://live02.rfi.fr/rfibrasil-64k.mp3
-#EXTINF:-1,A16  RFI.  PT
-http://live02.rfi.fr/rfienportugais-64.mp3
 #EXTINF:-1,A17   TSF
 http://centova.radios.pt:9470/stream
 #EXTINF:-1,A19  RADICALE  IT
@@ -449,28 +407,12 @@ http://streams.bigfm.de/bigfm-oldschool-64-aac
 http://streams.bigfm.de/bigfm-oldschool-128-mp3
 #EXTINF:-1,bigFM Rap Feature
 http://streams.bigfm.de/bigfm-rapfeature-128-aac
+#EXTINF:-1,bigFM Rap Feature
+http://streams.bigfm.de/bigfm-rapfeature-64-aac
 #EXTINF:-1,bigFM Reggae Vibez
 http://streams.bigfm.de/bigfm-reggaevibes-128-aac
 #EXTINF:-1,bigFM Reggae Vibez
 http://streams.bigfm.de/bigfm-reggaevibes-64-aac
-#EXTINF:-1,bigFM Reggae Vibez
-http://streams.bigfm.de/bigfm-reggaevibes-128-mp3
-#EXTINF:-1,bigFM Rheinland-Pfalz
-http://streams.bigfm.de/bigfm-rlp-64-aac
-#EXTINF:-1,bigFM Rheinland-Pfalz
-http://streams.bigfm.de/bigfm-rlp-128-mp3
-#EXTINF:-1,bigFM RnB
-http://streams.bigfm.de/bigfm-rnb-64-aac
-#EXTINF:-1,bigFM RnB
-http://streams.bigfm.de/bigfm-rnb-128-mp3
-#EXTINF:-1,bigFM Rock am Ring
-http://streams.bigfm.de/bigfm-rockamring-128-mp3
-#EXTINF:-1,bigFM Rock am Ring
-http://streams.bigfm.de/bigfm-rockamring-128-aac
-#EXTINF:-1,bigFM Rock am Ring
-http://streams.bigfm.de/bigfm-rockamring-64-aac
-#EXTINF:-1,BigFM Sunset Lounge
-http://streams.bigfm.de/bigfm-sunsetlounge-128-aac
 #EXTINF:-1,Bizwebradio
 http://us1.streamingpulse.com:7104/stream
 #EXTINF:-1,BMRADIO.DE - 24/7 The finest in Black Music
@@ -645,6 +587,8 @@ http://derhitsender2.stream.laut.fm/derhitsender2
 http://st01.dlf.de/dlf/01/128/mp3/stream.mp3
 #EXTINF:-1,DFM deep
 https://dfm-dfmdeep.hostingradio.ru/dfmdeep96.aacp
+#EXTINF:-1,di detroit house techno
+http://prem2.di.fm/detroithousentechno?df147c070a6e65c367db8d6b
 #EXTINF:-1,Die neue 107
 http://dieneue1077.cast.addradio.de/dieneue1077/oldie/high/stream.mp3?ar-purpose=web?ar-distributor=f0a5
 #EXTINF:-1,Die Neue 107.7 - OLDIES
@@ -1105,6 +1049,8 @@ http://stream.latinofm.de/latinofm.mp3
 http://bavarias-best-ballads.stream.laut.fm/bavarias-best-ballads
 #EXTINF:-1,laut.fm - Dark Sound United
 http://stream.laut.fm/dark-sound-united
+#EXTINF:-1,laut.fm - Endzeit FM
+http://stream.laut.fm/endzeitfm
 #EXTINF:-1,laut.fm - Greyarea
 http://stream.laut.fm/greyarea
 #EXTINF:-1,laut.fm - Shamanic Tunes
@@ -1703,6 +1649,12 @@ https://liveradio.omroepwest.nl/
 http://s1.slotex.pl:7446/
 #EXTINF:-1,Radio Wuhletal
 http://radio-wuhletal.stream.laut.fm/radio-wuhletal?uuid=9dd1e131-6bfd-0797-71e4-2d101697eceb&t302=2026-11-27_02-45-04
+#EXTINF:-1,Radio Zusa
+http://funkturm.radio-zusa.net:8000/opus
+#EXTINF:-1,Radio Zusa
+http://funkturm.radio-zusa.net:8000/mp3
+#EXTINF:-1,Radio Zusa
+http://funkturm.radio-zusa.net:8000/ogg
 #EXTINF:-1,Radio_Café_Italia
 http://79.8.227.117:8000/8
 #EXTINF:-1,radio-jesus-prayer
@@ -1765,6 +1717,8 @@ https://listen.reyfm.de/raproyal_192kbps.mp3
 https://listen.reyfm.de/usrap_192kbps.mp3
 #EXTINF:-1,rfi
 http://live02.rfi.fr/rfimonde-32.mp3
+#EXTINF:-1,RFI Monde
+http://live02.rfi.fr/rfimonde-96k.mp3
 #EXTINF:-1,Rijnmond
 https://d2e9xgjjdd9cr5.cloudfront.net/icecast/rijnmond/radio-mp3
 #EXTINF:-1,RMF 2 Pop
@@ -1827,6 +1781,18 @@ http://streams.rpr1.de/rpr-mainz-64-aac
 http://streams.rpr1.de/rpr-trier-64-aac
 #EXTINF:-1,rpsfm2
 https://listen.radioking.com/radio/230044/stream/273727
+#EXTINF:-1,RSH Live
+http://streams.rsh.de/rsh-live/mp3-128/streams.rsh.de
+#EXTINF:-1,RTL -  Deutschlands Hit-Radio
+https://stream.rtlradio.de/rtl-de-national/mp3-128/surfmusikDE/
+#EXTINF:-1,RTL - Deutschlands Hit-Radio
+http://stream.rtlradio.de/rtl-de-national/mp3-192
+#EXTINF:-1,RTL - Deutschlands Hit-Radio
+http://stream.rtlradio.de/rtl-de-national/aac-64
+#EXTINF:-1,RTL - Deutschlands Hit-Radio / Regional
+http://stream.rtlradio.de/rtl-de-ukw/aac-64
+#EXTINF:-1,RTL - Deutschlands Hit-Radio / Regional
+http://stream.rtlradio.de/rtl-de-ukw/mp3-192
 #EXTINF:-1,RTL Radio Lëtzebuerg
 http://sc-rtllive.newmedia.lu/;stream.nvs
 #EXTINF:-1,RTS La Première
@@ -1959,8 +1925,6 @@ http://svobodneradio.radioca.st:8859/;
 http://kmeathosting.com:8000/kymo2
 #EXTINF:-1,Tango Nuevo
 http://tango-nuevo.stream.laut.fm/tango-nuevo?uuid=eaefe002-eb9b-fb1c-709d-2b5f135e09d4&t302=2026-11-27_01-00-55
-#EXTINF:-1,tequila fm
-http://necenzurat.radiotequila.ro:7000/stream
 #EXTINF:-1,Texas Blues - Radio Caprice
 http://79.111.14.76:8004/texasblues
 #EXTINF:-1,TF6
