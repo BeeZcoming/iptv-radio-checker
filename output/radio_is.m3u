@@ -1,8 +1,14 @@
 #EXTM3U
+#EXTINF:-1,105.5 THE HIITZ
+https://stream.zeno.fm/a9ydz10hsxltv
 #EXTINF:-1,80´s Flash Back
 http://ice-11.spilarinn.is/80flashback
 #EXTINF:-1,80's Bylgjan
 http://icecast.365net.is:8000/orb80s.aac
+#EXTINF:-1,80s BYLGJAN
+https://icecast.visir.is/orb80s.aac
+#EXTINF:-1,Antenna Web Akureyri
+https://islanda.radioantennaweb.com/Akureyri
 #EXTINF:-1,Apparatid
 http://icecast.365net.is:8000/orbApparatid.aac
 #EXTINF:-1,Bylgjan 98.9 Reykjavik
@@ -11,14 +17,32 @@ http://icecast.365net.is:8000/orbbylgjan.aac
 http://icecast.365net.is:8000/orbFmExtra.aac
 #EXTINF:-1,Flashback 60s
 https://ice-11.spilarinn.is/60flashback
+#EXTINF:-1,Flashback 70's
+https://ice-11.spilarinn.is/70flashback
+#EXTINF:-1,Flashback 80's
+https://ice-11.spilarinn.is/80flashback
+#EXTINF:-1,Flashback 90's
+https://ice-11.spilarinn.is/90flashback
+#EXTINF:-1,FlashBack 91.9 FM
+https://ice-11.spilarinn.is/flashback
+#EXTINF:-1,FM Xtra
+https://ice-11.spilarinn.is/zfmextra
+#EXTINF:-1,FM957
+https://live.visir.is/hls-radio/fm957/playlist.m3u8
 #EXTINF:-1,Fred Film Radio-26 Íslenska
 https://s10.webradio-hosting.com/proxy/fredradiois/stream
 #EXTINF:-1,Gull Bylgjan 90.9 Reykjavik
 http://icecast.365net.is:8000/orbGullBylgjan.aac
+#EXTINF:-1,Íslenska Bylgjan
+https://live.visir.is/hls-radio/fmx/playlist.m3u8
 #EXTINF:-1,K 100
 https://ice-11.spilarinn.is/kaninnmobile
+#EXTINF:-1,KissFM 104.5
+https://ice-11.spilarinn.is/kissfm
 #EXTINF:-1,Létt Bylgjan
 http://icecast.365net.is:8000/orbLettBylgjan.aac
+#EXTINF:-1,Létt Bylgjan 96.7 FM
+https://icecast.visir.is/orbLettBylgjan.aac
 #EXTINF:-1,RADIO AKI ASGEIRSSON : Tonlist / Music by Aki Asgeirsson
 https://kast.aki.is/radio
 #EXTINF:-1,Radio Bodun 105.5 Reykjavik
@@ -37,10 +61,16 @@ https://ruv-radio-live.akamaized.net/streymi/rondo/rondo.m3u8
 http://netradio.ruv.is/ras1.mp3
 #EXTINF:-1,RÚV Rás 2
 http://netradio.ruv.is/ras2.mp3
+#EXTINF:-1,RÚV Rondó
+http://netradio.ruv.is/rondo.mp3
 #EXTINF:-1,Seyðisfjörður Community Radio
 https://seyisfjorur-community-radio.radiocult.fm/stream
+#EXTINF:-1,Snow Radio Network
+https://playerservices.streamtheworld.com/api/livestream-redirect/SAM02AAC45_SC
 #EXTINF:-1,Trolli FM 103.7 Siglufjordu
 http://live.trolli.is:8200/;
+#EXTINF:-1,Útvarp Boðun
+https://bodun.is:8443/stream?type=.mp3
 #EXTINF:-1,Útvarp Saga
 https://stream.utvarpsaga.is/Hljodver
 #EXTINF:-1,Visir "FM 957 Extra" Reykjavik

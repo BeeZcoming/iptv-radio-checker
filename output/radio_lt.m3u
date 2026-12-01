@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1,-=PoWeR=-
 https://cast1.my-control-panel.com/proxy/eventas/stream
+#EXTINF:-1,Audiomastering.lt
+http://radio.audiomastering.lt:8000/hq
 #EXTINF:-1,AUTOPOSTAS RADIO
 https://185.80.131.47/listen/autopostas/radio.mp3
 #EXTINF:-1,BEVEIK RADIJAS
@@ -9,8 +11,6 @@ https://halo.streamerr.co/listen/beveikradijas/radio.mp3
 https://stream.zeno.fm/xevy5qiypbqvv
 #EXTINF:-1,COOL RADIO
 https://c34.radioboss.fm:9058/stream
-#EXTINF:-1,Criminal Tribe
-https://live.leproradio.com/criminal.ogg
 #EXTINF:-1,Draugystės radijas
 http://213.226.189.174:8000/radio.mp3
 #EXTINF:-1,Easy FM
@@ -29,8 +29,6 @@ http://stream.goldfm.lt/gerasfm.aac
 https://stream.goldfm.lt/gerasfm.mp3
 #EXTINF:-1,Gold FM
 https://stream.goldfm.lt/goldfm.mp3
-#EXTINF:-1,Haze Pub Radio
-https://live.leproradio.com/rocks.ogg
 #EXTINF:-1,Jazz FM
 https://wowzaott1.penki.lt/jazzfm/jazzfm.stream/playlist.m3u8
 #EXTINF:-1,Kapsai
@@ -43,8 +41,6 @@ http://212.95.45.82:8024/stream
 http://radio.m-1.fm/laluna/high
 #EXTINF:-1,Laluna [MP3]
 http://radio.m-1.fm/laluna/mp3
-#EXTINF:-1,Leproradio
-https://live.leproradio.com/bender.ogg
 #EXTINF:-1,Life Chill Music
 https://usa6.fastcast4u.com/proxy/wsjfhd?mp=/1
 #EXTINF:-1,LRT Klasika
@@ -103,10 +99,14 @@ http://pmr.lt/streams/pmr-1
 https://stream.pmr.lt/pmr.mp3
 #EXTINF:-1,pmr.lt - world music radio
 http://pmr.lt/streams/pmr-1
+#EXTINF:-1,Positive Impact Radio
+https://ec6.yesstreaming.net:1215/stream
 #EXTINF:-1,Power Gold
 https://stream.powerhitradio.lt/PHR_GOLD_AAC
 #EXTINF:-1,Power Gold LT
 https://n12-eu.rcs.revma.com/asdpz3qfbhuvv
+#EXTINF:-1,Power Hit
+https://ice2.powerhitradio.lt/PHR_AAC
 #EXTINF:-1,Power Hit Radio LT
 https://ice.leviracloud.eu/phr192-mp3
 #EXTINF:-1,Power Hit Radio LT
@@ -135,6 +135,8 @@ https://solid55.streamupsolutions.com/proxy/opcubjpd/stream
 https://solid55.streamupsolutions.com/proxy/ugeiluxh/stream
 #EXTINF:-1,Radijo stotis M-1
 https://stream.m-1.fm/m1/aacp64
+#EXTINF:-1,Radijo stotis M-1 Plius
+https://radio.m-1.fm/m1plius/mp3
 #EXTINF:-1,Radijo stotis Radio3
 https://stream.rcs.revma.com/8cwskd80zxcwv
 #EXTINF:-1,Radio 3 
@@ -145,14 +147,20 @@ https://stream2.radiofiesta.lt/rfs128.mp3
 http://radio.m-1.fm/laluna/high
 #EXTINF:-1,Radio Lietus
 https://stream.m-1.fm/lietus/mp3
+#EXTINF:-1,Radio Maria
+http://streamer.marijosradijas.lt:8001/marijosradijas.mp3
 #EXTINF:-1,RADIO MOON
 http://193.70.34.27:20330/kdime
 #EXTINF:-1,Radio R
 https://stream1.relaxfm.lt/rrb128.mp3
 #EXTINF:-1,Radio stotis Laluna
 https://radio.m-1.fm/laluna/mp3
+#EXTINF:-1,Radio Vilnius
+https://transliacija.audiomastering.lt/radiovilnius-mp3
 #EXTINF:-1,Radio Znad Wilii
 https://plays.zw.lt/zw128
+#EXTINF:-1,radio.audiomastering.lt
+https://transliacija.audiomastering.lt/pure
 #EXTINF:-1,Radiocentras
 https://stream2.rockfm.lt/crf128.mp3
 #EXTINF:-1,Radiocentras
@@ -171,6 +179,8 @@ https://klausyk.radijas.lt/listen/sentimentai/live
 http://sigi2kas.asuscomm.com:8000/stream
 #EXTINF:-1,Rock Radio
 http://65.21.202.84:8026/stream
+#EXTINF:-1,Start FM
+https://eteris.startfm.lt/startfm.mp3
 #EXTINF:-1,Start FM 94.2 MHz Vilnius [MP3]
 http://eteris.startfm.lt/startfm.mp3
 #EXTINF:-1,Super FM

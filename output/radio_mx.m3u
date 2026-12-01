@@ -69,6 +69,8 @@ https://stream.zeno.fm/5c81rcs91rhvv
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHMFMAAC_SC.aac
 #EXTINF:-1, ACUSTIK RADIO 1150 (CDMX) - 1150 AM - XEJP-AM - Grupo Acustik - Ciudad de México
 https://server2.sit-mexico.com:2199/proxy/acustik?mp=/stream&1769272990469
+#EXTINF:-1, ALEGRÍA MEXICANA 90.1 (La Paz) - 90.1 FM - XHW-FM - Promomedios California - La Paz, Baja California
+https://stream.zeno.fm/zc6eqtg84c9uv
 #EXTINF:-1, ALTERNATIVA 98 98.1 (Aguascalientes) - 98.1 FM - XHNM-FM - Radio y Televisión de Aguascalientes - Aguascalientes, Aguascalientes
 https://streamingcwsradio30.com/8016/stream/1/;
 #EXTINF:-1, ALTERNATIVA BY MIX (CDMX) - Online - Grupo ACIR / iHeart Radio México - Ciudad de México
@@ -85,8 +87,6 @@ https://cast.zuperdns.net/9510/stream/
 https://sudominiohoy.com:18303/stream
 #EXTINF:-1, APOSTOLICUS 1370 (GDL) - 1370 AM  - XEPJ-AM - Radiorama de Occidente - Guadalajara, Jalisco
 https://stream.zeno.fm/8upea67vurhvv
-#EXTINF:-1, ARANDAS FM 107.3 (Arandas) - 107.3 FM - XHARDJ-FM - Grupo Radiofónico ZER - Arandas, Jalisco
-https://live.zuperdns.net/1073/stream
 #EXTINF:-1, ARROBA FM 96.1 (Puebla) - 96.1 FM - XHEZAR-FM - Radiorama Puebla - Puebla, Puebla
 https://stream.zeno.fm/pfyc6yp9d78uv
 #EXTINF:-1, ARROBA FM 98.5 (Tepic) - 98.5 FM - XHEPIC-FM - Radiorama Nayarit - Tepic, Nayarit
@@ -153,10 +153,6 @@ https://live.turadio.stream:7021/stream
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHCMEFMAAC.aac
 #EXTINF:-1, CRYSTAL 93.3 (Toluca) - 93.3 FM - XHEDT-FM - Grupo Siete - Toluca, Estado de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHEDTFMAAC.aac
-#EXTINF:-1, D95 94.9 (Chihuahua) - 94.9 FM - XHCHH-FM - Multimedios Radio - Chihuahua, Chihuahua
-https://mdstrm.com/audio/672cf2d514e0b3ed57c840c5/icecast.audio
-#EXTINF:-1, D99 98.9 (MTY) - 98.9 FM - XHJD-FM - Multimedios Radio - Monterrey, Nuevo León
-https://mdstrm.com/audio/662800a9c30cbb3e2e61f44b/icecast.audio
 #EXTINF:-1, DIGITAL 102.9 (MTY) - 102.9 FM - XHMG-FM - Grupo Radio Alegría - Monterrey, Nuevo León
 https://playerservices.streamtheworld.com/api/livestream-redirect/DIGITAL_1029FMAAC.aac
 #EXTINF:-1, DIGITAL 103.1 (Ciudad Acuña) - 103.1 FM - XHKD-FM - RCG Media - Ciudad Acuña, Coahuila
@@ -181,6 +177,8 @@ https://sp04.servidorrprivado.com:7037/sid=1
 https://stream.radiojar.com/6a8qnq5n9zcwv
 #EXTINF:-1, ESTÉREO BAJA 1550 (Tijuana) - 1550 AM - XEBG-AM - Esquina 32 Radio - Tijuana, Baja California
 https://cast6.asurahosting.com/proxy/estereo/stream
+#EXTINF:-1, ESTÉREO MENDEL 103.7 (Aguascalientes) - 103.7 FM - XHMR-FM - Instituto Mendel - Aguascalientes, Aguascalientes
+https://radioweb.stream/ags.ags/xhmr.aac/icecast.audio
 #EXTINF:-1, EUFORIA 98.5 (Parral) - 98.5 FM - XHJS-FM - VMedia Comunicaciones - Parral, Chihuahua
 https://stream.zeno.fm/2ry52hly8bpvv
 #EXTINF:-1, EXA FM 100.3 (Campeche) - 100.3 FM - XHMI-FM - NCS (Núcleo Comunicación del Sureste) - Campeche, Campeche
@@ -257,12 +255,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/XHLCFMAAC.aac
 https://radios.yanapak.org/gruporadioasta
 #EXTINF:-1, HEART UK: Turn up the feel good! - Londres, Inglaterra
 https://media-ssl.musicradio.com/HeartUK
-#EXTINF:-1, HITS FM (Chihuahua) - Online - www.mmradio.com - Multimedios Radio - Chihuahua, Chihuahua
-https://mdstrm.com/audio/672cf08df19248c08339a8f4/icecast.audio
 #EXTINF:-1, HORIZONTE 107.9 (CDMX) - 107.9 FM - XHIMR-FM - IMER - Ciudad de México
 https://securestreams7.autopo.st/?uri=https://s2.mexside.net/8014/stream
-#EXTINF:-1, IBERO.2 90.9 (CDMX) - 90.9 HD2 - XHUIA-FM - Universidad Iberoamericana - Ciudad de México
-https://shaincast.caster.fm:20866/listen.mp3
 #EXTINF:-1, IMAGEN RADIO 105.5 (Mexicali) - 105.5 FM - XHCMS-FM - Grupo Imagen - Mexicali, Baja California
 http://mexicali.radio.wnsol.com:8340/stream
 #EXTINF:-1, IMAGEN RADIO 92.5 (Veracruz) - 92.5 FM - XHQRV-FM - Grupo Imagen - Veracruz, Veracruz
@@ -297,8 +291,6 @@ https://ss1.audiorama.com.mx:6592/stream
 https://sg.centrocibernetico.com/audiorama-xhepi
 #EXTINF:-1, LA BUENA ONDA 101.9 (GDL) - 101.9 FM - XEAD-FM - Grupo Unidifusión - Guadalajara, Jalisco
 https://s2.yesstreaming.net:9094/stream
-#EXTINF:-1, LA CALIENTE 92.1 (Ensenada) - 92.1 FM - XHHC-FM - Multimedios Radio - Ensenada, Baja California
-https://mdstrm.com/audio/672cf749673e8a2bb4c6d5d2/icecast.audio
 #EXTINF:-1, LA CAMPERA 92.9 (Jiménez) - 92.9 FM - XHJZ-FM - VMedia Comunicaciones - Jiménez, Chihuahua
 https://stream.zeno.fm/4nmspyoqrjdvv
 #EXTINF:-1, LA CHULA 98.3 (San Quintín) - 98.3 FM - XHBAJA-FM - Grupo Uvizra - San Quintín, Baja California
@@ -307,8 +299,6 @@ https://sudominiohoy.com:18352/stream
 http://hd.digitalradio.mx:6121/lacomadreorizaba
 #EXTINF:-1, LA COMADRE 101.7 (Cuautla) - 101.7 FM - XHCUT-FM - Grupo Diario de Morelos - Cuautla, Morelos
 https://cdn4.onstream.audio/proxy/lacomadre/stream
-#EXTINF:-1, LA COMADRE 107.1 (Matamoros) - 107.1 FM - XHVTH-FM - Multimedios Radio - Matamoros, Tamaulipas
-https://mdstrm.com/audio/6737c1d31f0ca80ddd994f5e/icecast.audio
 #EXTINF:-1, LA COMADRE 95.5 (Ciudad del Carmen) - 95.5 FM - XHPCAR-FM - Grupo SIPSE Radio - Ciudad del Carmen, Campeche
 https://cast4.my-control-panel.com/proxy/televis1/comadrecarmen
 #EXTINF:-1, LA COMADRE 98.5 (Mérida) - 98.5 FM - XHMT-FM - Grupo SIPSE Radio - Mérida, Yucatán
@@ -345,14 +335,16 @@ https://radios.blumhost.es/8120/;
 https://streaming.servicioswebmx.com/8146/stream
 #EXTINF:-1, LA KEBUENA 105.1 (Mazatlán) - 105.1 FM - XHERJ-FM - GPM (Grupo Promomedios) - Mazatlán, Sinaloa
 https://radioweb.stream/sinaloa.mazatlan/xerj.aac/icecast.audio
-#EXTINF:-1, LA KEBUENA 89.3 (Villahermosa) - 89.3 FM - XHQQQ-FM - Radio Núcleo - Villahermosa, Tabasco
-https://stream.freepi.io:8328/live
+#EXTINF:-1, LA KEBUENA 88.9 (Guasave) - 88.9 FM - XHPGVS-FM - GPM (Grupo Promomedios) - Guasave, Sinaloa
+https://radioweb.stream/sinaloa.guasave/xhpgvs.aac/icecast.audio
 #EXTINF:-1, LA KEBUENA 90.9 (Mérida) - 90.9 FM - XHMQM-FM - Cadena RASA - Mérida, Yucatán
 https://stream.zeno.fm/2pz1hwmc4p8uv
 #EXTINF:-1, LA KEBUENA 92.3 (Cadereyta) - 92.3 FM - XHPCMQ-FM - Grupo Edikam - Cadereyta, Querétaro
 https://laradiossl.online:10567/;
 #EXTINF:-1, LA KEBUENA 93.9 (Acayucan) - 93.9 FM - XHEVZ-FM - Acayucan, Veracruz
 https://secure.radiorama.mx:2170/
+#EXTINF:-1, LA KEBUENA 94.9 (Durango) - 94.9 FM - XHCCAV-FM - GPM Grupo Promomedios - Durango, Durango
+https://radioweb.stream/durango.durango/xhccav.aac/icecast.audio
 #EXTINF:-1, LA KEBUENA 95.5 (Colima) - 95.5 FM - XHCMM-FM - 95.5 FM - Luna Medios - Coalcomán, Michoacán
 https://radios.lunamedios.mx:8308/;
 #EXTINF:-1, LA KEBUENA 95.5 (Potrero del Llano) - 95.5 FM - XHCCCO-FM - Grupo Radio Cañón - Potrero del Llano, Veracruz
@@ -363,18 +355,8 @@ https://streaming.servicioswebmx.com/8288/stream
 https://playerservices.streamtheworld.com/api/livestream-redirect/KEBUENA_GDLAAC.aac
 #EXTINF:-1, LA LIDER 99.1 (Ameca) - 99.1 FM - XHED-FM - Ameca, Jalisco
 https://sp3.servidorrprivado.com:10865/stream
-#EXTINF:-1, LA LUPE 104.9 (San Luis Potosí) - 104.9 FM - XHCZ-FM - Multimedios Radio - San Luis Potosí, San Luis Potosí
-https://mdstrm.com/audio/6737a424ecba1df74a06e49e/icecast.audio
 #EXTINF:-1, LA LUPE 105.3 (MTY) - 105.3 FM - XHLUPE-FM - Multimedios Radio - Monterrey, Nuevo León
 https://mmradio-lb.mmlabs.mx/xhlupefm
-#EXTINF:-1, LA LUPE 105.7 (Veracruz) - 105.7 FM - XHPUGC-FM - Multimedios Radio - Veracruz, Veracruz
-https://mdstrm.com/audio/67378a1158fddafa2d92caf9/live.m3u8
-#EXTINF:-1, LA LUPE 89.5 (Fortín) - 89.5 FM - XHFTI-FM - Multimedios Radio - Fortín de las Flores, Veracruz
-https://mdstrm.com/audio/672cec266ac145ede1027a7b/icecast.audio
-#EXTINF:-1, LA LUPE 94.7 (Ensenada) - 94.7 FM - XHPENS-FM - Multimedios Radio - Ensenada, Baja California
-https://mdstrm.com/audio/672ce72c8997d8ee6a17c240/icecast.audio
-#EXTINF:-1, LA LUPE 99.9 (Torreón) - 99.9 FM - XHETOR-FM - Multimedios Radio - Torreón, Coahuila
-https://mdstrm.com/audio/672cf292e81d90ed336e1e86/icecast.audio
 #EXTINF:-1, LA MAGNÍFICA 95.5 (Puebla) - 95.5 FM - XHZT-FM - Tribuna Comunicación - Puebla, Puebla
 https://stream.zeno.fm/zskjbd7n200tv
 #EXTINF:-1, LA MÁQUINA 97.7 (Xalapa) - 97.7 FM - XHOT-FM - AvanRadio - Xalapa, Veracruz
@@ -427,6 +409,8 @@ https://streamingcwsradio30.com/8132/stream
 https://tv.radiohosting.online:8140/stream
 #EXTINF:-1, LA PERLA 99.1 (Torreón) - 99.1 FM - XHCCAW-FM - Grupo Horizonte Lagunero - Torreón, Coahuila
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHCCASAAC.aac
+#EXTINF:-1, LA PERRONA 92.5 (Irapuato) - 92.5 FM - XHSAG-FM - Grupo El Salmantino - Irapuato, Guanajuato
+https://streaming.shoutcast.com/laperrona
 #EXTINF:-1, LA PODEROSA 106.9 (Veracruz) - 106.9 FM - XHQT-FM - AvanRadio Radiorama - Veracruz, Veracruz
 https://s2.mexside.net/8314/;
 #EXTINF:-1, LA PODEROSA 107.7 (Aguascalientes) - 107.7 FM - XHYZ-FM - Radiogrupo - Aguascalientes, Aguascalientes
@@ -447,8 +431,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/BESAMEAAC.aac
 https://stream.zeno.fm/69hk1a8x5rhvv
 #EXTINF:-1, LA RANCHERA DE MONTERREY 1050 (MTY) - 1050 AM - XEG-AM - Núcleo Radio Monterrey - Monterrey, Nuevo León
 http://streamingcwsradio20.com:9410/stream
-#EXTINF:-1, LA RANCHERA DE PAQUIMÉ 540 (Nuevo Casas Grandes) - 540 AM - XETX-AM - JB Multimedia - Nuevo Casas Grandes, Chihuahua
-https://stream.zeno.fm/8db4bm3xa84tv
 #EXTINF:-1, LA RANCHERITA 105.1 (León) - 105.1 FM - XHLEO-FM - Promomedios - León, Guanajuato
 https://stream.zeno.fm/wqmax4y0ra0uv
 #EXTINF:-1, LA RANCHERITA 89.1 (Ensenada) - 89.1 FM - XHEPF-FM - Radio Cadena Enciso (RCE) - Ensenada, Baja California
@@ -461,8 +443,6 @@ https://stream-150.zeno.fm/hhorff0ftxguv
 https://icecastultra.duckdns.org/livehua
 #EXTINF:-1, LA REINA DE LA SIERA 99.1 (Nacozari de García) - 99.1 FM - XHNZI-FM - Grupo Radio Guaymas - Nacozari de García, Sonora
 https://sp5.servidorrprivado.com/8064/stream
-#EXTINF:-1, LA REVERENDA 100.5 (Ciudad del Carmen) - 100.5 FM - XHBCC-FM - Corporativo Rivas - Ciudad del Carmen, Campeche
-https://securestreams7.autopo.st/?uri=https://s2.mexside.net:7162/stream
 #EXTINF:-1, LA REVOLUCIONARIA 88.9 (Izúcar) - 88.9 FM - XHIZM-FM - Fundación General Francisco Hernández Domínguez, A.C. - Izúcar de Matamoros, Puebla
 https://s34.myradiostream.com/15940/listen.mp3
 #EXTINF:-1, LA SABROSITA 106.7 (Ciudad Melchor Múzquiz) - 106.7 FM - XHEPQ-FM - Grupo M Radio - Ciudad Melchor Múzquiz, Coahuila
@@ -475,10 +455,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/LASABROSITA_95
 https://cast.zuperdns.net/8028/stream/
 #EXTINF:-1, LA SUPER GRUPERA 102.1 (Guaymas) - 102.1 FM - XHEPS-FM - 	Grupo Radio Guaymas - Guaymas, Sonora
 https://sp5.servidorrprivado.com/8062/stream
-#EXTINF:-1, LA SUPER KT 88.5 (Tecate) - 88.5 FM - XHKT-FM - California Medios - Tecate, Baja California
-https://securestreams7.autopo.st/?uri=https://s2.mexside.net:8222/stream
-#EXTINF:-1, LA T GRANDE 990 (MTY) - 990 AM - XET-AM - Multimedios Radio - Monterrey, Nuevo León
-https://mdstrm.com/audio/672a602bce5982a130a01a1d/icecast.audio
 #EXTINF:-1, LA TAPATIA 103.5 (GDL) - 103.5 FM - XHRX-FM - Radiorama de Occidente - Guadalajara, Jalisco
 https://stream-288.surfernetwork.com/urxmpmn1qa0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1cnhtcG1uMXFhMHV2IiwiaG9zdCI6InN0cmVhbS0yODguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ims3NGVNbUNMVDA2bFRKVlpDMzVGcmciLCJpYXQiOjE3OTU3NzA3MTIsImV4cCI6MTc5NTc3MDc3Mn0.lVa3hwFLdbG5sAT66izWx6uyU7yoV9oSMfVuQlnko4s
 #EXTINF:-1, LA TREMENDA 560 (Santiago Papasquiaro) - 560 AM - XESRD-AM - Grupo Garza Limón - Santiago Papasquiaro, Durango
@@ -505,8 +481,6 @@ https://streamingcwsradio30.com:7082/;
 https://mdstrm.com/audio/6939d9771e27fe9d27f16c59/live.m3u8
 #EXTINF:-1, LOS40 100.5 (Delicias) - 100.5 FM - XHBZ-FM - Sigma Radio - Delicias, Chihuahua
 https://ssl.sigmaradio.stream:9004/stream
-#EXTINF:-1, LOS40 101.5 (Villahermosa) - 101.5 FM - XHEPAR - Radio Núcleo - Villahermosa, Tabasco
-https://stream.freepi.io/8326/live
 #EXTINF:-1, LOS40 103.9 (San Luis Potosí) - 103.9 FM - XHEWA-FM - GlobalMedia - San Luis Potosí, San Luis Potosí
 https://playradio.mx/proxy/los40?mp=/stream
 #EXTINF:-1, LOS40 107.5 (Córdoba) - 107.5 FM - XHKG-FM - Grupo Radio Cañón - Córdoba, Veracruz
@@ -519,12 +493,8 @@ https://cast.zuperdns.net/8030/stream/
 https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_ENSENADAAAC.aac
 #EXTINF:-1, LOS40 98.9 (Veracruz) - 98.9 FM - XHWB-FM - Radiópolis - Boca del Río, Veracruz
 https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_VERAAC.aac
-#EXTINF:-1, LOS40 99.9 (Agua Prieta) - 99.9 FM - XHNNO-FM - Grupo Radiofónico ZER - Agua Prieta, Sonora
-https://live.zuperdns.net/9990/stream
 #EXTINF:-1, Love FM 103.7 (Veracruz) - 103.7 FM - XHCS-FM - Grupo RADIO SA - Veracruz, Veracruz
 https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/66a01759c5aa2b85d66b5933/playlist.m3u8
-#EXTINF:-1, LUPE 560 (Manzanillo) - 560 AM - XEMZA-AM - Grupo Radiofónico ZER - Manzanillo, Colima
-https://live.zuperdns.net/1895/stream/
 #EXTINF:-1, MAGIA 93.7 (Xalapa) - 93.7 FM - XHKL-FM - AvanRadio - Xalapa, Veracruz
 https://cast3.my-control-panel.com/proxy/xekl?mp=/stream
 #EXTINF:-1, MAGIA DIGITAL 89.9 (GDL) - 89.9 FM - XHRA-FM - MegaRadio - Guadalajara, Jalisco
@@ -545,8 +515,6 @@ https://liveaudio.lamusica.com/LA_KXOL_icy
 http://198.7.59.28:2199/stream.php?port=8104
 #EXTINF:-1, MILED 620 (San Luis Potosí) - 620 AM - XEPBSD-AM - Grupo Miled - San Luis Potosí, San Luis Potosí
 https://miledsnluis-cybertec.radioca.st/stream.mp3
-#EXTINF:-1, MILENIO RADIO 1090 (MTY) - 1090 AM - XEAU-AM - Multimedios Radio - Monterrey, Nuevo León
-https://mdstrm.com/audio/672a64d1334617594f464d9d/icecast.audio
 #EXTINF:-1, MIX 90.1 (Toluca) - 90.1 FM - XHENO-FM - Grupo ACIR - Toluca, Estado de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHENOFMAAC.aac
 #EXTINF:-1, MIX 92.5 (Pachuca) - 92.5 FM - XHPK-FM - Grupo ACIR - Pachuca, Hidalgo
@@ -611,10 +579,16 @@ https://streaming.servicioswebmx.com/8266/stream
 https://streaming.servicioswebmx.com/8298/stream
 #EXTINF:-1, RADIO CHAPULTEPEC 560 (CDMX) - 560 AM - XEOC-AM - Valanci Media Group - Ciudad de México
 https://cast6.asurahosting.com/proxy/radchap0mx/stream
+#EXTINF:-1, RADIO COSTA 780 (Autlán) - 780 AM - XELD-AM - Autlán, Jalisco
+https://streaming.shoutcast.com/xhld-radio-costa
 #EXTINF:-1, RADIO DISNEY 92.1 (CDMX) - 92.1 FM - XHFO-FM - Grupo Siete - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHFOFMAAC.aac
+#EXTINF:-1, RADIO DISNEY 92.9 (Puebla) - 92.9 FM - XHECD-FM - Grupo Oro Comunicaciones - Puebla, Puebla
+https://playerservices.streamtheworld.com/api/livestream-redirect/XHECDFMAAC.aac
 #EXTINF:-1, RADIO DISNEY 95.7 (Pachuca) - 95.7 FM - XHMY-FM - Grupo Siete - Pachuca, Hidalgo
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHPCAFMAAC.aac
+#EXTINF:-1, RADIO EN REDES (Atlixco) - Online - www.radioenredes.com - Atlixco, Puebla
+https://turadiodigital.com/8014/;
 #EXTINF:-1, Radio Fórmula 103.3 (CDMX) - 103.3 FM - XERFR-FM - Grupo Fórmula - Ciudad de México
 https://mdstrm.com/audio/6102ce7ef33d0b0830ec3adc/live.m3u8
 #EXTINF:-1, RADIO FÓRMULA 106.9 (Aguascalientes) - 106.9 FM - XHAC-FM - Radio Universal - Aguascalientes, AGuascalientes
@@ -679,6 +653,8 @@ https://ss1.audiorama.com.mx:6574/vibefm
 https://stream-284.surfernetwork.com/3195h8s3ekhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzMTk1aDhzM2VraHZ2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InpUMVNzZjlaU3dxWUpZMGRPLXQwT1EiLCJpYXQiOjE3OTU3NDMyMjIsImV4cCI6MTc5NTc0MzI4Mn0.wT1fKwr1S3Egx1HfnPXdOp-lbcg3NtGqUb7rXvmeX30
 #EXTINF:-1, SENSACIÓN 95.5 (Xalapa) - 95.5 FM - XHTP-FM - Oliva Radio - Xalapa, Veracruz
 http://sss.cnwks.ws:8322/stream?type=http&nocache=11558
+#EXTINF:-1, SOL FM 101.3 (Atlixco) - 101.3 FM - XHVP-FM - Cinco Radio - Atlixco, Puebla
+https://sg.centrocibernetico.com/solfm1013
 #EXTINF:-1, SOL STEREO 97.7 (Chetumal) - 97.7 FM - XHWO-FM - Grupo Sol Comunicaciones - Chetumal, Quintana Roo
 https://securestream.mxradio.xyz/chetumal/
 #EXTINF:-1, SOY FM 101.7 (Coatzacoalcos) - 101.7 FM - XHTD-FM - Valanci Media Group - Coatzacoalcos, Veracruz
@@ -701,8 +677,6 @@ https://radios.radiohd.com.mx:8274/stream
 https://cast.zuperdns.net/8018/stream/
 #EXTINF:-1, STEREO MAX 98.1 (San Martín Texmelucan) - 98.1 FM - XHMAXX-FM - Cinco Radio - San Martín Texmelucan, Puebla
 https://sg.centrocibernetico.com/stereomaxx981
-#EXTINF:-1, STEREO SALTILLO 93.5 (Saltillo) - 93.5 FM - XHQC-FM - Multimedios Radio - Saltillo, Coahuila
-https://mdstrm.com/audio/6737a5d1405919f792cf355e/icecast.audio
 #EXTINF:-1, STEREO UNO 100.3 (Mazatlán) - 100.3 FM - XHZS-FM - Luz Network - Mazatlán, Sinaloa
 https://audiostreaming.luz.network/stream/13/
 #EXTINF:-1, STEREOBIT 103.7 (Ciudad Valles) - 103.7 FM - XHIR-FM - Organización Radio Valles - Ciudad Valles, San Luis Potosí
@@ -719,8 +693,6 @@ https://stream.freepi.io:8412/live
 https://ss1.audiorama.com.mx:6590/stream
 #EXTINF:-1, SUPER STEREO MILED 104.7 (Atlacomulco) - 104.7 FM - XHRLK-FM - Grupo Miled - Atlacomulco, Estado de México
 https://stereoatlaco-cybertec.radioca.st/stream.mp3
-#EXTINF:-1, TKR (MTY) - Online - www.mmradio.com - Multimedios Radio - Monterrey, Nuevo León
-https://mdstrm.com/audio/672a61c2bef01359b6913aea/icecast.audio
 #EXTINF:-1, TOP MUSIC 91.7 (Querétaro) - 91.7 FM - XHKH-FM - Respuesta Radiofónica - Querétaro, Querétaro
 https://secure.radiorama.mx:2125/
 #EXTINF:-1, Trión Ciudad de México - 103.3 HD4 - XERFR-FM - Grupo Fórmula - Ciudad de México
@@ -735,6 +707,8 @@ https://stream5.mexiserver.com:1124/
 https://icecastultra.duckdns.org/livetol
 #EXTINF:-1, UNIVERSAL 88.1 (CDMX) - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad De México
 http://playerservices.streamtheworld.com/api/livestream-redirect/XHRED_FMAAC.aac
+#EXTINF:-1, VALLES DIGITAL RADIO 1210 (El Arenal) - 1210 AM - XECSAC-AM - El Arenal, Jalisco
+https://shoutcast.uplinkmx.com:8000/;stream/1
 #EXTINF:-1, VIBRA RADIO 89.7 (Guasave) - 89.7 FM - XHCCCF-FM - Grupo Vibra Medios - Guasave, Sinaloa
 https://sp5.servidorrprivado.com:10982/stream
 #EXTINF:-1, VIBRA RADIO 95.1 (Guamúchil) - 95.1 FM - XHCCCI-FM - Grupo Vibra Medios - Guamúchil, Sinaloa
@@ -751,6 +725,8 @@ https://stream-281.surfernetwork.com/ub9sy68zfkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzd
 https://stream-283.surfernetwork.com/8e2a8v35dkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI4ZTJhOHYzNWRraHZ2IiwiaG9zdCI6InN0cmVhbS0yODMuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjFmMDg5VUFTUTYtYVJSZ2F3a3ljYUEiLCJpYXQiOjE3OTU3MzEwMzYsImV4cCI6MTc5NTczMTA5Nn0.yc89cLq-JZkh_KPe_NtF4oZcdwegWlduceRxfhiWFZs
 #EXTINF:-1, VIOLETA RADIO 106.1 (CDMX) - 106.1 FM - XHCDMX-FM - Alianza por el Derecho Humano de las Mujeres a Comunicar, A.C. - Ciudad de México
 https://flujos.mazorca.org/violetaradio.mp3
+#EXTINF:-1, VIVE 106.1 (Morelia) - 106.1 FM - XHSCCN-FM - RM Morelia - Morelia, Michoacán
+https://s2.mexside.net/8080/vive
 #EXTINF:-1, VIVE FM 106.3 (Tehuacán) - 106.3 FM - XHETE-FM - Cinco Radio - Tehuacán, Puebla
 https://sg.centrocibernetico.com/vive106.3
 #EXTINF:-1, VOX AM Radio Hits (CDMX) - 760 AM - XEABC-AM - Radiópolis - Ciudad de México
@@ -763,6 +739,10 @@ https://stream9.mexiserver.com:8342/steam
 https://streaming.servicioswebmx.com/8142/stream
 #EXTINF:-1, VOX FM Radio Hits 96.9 (San Luis Potosí) - 96.9 FM - XHOD-FM - Global Media - San Luis Potosí, San Luis Potosí
 https://voxfm.b-cdn.net/stream
+#EXTINF:-1, VOX Radio Hits (Villahermosa) - 97.3 FM - XHVB-FM - Radio Núcleo - Villahermosa, Tabasco
+https://stream.freepi.io/8330/live
+#EXTINF:-1, VOZ 99.7 (Ciudad Valles) - 99.7 FM - XHETR-FM - Ciudad Valles, San Luis Potosí
+https://streams.radiomast.io/4672e61f-eea5-424e-a686-da0e7d1088f2
 #EXTINF:-1, W DEPORTES 1010 (GDL) - 1010 AM - XEHL-AM - Grupo Radio Cañón - Guadalajara, Jalisco
 https://streamingcwsradio30.com/8294/;
 #EXTINF:-1, W DEPORTES 730 (CDMX) - 730 AM - XEX-AM - Radiópolis - Ciudad de México
@@ -793,6 +773,8 @@ https://streaming.servicioswebmx.com/8212/stream
 https://streaming.servicioswebmx.com/8300/stream
 #EXTINF:-1, W RADIO 940 (Mexicali) - 940 AM - XEMMM-AM - Grupo Radio Cañón - Mexicali, Baja California
 https://streaming.servicioswebmx.com/8284/stream
+#EXTINF:-1, W RADIO 95.7 (Oaxaca) - 95.7 FM - XHCE-FM - Grupo Encuentro - Oaxaca, Oaxaca
+https://www.encuentroradiotv.com:8443/oaxaca957.mp3
 #EXTINF:-1, W RADIO 96.9 (CDMX) - 96.9 FM - XEW-FM - Radiópolis - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/W_RADIOAAC.aac
 #EXTINF:-1, XEU 98.1 (Veracruz) - 98.1 FM - XHU-FM - Grupo Pazos Radio - Veracruz, Veracruz
@@ -859,8 +841,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/XERC_FMAAC.aac
 http://flujos.mazorca.org/violetaradio.mp3
 #EXTINF:-1,+Wow (Mérida) - Online - www.cadenarasa.com - Cadena RASA - Mérida, Yucatán
 https://stream.zeno.fm/jf0uuhbqekguv
-#EXTINF:-1,100.1 Amor (Mérida) - 100.1 FM - XHYU-FM - Grupo SIPSE Radio - Mérida, Yucatán
-https://cast4.my-control-panel.com/proxy/televis3/amormid?callLetters=XHYU-FM&dist=iheart&streamid=8723&subscription_type=none&ord=31427165916518449
 #EXTINF:-1,100.1 Hits (Huajuapan) - 100.1 FM - XHPHUA-FM - Enza Telecom - Huajuapan de León, Oaxaca
 https://stream.zeno.fm/1ozriqxnwr0uv
 #EXTINF:-1,100.1 La KeBuena (Tuxtla) - 100.1 FM - XHUD-FM - Radio Núcleo - Tuxtla Gutiérrez, Chiapas
@@ -878,7 +858,7 @@ http://streaming.servicioswebmx.com/8104/stream
 #EXTINF:-1,100.1 Mágica (Parral) - 100.1 FM - XHHPC-FM - Hidalgo del Parral, Chihuahua
 https://secure.radiorama.mx:2042/
 #EXTINF:-1,100.1 Match (Culiacán) - 100.1 FM - XHCNA-FM - Grupo ACIR - Culiacán, Sinaloa
-http://14623.live.streamtheworld.com:80/XHCNAFMAAC.aac
+http://17643.live.streamtheworld.com:80/XHCNAFMAAC.aac
 #EXTINF:-1,100.1 Radio Vida (Ciudad Obregón) - 100.1 FM - XHCSAE-FM - Radio Vida MX - Ciudad Obregón, Sonora
 http://stream4.305stream.com:9675/stream
 #EXTINF:-1,100.1 Stereo Cien (CDMX) - 100.1 FM - XHMM-FM - NRM Comunicaciones - Ciudad de México
@@ -913,10 +893,10 @@ http://stream.zeno.fm/rkh7xul6uf8vv
 https://stream.freepi.io:8100/stream
 #EXTINF:-1,100.9 Beat (CDMX) - 100.9 FM - XHSON-FM - NRM Comunicaciones - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHSONFMAAC.aac
-#EXTINF:-1,100.9 La Lupe (Xalapa) - 100.9 FM - XHALAPA-FM - Multimedios Radio - Xalapa, Veracruz
-https://mdstrm.com/audio/672cf91376b5a6eeae594b58/icecast.audio
+#EXTINF:-1,100.9 El Lobo de Mina (Minatitlán) - 100.9 FM - XHMTV-FM - 	Núcleo Radio Mina - Minatitlán, Veracruz
+https://streaming.servicioswebmx.com/8246/stream
 #EXTINF:-1,100.9 Vida Romántica (Poza Rica) - 100.9 FM - XHEJD-FM - Radiorama Poza Rica - Poza Rica, Veracruz
-https://stream-281.surfernetwork.com/ub9sy68zfkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1YjlzeTY4emZraHZ2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJrX3FPbVE4cFR0eTRoMkQ1a0wyZGh3IiwiaWF0IjoxNzk1NjU1MzM4LCJleHAiOjE3OTU2NTUzOTh9.ecu9i0ozPt5dpqTWtRr7T-msnNHsuTeUUE_eCWhi8KQ
+https://stream-281.surfernetwork.com/ub9sy68zfkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1YjlzeTY4emZraHZ2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJrN1VBSnF2NVJzcTBybDU1M3hfcm1nIiwiaWF0IjoxNzk2MDg3MzU2LCJleHAiOjE3OTYwODc0MTZ9.H6dFXkHsbmYR1mtehgmtLb_NsEYsc9baw5Pjd4YhaYo
 #EXTINF:-1,101.1 Estéreo Sol (Ensenada) - 101.1 FM - XHAT-FM - Radio Cadena Enciso (RCE) - Ensenada, Baja California
 https://edge.mixlr.com/channel/gdjut
 #EXTINF:-1,101.1 Exa FM (Monclova) - 101.1 FM - XHWGR-FM - NRT México - Monclova, Coahuila
@@ -1001,8 +981,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/XEHITAAC.aac
 https://stream.zeno.fm/cu717gz92hhvv
 #EXTINF:-1,105.7 La Unika (Ciudad Obregón) - 105.7 FM - XHOS-FM - Radio Grupo García de León - Ciudad Obregón, Sonora
 https://streamingcwsradio30.com:7059/stream
-#EXTINF:-1,105.7 Reactor (CDMX) - 105.7 FM - XHOF-FM - IMER - Ciudad de México
-https://securestreams7.autopo.st/?uri=http://184.164.75.138:8002/stream
 #EXTINF:-1,105.9 Extasis Digital (GDL) - 105.9 FM - XHQJ-FM - Radiorama de Occidente - Guadalajara, Jalisco
 https://stream.zeno.fm/ct70b7m1qa0uv
 #EXTINF:-1,106.1 Crystal (Pachuca) - 106.1 FM - XHPCA-FM - Grupo Siete - Pachuca, Hidalgo
@@ -1091,6 +1069,8 @@ https://a6.asurahosting.com:7920/stream
 https://stream-176.surfernetwork.com/h1t89686h0hvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJoMXQ4OTY4NmgwaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkZhY1JYcF9CVDhlMVlyQ2QxTXJCUXciLCJpYXQiOjE3OTU3NjMyMTQsImV4cCI6MTc5NTc2MzI3NH0.0drVF35XHmXfmZOUD9PoU5AkH2bQ8xFlwTkp-psuYkg
 #EXTINF:-1,570 BJB (MTY) - 570 AM - XEBJB-AM - Grupo Radio Alegría - Monterrey, Nuevo León
 https://playerservices.streamtheworld.com/api/livestream-redirect/ROMANTICA_1340AMAAC.aac
+#EXTINF:-1,580 Mix (Cancún) - 580 AM - XEYI-AM - Grupo ACIR - Cancún, Quintana Roo
+https://18243.live.streamtheworld.com:443/XHYIFMAAC.aac
 #EXTINF:-1,650 La Voz del Angel (Puerto Ángel) - 650 AM - XEPX-AM - Grupo Radio Solución - Puerto Ángel, Oaxaca
 https://stream.zeno.fm/9liwkbahprctv
 #EXTINF:-1,660 ABC Deportes (MTY) - 660 AM - XEFZ-AM - Grupo Radio Alegría - Monterrey, Nuevo León
@@ -1107,10 +1087,10 @@ https://stream.zeno.fm/wwsc28r91rhvv
 https://sp04.servidorrprivado.com:7037/stream
 #EXTINF:-1,88.1 Globo (MTY) - 88.1 FM - XHJM-FM - MVS Radio - Monterrey, Nuevo León
 http://playerservices.streamtheworld.com/api/livestream-redirect/XHJMFMAAC.aac
+#EXTINF:-1,88.1 La Zapoteca (San Baltazar Chichicápam) - 88.1 FM - XHSCGB-FM - La Esperanza Zapoteca, A.C. - San Baltazar Chichicápam, Oaxaca
+https://sp3.servidorrprivado.com:10840/stream
 #EXTINF:-1,88.1 Universal (CDMX) - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHFO_FMAAC.aac
-#EXTINF:-1,88.3 La Lupe (Tepic) - 88.3 FM - XHPCTN-FM - Multimedios Radio - Tepic, Nayarit
-https://mdstrm.com/audio/672cfce4fdabb2c0423a9937/icecast.audio
 #EXTINF:-1,88.3 Radio Lobo (San José Iturbide) - 88.3 FM - XHSJI-FM - Grupo Radar - San José Iturbide, Guanajuato
 https://radios.radiohd.com.mx/8270/;
 #EXTINF:-1,88.3 Sensitiva (Maravatío) - 88.3 FM - XHPVAT-FM - Grupo LCL Comunicaciones - Maravatío, Michoacán
@@ -1127,8 +1107,6 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/XHMFMAAC.aac
 https://radios.radiohd.com.mx/8382/leon
 #EXTINF:-1,89.3 Arroba FM (Poza Rica) - 89.3 FM - XHRRR-FM - Radiorama Poza Rica - Poza Rica, Veracruz
 https://stream.zeno.fm/dctbwwp9d78uv
-#EXTINF:-1,89.3 Radio Mundo (Mérida) - 89.3 FM - XHMIA-FM - Mérida, Yucatan
-https://securestreams7.autopo.st/?uri=https://s6.voscast.com:11825/stream
 #EXTINF:-1,89.3 VOX FM Radio Hits (Tampico) - 89.3 FM - XHTOT-FM - Grupo Radio Cañón - Tampico, Tamaulipas
 https://streaming.servicioswebmx.com/8280/stream
 #EXTINF:-1,89.5 La Poderosa (Nogales) - 89.5 FM - XHCG-FM - Radiorama Sonora - Nogales, Sonora
@@ -1211,14 +1189,14 @@ https://stream.zeno.fm/v37442hf9s8uv
 https://stream.zeno.fm/uzejcai7evcvv
 #EXTINF:-1,93.3 Arroba FM (Cuernavaca) - 93.3 FM - XHTB-FM - Radiorama Morelos - Cuernavaca, Morelos
 https://stream.zeno.fm/yt2efgg9d78uv
+#EXTINF:-1,93.5 Arroba FM (Tampico) - 93.5 FM - XHPP-FM - Radiorama Tamaulipas - Tampico, Tamaulipas
+http://stream.zeno.fm/y57qb0p9d78uv
 #EXTINF:-1,93.5 Exa FM (Irapuato) - 93.5 FM - XHNY-FM - Irapuato, Guanajuato
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHNYAAC.aac
 #EXTINF:-1,93.7 Joya (CDMX) - 93.7 FM - XEJP-FM - Grupo Radio Centro - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/XEJP_FMAAC.aac
 #EXTINF:-1,93.7 La Mejor (Aguascalientes) - 93.7 FM - XHAGT-FM - Radio Universal - Aguascalienteas, Aguascalientes
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHAGTAAC.aac
-#EXTINF:-1,93.9 Classic (Torreón) - 93.9 FM - XHWN-FM - Multimedios Radio - Torreón, Coahuila
-https://mdstrm.com/audio/67378091f22f160aaf4c34b1/icecast.audio
 #EXTINF:-1,93.9 Match (Morelia) - 93.9 FM - XHMO-FM - Grupo ACIR - Morelia, Michoacán
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHMOFMAAC.aac
 #EXTINF:-1,94.1 La Fiera (Veracruz) - 94.1 FM - XHHV-FM - Grupo Pazos - Veracruz, Veracruz
@@ -1243,8 +1221,6 @@ https://18373.live.streamtheworld.com:443/XHSHFMAAC.aac
 https://stream.zeno.fm/b04err5zfkhvv
 #EXTINF:-1,95.3 La Bestia Grupera (Acapulco) - 95.3 FM - XHEVP-FM - Grupo Audiorama Comunicaciones - Acapulco, Guerrero
 https://sg.centrocibernetico.com/audiorama-xhevp
-#EXTINF:-1,95.3 La Lupe (Tijuana) - 95.3 FM - XHHIT-FM - Multimedios Radio - Tijuana, Baja California
-https://mdstrm.com/audio/6737c55f827a7efae201a949/icecast.audio
 #EXTINF:-1,95.3 La Plakosa (Culiacán) - 95.3 FM - XHIN-FM - TM Medios / Radiorama Sinaloa - Culiacán, Sinaloa
 https://stream.zeno.fm/202c8kg9d78uv
 #EXTINF:-1,95.3 Waöh (San Luis Potosí) - 95.3 FM - XHNB-FM - Cadena RASA - San Luis Potosí, San Luis Potosí
@@ -1257,8 +1233,6 @@ https://stream.zeno.fm/pgs4nreif6yvv
 https://streaming.servicioswebmx.com/8272/stream
 #EXTINF:-1,95.9 W Radio (Torreón) - 95.9 FM - XHCCAR-FM - Grupo Radio Cañón - Torreón, Coahuila
 https://streaming.servicioswebmx.com/8204/stream
-#EXTINF:-1,96.1 Classic (Tampico) - 96.1 FM - XHON-FM - Multimedios Radio - Tampico, Tamaulipas
-https://mdstrm.com/audio/673784f2f22f160aaf4c8e8c/icecast.audio
 #EXTINF:-1,96.1 El Kuino FM (La Piedad) - 96.1 FM - XHPLPM-FM - Grupo Radiofónico ZER - La Piedad, Michoacán
 https://live.zuperdns.net/1961/stream
 #EXTINF:-1,96.3 Cabo Mil Radio (Los Cabos) - 96.3 FM - XHSJS-FM - San José del Cabo, Baja California
@@ -1289,8 +1263,6 @@ https://streamingcwsradio30.com/8016/stream
 https://streaming.sistemasmvsradio.com/proxy/afixhgse/stream
 #EXTINF:-1,98.3 La Ranchera (Apatzingán) - 98.3 FM - XHEML-FM - Cadena RASA - Apatzingán, Michoacán
 https://stream.zeno.fm/191he4yrzv8uv
-#EXTINF:-1,98.3 Power 98 (La Rumorosa) - 98.3 FM - XHMIX-FM - California Medios - La Rumorosa, Baja California
-https://securestreams7.autopo.st/?uri=https://s2.mexside.net:8220/stream
 #EXTINF:-1,98.5 Digital (Xalapa) - 98.5 FM - XHWA-FM - AvanRadio - Xalapa, Veracruz
 https://cast3.my-control-panel.com/proxy/xhtz?mp=/stream
 #EXTINF:-1,98.5 El Heraldo Radio (CDMX) - 98.5 FM - XHDL-FM - Heraldo Media Group - Ciudad de México
@@ -1313,6 +1285,8 @@ https://streamingcwsradio30.com:7056/stream
 https://masfm.b-cdn.net/stream
 #EXTINF:-1,99.3 Match (CDMX) - 99.3 FM - XHPOP-FM - Grupo ACIR - Ciudad de México
 https://15053.live.streamtheworld.com:443/XHPOPFMAAC.aac
+#EXTINF:-1,99.3 Vida Romántica (Tampico) - 99.3 FM - XHETU-FM - Radio Resultados - Tampico, Tamaulipas
+https://stream-285.surfernetwork.com/621e7h6zfkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI2MjFlN2g2emZraHZ2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlZpYlZjUllVUlJTcFBtaWhacHliTHciLCJpYXQiOjE3OTU3MzQ0MjcsImV4cCI6MTc5NTczNDQ4N30.puAeeiFH9ThU23ucF3lE9_JDkjOYHfu666ZEjvaeyIQ
 #EXTINF:-1,99.5 La Z (Laguna) - 99.5 FM - XHGZ-FM - Grupo Radio Centro - Gómez Palacio, Durango
 https://sp04.servidorrprivado.com:8188/sid=1
 #EXTINF:-1,99.7 Arroba FM (Durango) - 99.7 FM - XHOH-FM - Radiorama Durango - Durango, Durango
@@ -1327,10 +1301,6 @@ http://radio.rcg.com.mx:8016/stream
 https://stream.radiojar.com/951bffq8h8nwv
 #EXTINF:-1,99.7 Mar FM (Veracruz) - 99.7 FM - XHPB-FM - Grupo FM Multimedios - Boca del Río, Veracruz
 https://stream.zeno.fm/eyh5yzn3f78uv
-#EXTINF:-1,99.9 La Caliente (Cuauhtémoc) - 99.9 FM - XHCTC-FM - Multimedios Radio - Cuauhtémoc, Chihuahua
-https://mdstrm.com/audio/672cff32326325ee49585c36/icecast.audio
-#EXTINF:-1,99.9 La Lupe (GDL) - 99.9 FM - XHKB-FM - Multimedios Radio - Guadalajara, Jalisco
-https://mdstrm.com/audio/6737875eb61ca2fa731a2891/icecast.audio
 #EXTINF:-1,99.9 Stereo 100 (Morelia) - 99.9 FM - XHSCHP-FM - FH Comunicadores de Michoacán - Morelia, Michoacán
 http://154.38.167.185:8040/stream
 #EXTINF:-1,ABC Deportes (Monterrey) - 92.1 FM / 660 AM - XHGBO-FM / XEFZ-AM - Grupo Radio Alegría - General Bravo / Monterrey, NL
@@ -1405,6 +1375,8 @@ https://stream.zeno.fm/es06s1g9d78uv
 https://stream.freepi.io/8402/live
 #EXTINF:-1,Arroba FM (León) - 99.3 FM - XHSD-FM - Radiorama - León, Guanajuato
 https://stream-285.surfernetwork.com/883nc8g9d78uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI4ODNuYzhnOWQ3OHV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IndSMGlIUXVhUXZ1YVJhYzVPUTNxWnciLCJpYXQiOjE3OTU3NjAyNDcsImV4cCI6MTc5NTc2MDMwN30.HSvtZ9zvj7UBi9PXjZrlJtGif2LkKEZ9qZlgDCu8PNU
+#EXTINF:-1,Arroba FM (Tampico) - 93.5 FM - XHPP-FM - Radiorama Tamaulipas - Tampico, Tamaulipas
+https://stream.zeno.fm/y57qb0p9d78uv
 #EXTINF:-1,Asian World Radio Latina
 http://stream.zeno.fm/37hmxgfgzs8uv
 #EXTINF:-1,Avalon Studio
@@ -1485,10 +1457,6 @@ https://s01.digitalserver.org/8100/stream
 https://radiosprofecionalesmex.com/8002/stream
 #EXTINF:-1,Ciudadana 660 AM "Te acompaña" (XEDTL) IMER
 https://s2.mexside.net/8026/stream
-#EXTINF:-1,Clasics (Morelia) - 99.1 FM - XHMOM-FM - Medios Radiofónicos de Michoacán - Morelia, Michoacán
-https://s4.voscast.com:8759/morelia.mp3
-#EXTINF:-1,Classic 106.9 FM Monterrey
-https://mdstrm.com/audio/673788019b826f0dc1842750/icecast.audio
 #EXTINF:-1,CLN 100.9 La Plebona XHCSJQ
 https://radios.scannersound.xyz/sinaloa.culiacan/xhcsjq.aac/icecast.audio
 #EXTINF:-1,Coahuila radio - online [Saltillo, Coahuila]
@@ -1669,6 +1637,8 @@ http://stream.zeno.fm/0regt02pu98uv
 https://stream.zeno.fm/uwcg6hb6dkhvv
 #EXTINF:-1,Fiesta Mexicana León 102.3 FM
 https://stream.zeno.fm/wghs2vb6dkhvv
+#EXTINF:-1,Fiesta Mexicana Tampico 91.7 FM
+https://stream.zeno.fm/pxsn7t7zfkhvv
 #EXTINF:-1,Fitness Music (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR32_s01AAC.aac
 #EXTINF:-1,Flamingo Stereo 93.7 FM
@@ -1719,8 +1689,6 @@ https://s01.digitalserver.org/8110/stream
 http://stream.radiojar.com/kyc75xss3f8uv
 #EXTINF:-1,HISTORIAS Y CORRIDOS de LA COMADRE (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR06_s01AAC.aac
-#EXTINF:-1,Hits 106.1 FM Monterrey
-https://mdstrm.com/audio/67378c85b95cc90e1003e224/icecast.audio
 #EXTINF:-1,Hits 96.5 FM Cancún
 https://stream-286.surfernetwork.com/qpzbhhq1nywuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxcHpiaGhxMW55d3V2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlMxaDlJUm1nUmhxVmk4VUx1dU5felEiLCJpYXQiOjE3OTU3NDEyOTksImV4cCI6MTc5NTc0MTM1OX0.qfR4F8YLUGudZA3qU_BBKABYDeIdn6BtWVBvgajq9ak&ver=863509
 #EXTINF:-1,HITS AND MIX RADIO 2
@@ -1831,8 +1799,6 @@ https://streams.radio.co/s4aaec47cd/listen
 https://streamingcwsradio30.com:7077/;
 #EXTINF:-1,La Caliente 107.1 Monclova
 https://radio.nrt-environment.com/hls/lacaliente1071/aac_hifi.m3u8
-#EXTINF:-1,La Caliente 94.1 FM Monterrey
-https://mdstrm.com/audio/67378f24a675400dcf8f0b4c/icecast.audio
 #EXTINF:-1,La Calurosa Ensenada - 100.3 FM - XHDX-FM - Esquina 32 Radio - Ensenada, Baja California
 https://cast2.my-control-panel.com/proxy/smashco1/lacalurosa
 #EXTINF:-1,La Caprichosa
@@ -1865,10 +1831,6 @@ https://cast1.my-control-panel.com/proxy/cotorra/stream
 https://radioforte.com/8008/stream
 #EXTINF:-1,La Fiera Veracruz - 94.1 FM - XHHV-FM - Grupo Pazos - Veracruz, VE
 https://fiera.centrocibernetico.com/
-#EXTINF:-1,La Gran AW 101.3 FM Monterrey
-https://mdstrm.com/audio/67378ab60639b6fb47c91763/icecast.audio
-#EXTINF:-1,La Gran AW 1280 AM Monterrey
-https://mdstrm.com/audio/672a54e1064f16625e497b86/icecast.audio
 #EXTINF:-1,La Grande  (Río Grande) - 97.1 FM - XHZC-FM - Río Grande, ZA
 https://radioforte.com/8004/stream
 #EXTINF:-1,La Grande (Río Grande) - 97.1 FM - XHZC-FM - Río Grande, ZA
@@ -1919,6 +1881,8 @@ https://stream-155.zeno.fm/s3oi06jeyifuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ
 https://stream.zeno.fm/f7rmwpnakuhvv
 #EXTINF:-1,La Ke Buena 100.7 Ruiz
 https://icecasthd.net/proxy/grk/xhsk
+#EXTINF:-1,La Ke Buena 90.1 FM Los mochis
+https://stream.zeno.fm/5t4ngp8hfphvv
 #EXTINF:-1,La Ke Buena 93.9 Iguala
 https://streaming.servicioswebmx.com/8292/stream
 #EXTINF:-1,La Ke Buena 95.9 FM Puerto Vallarta
@@ -1961,16 +1925,8 @@ https://sp3.servidorrprivado.com:10865/
 https://cast.zuperdns.net/8006/stream
 #EXTINF:-1,La Lupe (Reynosa) - 89.1 FM - XHCAO-FM - Radio United - Reynosa, Tamaulipas
 https://live.amperwave.net/manifest/rcomm-xhcaofmaac-hlsc4.m3u8
-#EXTINF:-1,La Lupe 105.3 FM Monterrey
-https://mdstrm.com/audio/6737993c9422ca09f9b9ea70/icecast.audio
-#EXTINF:-1,La Lupe 90.7 FM Culiacán
-https://mdstrm.com/audio/6737870cf12274fb020c287a/icecast.audio?property=mmradio
-#EXTINF:-1,La Lupe 92.1 FM Mazatlán
-https://mdstrm.com/audio/6737954c58fddafa2d93f0fb/icecast.audio?property=mmradio
 #EXTINF:-1,La Lupe Ciudad Juárez - 104.7 FM - XHLOVE-FM - Multimedios Radio - Ciudad Juárez, Chihuahua
 http://playerservices.streamtheworld.com/api/livestream-redirect/XHLOVE_FM_JRZAAC.aac
-#EXTINF:-1,La Lupe Xalapa - 100.9 FM - XHALAPA-FM - Multimedios Radio - Xalapa, Veracruz
-http://mdstrm.com/audio/672cf91376b5a6eeae594b58/icecast.audio
 #EXTINF:-1,La Magnífica (Atlixco) - 99.9 FM - XHEV-FM - Tribuna Comunicación - Atlixco, Puebla
 https://stream-290.surfernetwork.com/u2vpn3hh5pkvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1MnZwbjNoaDVwa3Z2IiwiaG9zdCI6InN0cmVhbS0yOTAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImU0RUtTa3ZIVGZhY3NheHNVUGJLY1EiLCJpYXQiOjE3OTU3NzI2MDQsImV4cCI6MTc5NTc3MjY2NH0.JeEWW9GgY7nNwL4u8shR6-hxpnXVuKaMruYYsNKfjoc
 #EXTINF:-1,La Más Buena (Córdoba) - 104.5 FM - XHEVC-FM - Radio Cañón / NTR Medios de Comunicación - Córdoba, Veracruz
@@ -2381,14 +2337,14 @@ https://streamingcwsradio30.com:7049/;
 https://miledmusic201-cybertec.radioca.st/stream
 #EXTINF:-1,Miled Music Clásica
 https://miledmusic10-cybertec.radioca.st/stream
-#EXTINF:-1,Milenio Radio 103.7 FM HD2 Monterrey
-https://mdstrm.com/audio/672a6584ae352d9e9725f5f6/icecast.audio
 #EXTINF:-1,MIX (Puebla) - 91.7 FM - XHRC-FM - Grupo ACIR - Puebla, Puebla
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHRCFMAAC.aac
 #EXTINF:-1,Mix 100.3 FM HD Tacambaro
 https://stream-51.zeno.fm/tn3ch5scy38uv?zs=0CgQIimsTR-hHP_HMaSszA
 #EXTINF:-1,Mix 92.7 Vallarta
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHVAYFMAAC_SC
+#EXTINF:-1,MIX Cancún - 93.1 FM / 580 AM - XHYI-FM / XEYI-AM - Grupo ACIR - Cancún, QR
+http://14923.live.streamtheworld.com:80/XHYIFMAAC.aac
 #EXTINF:-1,MIX En Vivo (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR09_s01AAC.aac
 #EXTINF:-1,MIX Hard Rock (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México
@@ -2413,6 +2369,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR04_s01AAC.
 https://azuracast01.sonicpanelradio.com/listen/nexohits_radio/radio.mp3
 #EXTINF:-1,Next FM (Ciudad de México) - Online - Next FM Radio - Ciudad de México
 https://s5.radio.co/seec9ed903/listen
+#EXTINF:-1,Nopal A
+http://mensajito.mx:8000/nopalA
 #EXTINF:-1,Norteñisima
 https://stream-288.surfernetwork.com/eqwa6e9p7yzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJlcXdhNmU5cDd5enV2IiwiaG9zdCI6InN0cmVhbS0yODguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImxsaERZbVdJVFN5YmVkOFJGZmY5bmciLCJpYXQiOjE3OTU3MzM2MzUsImV4cCI6MTc5NTczMzY5NX0.Xgn0X-_qhS0A6wi9VAHBtpSKi_wzT-dCSb9Pas-zKsM
 #EXTINF:-1,NovaIA Radio
@@ -2442,7 +2400,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/XEOYEFM_SC
 #EXTINF:-1,OYE 89.7 - 89.7 FM - XEOYE-FM - NRM Comunicaciones - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/XEOYEFMAAC.aac
 #EXTINF:-1,OYE 89.7 FM: Oye se oye
-http://14123.live.streamtheworld.com:3690/XEOYEFMAAC_SC
+http://18863.live.streamtheworld.com:3690/XEOYEFMAAC_SC
 #EXTINF:-1,OyeChat
 https://radio.oyechat.mx/listen/oyechat/radio.mp3
 #EXTINF:-1,Panda FM - Online - El Panda Zambrano - Ciudad de México
@@ -2489,6 +2447,10 @@ https://cast.animenexusla.com/radio/8000/animenexus
 https://stream.radioarrecife.com:8040/stream
 #EXTINF:-1,Radio Atizapán
 https://atizapan-mayeutica.radioca.st/stream
+#EXTINF:-1,Radio Autómata
+http://giss.tv:8001/radio_automata.ogg
+#EXTINF:-1,Radio Autómata
+https://giss.tv:667/radio_automata.ogg
 #EXTINF:-1,RADIO BI - 88.7 FM - XHBI-FM - Radiogrupo - Aguascalientes, Aguascalientes
 http://201.159.48.107:2860/
 #EXTINF:-1,Radio BUAP (Puebla) - 96.9 FM - XHBUAP-FM - Benemérita Universidad Autónoma de Puebla (BUAP) - Puebla, PU
@@ -2641,8 +2603,6 @@ https://streamingcwsradio30.com:7005/stream.mp3
 https://ranchito.b-cdn.net/stream
 #EXTINF:-1,Radio REAL - Radio fuera de la radio
 https://c17.radioboss.fm:18042/stream
-#EXTINF:-1,Radio Recuerdo 860 AM Monterrey
-https://mdstrm.com/audio/672a5df773078862801f389f/icecast.audio
 #EXTINF:-1,Radio San Luis
 https://servidor18.brlogic.com:7178/live
 #EXTINF:-1,Radio San Pancho 
@@ -2681,6 +2641,8 @@ http://c3.radioboss.fm:8161/stream
 https://tv.radiohosting.online:9486/stream
 #EXTINF:-1,Radio Universidad (UAdeC) - 104.1 FM [Saltillo, Coahuila]
 https://stream11.mexiserver.com:9002/;#.mp3
+#EXTINF:-1,Radio Universidad (UAdeC) - 89.5 FM [Torreón, Coahuila]
+https://stream11.mexiserver.com:9003/;#.mp3
 #EXTINF:-1,Radio Universidad de Guadalajara (Puerto Vallarta) - 104.3 FM - XHUGPV-FM - Universidad de Guadalajara - Puerto Vallarta, Jalisco
 https://stream.zeno.fm/8dr2yf092hhvv
 #EXTINF:-1,Radio Universidad de Sonora (XHUSH-FM, 107.5 MHz FM, Hermosillo) Universidad de Sonora
@@ -2717,8 +2679,6 @@ https://18533.live.streamtheworld.com:443/ACIR44_S01AAC.aac
 https://mdstrm.com/audio/6938af3cfdae1b250c077887/icecast.audio
 #EXTINF:-1,Retro FM (Ciudad del Carmen) - 93.9 FM - XHPMEN-FM - Grupo Radio Carmen / Radiorama - Ciudad del Carmen, Campeche
 https://ss1.audiorama.com.mx:6572/
-#EXTINF:-1,RG La Deportiva 690 AM/92.9 FM Monterrey
-https://mdstrm.com/audio/6737979da7a64ff86b12afc4/icecast.audio
 #EXTINF:-1,Rock 101
 https://s3.radio.co/s2c1cebae5/listen
 #EXTINF:-1,Rock Connection 77
@@ -2729,6 +2689,8 @@ https://cast1.asurahosting.com/proxy/rockconn?mp=//stream
 http://sigmaradio.stream:9000/index
 #EXTINF:-1,Romántica 101.9 Tepic
 https://stream.zeno.fm/wfz2auypu98uv
+#EXTINF:-1,Romántica Ciudad Victoria 96.1 FM
+https://stream-284.surfernetwork.com/g1uslmxk9j4vv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJnMXVzbG14azlqNHZ2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IktqVXpmWW56UWppSjJSVGpPbHAyLWciLCJpYXQiOjE3OTU3NTcyMTcsImV4cCI6MTc5NTc1NzI3N30.kCRpuxDRjKvxrMNWyckRqPtg1HdclXaOV5EjIKqq4bs
 #EXTINF:-1,Romatica
 https://streaming.servicioswebmx.com/8064/stream
 #EXTINF:-1,RRR 89.5 FM
@@ -2797,8 +2759,6 @@ http://26113.live.streamtheworld.com:3690/XHMMFMAAC_SC
 http://playerservices.streamtheworld.com/api/livestream-redirect/XHMMFMAAC.aac
 #EXTINF:-1,Stereo Cristal (Querétaro) - 101.1 FM - XHJHS-FM - Grupo Radar / Corporación Bajío Comunicaciones - Querétaro, Querétaro
 https://radios.radiohd.com.mx/8274/stream
-#EXTINF:-1,Stereo Saltillo 93.5 FM
-https://mdstrm.com/audio/6737a5d1405919f792cf355e/icecast.audio?property=mmradio
 #EXTINF:-1,stereo sol 89.1 las varas
 http://icecasthd.net:25574/xhlup
 #EXTINF:-1,Stereo uno 94.1 Culiacán
@@ -2871,6 +2831,8 @@ https://stream.termosferaradio.com/listen/termosfera/radio.mp3
 https://stream.zeno.fm/syzhmbbjqywtv
 #EXTINF:-1,Titán (Villahermosa) - 106.3 FM - XHRVI-FM - PubliLu Medios - Villahermosa, Tabasco
 http://master.shoutcast.com:8000/titan-fm-106-3
+#EXTINF:-1,TRION 90.1 GLOBAL MEDIA
+https://radio.globalmedia.mx/trion
 #EXTINF:-1,Trión Bajío - 107.1 FM - XHACN-FM - Grupo Fórmula - León, GT
 http://n09.radiojar.com/4f89tufzv9duv
 #EXTINF:-1,Trión Veracruz - 106.1 FM - XHETF-FM - Grupo Fórmula - Veracruz, VE

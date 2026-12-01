@@ -27,6 +27,8 @@ https://streaming.broadcast.radio/fugefm
 https://aud-stream-groove.nm-elemental.nelonenmedia.fi/playlist.m3u8
 #EXTINF:-1,Groove FM
 https://aud-stream-groove.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+#EXTINF:-1,Hamsi FM
+http://radyo.hamsi.fm:8050/stream.nsv
 #EXTINF:-1,HitMix
 https://aud-stream-hitmix.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
 #EXTINF:-1,HYPR demoscene radio
@@ -65,6 +67,10 @@ http://kohina.duckdns.org:8000/stream.ogg
 http://ice-sov.musicradio.com/LBCLondon
 #EXTINF:-1,Loop
 https://aud-stream-loop.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+#EXTINF:-1,MOI Web Radio
+https://everestcast.streams.ovh/MOIWebRadio
+#EXTINF:-1,Navahang TV
+https://hls.navahang.live/hls/stream.m3u8
 #EXTINF:-1,NinjaBox 24/7
 https://djuplink.com/ninjabox.mp3
 #EXTINF:-1,Nostalgia
@@ -123,6 +129,8 @@ https://wr2.downtime.fi/kaakko.mp3
 http://wr2.downtime.fi/kaakko.aac
 #EXTINF:-1,Radio Kaleva
 https://radiokaleva.digitacdn.net/radio/kaleva/master.m3u8
+#EXTINF:-1,Radio Kempele
+https://listen.radioking.com/radio/283663/stream/329548
 #EXTINF:-1,Radio Keskisuomalainen
 https://cast.radiokeskisuomalainen.fi/radiokeskisuomalainen
 #EXTINF:-1,Radio Mega
@@ -161,6 +169,8 @@ http://st.downtime.fi/sun.mp3
 https://aud-stream-suomipop.nm-elemental.nelonenmedia.fi/playlist.m3u8?rp_source=1
 #EXTINF:-1,Radio SuomiPop
 https://aud-stream-suomipop.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
+#EXTINF:-1,Radio SuomiRock
+https://live-bauerfi.sharp-stream.com/fi_suomirock_128.mp3?direct=true
 #EXTINF:-1,Radio Tempo
 https://cast.radiotempo.fi/radiotempo
 #EXTINF:-1,Radio Tuottaja1
@@ -175,10 +185,12 @@ https://stream.zeno.fm/qgeotx9vzpluv
 https://wr2.downtime.fi/kaakko.aac
 #EXTINF:-1,Radioverkko
 http://kuuntele.radioverkko.fi:8000/live
-#EXTINF:-1,REPLAY NEWS - Suomi
-https://replaynewsfi.ice.infomaniak.ch/replaynewsfi-128.mp3
+#EXTINF:-1,ReggaeNord
+https://a10.asurahosting.com:7700/radio.mp3
 #EXTINF:-1,Roll FM
 http://stream.rollfm.fi/
+#EXTINF:-1,RollFM
+https://rollfm.online/
 #EXTINF:-1,Rondo Classic Klasu
 https://iradio.fi/klasu.flac
 #EXTINF:-1,Rondo Classic Klasu
@@ -187,6 +199,8 @@ http://iradio.fi:8000/klasu-hi.mp3
 https://iradio.fi/klasupro.flac
 #EXTINF:-1,Rouhea Joulu
 https://aud-stream-jouluradio06.nm-elemental.nelonenmedia.fi/master.m3u8
+#EXTINF:-1,RQL
+https://a8.asurahosting.com:8140/radio.mp3
 #EXTINF:-1,Savon Aallot
 https://cast.savonaallot.fi/savonaallot
 #EXTINF:-1,Sea FM
@@ -205,6 +219,8 @@ https://st.downtime.fi/kiakko-tappara.aac
 https://streaming.radioplay.fi/fi_tekoalyradio_128.mp3
 #EXTINF:-1,TOP51
 https://stream-redirect.bauermedia.fi/top51/top51_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+#EXTINF:-1,Utajärven seurakunnan Kirkkoradio
+https://listen.radioking.com/radio/486611/stream/543311
 #EXTINF:-1,Vömba FM
 https://c4.radioboss.fm:18123/live
 #EXTINF:-1,Yle Klassinen

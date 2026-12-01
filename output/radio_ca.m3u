@@ -95,14 +95,16 @@ https://rogers-hls.leanstream.co/rogers/win921.stream/icy
 http://198.162.21.84:8002/;?type=http&nocache=10%2Fstream.mp3&_=1
 #EXTINF:-1,93 Radio — Infos (Français)
 https://93problems.com/api/radio/news-fr/stream.aac
-#EXTINF:-1,93 Radio — Learn: Security & Compliance
-https://93problems.com/api/radio/learn-security/stream.aac
+#EXTINF:-1,93 Radio — Learn: Business & Money
+https://93problems.com/api/radio/learn-business/stream.aac
 #EXTINF:-1,93 Radio — Learn: Tech
 https://93problems.com/api/radio/learn-tech/stream.aac
 #EXTINF:-1,93 Radio — Nachrichten (Deutsch)
 https://93problems.com/api/radio/news-de/stream.aac
 #EXTINF:-1,93 Radio — News (English)
 https://93problems.com/api/radio/news-en/stream.aac
+#EXTINF:-1,93 Radio — Notícias (Português)
+https://93problems.com/api/radio/news-pt/stream.aac
 #EXTINF:-1,93 Radio — ニュース (日本語)
 https://93problems.com/api/radio/news-ja/stream.aac
 #EXTINF:-1,93.7 JR Country - Vancouver, BC
@@ -195,10 +197,6 @@ https://audiofumes.ca:8443/AudiofumesRadio
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
 #EXTINF:-1,AzStarTV
 https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
-#EXTINF:-1,AZUR7 Jazz
-https://webradio.azur7.pro/jazz
-#EXTINF:-1,AZUR7 Pulse
-https://webradio.azur7.pro/pulse
 #EXTINF:-1,Beach Booster Radio - Wasaga Beach, ON
 http://us3.streamingpulse.com:8082/stream
 #EXTINF:-1,Beach Paradise Radio
@@ -995,8 +993,6 @@ http://bayshore-ais.leanstream.co/CISOFM-MP3
 https://rogers-hls.leanstream.co/rogers/squ1071.stream/playlist.m3u8
 #EXTINF:-1,CISS - Kiss FM 105.3 Ottawa
 https://rogers.leanstream.co/rogers/ott1053.stream/icy
-#EXTINF:-1,CITA-FM Harvesters FM
-https://harvestersfm.radioca.st/NB
 #EXTINF:-1,CITI 92.1
 https://rogers-hls.leanstream.co/rogers/win921.stream/playlist.m3u8
 #EXTINF:-1,CITM-FM Mix 98.5 FM Ottawa
@@ -1151,8 +1147,6 @@ http://rosetta.shoutca.st:8883/;
 http://cjlr.streamon.fm/stream/CJLR-32k.aac
 #EXTINF:-1,CJLS-FM "Y95"  95.5 Yarmouth, 93.5 Digby,  96.3 Shelburne, NS
 https://ais-sa1.streamon.fm/7228_128k.aac/playlist.m3u8
-#EXTINF:-1,CJLU 93.9 "Nova Scotia's Inspire FM" Dartmouth/Halifax, Nova Scotia
-https://harvestersfm.radioca.st/CJLU
 #EXTINF:-1,CJLV 1570 LaSalle, QC
 http://centova.radioservers.biz:8264/stream
 #EXTINF:-1,CJLY Kootenay Co-op Radio
@@ -1687,6 +1681,8 @@ https://cast1.torontocast.com:1385/stream
 https://coast-broadcasting-limited.streamb.live/SB00357
 #EXTINF:-1,Coast to Coast AM (Art Bell) - DOPEBEAT
 https://radio.dopebeat.xyz/C2C
+#EXTINF:-1,Cool Coffee - Downtempo.Radio
+http://streaming.coolmusicradio.com:8030/stream-ACC-coffee
 #EXTINF:-1,COOLfahrenheit - Easy Listening
 http://103.253.135.44:5004/
 #EXTINF:-1,CoolFM Beauce
@@ -1909,6 +1905,12 @@ https://jenny.torontocast.com:2000/stream/J1GOLD
 https://rawlco.leanstream.co/CKCKFM-MP3?args=web_02
 #EXTINF:-1,Jack FM Halifax
 https://rogers-hls.leanstream.co/rogers/hal929.stream/48k/playlist.m3u8
+#EXTINF:-1,Jammin Vibez: Caribbean Christmas Mix
+https://radio.jamminvibezonline.ca/hls/christmas/live.m3u8
+#EXTINF:-1,Jammin Vibez: Classic Oldies Mix
+https://radio.jamminvibezonline.ca/hls/oldies/live.m3u8
+#EXTINF:-1,Jammin Vibez: Reggae Classics Mix
+https://radio.jamminvibezonline.ca/hls/reggae/live.m3u8
 #EXTINF:-1,Jaxson Harlan Radio
 https://a6.asurahosting.com:7410/radio.mp3
 #EXTINF:-1,JAZU - Japanese Jazz
@@ -2057,6 +2059,8 @@ https://kathy.torontocast.com:1485/stream
 https://radio.dopebeat.xyz/MB
 #EXTINF:-1,metalrock.fm
 http://kathy.torontocast.com:2820/;?type=http&nocache=1594751889
+#EXTINF:-1,MFYS - Downtempo.Radio
+http://streaming.coolmusicradio.com:8060/radio
 #EXTINF:-1,Midnight in the Desert (Art Bell) - DOPEBEAT
 https://radio.dopebeat.xyz/MITD
 #EXTINF:-1,MIX ROCK METAL RADIO
@@ -2259,6 +2263,8 @@ https://s3.radio.co/s072f9aefd/listen
 https://cast1.torontocast.com:4765/stream
 #EXTINF:-1,Radio Eurodance Classic - Pure and Addictive
 http://quincy.torontocast.com:2380/stream
+#EXTINF:-1,Radio Evergreens
+https://quincy.torontocast.com:4000/stream
 #EXTINF:-1,Radio Faro
 https://cast1.torontocast.com:5230/stream?x=1720272389034
 #EXTINF:-1,Radio faro.net
@@ -2297,6 +2303,8 @@ http://play.quebec-country.com/
 https://us10a.serverse.com/proxy/rqi1
 #EXTINF:-1,Radio Regent.com Toronto, ON
 https://streamer.radio.co/se3e1e3815/low
+#EXTINF:-1,Radio Shalom
+https://radio9.pro-fhi.net:19036/stream
 #EXTINF:-1,Radio Sport Montréal
 https://playerservices.streamtheworld.com/api/livestream-redirect/CHMPFMAAC%20.aac
 #EXTINF:-1,Radio Stonata
@@ -2431,8 +2439,8 @@ https://stream.rcast.net/68024
 https://ais-sa1.streamon.fm/7676_48k.aac
 #EXTINF:-1,SLOWLY RADIO
 http://stream.slowlyradio.com/
-#EXTINF:-1,Smooth Jazz - Downtempo.Radio
-http://streaming.coolmusicradio.com:8040/stream-MP3-Smooth
+#EXTINF:-1,Smooth Jazz & Groove - Downtempo.Radio
+http://streaming.coolmusicradio.com:8070/radio.mp3
 #EXTINF:-1,SMOOTH JAZZ DELUXE
 https://cast1.torontocast.com:4490/;?type=http&nocache=1745925758
 #EXTINF:-1,SMOOTH JAZZ DELUXE
@@ -2519,6 +2527,8 @@ https://icy.jpbgdigital.com/CHPQ.aac
 https://hits-lynxradio.radioca.st/stream
 #EXTINF:-1,THE LYNX CLASSIC ROCK
 http://rock-lynxradio.radioca.st/stream
+#EXTINF:-1,The Lynx Country Classics
+https://country-lynxradio.radioca.st/stream
 #EXTINF:-1,THE LYNX DISCO CLASSICS
 https://disco-lynxradio.radioca.st/stream
 #EXTINF:-1,The Lynx Retro 80s
@@ -2551,6 +2561,8 @@ https://redirect.jpbgdigital.com/CJZN.m3u8?np=1&player_type=%E2%80%A6c-4195-8657
 https://ingold.thugzone.ca/proxy/thugzone5/stream
 #EXTINF:-1,TicToc Radio
 https://usa5.fastcast4u.com/proxy/mcbntiktok?mp=/1
+#EXTINF:-1,Tijdloos Radiostation
+https://cast3.torontocast.com:1145/stream
 #EXTINF:-1,Time Capsule Audio Network
 http://sc3.mystreamserver.com:8060/
 #EXTINF:-1,Tits.FM
@@ -2571,6 +2583,8 @@ https://str3.openstream.co/2342?aw_0_1st.collectionid%3D6266%26stationId%3D6266%
 https://stream.triplec.fm/stream.mp3
 #EXTINF:-1,Tripletail FM
 https://radio.blueberry.coffee/listen/tripletail/radio.mp3
+#EXTINF:-1,trixfm
+https://fm.trix.quest/desu
 #EXTINF:-1,Truck Stop Quebec
 http://canada1.reliastream.com:8052/live
 #EXTINF:-1,TruSkOOlBreAkz
