@@ -1,6 +1,12 @@
 #EXTM3U
+#EXTINF:-1,AFN Daegu
+https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_DGU_SC
 #EXTINF:-1,AFN GO HUMPHREYS The Eagle
-http://14623.live.streamtheworld.com/AFNP_OSNAAC_SC
+http://18533.live.streamtheworld.com/AFNP_OSNAAC_SC
+#EXTINF:-1,AFN Humphreys
+https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_OSN_SC
+#EXTINF:-1,AFN Kunsan
+https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_KSN_SC
 #EXTINF:-1,ARA FM
 http://141.164.38.238/listen/ara_fm/radio.mp3
 #EXTINF:-1,Arirang Radio
@@ -11,6 +17,8 @@ http://amdlive.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/chunklis
 http://amdlive.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 #EXTINF:-1,Arirang TV
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1,BBS FM
+https://bbstv.clouducs.com/bbstv-live/livestream/playlist.m3u8
 #EXTINF:-1,befm
 http://befm905.live.smilecdn.com:1935/befm905_live/live/playlist.m3u8
 #EXTINF:-1,Big B Radio - Kpop
@@ -51,6 +59,8 @@ http://mlive2.febc.net:1935/live/seoulfm/playlist.m3u8
 http://mlive2.febc.net:1935/live/jejufm/playlist.m3u8
 #EXTINF:-1,Fred Film Radio(한국어)
 https://s10.webradio-hosting.com/proxy/fredradiokr/stream
+#EXTINF:-1,freefm.lk - Korea South Sinhala Radio
+https://stream.zeno.fm/tghzpiblktzvv
 #EXTINF:-1,Gugak FM
 https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8
 #EXTINF:-1,GugakFM
@@ -69,6 +79,16 @@ https://61ff3340258d2.streamlock.net/jtv_radio/myStream/chunklist_w111659793.m3u
 http://kmeathosting.com:8000/kmeat
 #EXTINF:-1,K-RADIO
 https://s5.radio.co/s0a9796fe3/listen
+#EXTINF:-1,KBS Classic FM
+https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTYzMzIxOTB9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=dsJXpmpvkA~H3bL2ueyVLDvkxEbH9xq9auICcQ8N5DJ1lK3uCDV2aB31Tb3ashB3EJh9qPNW-BTUohtSWcGqYC28uiEJUOaeErhtjKb8K1HmM6Evr-XCQrz2OcoldWAPRGY74ntBgTpKzFvQ7i0J5QzlyWF~uAdXuXOJt3OBtWJKRPIunoSh9Bmk12iXe93BnInM1cpA7Y9~e9XYvlvOxr3r75HPNJG6zlx7Yocr5RGtU6Jm8eSOkTa8vKaLRTtZJLYc0sPCW-SPcaazt~TCtznoTw1SlqqIkhxIDgLJCKMA1BlFfj1xZr4QD4PgsUXxuNbMyMWd4MUorGGNP9F1Fw__
+#EXTINF:-1,KBS Classic FM
+https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTYzNTc5Njl9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=iX3RDzdoX1xN6iFbWxvc-ueX-cVolenmRenax33rkKhN1cLdUzxTnvE5QnykiWMZk321l8fNrgTrkTlvZvvmc4Y~P2UlWRN7oxvATsNVq4ZeieQIhsAjMpwIPA-SKX1hMF4e0jJGxCl3J2c4L778rq6bbxqg-A0Gk49svc50SH~0ju8pr2WMdz9HbXhsMGlz83LrcCpZBjvsPQ4C-oHLQuTABrxVyGMkLSb8wt0h1tZmIL5DkhJcLcXeFmxfckBPbEzrACr0LIOlIFqFi-0zBodBa0~VkYUCbip5TiW6uapuR5DpnCh8a0htS7ExSLX0dnAahRIHfkM~ULiEzo9exA__
+#EXTINF:-1,kbs classic fm
+https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTYzNzcxNTV9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=FxxDvCkxdpnJEnaIIZ5afaOIwYU4K6Hi0gEuz3STQIFJ3Y9zHxJv0YmjtGur~6T8mTUjjNkAMLDELD57-m71mOnlf2BLczctpUOKhz87MYJnrcOPZtre3kiqjdAGYJZahTMnPxM7wgf8JtYBYkVkmb-4TrUAKNeMAcjIyQjF57KZzp2rUCPhA1XyDZGcA7hMuGMfrlx70Tfy2FdvIUNMBjhz5NFfIGUpZw2aG8Tx0oQ5dLSIhw27jGYCMnHvHii-xhyT61pYxu-BERLpsI89WA9hUqLTWRHvcHtl5gulHdW8OUy5suYrDpvONU3U3EHWmfZg7cPGTiAX-mi47RNeyQ__
+#EXTINF:-1,KBS Cool FM
+https://2fm-ad.gscdn.kbs.co.kr/2fm_ad_192_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8yZm0tYWQuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTYzMzI4MzF9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=B0bNIMXgcgKwN2gD8rbFDXtStvNkkGU8EcP8RuI11fLG~OKtfnWWDLjZvLrGx7M0bx4hlvdvjYEhv3mUnsF4aEvHzdOLwQ2xdvzevdA-9MqdaKJR4fdugJfLWwSzT71o92jbc4wjPYmKnQSAbZULUOxr1Tra3go3Vg3Hao6ubbAq-G~31ABkew5PQYIacoMJBW7lA9M1ODNd8-EuFyW2wezm~V8IJ11I7wStizZBlSqxnS9PTtJg2sa~jeN9GB9sNXJK6nqPguCYL-fIPzbeu3zdMDGBFufgvakC6FTyItMPlHImrfb3D9yOG7A~bVL9nsceB8u17D7GNH19kMFyUw__
+#EXTINF:-1,KBS_kor
+https://1radio-bora.gscdn.kbs.co.kr/1radio-bora-01/1radio-bora-01_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xcmFkaW8tYm9yYS5nc2Nkbi5rYnMuY28ua3IvMXJhZGlvLWJvcmEtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjM5NDEzMX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=IeugD90szqcljUcwXC1nADVpBHN7NF4vtHisahlynYVfzR-lrCSgbSz3rX397HYXYHHDnJ8Hdhh8EcrZajCvhYDg3McY7Yq9PbNjqs4GWbmwDNNC1UBeICNZHp5PANTCAnCHP1lAYvoVtDIHEW~HxgeVTiuPbd2wBqMO26GBn6Uq-PyahN4OS2jt-qyjA~-6mE8zOmu66Ft2L2pmSOCkLfBGc8qr~0RfjY1LLKeM7s-KpO1tDGvnl87u01s4oSO6REMDlf8EaZy18YkwaSLw-uxYRNwm2kK0fldb0MWiysaXP7R9yJzi99MfLi~mUeyH8r4PyTSBIXnGyuMMwMGZDg__
 #EXTINF:-1,Korean city pop
 http://65.21.61.215:8000/citypoptwo
 #EXTINF:-1,Listen.moe Kpop (MP3)
@@ -87,6 +107,8 @@ http://211.33.246.4:32954/radio_stfm/myStream.sdp/chunklist_w392819215.m3u8
 https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8
 #EXTINF:-1,Oldpop Cafe
 http://cast.oldpopcafe.net:7080/
+#EXTINF:-1,REPLAY NEWS - 한국어   5분마다 뉴스 라디오
+https://replaynewskr.ice.infomaniak.ch/replaynewskr-128.mp3
 #EXTINF:-1,SCN - Seongseo Community FM
 http://115.85.182.39/scnfm
 #EXTINF:-1,SoneFM (SuwonFM)
@@ -97,27 +119,9 @@ https://092007.xyz/radio/soshisubs
 http://radio2.tbn.or.kr:1935/gyeongin/myStream/playlist.m3u8
 #EXTINF:-1,TBN 울산교통방송
 http://radio2.tbn.or.kr:1935/ulsan/myStream/playlist.m3u8
+#EXTINF:-1,TBS eFM
+https://cdnefm.tbs.seoul.kr/tbs/_definst_/tbs_efm_web_360.smil/playlist.m3u8
 #EXTINF:-1,TBS eFM 101.3
 https://cdnefm.tbs.seoul.kr/tbs/_definst_/tbs_efm_web_360.smil/chunklist.m3u8
 #EXTINF:-1,TBS FM 95.1
 https://cdnfm.tbs.seoul.kr/tbs/_definst_/tbs_fm_web_360.smil/chunklist.m3u8
-#EXTINF:-1,WOWCCM
-http://wowccm.iptime.org:8000/stream/1/
-#EXTINF:-1,yojosuknam Radio
-https://audio.yojosuknam.com/radio/live.m3u8
-#EXTINF:-1,yojosuknam Radio
-https://stream.yojosuknam.com/live.mp3
-#EXTINF:-1,YTN 라디오
-https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8
-#EXTINF:-1,경인방송
-https://stream.ifm.kr/live/aod1/playlist.m3u8
-#EXTINF:-1,국방FM
-https://mediaworks.dema.mil.kr/live_edge/audio.sdp/playlist.m3u8
-#EXTINF:-1,마포FM
-http://115.85.182.39/mapofm?type=.mp3
-#EXTINF:-1,안동MBC AM
-http://andong.webcasting.co.kr:1935/live/amlive/playlist.m3u8
-#EXTINF:-1,안동MBC FM4U
-https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8
-#EXTINF:-1,하늘호수24
-https://cast2.sayclub.com/saycast2/24sky/llhls.m3u8

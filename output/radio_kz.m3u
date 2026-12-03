@@ -9,10 +9,18 @@ https://icecast.vgtrk.cdnvideo.ru/vestifm_aac_64kbps
 http://178.88.167.62:8080/AVTORADIO_192
 #EXTINF:-1,Darhan Radio
 https://stream.darhanradio.com/live
+#EXTINF:-1,Energy FM 102.2 Almaty
+http://89.219.34.117:8008/NEWENERGY
+#EXTINF:-1,GFM
+https://listen.geometry.fm/320.mp3
 #EXTINF:-1,Green Dance Kazachstan
 https://listen.radio-greendance.su/listen/green_dance/green_dance
+#EXTINF:-1,JCP Worship
+http://141.133.179.125:1060/stream
 #EXTINF:-1,KTK TV
 http://89.218.30.37/ktklive/live.hq/playlist.m3u8
+#EXTINF:-1,Love Radio
+https://stream.gakku.kz:8443/love128.mp3
 #EXTINF:-1,Love Radio Kazakhstan
 https://stream.gakku.tv:8443/love128.mp3
 #EXTINF:-1,Lux FM Kazakhstan
@@ -33,6 +41,8 @@ https://myradio24.org/5967
 https://listen4.myradio24.com/8162
 #EXTINF:-1,Radio Bulbul
 https://radiobulbul.stream.laut.fm/radiobulbul
+#EXTINF:-1,Radio Lux FM
+https://icecast.luxfm.kz/luxfm
 #EXTINF:-1,Radio Nostalgie (Kazakhstan)
 https://listen7.myradio24.com/alexx333
 #EXTINF:-1,Radio Tengri FM
@@ -45,31 +55,5 @@ https://lux-radio.com:8015/stream
 https://radio-streams.kaztrk.kz/shalqar/shalqar/icecast.audio
 #EXTINF:-1,SVETILO.ONLINE - духовно - осознанное
 https://streams.svetilo.online/listen/svetilo.online/radio.mp3
-#EXTINF:-1,Zhulduz Radio
-http://91.201.214.229:8000/zhulduz
-#EXTINF:-1,ВАШЕ РАДИО
-https://live.zhanafm.kz:8443/vasheradio
-#EXTINF:-1,ЖАНА FM
-https://live.zhanafm.kz:8443/zhanafm_onair
-#EXTINF:-1,Жаңа Lounge
-https://live.zhanafm.kz:8443/zhanalounge
-#EXTINF:-1,Жаңа MIX
-https://live.zhanafm.kz:8443/zhanamix
-#EXTINF:-1,Жаңа Rock
-https://live.zhanafm.kz:8443/zhanarock
-#EXTINF:-1,Радио 7 Семей
-https://listen2.myradio24.com/8334
-#EXTINF:-1,Радио Classic
-https://radio-streams.kaztrk.kz/classic/classic/icecast.audio
-#EXTINF:-1,Радио NS Павлодар
-https://service.ns.kz/bc/live
-#EXTINF:-1,Радио SANA
-https://listen4.myradio24.com/radiosana
-#EXTINF:-1,Радио Рауан
-https://listen4.myradio24.com/rauan
-#EXTINF:-1,Радио Талап
-https://okeyradio.ru/okey
-#EXTINF:-1,Радио ТМК
-https://a4.radioheart.ru:9036/RH13170
-#EXTINF:-1,Ретро FM Qazaqstan
-https://radiohub.kz/s/retrofm/112/playlist.m3u8
+#EXTINF:-1,Synthwave Club
+https://stream.zeno.fm/hutw7c7q9c0uv

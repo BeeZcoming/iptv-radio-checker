@@ -1,12 +1,16 @@
 #EXTM3U
 #EXTINF:-1,3TV (1080p) [Geo-blocked]
 https://amg00312-amg00312c59-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c59-amgplt0022/playlist.m3u8
+#EXTINF:-1,An Ninh TV HD (1080p)
+https://freem3u.xyz/api/live/play.m3u8?vid=20
 #EXTINF:-1,CampusTV (720p) [Not 24/7]
 https://pantera1-100gb-cl-movistar.dps.live/campustv/campustv.smil/playlist.m3u8
 #EXTINF:-1,Canal 2 Quellon (1080p) [Not 24/7]
 https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3u8
 #EXTINF:-1,Canal 9 Bio-Bio Television (1080p) [Not 24/7]
 https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8
+#EXTINF:-1,Canal 22 (1080p)
+https://media.cdnvid.com/public/7c3g8h159tip.m3u8
 #EXTINF:-1,Canal 45 (576p)
 https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8
 #EXTINF:-1,Canal Diocesano (576p)
@@ -35,6 +39,8 @@ https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8
 https://tv-omega-nine.vercel.app/hls/live.m3u8
 #EXTINF:-1,KTOO 360TV KTOO-TV (1080p)
 https://api.v3.invintus.com/StreamURI/persis/2147483647/KTOO360TV.stream/media.m3u8
+#EXTINF:-1,National TV2 (1080i)
+http://91.235.165.117:8002/play/a098/index.m3u8
 #EXTINF:-1,ON Trending TV (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=186
 #EXTINF:-1,Panico (576p)
@@ -55,6 +61,10 @@ http://92.114.85.87:8014/play/a00i/index.m3u8
 https://amg01753-narrativeentert-popkids-lggb-xyy5k.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-popkids-lggb/playlist.m3u8
 #EXTINF:-1,Popular TV Murcia (1080p) [Not 24/7]
 https://cloud.fastchannel.es/mic/manifiest/populartvrm.m3u8
+#EXTINF:-1,Pro Arena HD (1080p)
+http://91.235.165.117:8001/play/a082/index.m3u8
+#EXTINF:-1,PRO TV HD (1080p)
+http://91.235.165.117:8001/play/a08s/index.m3u8
 #EXTINF:-1,Quang Nam TV
 https://freem3u.xyz/api/live/play.m3u8?vid=80
 #EXTINF:-1,Rai Italia North Americas (1080p)

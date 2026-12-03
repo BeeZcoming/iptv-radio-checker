@@ -43,14 +43,14 @@ http://radio.m-1.fm/laluna/high
 http://radio.m-1.fm/laluna/mp3
 #EXTINF:-1,Life Chill Music
 https://usa6.fastcast4u.com/proxy/wsjfhd?mp=/1
+#EXTINF:-1,Liuteronų radijas
+https://radijas.liuteronai.lt/listen/liuteronu_radijas/radio.mp3
 #EXTINF:-1,LRT Klasika
 https://stream-live.lrt.lt/klasika/master.m3u8
 #EXTINF:-1,LRT Opus
 https://stream-live.lrt.lt/opus/master.m3u8
 #EXTINF:-1,LRT Radijas
 https://stream-live.lrt.lt/radijas/master.m3u8
-#EXTINF:-1,m-1
-http://radio.m-1.fm/lietus/MP3320
 #EXTINF:-1,M-1 Dance 
 https://radio.m-1.fm/m-1dance/aac
 #EXTINF:-1,M-1 Plius
@@ -73,6 +73,8 @@ http://stream.marijosradijas.lt:8001/marijosradijas.mp3
 http://91.211.246.42:8000/Mazeikiai
 #EXTINF:-1,Mažeikių Aidas
 http://maidas.kli.lt:8000/admin.mp3
+#EXTINF:-1,Mega fm
+https://manoservas.synology.me:1443/listen/mega_fm/radio.mp3
 #EXTINF:-1,Monsters FM
 https://stream.zeno.fm/cwnt2qyr2zhvv
 #EXTINF:-1,MRPL
@@ -94,7 +96,7 @@ https://radio.patejago.lt/stream
 #EXTINF:-1,Play Radio
 https://n08.radiojar.com/d9cm273ystzuv
 #EXTINF:-1,PMR
-http://pmr.lt/streams/pmr-1
+https://pmr.lt/streams/pmr-3
 #EXTINF:-1,PMR.lt
 https://stream.pmr.lt/pmr.mp3
 #EXTINF:-1,pmr.lt - world music radio
@@ -175,8 +177,6 @@ https://klausyk.radijas.lt/listen/100hitu/live
 https://stream1.relaxfm.lt/relaxfm128.mp3
 #EXTINF:-1,Relax FM Senti
 https://klausyk.radijas.lt/listen/sentimentai/live
-#EXTINF:-1,Revo Banga Rock
-http://sigi2kas.asuscomm.com:8000/stream
 #EXTINF:-1,Rock Radio
 http://65.21.202.84:8026/stream
 #EXTINF:-1,Start FM
@@ -205,25 +205,3 @@ https://gyvai.ursrv.eu/stream
 http://88.119.151.74:8001/vaikuradijas
 #EXTINF:-1,Vilnius fm
 https://stream.vilniusfm.lt/stream
-#EXTINF:-1,X-RADIO
-http://185.8.60.5:8000/;
-#EXTINF:-1,XFM Radijas
-http://88.119.151.74:8001/xfm
-#EXTINF:-1,Žinių Radijas
-http://netradio.ziniur.lt:8000/ziniur.mp3
-#EXTINF:-1,Žinių radijas [64 kbps MP3]
-http://netradio.ziniur.lt/ziniur_64.mp3
-#EXTINF:-1,ZIP FM
-https://stream1.zipfm.lt/zipfm128.mp3
-#EXTINF:-1,Zip FM is Kasetes 
-https://klausyk.radijas.lt/listen/is-kasetes/live
-#EXTINF:-1,ZipFM
-https://stream2.zipfm.lt/zipfm128.mp3
-#EXTINF:-1,zzz-rock-zzz
-https://play.radioking.io/zzz-rock-zzz
-#EXTINF:-1,Радио RDTK
-https://rdtk.out.airtime.pro/rdtk_a
-#EXTINF:-1,Радио Лента
-https://stream1.unknownclient.com/radio-lenta.mp3
-#EXTINF:-1,Радио Свободынх Народов
-https://radio.freenations.online/listen/radio_free_nations/radio.mp3?refresh=1768495046250

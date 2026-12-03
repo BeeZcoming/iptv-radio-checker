@@ -130,7 +130,7 @@ https://n-6-1.dcs.redcdn.pl/sc/o2/Eurozet/live/chillizet.livx?audio=5
 #EXTINF:-1,Chillout Radio
 http://panel.nadaje.com:9004/
 #EXTINF:-1,Cmp3
-http://s.radiocmp3.eu/edm256
+http://s.radiocmp3.eu/stream256
 #EXTINF:-1,CYBERStacja.PL
 https://sc.cyberstacja.pl:8000/radio.mp3
 #EXTINF:-1,Damismania Dj Radio
@@ -212,15 +212,17 @@ http://ic1.smcdn.pl/6250-1.mp3
 #EXTINF:-1,ESKA Ostrzeszów
 https://waw.ic.smcdn.pl/2500-1.mp3
 #EXTINF:-1,Eska Płock
-http://ic1.smcdn.pl/2250-1.aac
+http://ic2.smcdn.pl/2250-1.mp3
 #EXTINF:-1,ESKA POZNAŃ 
 https://ic2.smcdn.pl/2140-1.aac
 #EXTINF:-1,ESKA ROCK
-http://n05-eu2.rcs.revma.com/1nnezw8qz7zuv
+http://n03-eu3.rcs.revma.com/1nnezw8qz7zuv
 #EXTINF:-1,ESKA ROCK
 https://ic2.smcdn.pl/5380-1.mp3#ESKA_ROCK
 #EXTINF:-1,ESKA ROCK
 https://ic2.smcdn.pl/5380-1.mp3
+#EXTINF:-1,Eska Rock - Teraz Polski Rock
+https://ic2.smcdn.pl/6090-1.aac
 #EXTINF:-1,Eska Suwalki
 https://waw.ic.smcdn.pl/2540-1.aac
 #EXTINF:-1,Eska Szczecin
@@ -283,8 +285,6 @@ http://rmfstream2.interia.pl:8000/radio_gra_wroc
 https://grouaistream.com/radio.mp3
 #EXTINF:-1,GrouaRadio
 https://grouaistream.com/radio.m3u8
-#EXTINF:-1,GTC-DNB
-https://s37.radiolize.com/radio/8030/radio.mp3
 #EXTINF:-1,Happy Station
 https://s3.slotex.pl/shoutcast/7496/stream
 #EXTINF:-1,Heimat
@@ -355,8 +355,6 @@ https://stream.radiojar.com/2fa0gbhr9bhvv
 https://life4club.online/listen/live/l4c.mp3
 #EXTINF:-1,ListekFM
 http://stream10.hosterion.pl:8004/stream
-#EXTINF:-1,LPU FM
-https://streaming.g-news.pl:8120/lpufm
 #EXTINF:-1,M&N RADYJO
 https://radio.castpol.pl:8270/radio.mp3
 #EXTINF:-1,MafiaGryzonia
@@ -507,8 +505,6 @@ https://sluchaj.link:5443/popradio
 https://stream12.polskieradio.pl/pr2/pr2.sdp/chunklist_w869575357.m3u8
 #EXTINF:-1,PR KIEROWCÓW 
 https://stream10.polskieradio.pl/prk/rdk.sdp/playlist.m3u8
-#EXTINF:-1,PR PRZEBOJE PRL
-https://mpantusa-danidi01.radioca.st/id1
 #EXTINF:-1,PR TRÓJKA 
 https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8
 #EXTINF:-1,Przystan
@@ -520,7 +516,7 @@ https://radio357.s3.eu-central-1.amazonaws.com/stream/29ce0221-3d37-47d9-97b9-55
 #EXTINF:-1,radi/u/
 https://radio.dangeru.us:8000/stream.ogg
 #EXTINF:-1,Radia Zet 
-http://zet-net-01.cdn.eurozet.pl:8400/
+http://zt.cdn.eurozet.pl/zet-old.mp3
 #EXTINF:-1,Radio 1.7
 https://emisja.radio17.pl/stream
 #EXTINF:-1,RADIO 100
@@ -595,8 +591,6 @@ https://ssl-1.radiohost.pl:9162/stream
 http://195.164.158.230:9070/stream
 #EXTINF:-1,Radio Bielsko
 https://stream.rcs.revma.com/062uq3z3kwzuv
-#EXTINF:-1,Radio Bieszczady
-http://stream3.nadaje.com:8950/radiobieszczady
 #EXTINF:-1,Radio Bogoria
 https://ssl-1.radiohost.pl:6050/mp3
 #EXTINF:-1,Radio Borowiaczek
@@ -614,7 +608,7 @@ https://stream12.hosterion.pl/stream/akademickieradiocentrum
 #EXTINF:-1,Radio Chrystusa Króla
 http://radiochrystusakrola.pl:8080/;stream.mp3
 #EXTINF:-1,Radio Chrześcijanin
-http://s1.slotex.pl:7002/mountpoint
+https://stream20.hosterion.pl:8588/mountpoint
 #EXTINF:-1,Radio Chrzescijanin - 2
 http://s1.slotex.pl:7002/;
 #EXTINF:-1,Radio Chrześcijanin (Jakość dźwięku (MP3))
@@ -644,7 +638,7 @@ https://radiodht.com/stream_main/
 #EXTINF:-1,Radio DHT (Pepis)
 https://radiodht.com/stream_pepis/
 #EXTINF:-1,Radio Dimash
-http://18093.live.streamtheworld.com/SAM02AAC364_SC
+http://14833.live.streamtheworld.com/SAM02AAC364_SC
 #EXTINF:-1,Radio Diminet
 https://eu4.fastcast4u.com/proxy/bondpley/stream
 #EXTINF:-1,Radio Disco Party - Club
@@ -1052,7 +1046,7 @@ https://n21a-eu.rcs.revma.com/0rg0mztk33bwv?rj-ttl=5&rj-tok=AAABnDF1SJoAi5xp4z8v
 #EXTINF:-1,Radio PiK
 http://stream.radiopik.pl:9004/
 #EXTINF:-1,radio plus
-http://plus-warszawa-01.eurozet.pl:8500/listen.pls
+https://pl.cdn.eurozet.pl/plu-waw.mp3
 #EXTINF:-1,Radio Plus
 http://waw.ic.smcdn.pl/4990-1.aac
 #EXTINF:-1,RADIO PLUS 
@@ -1134,9 +1128,9 @@ http://195.150.20.7/2000
 #EXTINF:-1,Radio RMF - 80s Disco
 http://31.192.216.10/80SDISCO
 #EXTINF:-1,Radio RMF Classic
-https://rs202-krk-cyfronet.rmfstream.pl/rmf_classic
+https://rs203-krk.rmfstream.pl/rmf_classic
 #EXTINF:-1,Radio RMF FM
-http://195.150.20.245/rmf_fm
+https://rs202-krk.rmfstream.pl/rmf_fm
 #EXTINF:-1,Radio RMF Hard and Heavy
 https://rs201-krk-cyfronet.rmfstream.pl/HARDHEAVY?listenerid=22faa5bd029362874d207dd68f5e4954&awparams=companionAds%3Atrue&aw_0_1st.version=1.1.4%3Ahtml5&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.skey=1649088434&aw_0_req.gdpr=false&aw_0_req.userConsentV2=CPW7rKhPW7rKhFKACAPLCHCgAAAAAEPAAB5YAAARTAJMNS8gC7EscGRaNKoUQIwrCQqgUAFFAMLREYAODgp2VgEuoAWACAVARgRAgxBRgwCAAQCAJCIgJACwQCIAiAAAAgARgIQAETAILACwMAgAFANCxACgAECQgyOCo5TAgIkWiglsrEEoK9hTCAMssAKBRGRUACJAgAWBkJCwcxwBICXCyQJMELxACMAA.YAAAD4AAAAAA&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.rmf_disable_preroll=true
 #EXTINF:-1,Radio RMF Hard and Heavy
@@ -1223,8 +1217,6 @@ http://stream4.nadaje.com:15006/sudety24
 http://ic1.smcdn.pl/6260-1.mp3
 #EXTINF:-1,Radio Super FM 97,5 FM - Szczecin
 https://stream.super.fm:8443/superfm.mp3?1703660705890
-#EXTINF:-1,Radio Świnoujści
-https://play.radioswinoujscie.pl/live
 #EXTINF:-1,Radio Synteza
 https://stream.radio-synteza.pl/synteza
 #EXTINF:-1,Radio Szczecin (128K MP3)
@@ -1316,7 +1308,7 @@ https://n-11-21.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx?audio=5
 #EXTINF:-1,Radio ZET 128 Kbps
 https://zt02.cdn.eurozet.pl/zet-old.mp3
 #EXTINF:-1,Radio ZET Kids
-http://zetkid-01.cdn.eurozet.pl:8434/listen.pls
+http://zt.cdn.eurozet.pl/ZETKID.mp3
 #EXTINF:-1,Radio Zet Love -om
 https://zt06.cdn.eurozet.pl/ZETLOV.mp3?t=1709719922445?redirected=06
 #EXTINF:-1,Radio Zet na Rower -om
@@ -1406,7 +1398,7 @@ http://stream1.dabcom.pl:8000/rdnmpl_hq.mp3
 #EXTINF:-1,RDN Nowy Sącz
 https://stream1.dabcom.pl/rdn_ns
 #EXTINF:-1,Red7
-http://s.red7.pl:8005/rap256
+http://s.red7.pl:8005/rap128aac
 #EXTINF:-1,Red7 - Kanał EDM
 https://s.red7.pl/edm256
 #EXTINF:-1,Red7.pl
@@ -1415,6 +1407,8 @@ https://s.red7.pl/stream256
 https://s1.slotex.pl:7592/
 #EXTINF:-1,Rekord Radio Świętokrzyskie
 http://stream4.nadaje.com:8308/ostrowiec
+#EXTINF:-1,REPLAY NEWS - Polski
+https://replaynewspl.ice.infomaniak.ch/replaynewspl-128.mp3
 #EXTINF:-1,Reverb Riff Radio
 https://azuracast.reverbriff.com/listen/reverb_riff_radio/radio.mp3
 #EXTINF:-1,RMC - RADIO MUZYKA CZLOWIEK
@@ -1442,7 +1436,7 @@ https://rs6-krk2.rmfstream.pl/rmf_4
 #EXTINF:-1,RMF 5 Lagodne Przeboje
 http://31.192.216.8/RMF5
 #EXTINF:-1,RMF 5 Lagodne Przeboje
-https://rs202-krk.rmfstream.pl/rmf_5
+https://rs101-krk.rmfstream.pl/rmf_5
 #EXTINF:-1,RMF 5 Lagodne Przeboje + FAKTY
 http://31.192.216.8/RMF5F
 #EXTINF:-1,RMF 50s
@@ -1456,7 +1450,7 @@ http://195.150.20.9/80S
 #EXTINF:-1,RMF 80s + FAKTY
 http://195.150.20.9/80SF
 #EXTINF:-1,RMF 80s disco
-https://rs201-krk-cyfronet.rmfstream.pl/rmf_80s_disco
+https://rs103-krk.rmfstream.pl/rmf_80s_disco
 #EXTINF:-1,RMF 80s Disco
 http://195.150.20.9/80SDISCO
 #EXTINF:-1,RMF 80s Disco + FAKTY
@@ -1466,7 +1460,7 @@ http://31.192.216.7/90S
 #EXTINF:-1,RMF 90s + FAKTY
 http://31.192.216.7/90SF
 #EXTINF:-1,RMF 90s dance
-http://195.150.20.3/rmf_90s_dance
+https://rs203-krk-cyfronet.rmfstream.pl/rmf_90s_dance
 #EXTINF:-1,RMF 90s Dance
 http://195.150.20.7/90SDANCE
 #EXTINF:-1,RMF 90s Dance + FAKTY
@@ -1478,7 +1472,7 @@ http://195.150.20.7/ALTERNATYWAF
 #EXTINF:-1,RMF Ballady
 http://195.150.20.7/NOSTALGIA
 #EXTINF:-1,Rmf Ballady
-https://rs203-krk.rmfstream.pl/rmf_nostalgia
+https://rs202-krk-cyfronet.rmfstream.pl/rmf_nostalgia
 #EXTINF:-1,RMF Ballady + FAKTY
 http://195.150.20.7/NOSTALGIAF
 #EXTINF:-1,RMF Blues
@@ -1492,7 +1486,7 @@ http://31.192.216.8/BRAVOF
 #EXTINF:-1,RMF Chillout
 http://31.192.216.8/CHILLOUT
 #EXTINF:-1,RMF Chillout
-https://rs203-krk.rmfstream.pl/rmf_chillout
+https://rs101-krk-cyfronet.rmfstream.pl/rmf_chillout
 #EXTINF:-1,RMF Chillout + FAKTY
 http://31.192.216.8/CHILLOUTF
 #EXTINF:-1,RMF Chopin + FAKTY
@@ -1506,7 +1500,7 @@ http://31.192.216.8/RMFCLASSIC48
 #EXTINF:-1,RMF Classic Rock
 https://rs201-krk.rmfstream.pl/rmf_classic_rock
 #EXTINF:-1,RMF Club
-https://rs203-krk-cyfronet.rmfstream.pl/rmf_club
+https://rs202-krk-cyfronet.rmfstream.pl/rmf_club
 #EXTINF:-1,RMF Club
 http://31.192.216.7/CLUB
 #EXTINF:-1,RMF Club + FAKTY
@@ -1516,13 +1510,13 @@ http://rmfstream1.interia.pl:8000/rmf_dance
 #EXTINF:-1,RMF Dance
 http://31.192.216.10/DANCE
 #EXTINF:-1,RMF Dance
-https://rs202-krk.rmfstream.pl/rmf_dance
+https://rs201-krk.rmfstream.pl/rmf_dance
 #EXTINF:-1,RMF Dance + FAKTY
 http://31.192.216.10/DANCEF
 #EXTINF:-1,RMF DANCE FAKTY
 http://195.150.20.7/rmf_dance_f
 #EXTINF:-1,RMF Disco polo
-https://rs101-krk-cyfronet.rmfstream.pl/rmf_disco_polo
+https://rs201-krk-cyfronet.rmfstream.pl/rmf_disco_polo
 #EXTINF:-1,RMF Dla dzieci
 http://195.150.20.8/BABY
 #EXTINF:-1,RMF Dla dzieci + FAKTY
@@ -1550,7 +1544,7 @@ https://rs101-krk-cyfronet.rmfstream.pl/rmf_funk
 #EXTINF:-1,RMF Gamemusic
 http://195.150.20.243:8000/rmf_gamemusic
 #EXTINF:-1,RMF Gold
-https://rs203-krk-cyfronet.rmfstream.pl/rmf_gold
+https://rs101-krk.rmfstream.pl/rmf_gold
 #EXTINF:-1,RMF Gold
 http://195.150.20.9/GOLD
 #EXTINF:-1,RMF Gold + FAKTY
@@ -1572,7 +1566,7 @@ http://31.192.216.7/KOLEDY
 #EXTINF:-1,RMF Koledy + FAKTY
 http://31.192.216.7/KOLEDYF
 #EXTINF:-1,RMF Latino
-https://rs202-krk-cyfronet.rmfstream.pl/rmf_latino
+https://rs101-krk.rmfstream.pl/rmf_latino
 #EXTINF:-1,RMF MAXX
 https://rs9-krk2-cyfronet.rmfstream.pl/RMFMAXXX48
 #EXTINF:-1,RMF MAXX
@@ -1590,7 +1584,7 @@ https://rs103-krk-cyfronet.rmfstream.pl/MAXXXPOZ
 #EXTINF:-1,RMF MAXX ŚLĄSK
 https://rs202-krk-cyfronet.rmfstream.pl/MAXXXSLK?aw_0_req.gdpr=true&aw_0_req.userConsentV2=CPwKwZzPwKwZzFKACAPLDNCsAP_AAEPAAB5YJitX_H__bW9r8f7_aft0eY1P9_j77uQxBhfJk-4F3LvW-JwX52E5NF36tqoKmR4Eu3LBIUNlHNHUTVmwaokVryHsak2cpTNKJ6BEkHMRM2dYCF5rmxtjeQKY5_p_d3fx2D-t_dv839z3z81Xn3dZf--0-PCdU5-9Dfn9fRfb-9IP9_78v8v8_9_rk2_eT13_79_7_D9-f_87_WCYoBJhqXEAXYEDITaBhFCiBGFYQEUCgAAAEgaICAFwYFOiMAn1gMgBQigCOCAEMAKMiAQAAAQBIRABIEWCAACAQCAAEACAQCAAgYABQAWAgEAAIDoGKYUACgWECRAREKYEJUCQQEtlQglBdIaYQBVlgBQCI2CgARAACKwABAWLgGCJASoSCBLqDaAAAgAQCiVCsQSemgAUEjZagAAA.YAAAD4AAAAAA&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.rmf_disable_preroll=false
 #EXTINF:-1,RMF Maxx Włocławek
-https://rs102-krk.rmfstream.pl/rmf_maxxx_wlc
+https://rs201-krk.rmfstream.pl/rmf_maxxx_wlc
 #EXTINF:-1,RMF MAXXX 99.7 Pomorze
 https://rs202-krk-cyfronet.rmfstream.pl/rmf_maxxx?aw_0_1st.playerid=RMF_TuneIn&skey=1616600473
 #EXTINF:-1,RMF MAXXX Hop bec
@@ -1604,15 +1598,15 @@ https://rs102-krk.rmfstream.pl/MAXXXKRA
 #EXTINF:-1,RMF MAXXX KROSNO 
 http://rs6-krk2.rmfstream.pl/rmf_maxxx_ksn
 #EXTINF:-1,RMF MAXXX Mazowsze
-https://rs102-krk.rmfstream.pl/rmf_maxxx_cie
+https://rs202-krk.rmfstream.pl/rmf_maxxx_cie
 #EXTINF:-1,RMF MAXXX Szczecin
 http://217.74.72.10/rmf_maxxx_szc
 #EXTINF:-1,RMF Muzyka Klasyczna
-https://rs203-krk-cyfronet.rmfstream.pl/rmf_muzyka_klasyczna
+https://rs103-krk.rmfstream.pl/rmf_muzyka_klasyczna
 #EXTINF:-1,RMF Muzyka_Filmowa
-https://rs102-krk-cyfronet.rmfstream.pl/rmf_muzyka_filmowa
+http://31.192.216.5/rmf_muzyka_filmowa
 #EXTINF:-1,RMF Najwieksze Polskie Przeboje
-https://rs201-krk-cyfronet.rmfstream.pl/npp_rmf_on
+https://rs101-krk-cyfronet.rmfstream.pl/npp_rmf_on
 #EXTINF:-1,RMF Niezapomniane melodie
 http://31.192.216.10/NIEZAPOMNIANEMELODIE
 #EXTINF:-1,RMF Niezapomniane melodie + FAKTY
@@ -1620,25 +1614,25 @@ http://31.192.216.10/NIEZAPOMNIANEMELODIEF
 #EXTINF:-1,RMF Party
 http://195.150.20.7/PARTY
 #EXTINF:-1,RMF Party
-https://rs202-krk.rmfstream.pl/rmf_party
+https://rs103-krk-cyfronet.rmfstream.pl/rmf_party
 #EXTINF:-1,RMF Party + FAKTY
 http://195.150.20.7/PARTYF
 #EXTINF:-1,RMF Piosenka Filmowa
-https://rs102-krk-cyfronet.rmfstream.pl/rmf_piosenka_filmowa
+https://rs201-krk.rmfstream.pl/rmf_piosenka_filmowa
 #EXTINF:-1,RMF PIOSENKA FILMOWA
 http://217.74.72.10/rmf_piosenka_filmowa
 #EXTINF:-1,RMF Piosenka literacka
-https://rs103-krk-cyfronet.rmfstream.pl/rmf_piosenka_literacka
+https://rs201-krk-cyfronet.rmfstream.pl/rmf_piosenka_literacka
 #EXTINF:-1,RMF Piosenka literacka
 http://31.192.216.7/PIOSENKALITERACKA
 #EXTINF:-1,RMF Piosenka literacka + FAKTY
 http://31.192.216.7/PIOSENKALITERACKAF
 #EXTINF:-1,RMF Pobudka
-https://rs101-krk-cyfronet.rmfstream.pl/rmf_pobudka
+https://rs202-krk.rmfstream.pl/rmf_pobudka
 #EXTINF:-1,RMF Polska Alternatywa
 http://195.150.20.7/POLSKAALTERNATYWA
 #EXTINF:-1,RMF Polska prywatka
-https://rs201-krk-cyfronet.rmfstream.pl/rmf_polska_prywatka
+https://rs202-krk-cyfronet.rmfstream.pl/rmf_polska_prywatka
 #EXTINF:-1,RMF Polski Hip Hop
 http://217.74.72.10/rmf_trend_sounds
 #EXTINF:-1,RMF Polski Rock
@@ -1658,7 +1652,7 @@ http://31.192.216.10/PRZEBOJROKU
 #EXTINF:-1,RMF Przeboj roku + FAKTY
 http://31.192.216.10/PRZEBOJROKUF
 #EXTINF:-1,RMF Relaks
-https://rs203-krk-cyfronet.rmfstream.pl/rmf_relaks
+https://rs201-krk.rmfstream.pl/rmf_relaks
 #EXTINF:-1,RMF Relaks
 http://31.192.216.8/RELAKS
 #EXTINF:-1,RMF Relaks + FAKTY
@@ -1672,13 +1666,13 @@ http://195.150.20.8/ROCKPROGRESYWNY
 #EXTINF:-1,RMF Rock Progresywny + FAKTY
 http://195.150.20.8/ROCKPROGRESYWNYF
 #EXTINF:-1,RMF Sloneczne Przeboje
-https://rs203-krk.rmfstream.pl/rmf_sloneczne_przeboje
+https://rs101-krk.rmfstream.pl/rmf_sloneczne_przeboje
 #EXTINF:-1,RMF Sloneczne Przeboje
 http://195.150.20.8/SPRZEBOJE
 #EXTINF:-1,RMF Sloneczne Przeboje + FAKTY
 http://195.150.20.8/SPRZEBOJEF
 #EXTINF:-1,RMF Smooth jazz
-http://195.150.20.244/rmf_smooth_jazz
+https://rs101-krk-cyfronet.rmfstream.pl/rmf_smooth_jazz
 #EXTINF:-1,RMF Smooth Jazz
 http://31.192.216.8/SJAZZ
 #EXTINF:-1,RMF Smooth Jazz + FAKTY
@@ -1686,7 +1680,7 @@ http://31.192.216.8/SJAZZF
 #EXTINF:-1,RMF Styl
 http://31.192.216.7/STYL
 #EXTINF:-1,RMF Styl
-https://rs102-krk-cyfronet.rmfstream.pl/rmf_styl
+https://rs201-krk-cyfronet.rmfstream.pl/rmf_styl
 #EXTINF:-1,RMF Styl + FAKTY
 http://31.192.216.7/STYLF
 #EXTINF:-1,RMF Swieta
@@ -1696,7 +1690,7 @@ http://195.150.20.7/SWIETAF
 #EXTINF:-1,RMF Szanty
 http://217.74.72.11/SZANTY
 #EXTINF:-1,Rmf Szanty
-http://31.192.216.5/rmf_szanty
+https://rs101-krk-cyfronet.rmfstream.pl/rmf_szanty
 #EXTINF:-1,RMF TOP2
 https://rs103-krk.rmfstream.pl/TOP2
 #EXTINF:-1,RMF TOP3
@@ -1724,7 +1718,7 @@ http://195.150.20.8/RMF3
 #EXTINF:-1,rmfa classic
 http://195.150.20.242:8000/rmf_classic
 #EXTINF:-1,RMFmaxx
-https://rs203-krk-cyfronet.rmfstream.pl/rmf_maxxx
+https://rs102-krk-cyfronet.rmfstream.pl/rmf_maxxx
 #EXTINF:-1,Rock Radio
 https://radiostream.pl/tuba8-1.mp3?cache=1650763965
 #EXTINF:-1,Rock Radio
@@ -1850,7 +1844,7 @@ https://radio.castpol.pl:8060/radio
 #EXTINF:-1,VOX DJ Mix
 http://waw.ic.smcdn.pl/6020-1.mp3
 #EXTINF:-1,VOX FM
-http://ic1.smcdn.pl/3990-1.mp3
+http://ic2.smcdn.pl/3990-1.mp3
 #EXTINF:-1,VOX FM 128kbps
 https://pldm.one.pl/radio?url=https://www.eskago.pl/radio/vox-fm
 #EXTINF:-1,VOX FM BEST LISTA 
@@ -1867,39 +1861,3 @@ http://ic1.smcdn.pl/6020-1.mp3
 https://ic2.smcdn.pl/3990-1.mp3
 #EXTINF:-1,Wasze Radio FM
 https://sluchaj.link:5443/wasze
-#EXTINF:-1,Weekend FM
-http://stream.rcs.revma.com/vw8w2zwpsy3vv
-#EXTINF:-1,Wesoła 43
-http://s1.slotex.pl:7650/stream
-#EXTINF:-1,Wnet.FM
-https://media.wnet.fm/wnet.fm
-#EXTINF:-1,World Hits Po
-https://stream.zeno.fm/112uztfkb8zuv
-#EXTINF:-1,Zamek Nadaje
-http://uksoutha.streaming.broadcast.radio:15190/zameknadaje
-#EXTINF:-1,Zet 90s
-https://zt02.cdn.eurozet.pl/ZET090.mp3
-#EXTINF:-1,ZET DANCE 
-http://pl01.cdn.eurozet.pl/ZETDAN.mp3
-#EXTINF:-1,ZET Impreza
-https://zt.cdn.eurozet.pl/ZETPAR.mp3
-#EXTINF:-1,ZET Latino
-https://ch.cdn.eurozet.pl/ZETLTN.mp3
-#EXTINF:-1,ZET Na Swieta
-https://zt.cdn.eurozet.pl/ZETSWI.mp3
-#EXTINF:-1,ZET Po Polsku
-https://zt.cdn.eurozet.pl/ZETPL1.mp3
-#EXTINF:-1,ZET Pop Rock
-https://zt.cdn.eurozet.pl/ZETPRK.mp3
-#EXTINF:-1,Zet Radio
-http://redir.atmcdn.pl/sc/o2/Eurozet/live/audio.livx
-#EXTINF:-1,ZET Same Hity
-https://zt.cdn.eurozet.pl/ZETHIT.mp3
-#EXTINF:-1,Zloteprzeboje
-https://radiostream.pl/tuba8904-1.mp3
-#EXTINF:-1,Złote Przeboje Bydgoszcz
-https://radiostream.pl/tuba8902-1.mp3
-#EXTINF:-1,Złote Przeboje Poznań
-http://radiostream.pl/tuba8926-1.mp3
-#EXTINF:-1,Żyrardio
-https://radio.hszyr.space/

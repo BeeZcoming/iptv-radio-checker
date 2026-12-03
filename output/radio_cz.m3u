@@ -39,6 +39,12 @@ https://rozhlas.stream/jazz_high.aac
 http://amp.cesnet.cz:8000/cro-jazz.flac
 #EXTINF:-1,Český rozhlas Karlovy Vary
 https://rozhlas.stream/karlovy_vary.mp3
+#EXTINF:-1,Český rozhlas Liberec
+https://rozhlas.stream/liberec.mp3
+#EXTINF:-1,Český rozhlas Plzeň
+https://rozhlas.stream/plzen.mp3
+#EXTINF:-1,Český rozhlas Pohoda
+https://rozhlas.stream/pohoda.mp3
 #EXTINF:-1,Český rozhlas Střední Čechy
 https://rozhlas.stream/region.mp3
 #EXTINF:-1,Chat R�dio
@@ -161,6 +167,8 @@ https://ice.abradio.cz/fajnfresh128.mp3
 https://ice.abradio.cz/fajn128.mp3
 #EXTINF:-1,Fajn rock music
 http://icecast2.play.cz/fajnrock192.mp3
+#EXTINF:-1,Fajn Vibe
+https://ice3.radia.cz/fajn_vibe_128.mp3
 #EXTINF:-1,Fed's Trap Radio
 https://backend.fedstrapradio.com:8000/radio.mp3
 #EXTINF:-1,FRED FILM RADIO
@@ -210,7 +218,7 @@ https://ice.abradio.cz/cernahora64.mp3
 #EXTINF:-1,Hitrádio Černá Hora 128
 https://ice.abradio.cz/cernahora128.mp3
 #EXTINF:-1,Hitrádio City 93.7 FM
-http://25443.live.streamtheworld.com:3690/HITRADIO_CITY_PRAHA_SC
+http://25503.live.streamtheworld.com:3690/HITRADIO_CITY_PRAHA_SC
 #EXTINF:-1,Hitrádio City Brno
 http://ice.abradio.cz/magicbrno128.mp3
 #EXTINF:-1,hitradio City zona Lasky
@@ -235,20 +243,24 @@ https://ice.abradio.cz/hitradiofm128.mp3
 https://hitradiooldies.stream.laut.fm/hitradiooldies?uuid=d06335b4-a913-0945-1e41-681dfd029c12&t302=2026-12-01_13-07-33
 #EXTINF:-1,Hitrádio Osmdesátka
 https://ice.abradio.cz/hit80128.mp3
-#EXTINF:-1,Hitrádio Osmdesátka
-https://27753.live.streamtheworld.com/HITRADIO_OSMDESATKA.aac
 #EXTINF:-1,Hitrádio PopRock
 https://ice.abradio.cz/hitpoprock128.mp3
 #EXTINF:-1,Hitrádio Vysočina
 http://ice5.abradio.cz/hitvysocina128.mp3
 #EXTINF:-1,Hitradio Zlín
 https://ice.radia.cz/radiozlin128.mp3
+#EXTINF:-1,HOT Impuls
+https://stream.sepia.sk:8000/hot128.mp3
+#EXTINF:-1,iFolklor rádio
+https://radio.ifolklor.cz/listen/ifolklor_radio/radio.mp3
 #EXTINF:-1,Impuls Ráááádio
 https://stream.sepia.sk:8000/impuls128.mp3
 #EXTINF:-1,JČ1 - Televize jižní Čechy
 https://stream.jc1.cz/hls/jc1.m3u8
 #EXTINF:-1,Josef Bochníček
 https://www.aspiraradio.cz/radio/8000/radio.mp3
+#EXTINF:-1,KEMP Impuls
+https://stream.sepia.sk:8000/kemp128.mp3
 #EXTINF:-1,Kiss 98 FM
 http://icecast2.play.cz:8000/kiss128aac
 #EXTINF:-1,Kiss Delta
@@ -261,8 +273,12 @@ http://icecast1.play.cz:8000/kisspublikum128aac
 https://icecast1.play.cz/kissdelta128.mp3
 #EXTINF:-1,LA RADIO PLUS ANNECY
 https://laradioplus.ice.infomaniak.ch/laradioplus-high.aac?i=96970
+#EXTINF:-1,LOVE Impuls
+https://stream.sepia.sk:8000/love128.mp3
 #EXTINF:-1,Luc Radio
 https://cast1.torontocast.com:3800/stream
+#EXTINF:-1,MAX Rádio
+https://live.topradio.cz:8443/max128
 #EXTINF:-1,Metal Heart
 http://fr.radio-streamhosting.com:8000/metalheartradio64aac
 #EXTINF:-1,Metal Heart Radio
@@ -275,6 +291,8 @@ https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8
 https://mobile-one-audio-staging.up.railway.app/live/mobile-one/index.m3u8
 #EXTINF:-1,MUSIC BOX CLASSIC
 https://dash2.antik.sk/live/mb_classic/index.m3u8
+#EXTINF:-1,Music Dreamer
+https://icecast9.play.cz/music-dreamer.mp3
 #EXTINF:-1,Netro Life Radio 100,8 FM
 https://icecast9.play.cz/netro-life-radio.mp3
 #EXTINF:-1,no name
@@ -353,8 +371,6 @@ https://ice.radia.cz/oldiesradio128.mp3
 https://ice.abradio.cz/blanikfm128.mp3
 #EXTINF:-1,Rádio Bonton
 http://ice.actve.net/fm-bonton-128
-#EXTINF:-1,Radio Bonton
-https://27753.live.streamtheworld.com/BONTONAAC.aac?tdsdk=js-2.9&swm=false&pname=TDSdk&pversion=2.9&banners=none&burst-time=15&sbmid=4ef04b1d-096f-4273-f8be-4c056d2bd182
 #EXTINF:-1,Radio Budweis
 https://rozhlas.stream/ceske_budejovice_high.aac
 #EXTINF:-1,Radio Cas
@@ -397,6 +413,8 @@ http://ice.abradio.cz:8000/helax128.mp3?type=.mp3/;stream.mp3
 http://mp3stream4.abradio.cz:8000/humor128.mp3
 #EXTINF:-1,Rádio humor 2
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_HUMOR.aac
+#EXTINF:-1,Rádio IN
+https://ice5.abradio.cz/inradio128.mp3
 #EXTINF:-1,Rádio Jih
 http://icecast6.play.cz/jih128.mp3
 #EXTINF:-1,Rádio Jih
@@ -429,6 +447,10 @@ https://radio.ihypnosis.org.uk/stream
 https://ice3.abradio.cz/radiomb128.mp3
 #EXTINF:-1,Rádio MB
 http://icecast3.play.cz/radiomb.mp3
+#EXTINF:-1,Radio Metropole
+https://icecast9.play.cz/metropole128.mp3
+#EXTINF:-1,Rádio Most
+https://live.topradio.cz:8443/radiomost128
 #EXTINF:-1,Rádio Nekonečný Šum
 https://evcast.mediacp.eu:1925/stream
 #EXTINF:-1,Rádio Nostalgie
@@ -473,6 +495,8 @@ http://icecast3.play.cz/relax64.mp3
 https://icecast7.play.cz/relax128.mp3
 #EXTINF:-1,Radio ROCK
 http://ice.abradio.cz/rockradio128.mp3
+#EXTINF:-1,Rádio Rokec
+https://live.topradio.cz:8443/rokec128
 #EXTINF:-1,Rádio Samson
 http://icecast8.play.cz/samsonfm128.mp3
 #EXTINF:-1,Rádio Samson
@@ -491,6 +515,8 @@ https://stream.radiojar.com/hcrb063nn3quv
 http://rfe04.akacast.akamaistream.net/7/509/437762/v1/ibb.akacast.akamaistream.net/rfe04
 #EXTINF:-1,Rádio Tloskov
 https://ice3.abradio.cz/tloskov128.mp3
+#EXTINF:-1,Rádio Vratislavice
+https://ice4.abradio.cz/vratislavice128.mp3
 #EXTINF:-1,Radio Wave
 http://rozhlas.stream/wave_mp3_256.mp3
 #EXTINF:-1,Rádio Xaver
@@ -500,7 +526,7 @@ https://stream.radiojar.com/2h1bhm7zhxquv
 #EXTINF:-1,RADIO.IPIP.CZ: Cherry80
 https://icecast.beatzone.cz/radio/8630/cherry.mp3
 #EXTINF:-1,RADIO1
-http://icecast2.play.cz/radio1-192.mp3
+http://icecast2.play.cz/radio1-64.mp3
 #EXTINF:-1,Radio7
 http://icecast8.play.cz/radio7-32aac
 #EXTINF:-1,RadioB
@@ -541,6 +567,8 @@ http://ice.abradio.cz/sumava128.mp3
 http://ice.abradio.cz/rockzabava128.mp3
 #EXTINF:-1,RockZone
 https://icecast5.play.cz/rockzone.mp3
+#EXTINF:-1,Roma Rádio
+https://ice5.radia.cz/romaradio128.mp3
 #EXTINF:-1,Samson
 http://icecast2.play.cz:8000/samsonfm128aac
 #EXTINF:-1,SeeJay Radio
@@ -561,6 +589,8 @@ http://icecast9.play.cz/slowdown.mp3
 https://stream.slymacks.com/
 #EXTINF:-1,Spin
 https://icecast4.play.cz/spin128.mp3
+#EXTINF:-1,Stanice Hvězda
+https://live.hvezda.info/
 #EXTINF:-1,StreamCP Demo FM
 https://streamcp.eu/assets/demo.mp3
 #EXTINF:-1,Sunrise Radio (Czechia)
@@ -571,27 +601,3 @@ http://svobodneradio.radioca.st:8859/stream
 http://stream.svobodny-vysilac.cz:8000/live.mp3
 #EXTINF:-1,Svobodný vysílač
 http://stream.svobodny-vysilac.cz:8000/live.ogg
-#EXTINF:-1,We House Radio (AAC+ High)
-https://stream.zunradio.cz/zun1.aac
-#EXTINF:-1,WebRadio Epigon
-http://ice3.abradio.cz/epigon128.mp3
-#EXTINF:-1,WeHouseRadio
-https://stream.zunradio.cz/zun2.aac
-#EXTINF:-1,WeHouseRadio
-https://stream.zunradio.cz/zun3.mp3
-#EXTINF:-1,WorldRadio
-https://worldradio100.radioca.st/stream
-#EXTINF:-1,ZFK radio
-https://stream.zeno.fm/ere0xqyp5tzuv
-#EXTINF:-1,Známka Punku
-https://ice.abradio.cz/znamkapunku128.mp3
-#EXTINF:-1,Zoner Underground Network
-https://stream.zunradio.cz/zun3.mp3
-#EXTINF:-1,ZUN rádio
-https://icecast9.play.cz/zun48.aac
-#EXTINF:-1,Крым Реалии (rus, ukr) (official stream)
-https://stream.radiojar.com/wm9sntcpn3quv
-#EXTINF:-1,Крым.Реалии
-https://rfe-ingest.akamaized.net/hls/live/2035288/axia19/playlist.m3u8
-#EXTINF:-1,Свобода
-https://rfe-ingest.akamaized.net/hls/live/2035254/axia04/playlist.m3u8

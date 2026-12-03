@@ -17,14 +17,22 @@ https://cdn.cybercdn.live/Hatahana_1015/Live_Audio/icecast.audio
 https://radio.streamgates.net/stream/101fm
 #EXTINF:-1,104.5fm radio זשכםמ
 https://radio.streamgates.net/stream/1045fm
+#EXTINF:-1,5 Radio
+https://rgelive.akamaized.net/hls/live/2043150/radio5/playlist.m3u8
 #EXTINF:-1,88 FM
 https://29073.live.streamtheworld.com/KAN_88.mp3
 #EXTINF:-1,91FM
 https://cdn.cybercdn.live/Lev_Hamedina/Audio/icecast.audio
 #EXTINF:-1,94fm רדיו גלי ישראל
 https://cdn.cybercdn.live/Galei_Israel/Live/icecast.audio
+#EXTINF:-1,Antenna Web Tel Aviv
+https://tinyurl.com/Antenna-Web-Tel-Aviv
 #EXTINF:-1,AVIVmedia
 http://176.9.7.145:8127/stream
+#EXTINF:-1,Better Radio
+https://radio.betteradio.live/listen/better_radio/live
+#EXTINF:-1,Blue Greece
+https://icecast.live/proxy/livegreece/livegreece_aac
 #EXTINF:-1,DizGraf Radio
 https://radio.dizgraf.com/listen/dizgraf_radio/radio.mp3
 #EXTINF:-1,Eco 99fm 
@@ -35,6 +43,8 @@ https://eco-live.mediacast.co.il/99fm_aac
 http://listen6.myradio24.com:9000/25715
 #EXTINF:-1,Eli Nisman Radio
 https://listen6.myradio24.com/25715
+#EXTINF:-1,freefm.lk - Israel Sinhala Radio
+https://stream.zeno.fm/safpyxcy2ebtv
 #EXTINF:-1,Galei Zahal
 http://glzwizzlv.bynetcdn.com/glz_mp3
 #EXTINF:-1,Galgalatz
@@ -57,12 +67,12 @@ https://c44.radioboss.fm:8178/stream
 https://streaming.radio.co/sa06221901/listen
 #EXTINF:-1,Kabbalah Fr
 http://icecast.kab.tv/live1-spa-574bcfd5.mp3
+#EXTINF:-1,Kabbalah TV
+https://edge2.uk.kab.tv/rtplive/tv66-heb-medium.stream/playlist.m3u8
 #EXTINF:-1,KAN 88
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/radio/kan_88/live.livx/playlist.m3u8?renditions&dvr=7200000
 #EXTINF:-1,Kan Bet 
 https://25583.live.streamtheworld.com/KAN_BET.mp3?dist=bynetredirect&1737047133
-#EXTINF:-1,Kan Bet 
-https://28563.live.streamtheworld.com/KAN_BET.mp3
 #EXTINF:-1,Kan Bet 64K
 https://n-121-4.il.cdn-redge.media/livehls/oil/kancdn-live/live/radio/kan_reshet_bet/live.livx/playlist.m3u8?bitrate=64000&audioId=1&lang=pol&renditions
 #EXTINF:-1,KAN Gimel כאן גימל
@@ -77,18 +87,26 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_TARBUT.mp3
 https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_TARBUT.mp3?dist
 #EXTINF:-1,KHZ - רדיו קול הצפון
 https://live.ecast.co.il/stream/khz
+#EXTINF:-1,Kol Galim
+https://live.ecast.co.il/stream/galimlive
 #EXTINF:-1,kol hai
 https://live.kcm.fm/livemusic
+#EXTINF:-1,Kol Ramat Hasharon
+https://radio.streamgates.net/stream/1036
 #EXTINF:-1,Kol Rega קול רגע 91.5/96
 https://cdn.cybercdn.live/Kol_Rega/Live_Audio/icecast.audio
 #EXTINF:-1,kzradio
 https://kzradio.mediacast.co.il/kzradio_live/kzradio/icecast.audio
+#EXTINF:-1,Maxximixx Underground
+https://maxximixx-server.com:5019/stream
 #EXTINF:-1,Mizrahit FM Best
 http://rs.mizrahit.fm:7777/arabellavie
 #EXTINF:-1,Music-ToraVeZimra
 https://cast.breslevforyou.co.il/listen/music-toravezimra/radio.mp3
-#EXTINF:-1,Nachman
-https://cast.breslevforyou.co.il/listen/radiobreslev/radio.mp3
+#EXTINF:-1,Niceman Radio
+https://myradio24.org/25715
+#EXTINF:-1,ParisTelAvivMusicWebRadioStation
+https://listen.radioking.com/radio/37085/stream/73406
 #EXTINF:-1,Patefona · Kids Music Box 0+
 https://patefona.com/radio-kids.mp3
 #EXTINF:-1,Patefona · Literary Radio (Clean)
@@ -101,22 +119,56 @@ https://gb25.streamgates.net/radios-audio/10090s/icecast.audio
 https://gb25.streamgates.net/radios-audio/100Latin/icecast.audio
 #EXTINF:-1,Radio 103FM
 https://cdn.cybercdn.live/103FM/Live/icecast.audio
+#EXTINF:-1,Radio 2000
+https://cdn.cybercdn.live/Radio2000/MP3/icecast.audio
+#EXTINF:-1,Radio 770 Jerusalem
+https://listen.radioking.com/radio/321044/stream/368747
+#EXTINF:-1,Radio 90 FM
+https://radio.streamgates.net/stream/90fm
 #EXTINF:-1,Radio 90FM
 https://cdn.cybercdn.live/Emtza_Haderech/Live_Audio/icecast.audio
 #EXTINF:-1,Radio Angelika
 https://radioangelika.com/stream
+#EXTINF:-1,Radio Azori
+https://live.ecast.co.il/stream/69fm/azori
+#EXTINF:-1,Radio Breslev
+https://stream.radiobreslev.co.il/live
 #EXTINF:-1,radio darom 95.8fm 97fm
 https://cdn.cybercdn.live/Darom_97FM/Live/icecast.audio
+#EXTINF:-1,Radio Dudi FM
+https://live.ecast.co.il/stream/dudifm
 #EXTINF:-1,Radio Haifa רדיו חיפה
 https://1075.livecdn.biz/radiohaifa
+#EXTINF:-1,Radio Har Carmel
+https://15113.live.streamtheworld.com:443/SAM04AAC608_SC
+#EXTINF:-1,Radio Hevrati HaRishon
+https://live.ecast.co.il/stream/hevrati
+#EXTINF:-1,Radio Kesem
+https://cdn.cybercdn.live/Kessem_Radio/live/icecast.audio
+#EXTINF:-1,Radio Kol Hagalil Haelion
+https://radio.streamgates.net/stream/galil
+#EXTINF:-1,Radio Kol HaKinneret
+https://radio.streamgates.net/stream/kinneret
+#EXTINF:-1,Radio kol Hashfela 1036FM
+https://radio.streamgates.net/stream/1036kh
+#EXTINF:-1,Radio Kol Yizrael
+https://radio.streamgates.net/stream/yezreel
 #EXTINF:-1,Radio Lev Hamedina
 http://cdn.cybercdn.live/Lev_Hamedina/Audio/icecast.audio
-#EXTINF:-1,Radio Love Soft Romantic
-https://liveradio.co.il:9000/stream
+#EXTINF:-1,Radio Mahut HaHaim
+https://eol-live.cdnwiz.com/eol/eolsite/icecast.audio
+#EXTINF:-1,Radio Mania
+https://cast.ereznet.co.il/radio/8030/radio.mp3
+#EXTINF:-1,Radio Metsiot - Hebrew Station
+https://carina.streamerr.co/stream/metsiot2
 #EXTINF:-1,Radio Nahariya
 https://cast.radionahariya.com:8443/main.mp3
 #EXTINF:-1,Radio Nas
 https://cdna.streamgates.net/RadioNas/Live-Audio/icecast.audio
+#EXTINF:-1,Radio Neto
+https://live.ecast.co.il/stream/radioneto1
+#EXTINF:-1,Radio Orenu
+https://myradio24.org/orenu
 #EXTINF:-1,Radio Qualita
 https://www.radioking.com/play/radio-qualita
 #EXTINF:-1,Radio Sahar
@@ -207,59 +259,9 @@ https://1062onair.runi.ac.il/idc123.mp3
 https://online.star33radio.com:1115/stream
 #EXTINF:-1,TIMBR Radio
 https://stream.timbr.music/live
+#EXTINF:-1,Toker FM
+https://broadcast.adpronet.com/radio/6060/radio.mp3
+#EXTINF:-1,TSHUVAfm
+https://stream.zeno.fm/0n5wzu13cpeuv
 #EXTINF:-1,Up2Dance Radio
 https://icecast.live/up2dance
-#EXTINF:-1,yStream
-https://ystream.live/ystream-mp3
-#EXTINF:-1,Ze Rock Radio
-https://rocky.kupernet.com/stream
-#EXTINF:-1,Душа Кавказа
-https://www.kavkazportal.com/live
-#EXTINF:-1,Мессианское радио Орэну
-https://listen7.myradio24.com/orenu
-#EXTINF:-1,אקו eco 99fm
-http://99.mediacast.co.il/99fm_aac?hash=1559501510715.m4a
-#EXTINF:-1,ברסלב פוריו: הלכות ודף יומי
-https://cast.breslevforyou.co.il/listen/halachot/radio.mp3
-#EXTINF:-1,ברסלב פוריו: ספרי ברסלב
-https://cast.breslevforyou.co.il/listen/books/radio.mp3
-#EXTINF:-1,ברסלב פוריו: קצר וקולע
-https://cast.breslevforyou.co.il/listen/shorts/radio.mp3
-#EXTINF:-1,גלגלצ - Glglz
-http://glzwizzlv.bynetcdn.com/glglz_mp3
-#EXTINF:-1,גלגלצ עשורים
-https://glzwizzlv.bynetcdn.com/glglz_alt_mp3
-#EXTINF:-1,גלצ
-https://glzwizzlv.bynetcdn.com/glz_mp3?awCollectionId=misc&awEpisodeId=glz
-#EXTINF:-1,גלצ
-http://glzwizzlv.bynetcdn.com/glz_mp3?awCollectionId=misc&awEpisodeId=glz
-#EXTINF:-1,הקצה - Hakatze
-http://kzradio.mediacast.co.il/kzradio_live/kzradio/icecast.audio
-#EXTINF:-1,כאן 88
-https://27943.live.streamtheworld.com/KAN_88.mp3
-#EXTINF:-1,כאן רקע Kan Reka
-https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/radio/kan_reka/live.livx/playlist.m3u8?renditions
-#EXTINF:-1,נושמים מזרחית - Noshmim Mizrahit
-http://www.rs.mizrahit.fm:7777/
-#EXTINF:-1,קבלה לעם אנגלית - Kabbalah eng
-http://icecast.kab.tv/live1-eng-574bcfd5.mp3
-#EXTINF:-1,קבלה לעם עברית - Kabbalah heb
-http://icecast.kab.tv/live1-heb-574bcfd5.mp3
-#EXTINF:-1,קבלה לעם צרפתית - Kabbalah fre
-http://icecast.kab.tv/live1-fre-574bcfd5.mp3
-#EXTINF:-1,קבלה לעם רוסית - Kabbalah rus
-http://icecast.kab.tv/live1-rus-574bcfd5.mp3
-#EXTINF:-1,קול ברמה - Kol Barama
-http://kb.cdnwz.net/kol_barama
-#EXTINF:-1,קול חי - Kol Chai
-https://media2.93fm.co.il/live-new
-#EXTINF:-1,קול חי מיוזיק - Kol Chai Music
-https://media2.93fm.co.il/livemusic
-#EXTINF:-1,קול פליי | kol-play
-https://cdn.cybercdn.live/Kol_Barama/Music/icecast.audio
-#EXTINF:-1,רדיו תל אביב 102 FM
-https://102.livecdn.biz/102fm_aac
-#EXTINF:-1,תל אביב Tel Aviv 102FM
-http://102.livecdn.biz/102fm_aac
-#EXTINF:-1,اذاعة الشمس - A-Shams
-https://cdna.streamgates.net/Ashams/Live/icecast.audio
