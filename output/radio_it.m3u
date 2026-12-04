@@ -33,8 +33,6 @@ https://nr8.newradio.it:19574/stream
 http://shoutcast3.streamingmedia.it:3038/;
 #EXTINF:-1,70s 80s DiscoFunk ModernSoul Boogie
 http://my.streamingmedia.it:8020/play
-#EXTINF:-1,80s Remix Radio
-https://a10.asurahosting.com:8350/radio.mp3
 #EXTINF:-1,92100 Radio Station
 http://sr10.inmystream.it:8039/stream
 #EXTINF:-1,ABC Music
@@ -301,6 +299,8 @@ https://electrolounge.stream.laut.fm/electrolounge
 https://energyitalia.radioca.st/
 #EXTINF:-1,Energy Web Radio Italia
 http://s9.myradiostream.com:5824/
+#EXTINF:-1,ERF Suedtirol
+https://erfradio.com/ERF_Sued
 #EXTINF:-1,EsAuRiRaDiO
 https://onair7.xdevel.com/proxy/xautocloud_cnou_1049?mp=/;stream/;
 #EXTINF:-1,F2 Radio Lab
@@ -733,8 +733,6 @@ https://ice18.fluidstream.net/area05.mp3
 http://nr5.newradio.it:8623/;streaming.aac
 #EXTINF:-1,NvRadio
 http://www.nv-radio.it:8000/stream
-#EXTINF:-1,Oldies98
-https://nr14.newradio.it:8775/stream
 #EXTINF:-1,Onda Latina Radio
 https://nr15.newradio.it:9278/stream
 #EXTINF:-1,ONDA RADIO FIRENZE
@@ -1067,6 +1065,8 @@ http://onair15.xdevel.com:8488/;stream.mp3
 https://server.bellaradio.it:8091/a1.aac
 #EXTINF:-1,Radio Antenna Uno Rock Station
 https://sr11.inmystream.it/proxy/associa9?mp=/stream
+#EXTINF:-1,Radio Antenna Verde
+http://distorzi.radioca.st:8621/stream
 #EXTINF:-1,RADIO APPALLA
 https://stream.rcs.revma.com/mmvzv9hzt7uvv
 #EXTINF:-1,Radio Appalla
@@ -1121,8 +1121,6 @@ http://nr6.newradio.it:9124/;
 http://icy.unitedradio.it/RadioBAU.mp3
 #EXTINF:-1,Radio BBSI
 https://sr11.inmystream.it/proxy/asscult1?mp=%2Fstream
-#EXTINF:-1,Radio BCS
-https://ice13.fluidstream.net/bcs.mp3
 #EXTINF:-1,Radio Beckwith - RBE
 https://stream.rcs.revma.com/4dh2uqk7sg3vv
 #EXTINF:-1,Radio Befed Plus
@@ -1259,10 +1257,6 @@ https://str01.fluidstream.net/centrale.mp3?FLID=8&type=.mp3
 https://eu7.fastcast4u.com/proxy/rcc0?mp=%2F1
 #EXTINF:-1,Radio Centro Idea
 https://ssl.audio1.meway.tv/proxy/radiocentroidea?mp=/stream
-#EXTINF:-1,Radio Centro Suono
-http://www.radiocentrosuono.it:8000/rcs
-#EXTINF:-1,Radio Centro Suono 101.3
-http://www.radiocentrosuono.it:8000/csuono.mp3
 #EXTINF:-1,Radio Cernusco Stereo
 http://nr11.newradio.it:9176/;
 #EXTINF:-1,RADIO CERRANO WEB
@@ -1421,8 +1415,6 @@ http://nr11.newradio.it:9415/stream
 https://stream.zeno.fm/681eeuu34hhvv
 #EXTINF:-1,Radio Del Mar - Yachting Club
 https://stream.zeno.fm/wuyhythtjyfuv
-#EXTINF:-1,Radio Delfino
-https://nr8.newradio.it/proxy/emaamo00?mp=/stream
 #EXTINF:-1,Radio Delta
 http://onair15.xdevel.com:8974/;stream.mp3
 #EXTINF:-1,Radio Delta (83)
@@ -1493,8 +1485,6 @@ http://178.32.140.82:9577/;stream.mp3
 http://nr1.newradio.it:9378/stream
 #EXTINF:-1,Radio Effe Italia
 https://nr11.newradio.it/proxy/sbfsuper?mp=/stream
-#EXTINF:-1,Radio Elettrica
-https://nr8.newradio.it/proxy/apselett?mp=/stream
 #EXTINF:-1,Radio Elettrica
 http://nr8.newradio.it:9562/stream
 #EXTINF:-1,Radio Elleuno
@@ -1701,8 +1691,6 @@ http://onair15.xdevel.com:8092/;
 http://94.23.66.155:9196/rgwhigh
 #EXTINF:-1,Radio Grüne Welle
 http://94.23.66.155:9196/rgwlow
-#EXTINF:-1,Radio Hit FM
-https://stream1.xdevel.com/audio0s975632-244/stream/icecast.audio
 #EXTINF:-1,Radio Hits
 http://nr8.newradio.it:9574/stream
 #EXTINF:-1,Radio Holiday
@@ -2109,8 +2097,6 @@ http://rn1.fluidstream.eu/nostalgia_li.mp3?FLID=1&aw_0_req.gdpr=true&type=.mp3
 http://rn1.fluidstream.eu/nostalgia_pv.mp3?FLID=1&aw_0_req.gdpr=true&type=.mp3
 #EXTINF:-1,Radio Nostalgia Piemonte
 http://rn1.fluidstream.eu/nostalgia_pv.mp3
-#EXTINF:-1,Radio Notte Stereo
-http://nr9.newradio.it:9199/stream
 #EXTINF:-1,Radio Number One
 https://rn1.fluidstream.eu/rn1.mp3
 #EXTINF:-1,Radio Number One
@@ -2147,8 +2133,6 @@ http://onair15.xdevel.com:8078/listen.pls
 http://s6.mediastreaming.it:9064/stream
 #EXTINF:-1,Radio Onda Libera 103
 http://ice04.fluidstream.net/fluid0409.mp3
-#EXTINF:-1,Radio Onda Libera Gold
-http://onair20.xdevel.com:7108/;
 #EXTINF:-1,Radio Onda Ligure 101
 http://onair15.xdevel.com:8118/;stream.mp3
 #EXTINF:-1,Radio Onda Ligure Italia
@@ -2763,8 +2747,6 @@ http://stream.mandragola.com/radiozainet
 https://stream10.xdevel.com/audio0s977742-2209/stream/icecast.audio
 #EXTINF:-1,Radio Zenith (Messina)
 https://stream1.xdevel.com/audio0s975884-460/stream/icecast.audio
-#EXTINF:-1,Radio Zeppelin
-https://radiozeppelin.servemp3.com/stream
 #EXTINF:-1,Radio Zeta
 https://streamingv2.shoutcast.com/radio-zeta_48.aac
 #EXTINF:-1,Radio Zoe
@@ -2921,8 +2903,12 @@ https://stream.ram.radio/audio/ram.stream_aac64/chunklist.m3u8
 https://a8.asurahosting.com/listen/bex_beat_radio/radio.mp3
 #EXTINF:-1,Ratio Frinquello
 http://nl1.streamingpulse.com:8046/stream
+#EXTINF:-1,Rav Radio Antenna Verde
+https://radioantennaverde-lbmedia.radioca.st/
 #EXTINF:-1,RBC Grosseto
 https://sp4.server89.com:7021/stream
+#EXTINF:-1,RCL26 Musica Italiana
+https://mars.streamerr.co/8068/;
 #EXTINF:-1,RCM 104 RADIO WEB
 https://sr11.inmystream.it/proxy/rmc104?mp=%2Fstream
 #EXTINF:-1,RCS Bisceglie

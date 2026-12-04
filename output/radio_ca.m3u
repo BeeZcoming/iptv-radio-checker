@@ -1309,8 +1309,6 @@ https://stream2.statsradio.com:8096/stream
 https://rogers-hls.leanstream.co/rogers/ott1011.stream/playlist.m3u8
 #EXTINF:-1,CJET-FM Country 92.3
 https://rogers-hls.leanstream.co/rogers/ott923.stream/48k/playlist.m3u8
-#EXTINF:-1,CJFN 102.7 "Country Rock Radio" Peguis, Manitoba
-https://cast4.my-control-panel.com/proxy/peguis1/stream
 #EXTINF:-1,CJFO 94.5 "Unique FM" Ottawa, ON
 http://stream2.statsradio.com:8038/stream
 #EXTINF:-1,CJGB-FM "LITE 99.3" Meaford, ON 
@@ -1381,6 +1379,8 @@ http://14123.live.streamtheworld.com:3690/CJMRAMAAC_SC
 https://rogers-hls.leanstream.co/rogers/sud1053.stream/playlist.m3u8
 #EXTINF:-1,CJNB 1050 "Saskatchewan Country" North Battleford, SK 
 https://redirect.jpbgdigital.com/CJNB.m3u8
+#EXTINF:-1,CJNC 97.9 Norway House, MB
+https://ais-sa1.streamon.fm/7036_24k.aac/playlist.m3u8
 #EXTINF:-1,CJNI "News 95.7" Halifax, NS
 https://rogers-hls.leanstream.co/rogers/hal957.stream/playlist.m3u8
 #EXTINF:-1,CJNS-FM 102.3  Meadow Lake, SK
@@ -2001,6 +2001,8 @@ https://sc2.dubplate.fm/radio/8010/urbanboogie/uhifi
 http://streams.calmradio.com:16128/stream/1/
 #EXTINF:-1,Easy Like Sunday Morning Radio
 https://stream.zeno.fm/1tcpv7b2mqzuv
+#EXTINF:-1,Easy Listening Christmas
+https://jenny.torontocast.com:2000/stream/easy-listening-christmas
 #EXTINF:-1,Easy Music Plus
 https://cheetah.streemlion.com:3545/stream
 #EXTINF:-1,Edmonton Sports Talk
@@ -2241,6 +2243,10 @@ https://jazzfm91.streamb.live/SB00009?args=web_02&player_type=popup
 https://mediacp.jb-radio.net:8001/live
 #EXTINF:-1,jb radio 2
 https://mediacp.jb-radio.net:8001/flac
+#EXTINF:-1,JCO Music Radio
+http://140-238-139-54.sslip.io:8000/jcomusic.mp3
+#EXTINF:-1,JCO Music Radio
+https://140-238-139-54.sslip.io/jcomusic.mp3
 #EXTINF:-1,Jeepney Pinoy Radio
 https://usa5.fastcast4u.com/proxy/mcbnjpr?mp=%2F1
 #EXTINF:-1,Journeyscapes Radio
@@ -2553,8 +2559,6 @@ https://cheetah.streemlion.com:3430/stream
 http://s12.myradiostream.com:5608/stream
 #EXTINF:-1,PowerPlant Radio
 http://eagle.streemlion.com:4013/stream
-#EXTINF:-1,PowerPlant Radio Organisation
-https://eagle.streemlion.com/proxy/powerpla?mp=%2Fstream
 #EXTINF:-1,Praise FM Cape Breton
 https://streaming.radio.co/s1a936367b/low
 #EXTINF:-1,Prog Core Radio
@@ -2737,8 +2741,6 @@ https://streams.radiomast.io/ref-64k-ogg-vorbis-stereo
 https://maxradio.azuracast.com.es:8020/CANADA.mp3
 #EXTINF:-1,Radio Mix Musique
 https://stream.zeno.fm/vv7y46z54d0uv
-#EXTINF:-1,Radio Montréal-Haïti
-https://stream.zeno.fm/9qqq1vh0sy8uv
 #EXTINF:-1,Radio NL
 https://newcap.leanstream.co/CHNLAM-MP3?args=3rdparty_01
 #EXTINF:-1,Radio Ntetemuk
@@ -2757,6 +2759,8 @@ https://us10a.serverse.com/proxy/rqi1
 https://streamer.radio.co/se3e1e3815/low
 #EXTINF:-1,Radio Shalom
 https://radio9.pro-fhi.net:19036/stream
+#EXTINF:-1,radio shoppe (Eastern Time)
+https://etstream.radio-shoppe.com/
 #EXTINF:-1,Radio Sport Montréal
 https://playerservices.streamtheworld.com/api/livestream-redirect/CHMPFMAAC%20.aac
 #EXTINF:-1,Radio Stonata
@@ -2989,6 +2993,8 @@ https://hel-ais-relay3.leanstream.co/goldenwest/CFXOFM.stream/playlist.m3u8
 https://ais-sa1.streamon.fm/7737_128k.aac
 #EXTINF:-1,Taal Radio
 http://radio.punjabrocks.com:9998/taal
+#EXTINF:-1,Tamil.radio
+https://stream.tamil.radio/live.mp3
 #EXTINF:-1,Techno.FM
 https://stream.techno.fm/radio1-320k.mp3
 #EXTINF:-1,Techno.FM (CA) 192k MP3
@@ -3071,6 +3077,8 @@ https://listen.radioking.com/radio/512161/stream/570022
 http://cfwf.streamon.fm/radioplayer-3/CFWF-64k.aac
 #EXTINF:-1,The Zone
 https://redirect.jpbgdigital.com/CJZN.m3u8?np=1&player_type=%E2%80%A6c-4195-8657-fe1a081fb529&member_id=null&starttime=1608617530
+#EXTINF:-1,Throwback97
+https://panel.radiocast.net/listen/thrw/radio.mp3
 #EXTINF:-1,Thugzone
 https://ingold.thugzone.ca/proxy/thugzone5/stream
 #EXTINF:-1,TicToc Radio
@@ -3102,7 +3110,7 @@ https://cast3.my-control-panel.com/proxy/triktrak/stream
 #EXTINF:-1,TripHop Beats - Downtempo.Radio
 https://str3.openstream.co/2342?aw_0_1st.collectionid%3D6266%26stationId%3D6266%26publisherId%3D2366%26k%3D1796184590
 #EXTINF:-1,TripHop Beats - Downtempo.Radio
-https://str3.openstream.co/2342?aw_0_1st.collectionid%3D6266%26stationId%3D6266%26publisherId%3D2366%26k%3D1795827678
+https://str3.openstream.co/2342?aw_0_1st.collectionid%3D6266%26stationId%3D6266%26publisherId%3D2366%26k%3D1796260040
 #EXTINF:-1,Triple C Radio
 https://stream.triplec.fm/stream.mp3
 #EXTINF:-1,Tripletail FM
@@ -3185,7 +3193,3 @@ https://azura-3892.az-streamingserver.com/listen/vybz_rewind_radio/radio.mp3
 https://azura-3892.az-streamingserver.com/listen/vybz_up_and_up_radio/radio.mp3
 #EXTINF:-1,Wave 80
 http://jenny.torontocast.com:9006/
-#EXTINF:-1,WAVE.FM
-http://14623.live.streamtheworld.com:3690/CIWVFM_SC
-#EXTINF:-1,Wave80
-http://listen.wave80hits.com/

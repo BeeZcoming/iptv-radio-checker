@@ -91,8 +91,6 @@ http://stream-icy.bauermedia.pt/batidafm.aac
 https://audio-edge-5bkfj.fra.h.radiomast.io/ec065d59-f358-48c9-a288-4efc797e5860
 #EXTINF:-1,Beach
 https://beach-radio.stream.laut.fm/beach-radio
-#EXTINF:-1,Beat FM
-http://185.32.188.17:8043/stream
 #EXTINF:-1,Benfica FM
 https://default.benficaplay.cdn.videokit.cloud/out/v1/benficaplay-default/benficaplay_benficaplay-radio_08de155dbd06_audio/benficaplay_benficaplay-radio_08de155dbd06_hls/benficaplay-radio-hls.m3u8
 #EXTINF:-1,Canal FM 100.5
@@ -487,6 +485,8 @@ https://streaming-live.rtp.pt/liveradio/lusitania80a/playlist.m3u8
 https://tonyvendas.top/8004/stream
 #EXTINF:-1,Rádio Maiorca
 https://nl.digitalrm.pt:8182/stream
+#EXTINF:-1,Radio Manchete
+https://radios.justweb.pt/8008/stream
 #EXTINF:-1,Rádio Marcoense 
 http://137.74.160.250:8000/stream
 #EXTINF:-1,Rádio Marginal
@@ -879,5 +879,3 @@ http://centova.radio.com.pt:8405/;
 http://cast.redewt.net:9141/live
 #EXTINF:-1,Voz do Neiva
 https://sp0.redeaudio.com/8092/stream
-#EXTINF:-1,Wave Vibes
-https://a6.asurahosting.com/listen/wave_vibes/radio.mp3

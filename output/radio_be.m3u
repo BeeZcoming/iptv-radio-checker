@@ -99,8 +99,6 @@ https://clubfmserver.be/pink.mp3
 http://charlekingradio.ice.infomaniak.ch/ckradio-192.mp3
 #EXTINF:-1,Chérie Belgique
 https://stream.rcs.revma.com/r3cprzsqtg0uv
-#EXTINF:-1,Christina FM
-https://shoutcast2.wirelessbelgie.be/christina
 #EXTINF:-1,CityMusic
 http://play.citymusic.be/citymusic.mp3
 #EXTINF:-1,CK Bleu
@@ -137,6 +135,8 @@ https://contactmax.ice.infomaniak.ch/contactmax-192.mp3
 https://listen.radioking.com/radio/581915/stream/642224
 #EXTINF:-1,DAX FM RADIO
 http://master.shoutcast.com:8000/dax-fm
+#EXTINF:-1,De Goeie Ouwe Tijd
+https://s5.myradiostream.com:44962/listen.mp3
 #EXTINF:-1,De Jukebox
 http://s35.myradiostream.com:14472/
 #EXTINF:-1,De Tijdloze
@@ -428,7 +428,7 @@ https://stream.rcs.revma.com/5gd04cwptg0uv
 #EXTINF:-1,Nostalgie Belgique Live
 https://stream.rcs.revma.com/gk3466c9rv3vv
 #EXTINF:-1,Nostalgie Camping
-https://n08-eu3.rcs.revma.com/8cshgmq4ehuvv?rj-ttl=5&rj-tok=AAABoiFaN-YArINC3ccMoTDQNQ
+https://n01-eu1.rcs.revma.com/8cshgmq4ehuvv?rj-ttl=5&rj-tok=AAABojsaSxAAYbTBcrqfHxZvMg
 #EXTINF:-1,Nostalgie Cinema
 https://stream.rcs.revma.com/urds0v43ehuvv
 #EXTINF:-1,Nostalgie Extra (What a Feeling)
@@ -509,8 +509,14 @@ https://r-team.stream.laut.fm/r-team
 http://listen.openstream.co/4628/audio
 #EXTINF:-1,radio - paradisio
 https://listen.radioking.com/radio/697661/stream/762602
+#EXTINF:-1,Radio 1
+https://icecast.vrtcdn.be/radio1-mid.mp3
 #EXTINF:-1,Radio 100%
 http://live2.radiostudio.be:8000/pros
+#EXTINF:-1,RADIO 2
+https://quantumcast.vrtcdn.be/ra2ant/mp3-128/quantumcast.vrtcdn.be/
+#EXTINF:-1,Radio 2 Bene Bene
+http://icecast.vrtcdn.be/radio2_benebene-high.mp3
 #EXTINF:-1,Radio 4910
 https://radio7.pro-fhi.net:19073/stream.mp3
 #EXTINF:-1,Radio 700
@@ -607,6 +613,8 @@ https://stream.rcs.revma.com/5wesqhfap98uv
 http://fmgold.mvserver.be:3181/;
 #EXTINF:-1,Radio Forest
 http://15424.cloudrad.io:9182/live
+#EXTINF:-1,Radio Gemini
+https://stream.radiogemini.be/proxy/gemini
 #EXTINF:-1,Radio Golden Flash
 https://listen.openstream.co/7425/audio
 #EXTINF:-1,Radio Gompel  105,6 FM , Mol, be
@@ -643,6 +651,8 @@ http://radiolichtaartaac.beheerstream.nl:8108/stream
 https://stream.laut.fm/radiolimbel
 #EXTINF:-1,Radio LRL
 https://s2.ssl-stream.com/radio/8070/live.mp3
+#EXTINF:-1,Radio Ludo
+https://live.radiostudio.be/ludo
 #EXTINF:-1,Radio M FM
 http://149.202.22.75:8248/;
 #EXTINF:-1,Radio Magic Europ
@@ -809,12 +819,6 @@ https://mcp-2.mm-stream.nl:8126/WFM
 https://play.radioking.io/iujenbriagburgas/524027
 #EXTINF:-1,Radio ZRO
 https://stream.zro.be/zro.mp3
-#EXTINF:-1,Radio Zuidrand
-https://shoutcast2.wirelessbelgie.be/zuidrand/;audio.mp3.
-#EXTINF:-1,Radio Zuidrand - Hove, be
-https://shoutcast2.wirelessbelgie.be/zuidrand/;audio.mp3
-#EXTINF:-1,Radio Южен бряг - Бургас : [Power Station]
-https://listen.radioking.com/radio/454916/stream/524027
 #EXTINF:-1,Radiofunvlaanderen
 https://radiofunvlaanderen.stream.laut.fm/radiofunvlaanderen
 #EXTINF:-1,RadiOPIratE.Org
@@ -889,8 +893,6 @@ https://mscp2.live-streams.nl:8132/live
 http://54.36.89.71:8754/ommeland
 #EXTINF:-1,Stadsradio Vlaanderen
 http://randstad.wirelessbelgie.be:8330/stream.mp3
-#EXTINF:-1,Star FM Belgium
-https://shoutcast2.wirelessbelgie.be/starfm
 #EXTINF:-1,Stereo Fm
 https://icecast.movemedia.be/stereofm
 #EXTINF:-1,Studio Brussel
@@ -951,6 +953,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/TOPRETRO.mp3
 https://playerservices.streamtheworld.com/api/livestream-redirect/TOPSPINNING.mp3
 #EXTINF:-1,Top100 Germany
 https://top100germany.stream.laut.fm/top100germany
+#EXTINF:-1,TopBam
+https://29347.live.streamtheworld.com/TOPBAM.mp3
 #EXTINF:-1,Tophitradio
 https://stream.laut.fm/tophitradio
 #EXTINF:-1,TopRadio FM

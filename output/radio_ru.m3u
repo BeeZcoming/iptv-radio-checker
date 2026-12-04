@@ -383,6 +383,8 @@ https://bot-radio.com/bot128
 https://aircast.breaking-bass.ru:8443/air
 #EXTINF:-1,Breezy Lounge & Soft Tempo 
 http://188.40.109.114:8000/ices4
+#EXTINF:-1,BRILL RADIO
+https://radio.brill.city/stream.mp3
 #EXTINF:-1,Brill Radio / 2381e4ba-0117-4693-b103-8347a62d7cc0
 https://radio.brill.city/stations/2381e4ba-0117-4693-b103-8347a62d7cc0/stream.mp3
 #EXTINF:-1,Brony Buckster
@@ -683,6 +685,16 @@ https://listen7.myradio24.com/discovery
 https://listen7.myradio24.com/53756
 #EXTINF:-1,Disco House Radio
 https://radiorecord.hostingradio.ru/discofunk96.aacp
+#EXTINF:-1,Disco Magic
+https://radio.discomagic.ru/all
+#EXTINF:-1,Disco Magic - Eurodance
+https://radio.discomagic.ru/genre-eurodance
+#EXTINF:-1,Disco Magic - Italo Disco
+https://radio.discomagic.ru/genre-italo-disco
+#EXTINF:-1,Disco Magic - Новогоднее
+https://radio.discomagic.ru/mood-novogodnee
+#EXTINF:-1,Disco Magic - Топ
+https://radio.discomagic.ru/top
 #EXTINF:-1,Discothec 80-90
 https://listen4.myradio24.com/dance80
 #EXTINF:-1,Django Manouche
@@ -1131,8 +1143,6 @@ https://radio.kamchatkalive.ru:8103/dance
 https://lk.castnow.ru:8100/kamonoffm-320.mp3?1744375784259=
 #EXTINF:-1,Karasevuy radio
 https://karasevuy.ru/radiostream
-#EXTINF:-1,KIDS HITS
-https://myradio24.org/kidshits
 #EXTINF:-1,Kinozal.TV
 https://listen4.myradio24.com/kinozaltv
 #EXTINF:-1,Kitap Radiosy
@@ -1211,8 +1221,6 @@ https://hls-01-maximum.hostingradio.ru/maximum/playlist.m3u8
 https://maximum.hostingradio.ru/maximum96.aacp
 #EXTINF:-1,MAYAK
 http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_64kbps
-#EXTINF:-1,mayak22
-http://gtrk22.ru:8000/mayak22
 #EXTINF:-1,mayakfm_mp3_128kbps
 https://icecast-vgtrk.cdnvideo.ru/mayakfm_mp3_128kbps
 #EXTINF:-1,Mcreative
@@ -1349,6 +1357,10 @@ https://srv02.gpmradio.ru:8443/stream/air/aac/64/99
 http://185.185.69.62:8000/energy
 #EXTINF:-1,NRJ Тула 101.4 FM
 http://87.244.47.90:8000/NRJ
+#EXTINF:-1,NStation
+https://icecast.nstation.ru:8443/nstation_192_mp3
+#EXTINF:-1,NStation (Брянск)
+http://icecast.nstation.ru:8000/nstation_192_mp3
 #EXTINF:-1,Nui Radio
 https://a2.radioheart.ru:9003/nuiradio
 #EXTINF:-1,o0o0.online
@@ -1361,8 +1373,6 @@ https://s0.radioheart.ru:8000/office
 http://79.120.77.11:8000/oldies
 #EXTINF:-1,Omsk FM
 http://www.omskfm.ru:8000/881-128.mp3
-#EXTINF:-1,Orchestral Rhythm & Soul Music (Listen DE) (MP3 256 kbps)
-https://globalic.stream:1535/stream
 #EXTINF:-1,orchestre national de Russie
 https://rnor.ru/data/radioRNO/radio128.mp3
 #EXTINF:-1,Orthodox
@@ -2867,7 +2877,3 @@ http://93.92.207.107:8008/euro.opus
 https://air2.volna.top/VostokFM-MSK
 #EXTINF:-1,vtcradio 
 https://vtcradio.com:8005/stream
-#EXTINF:-1,Wave Anime Radio
-https://channel_1.waveani.fun/stream
-#EXTINF:-1,Wave Anime Radio
-https://channel_3.waveani.fun/stream

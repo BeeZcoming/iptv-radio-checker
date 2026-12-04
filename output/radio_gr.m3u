@@ -3,8 +3,6 @@
 https://stream.myip.gr/proxy/deejay?mp=/stream
 #EXTINF:-1, ΕΝΑ 90.5
 https://rdst.win:48000/stream?type=.mp3
-#EXTINF:-1,'Αρωμα 88.2
-https://streams.enjoyfm.gr:48502/aroma.mp3
 #EXTINF:-1,02 radio station 
 https://centova.gr-net.gr/proxy/dimitrio/stream
 #EXTINF:-1,06.Σπορ fm
@@ -33,6 +31,8 @@ http://radio.1055rock.gr:30000/1055?ver=324406
 https://radio.1055rock.gr:31056/live
 #EXTINF:-1,1055 Rock Thessaloniki
 http://radio.1055rock.gr:30000/1055?ver=334672
+#EXTINF:-1,1055Xtreme
+https://radio.1055rock.gr:32056/live
 #EXTINF:-1,105FM
 https://105fm.espiv.net/listen/105fm/stream.mp3
 #EXTINF:-1,11.ΕΡΑ 2ο
@@ -109,8 +109,6 @@ https://radio.aptaliko.gr/radio/8000/radio.mp3
 https://premium.streams.gr/sc/2day1045/stream
 #EXTINF:-1,2MM
 http://110.175.9.78:8001/8001
-#EXTINF:-1,3.Στο κόκκινο Πάτρας 107,7
-https://n01.radiojar.com/red-source?rj-ttl=5&rj-tok=AAABnLUVSBIA9XQwmBGZQZzHJw
 #EXTINF:-1,33 Στροφές
 https://rdst.win:59393/stream
 #EXTINF:-1,4.Αθήνα 984
@@ -311,6 +309,8 @@ http://ice.onestreaming.com/arion
 https://link.onestreaming.com/arion
 #EXTINF:-1,Arion Στιγμές
 https://ice2.onestreaming.com/arionstigmes
+#EXTINF:-1,Ark of Rare Sounds
+https://a4.asurahosting.com/listen/arkofraresounds/radio.mp3
 #EXTINF:-1,Art 103.1
 https://i2.streams.ovh:2200/ssl/artfm?mp=/stream
 #EXTINF:-1,art FM
@@ -345,8 +345,6 @@ https://azuracast.streams.ovh/listen/radiomaster/radio.mp3
 https://cast.streams.ovh:8008/;
 #EXTINF:-1,Athens Rock 96.9
 https://n03a-eu.rcs.revma.com/sm9b1svehkcwv?rj-ttl=5&rj-tok=AAABnRxstscALCtwiZerZ3718g
-#EXTINF:-1,Athens Rock 96.9
-https://az10.yesstreaming.net/radio/8060/radio.mp3
 #EXTINF:-1,Athensnoise.rocks
 https://radio.athensnoise.rocks/listen/athensnoise.rocks/radio.mp3
 #EXTINF:-1,Athina 984
@@ -547,8 +545,6 @@ http://radio.lancom.gr:8014/stream6
 http://fra-pioneer01.dedicateware.com:1090/stream
 #EXTINF:-1,Club FM GR
 https://stream-32.zeno.fm/z8cp1nqwhnruv?zs=sUtan8GnTDGarEqChfudfg&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb
-#EXTINF:-1,Cocktail Vibes
-https://stream1.srvnetplus.com/proxy/radiovibesgr/stream
 #EXTINF:-1,Coffee Web Radio
 https://solid9.streamupsolutions.com/proxy/teqgebwz/stream
 #EXTINF:-1,Comfuzio 24
@@ -609,8 +605,6 @@ http://sh.onweb.gr:8876/stream
 https://s15.myradiostream.com/:13980/listen.mp3
 #EXTINF:-1,D-Code 96.2
 https://s15.myradiostream.com/13980/listen.mp3
-#EXTINF:-1,D.R.S. FM
-https://drs953.live24.gr/drs953
 #EXTINF:-1,DALKAS 88.2
 https://stream.radiojar.com/pr9r38w802hvv
 #EXTINF:-1,DeeJay 94.2
@@ -627,8 +621,6 @@ http://s4.onweb.gr:8470/
 https://i3.streams.ovh/ic/deepradio1/stream?
 #EXTINF:-1,Deepinradio.com
 https://s1.viastreaming.net:8525/stream.mp3
-#EXTINF:-1,Delta 360 Web Radio
-https://stream.radiojar.com/kdg17x7rpy5tv
 #EXTINF:-1,Demostream von Streamserver24.com
 http://s10.streamingcloud.online:13686/stream
 #EXTINF:-1,Derti
@@ -693,8 +685,6 @@ http://cast.streams.ovh:9362/stream
 https://cast1.asurahosting.com/proxy/ermis/stream
 #EXTINF:-1,Dromos FM
 https://stream.rcs.revma.com/10q3enqxbfhvv
-#EXTINF:-1,DRS 95.3
-http://drs953.live24.gr/drs953
 #EXTINF:-1,E 103
 https://cast.radiohost.ovh/radioeps?mp=/stream
 #EXTINF:-1,E 103
@@ -805,6 +795,8 @@ http://radiostreaming.ert.gr/ert-proto
 http://radiostreaming.ert.gr/ert-trito
 #EXTINF:-1,Ermis 91.8
 https://streams.upg.gr/ermis
+#EXTINF:-1,Eroticos FM
+https://eu9.fastcast4u.com/proxy/nmarog01?mp=/1
 #EXTINF:-1,EROTOKRITOS
 https://tls-chrome.live24.gr/1510?http://stream2.proradio.gr:8004/erotokritos
 #EXTINF:-1,Erotokritos 87.9 fm
@@ -917,6 +909,8 @@ https://eco.onestreaming.com/proxy/flykriti/stream
 http://sc2.streamwithq.com:8040/stream/;
 #EXTINF:-1,Fly Σπάρτη
 http://eco.onestreaming.com:8272/;
+#EXTINF:-1,Flying Web Radio
+https://audio-edge-5bkfj.fra.h.radiomast.io/f166df84-c91c-4b1d-b2b2-798776af0aed
 #EXTINF:-1,FM 100 Δημοτικό Ραδιόφωνο Θεσσαλονίκης
 https://panel.gwebstream.com/stream/fm100skg/stream
 #EXTINF:-1,FM 100.6 Δημοτικό Ραδιόφωνο Θεσσαλονίκης
@@ -1039,6 +1033,8 @@ http://onairmediagroup.live24.gr/goalfm1051xanthi
 https://radiogold.live24.gr/radiogold
 #EXTINF:-1,Gold Radio GR
 https://shoutcast.k-planet.eu:8032/stream
+#EXTINF:-1,Goldfish Bar Club
+https://stream.vibe-stream.com/nikos-pi-20260409.mp3
 #EXTINF:-1,Grande Rock 
 https://stream-54.zeno.fm/8h3fwqrrm9duv?zs=DGCbnSGKQE6KNL0xYGZB1A&acu-uid=727623927764&triton-uid=cookie%3A97417799-0507-444e-aeee-7c56cebe52ac
 #EXTINF:-1,Greca 99.4
@@ -1239,10 +1235,6 @@ https://cast2.radiohost.ovh/kifinasradio?mp=/stream
 http://cast.streams.ovh:12097/;
 #EXTINF:-1,KIIS 95.8
 http://streams.enjoyfm.gr:48500/kiis958.mp3
-#EXTINF:-1,KIIS Extra 92.2
-https://streams.enjoyfm.gr:48502/kiis.mp3
-#EXTINF:-1,KIIS Extra 93.8
-http://stream.kiisextra.gr:48500/kiis.mp3
 #EXTINF:-1,Kiss 100.4
 http://sp2.streams.ovh:8096/stream?type=http&nocache=99
 #EXTINF:-1,Kiss 100.6
@@ -1293,10 +1285,6 @@ http://cast.radiohost.ovh:9004/stream?1501748611584.mp3
 https://sonic.streams.ovh/9926/stream
 #EXTINF:-1,Korinthos Web
 https://rdst.win:59550/live
-#EXTINF:-1,Kosmos 100
-http://s1.onweb.gr:8856/;
-#EXTINF:-1,Kosmos 100
-https://sh.onweb.gr/8856/;
 #EXTINF:-1,Koukla
 https://stream-153.zeno.fm/c5jgbgfbh4pvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjNWpnYmdmYmg0cHZ2IiwiaG9zdCI6InN0cmVhbS0xNTMuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ikh0RUxhQTAxVF9TQ1FoOFJyRlpwTUEiLCJpYXQiOjE3MjUwNDQyNDYsImV4cCI6MTcyNTA0NDMwNn0.ZGUJNfrosq5QDdZ4jUrIZ020-EkW8Fopfwn5jUxRHKk
 #EXTINF:-1,KOUKLAKIA RADIO
@@ -1853,6 +1841,10 @@ https://impradio2.bytemasters.gr/8002/stream
 https://i7.streams.ovh/sc/pellafm/stream
 #EXTINF:-1,Peloponnisos 104.1
 https://i.streams.ovh/sc/peloponnisosfm/stream
+#EXTINF:-1,Pemptousia
+http://n11.radiojar.com/48cz219puzzuv?rj-ttl=5&rj-tok=AAABeRN9wesAFTQFvTg0K7vGZg
+#EXTINF:-1,Pemptousia FM
+http://stream.radiojar.com/48cz219puzzuv
 #EXTINF:-1,Pepper 
 https://stream.radiojar.com/pepper.m4a
 #EXTINF:-1,Pepper 96.6
@@ -2465,6 +2457,8 @@ https://eco.streams.ovh:8081/musicfactory/tracks-v1a1/mono.m3u8
 http://stream.radiomustathens.com/aacp
 #EXTINF:-1,Radio Mytilini
 http://cast5.magicstreams.gr:8041/stream?
+#EXTINF:-1,Radio NeaMakri
+https://s45.myradiostream.com/:8076/listen
 #EXTINF:-1,Radio North
 https://netradio.live24.gr/north98thess
 #EXTINF:-1,Radio Nostalgia
@@ -2583,6 +2577,8 @@ http://stream.radiojar.com/4nwwcyesv8hvv
 https://n05.radiojar.com/ztqh29c8ktuvv?rj-ttl=5&rj-tok=AAABjW_eWdoAP4LPpPaNlupsMA
 #EXTINF:-1,Rainbow 89 Μπλε
 https://n06.radiojar.com/akf7zea5kzuvv?rj-ttl=5&rj-tok=AAABjW_i2S8Az6X2ujnqoLooNA
+#EXTINF:-1,Rare Net Radio
+https://premium.streams.gr:2200/sc/rareradio/stream
 #EXTINF:-1,Rat FM
 https://ratfmstreamer.hmu.gr/listen/ratfm/radio.mp3
 #EXTINF:-1,Razordino Radio
@@ -2635,8 +2631,6 @@ https://azuracast.streams.ovh/listen/rockangels/radio.mp3
 https://stream-158.zeno.fm/uft90xvk4nhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1ZnQ5MHh2azRuaHZ2IiwiaG9zdCI6InN0cmVhbS0xNTguemVuby5mbSIsInJ0dGwiOjUsImp0aSI6InZqckgxRUNnUzBlb2d2N3FsS3ZSc1EiLCJpYXQiOjE3NzQyOTI2MDUsImV4cCI6MTc3NDI5MjY2NX0.80JAXUzwg3uZeEedkW03zS17Mo2QpUK6HZrePcrT0sc&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb
 #EXTINF:-1,Rock Club Classic Rock
 https://stream-11.zeno.fm/uft90xvk4nhvv?zs=6xh3vbJ3QreawrPvhuYBpw&acu-uid=727435602967&triton-uid=cookie%3A83ca5b14-582e-4c12-a5ab-255cdb39e2cb
-#EXTINF:-1,Rock FM 96.9
-https://az10.yesstreaming.net:8060/radio.mp3
 #EXTINF:-1,Rock Hard Greece
 https://noc.ezhellas.com:44450/live
 #EXTINF:-1,Rock Lab
@@ -2869,10 +2863,6 @@ https://stegiradio3.out.airtime.pro/stegiradio3_a
 https://movementathens2.out.airtime.pro/movementathens2_a
 #EXTINF:-1,Steki Radio
 https://cast.magicstreams.gr:2200/ssl/prootos?mp=/stream
-#EXTINF:-1,Sto Kokkino FM
-https://stream.radiojar.com/red-source
-#EXTINF:-1,stokokkino
-http://stream.radiojar.com/kokkino-ath.mp3
 #EXTINF:-1,Storm Radio
 https://stream.zeno.fm/1suws3gm0uduv
 #EXTINF:-1,StoryRadio
@@ -2885,8 +2875,6 @@ https://stream.zeno.fm/6p2vvt0hjswuv
 https://politismedia-sec3.live24.gr/pm-noel
 #EXTINF:-1,Streamee Salt
 https://politismedia-sec.live24.gr/streameesalt
-#EXTINF:-1,Street
-http://streamyourdream.org:8104/stream
 #EXTINF:-1,Strouga
 https://neos.win:48350/stream
 #EXTINF:-1,Strummer Radio
@@ -2987,8 +2975,6 @@ https://i5.streams.ovh/sc/tiamo/stream
 https://everestcast.streams.ovh/2390
 #EXTINF:-1,Time 90.9
 https://solid67.streamupsolutions.com/proxy/rmjbkagy/stream
-#EXTINF:-1,Tivoli
-https://radio.streamings.gr/proxy/yellownewstream?mp=/stream
 #EXTINF:-1,To Pikap
 http://comet.shoutca.st:8430/live?1513679743968
 #EXTINF:-1,To Pikap Radio
@@ -3117,5 +3103,3 @@ https://ice.streams.ovh:1060/volosrtv.com
 https://aphrodite.freespirits.gr:8120/radio.mp3
 #EXTINF:-1,Wave 97.4
 https://sp1.32bit.gr/8018/;
-#EXTINF:-1,Wave FM 974 Patras GR
-http://sp1.32bit.gr:8018/

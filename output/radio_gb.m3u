@@ -271,8 +271,6 @@ https://cast2.asurahosting.com/proxy/americangold/stream
 http://station.anchor.radio:8000/live192.mp3
 #EXTINF:-1,Andromeda Station
 http://65.108.198.245:8524/stream
-#EXTINF:-1,Andromeda Station HR
-http://umbre0nix.duckdns.org:8000/stream
 #EXTINF:-1,Angel Radio
 https://edge.clrmedia.co.uk/angel_hb
 #EXTINF:-1,Angel Radio
@@ -401,6 +399,8 @@ http://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radi
 http://as-hls-ww-live.akamaized.net/pool_11351741/live/ww/bbc_radio_one_anthems/bbc_radio_one_anthems.isml/bbc_radio_one_anthems-audio%3d128000.norewind.m3u8
 #EXTINF:-1,BBC Radio 1 Dance
 http://151.80.56.90:8090/bbc_radio_one_dance.aac
+#EXTINF:-1,BBC Radio 1 Dance (128k)
+https://as-hls-ww-live.akamaized.net/pool_62063831/live/ww/bbc_radio_one_dance/bbc_radio_one_dance.isml/bbc_radio_one_dance-audio%3d128000.norewind.m3u8
 #EXTINF:-1,BBC Radio 1 Dance (320kbps)
 https://as-hls-ww.live.cf.md.bbci.co.uk/pool_62063831/live/ww/bbc_radio_one_dance/bbc_radio_one_dance.isml/bbc_radio_one_dance-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio 1 Dance (Official HLS)
@@ -435,6 +435,8 @@ http://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_r
 http://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio%3d96000.norewind.m3u8
 #EXTINF:-1,BBC Radio 4
 http://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio%3d128000.norewind.m3u8
+#EXTINF:-1,BBC Radio 4 (128k)
+https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio%3d128000.norewind.m3u8
 #EXTINF:-1,BBC Radio 4 Extra
 http://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/bbc_radio_four_extra.isml/bbc_radio_four_extra-audio=320000.norewind.m3u8
 #EXTINF:-1,BBC Radio 4 Extra (128k)
@@ -545,6 +547,8 @@ http://as-hls-ww-live.akamaized.net/pool_50082558/live/ww/bbc_radio_orkney/bbc_r
 http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_orkney.m3u8
 #EXTINF:-1,BBC Radio Oxford
 http://as-hls-ww-live.akamaized.net/pool_19212690/live/ww/bbc_radio_oxford/bbc_radio_oxford.isml/bbc_radio_oxford-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Scotland (128k)
+https://as-hls-ww-live.akamaized.net/pool_43322914/live/ww/bbc_radio_scotland_fm/bbc_radio_scotland_fm.isml/bbc_radio_scotland_fm-audio%3d128000.norewind.m3u8
 #EXTINF:-1,BBC Radio Scotland Extra (96k)
 http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_scotland_mw.m3u8
 #EXTINF:-1,BBC Radio Shetland (96k)
@@ -557,6 +561,8 @@ https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/s
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/aks/bbc_radio_ulster.m3u8
 #EXTINF:-1,BBC Radio Ulster (128k)
 http://as-hls-ww-live.akamaized.net/pool_31244774/live/ww/bbc_radio_ulster/bbc_radio_ulster.isml/bbc_radio_ulster-audio%3d128000.norewind.m3u8
+#EXTINF:-1,BBC Radio Wales (128k)
+https://as-hls-ww-live.akamaized.net/pool_97517794/live/ww/bbc_radio_wales_fm/bbc_radio_wales_fm.isml/bbc_radio_wales_fm-audio%3d128000.norewind.m3u8
 #EXTINF:-1,bbc Scotland
 http://as-hls-ww-live.akamaized.net/pool_43322914/live/ww/bbc_radio_scotland_fm/bbc_radio_scotland_fm.isml/bbc_radio_scotland_fm-audio%3d128000.norewind.m3u8
 #EXTINF:-1,BBC Somali Radio
@@ -591,8 +597,6 @@ https://broadcast.shoutstream.co.uk:8050/stream
 https://beatrouteradio.radioca.st/autodj
 #EXTINF:-1,Beat Route Radio
 http://titan.shoutca.st:8100/live
-#EXTINF:-1,Beats Central
-https://radio.beatscentral.co.uk/listen/ukg/radio.mp3
 #EXTINF:-1,Bedford Radio
 http://stream6.hippynet.co.uk:8001/stream
 #EXTINF:-1,BedlamDnB
@@ -931,6 +935,8 @@ http://ice-sov.musicradio.com/ClassicFMMP3
 http://media-sov.musicradio.com/ClassicFM-M-Movies
 #EXTINF:-1,Classic FM Calm
 https://media-ice.musicradio.com/ClassicFMCalmMP3
+#EXTINF:-1,Classic FM Chrismas
+https://media-ssl.musicradio.com/ClassicFMXmas
 #EXTINF:-1,Classic FM Essential Classical
 https://icecast.thisisdax.com/ClassicFM-M-Essential
 #EXTINF:-1,Classic FM Hall of Fame
@@ -981,10 +987,6 @@ https://listen-colourful.sharp-stream.com/colourfulmid.mp3
 https://stream.rcs.revma.com/cp7w38a8hxnwv
 #EXTINF:-1,Copper Box Radio
 https://radiocp.co.uk/8026/stream
-#EXTINF:-1,COSMIC FUZZ FM
-https://15113.live.streamtheworld.com/SAM04AAC335_SC
-#EXTINF:-1,COSMIC FUZZ FM
-https://26343.live.streamtheworld.com/SAM04AAC335_SC
 #EXTINF:-1,Cosoro Afrobeats
 https://relay.media235.com/listen/cosoro_afrobeats/afrobeats064.aac
 #EXTINF:-1,Cosoro Radio
@@ -1305,8 +1307,6 @@ http://server.fantasyradio.co.uk:8300/;stream/1
 https://streams.radio.co/sde86bbbbf/low
 #EXTINF:-1,Feelings - Infinite Mixtapes | NTS
 https://stream-mixtape-geo.ntslive.net/mixtape27
-#EXTINF:-1,Field Recordings - Infinite Mixtapes | NTS
-https://stream-mixtape-geo.ntslive.net/mixtape23
 #EXTINF:-1,Files Media Radio Station 
 https://radio.filesmedia.net/listen/files_media_radio_station/radio_hq.mp3
 #EXTINF:-1,Fine Day Radio
@@ -2395,6 +2395,8 @@ https://radio.nitro-server.uk/listen/nitrohost/radio.mp3
 https://svr1.msmn.co:8136/
 #EXTINF:-1,NME2
 http://listen-nme.sharp-stream.com/nme2high.mp3
+#EXTINF:-1,Noeko Radio
+https://radio.noeko.media/stream.mp3
 #EXTINF:-1,NoiseBox Radio
 http://n11.radiojar.com/n1bs4ekbvuhvv?rj-ttl=5&rj-tok=AAABjE1UCSYASTnnnPAqWHT0-w
 #EXTINF:-1,NOISEBOX RADIO
@@ -2507,8 +2509,6 @@ http://live.ukrp.tv:11370/outreachgold.mp3
 https://live.ukrp.tv/outreachradio.aac
 #EXTINF:-1,Overton Radio
 https://securestreams6.autopo.st:2506/stream
-#EXTINF:-1,Oystermouth Radio
-http://46.105.124.120:8280/stream
 #EXTINF:-1,Ozzy Osbourne
 https://stream.pcradio.ru/ozzy_osbourne-hi
 #EXTINF:-1,P4PPP Radio
@@ -3289,6 +3289,8 @@ http://stream.zeno.fm/u08ymmrybg8uv
 https://stream4.hippynet.co.uk:8014/stream
 #EXTINF:-1,Sonance Sessions Radio
 https://ec6.yesstreaming.net:3780/
+#EXTINF:-1,sonatica
+http://148.251.43.231:8742/160;.mp3
 #EXTINF:-1,Sonatica Classical Radio
 http://orion.shoutca.st:8742/160
 #EXTINF:-1,Sonic Flow Radio
@@ -3511,8 +3513,6 @@ https://us1.streamingpulse.com/ssl/7058
 https://stream-mixtape-geo.ntslive.net/mixtape34
 #EXTINF:-1,The Prodigy
 https://stream.pcradio.ru/The_Prodigy-hi
-#EXTINF:-1,The RADIO SHIP
-http://s44.myradiostream.com:7826/listen.mp3
 #EXTINF:-1,The Richie Allen Show
 https://ukwesta.streaming.broadcast.radio/therichieallenshow
 #EXTINF:-1,The Sound Of Trance
@@ -3581,6 +3581,8 @@ http://s3.radio.co/s143113707/listen
 http://stream.zeno.fm/d9e0p8539f8uv
 #EXTINF:-1,Torbay Hospital Radio
 http://s29.myradiostream.com:15188/;
+#EXTINF:-1,Totally 70s Radio
+https://totallyradionetwork.co.uk/listen/totally70sradio/radio.mp3
 #EXTINF:-1,Totally 80s Radio
 https://ukstream.radiohost.co.uk/listen/totally_80s_radio/radio.mp3
 #EXTINF:-1,Totalmusic 2000s
@@ -3735,7 +3737,3 @@ http://s6.voscast.com:9980/stream
 https://voicesradio.out.airtime.pro/voicesradio_a
 #EXTINF:-1,W.B.R. We Black Radio
 https://s4.radio.co/safcfabd03/listen
-#EXTINF:-1,Wave Community Radio
-https://streaming06.liveboxstream.uk/proxy/piraten1?mp=/stream
-#EXTINF:-1,Wayne Holden Music Radio 
-http://s6.citrus3.com/stream/wayneholdenmusicradio

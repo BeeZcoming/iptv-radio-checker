@@ -1,34 +1,34 @@
 # 流媒体源检测报告
 
-生成时间: 2026-12-03 00:08:17 UTC
-耗时: 37.4 分钟
+生成时间: 2026-12-04 03:13:46 UTC
+耗时: 35.0 分钟
 
 ## 摘要
-- 电视源总数: **11428**
+- 电视源总数: **11453**
 - 电视有效源 (含 CORS): **816**
-- 电视因 CORS 被拦截: 82
+- 电视因 CORS 被拦截: 83
 - 电台总数: **60000**
-- 电台有效源: **58520**
+- 电台有效源: **58241**
 
 ## 电视按分类统计 (Top 20)
 | 分类 | 数量 | 文件 |
 | :--- | ---: | :--- |
-| General | 188 | `tv_general.m3u` |
-| Undefined | 91 | `tv_undefined.m3u` |
+| General | 189 | `tv_general.m3u` |
+| Undefined | 90 | `tv_undefined.m3u` |
 | News | 66 | `tv_news.m3u` |
-| Music | 60 | `tv_music.m3u` |
-| Sports | 56 | `tv_sports.m3u` |
-| Entertainment | 49 | `tv_entertainment.m3u` |
-| Movies | 49 | `tv_movies.m3u` |
+| Music | 61 | `tv_music.m3u` |
+| Sports | 55 | `tv_sports.m3u` |
+| Entertainment | 50 | `tv_entertainment.m3u` |
+| Movies | 48 | `tv_movies.m3u` |
 | Religious | 34 | `tv_religious.m3u` |
-| Kids | 28 | `tv_kids.m3u` |
-| Series | 24 | `tv_series.m3u` |
-| Documentary | 24 | `tv_documentary.m3u` |
+| Kids | 26 | `tv_kids.m3u` |
+| Series | 25 | `tv_series.m3u` |
+| Documentary | 23 | `tv_documentary.m3u` |
 | Animation;Kids | 16 | `tv_animation_kids.m3u` |
 | Lifestyle | 14 | `tv_lifestyle.m3u` |
+| Culture | 10 | `tv_culture.m3u` |
 | Business | 10 | `tv_business.m3u` |
-| Education | 9 | `tv_education.m3u` |
-| Culture | 8 | `tv_culture.m3u` |
+| Education | 8 | `tv_education.m3u` |
 | Outdoor | 7 | `tv_outdoor.m3u` |
 | General;Public | 7 | `tv_general_public.m3u` |
 | Animation | 6 | `tv_animation.m3u` |
@@ -37,26 +37,26 @@
 ## 电台按分类统计 (Top 20)
 | 分类 | 数量 | 文件 |
 | :--- | ---: | :--- |
-| US | 9804 | `radio_us.m3u` |
-| DE | 6228 | `radio_de.m3u` |
-| FR | 2949 | `radio_fr.m3u` |
-| BR | 2347 | `radio_br.m3u` |
-| GB | 1870 | `radio_gb.m3u` |
-| MX | 1817 | `radio_mx.m3u` |
-| IT | 1738 | `radio_it.m3u` |
-| ES | 1694 | `radio_es.m3u` |
-| AU | 1653 | `radio_au.m3u` |
-| CA | 1595 | `radio_ca.m3u` |
-| GR | 1560 | `radio_gr.m3u` |
-| RU | 1434 | `radio_ru.m3u` |
-| CO | 1346 | `radio_co.m3u` |
-| NL | 1214 | `radio_nl.m3u` |
-| AR | 1185 | `radio_ar.m3u` |
-| General | 1027 | `radio_general.m3u` |
-| PL | 931 | `radio_pl.m3u` |
-| RO | 894 | `radio_ro.m3u` |
-| TR | 739 | `radio_tr.m3u` |
-| CL | 725 | `radio_cl.m3u` |
+| US | 9725 | `radio_us.m3u` |
+| DE | 6122 | `radio_de.m3u` |
+| FR | 2930 | `radio_fr.m3u` |
+| BR | 2326 | `radio_br.m3u` |
+| GB | 1869 | `radio_gb.m3u` |
+| MX | 1815 | `radio_mx.m3u` |
+| IT | 1731 | `radio_it.m3u` |
+| ES | 1686 | `radio_es.m3u` |
+| AU | 1654 | `radio_au.m3u` |
+| CA | 1597 | `radio_ca.m3u` |
+| GR | 1552 | `radio_gr.m3u` |
+| RU | 1437 | `radio_ru.m3u` |
+| CO | 1350 | `radio_co.m3u` |
+| NL | 1223 | `radio_nl.m3u` |
+| AR | 1176 | `radio_ar.m3u` |
+| General | 998 | `radio_general.m3u` |
+| PL | 933 | `radio_pl.m3u` |
+| RO | 899 | `radio_ro.m3u` |
+| TR | 740 | `radio_tr.m3u` |
+| CL | 724 | `radio_cl.m3u` |
 
 ## 电视源详细结果 (前 50 条)
 | 频道 | 状态 | 原因 | UA |
@@ -103,7 +103,7 @@
 | 3TV (1080p) [Geo-blo | ✅ | OK | Mozilla/5.0 (Windo… |
 | 3.16 Channel (1080p) | ❌ | No segments | - |
 | 4 Afghanistan | ❌ | No segments | - |
-| 4Dmas Noticias TV (1 | ❌ | No segments | - |
+| 4Dmas Noticias TV (1 | ❌ | Playlist HTTP 404 | - |
 | 4E (1080p) | ❌ | No segments | - |
 | 4ever Cinema (1080p) | ❌ | Playlist HTTP 403 | - |
 | 4ever Drama (1080p) | ❌ | Playlist HTTP 403 | - |

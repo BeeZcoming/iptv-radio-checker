@@ -135,8 +135,6 @@ http://cityradio.ddns.net:8000/citypop
 http://cityradio.ddns.net:8000/cityradio48flac
 #EXTINF:-1,Clanone
 https://app.sonicpanelradio.com/8442/stream
-#EXTINF:-1,Clásicos FM
-https://streaming01.xhost.cl/8150/stream
 #EXTINF:-1,CLG Radio 93.5 FM
 https://sonic.portalfoxmix.club/8012/streamstream
 #EXTINF:-1,Club Dance Chile
@@ -309,6 +307,8 @@ https://cast1.my-control-panel.com/proxy/alquinta/stream
 https://stream-285.surfernetwork.com/hcs6x0szqaotv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJoY3M2eDBzenFhb3R2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlByWVN4cjdwU2Flbmc2YUd4QTRuZFEiLCJpYXQiOjE3OTYyMTA0NzYsImV4cCI6MTc5NjIxMDUzNn0.ZQiZjmDakOMwiLemKH2H5aTa-VhI_Fh27faXygKudAc
 #EXTINF:-1,Génesis by Foromedios Radio
 https://stream-179.surfernetwork.com/1dgzgncevbruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIxZGd6Z25jZXZicnV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlIzUFJBeVlmVGpTYTRkR2w5clVuWlEiLCJpYXQiOjE3OTYyMDk2MzIsImV4cCI6MTc5NjIwOTY5Mn0.8eLEu0vyY0V9vTS31bG718WLApoLs5uMGLC0Nq3-muY
+#EXTINF:-1,Gentes Online
+https://cast.radioservicios.cl/radio/8500/movil
 #EXTINF:-1,GitHub Copilot Logo
 https://stream10.vestaradio.com/HitFM
 #EXTINF:-1,Goodstock Radio
@@ -583,8 +583,6 @@ https://sonic.portalfoxmix.club:7157/;
 https://audio0.tustreaming.cl/7060/stream
 #EXTINF:-1,Radio Araucana
 https://audio.streaminghd.cl:2000/stream/radioaraucana959
-#EXTINF:-1,Radio Araucanía
-https://server01.heplayer.com/9316/stream
 #EXTINF:-1,Radio arcoiris FM
 https://audio2.tustreaming.cl/7210/stream
 #EXTINF:-1,Radio Armonía Oficina
@@ -687,6 +685,8 @@ https://sp001.servidoresph.com:8130/;
 https://stream.radioclub80.cl:8002/clasicos80.flac
 #EXTINF:-1,Radio Club 80
 https://stream.radioclub80.cl:8002/clasicos80.mp3
+#EXTINF:-1,Radio Club 80 – Señal Balada
+https://stream.radioclub80.cl:8042/baladas80.acc
 #EXTINF:-1,Radio Club 80 Eurobeat
 https://stream.radioclub80.cl:8032/stream.euro80flac
 #EXTINF:-1,Radio Club 80 Trance FLAC
@@ -823,8 +823,6 @@ https://radiolatina.live/8016/stream
 https://sonic.portalfoxmix.club:7198/
 #EXTINF:-1,Radio Exitosa
 https://audio3.tustreaming.cl/7330/stream
-#EXTINF:-1,Radio Exquisita Valdivia
-https://audio.bitsur.cl/8136/exquisita
 #EXTINF:-1,Radio Fantasía FM
 https://sonic01.zglobalhost.com/8054/stream
 #EXTINF:-1,Radio Fantastica
@@ -845,8 +843,6 @@ https://stream.festival.cl/1
 https://mdstrm.com/audio/64ed1a4905a8915e7674ea80/icecast.audio
 #EXTINF:-1,Radio Fira FM 89.7 - Quillota
 https://stream.zeno.fm/puvdqzbsb2zuv
-#EXTINF:-1,Radio FM Centro 91.7
-https://s02.azuracast.cl/radio/8210/fmcentro
 #EXTINF:-1,Radio Fm Kitsch
 https://sonic.mistreamingtv.uno/8004/stream
 #EXTINF:-1,Radio FM Latina 89.1
@@ -967,8 +963,6 @@ https://sonic.streamingchilenos.com/8136/stream
 http://sonando.us.digitalproserver.com/libra.aac
 #EXTINF:-1,Radio Logo
 https://adhandler.kissfmradio.cires21.com/get_link?url=https://bbhitfm.kissfmradio.cires21.com/bbhitfm.mp3
-#EXTINF:-1,Radio Loncoche
-https://audio2.tustreaming.cl:8074/stream
 #EXTINF:-1,Radio Los Lagos
 https://sonic.portalfoxmix.club/8318/stream?1618608193674=
 #EXTINF:-1,Radio Lovely
@@ -1051,6 +1045,8 @@ https://streaming01.xhost.cl/8070/stream
 http://190.82.105.90:8012/;
 #EXTINF:-1,Radio Nuevo Tiempo Chile
 https://stream.zeno.fm/xnk291h7e8zuv
+#EXTINF:-1,Radio Oceanía
+https://archi-us.digitalproserver.com/oceania-fm.aac
 #EXTINF:-1,Radio Ocurrente, Ocurrente Como Tú 
 https://stream2.mcvhost.com/radioocurrente/
 #EXTINF:-1,Radio Oleajes
@@ -1149,6 +1145,8 @@ https://sonic.comunikados.stream/8376/stream
 https://sonic.portalfoxmix.cl/8540/stream
 #EXTINF:-1,Radio Rock
 https://stream-174.zeno.fm/ygcafb1mxxhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5Z2NhZmIxbXh4aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzQuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6InlMOVF0NkdkUUphOERDeGF0UU1USlEiLCJpYXQiOjE3MTY0NTc0OTcsImV4cCI6MTcxNjQ1NzU1N30.wqY88_gP9MEYCEfI8v
+#EXTINF:-1,Radio Rockola
+https://stream.zeno.fm/dn4t5y507vzuv
 #EXTINF:-1,Radio Rosa FM
 https://sonic-us.arkeo.cl/8156/stream
 #EXTINF:-1,Radio Rosario
