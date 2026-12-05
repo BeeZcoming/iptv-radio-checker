@@ -463,8 +463,6 @@ https://stream.pcradio.ru/Vintazh_kafe-med
 https://tower.hayva.ru/f7lwc-96
 #EXTINF:-1,Coffee Wave
 https://coffee-wave.ru:8000/aac
-#EXTINF:-1,COMA @ omFM.ru
-https://radio.omfm.ru/listen/coma/coma.aac
 #EXTINF:-1,Comedy radio
 http://23.105.238.4/gpm-comedyradio495.aacp
 #EXTINF:-1,Comedy Radio Irkutsk
@@ -1221,6 +1219,8 @@ https://hls-01-maximum.hostingradio.ru/maximum/playlist.m3u8
 https://maximum.hostingradio.ru/maximum96.aacp
 #EXTINF:-1,MAYAK
 http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_64kbps
+#EXTINF:-1,mayak22
+http://gtrk22.ru:8000/mayak22
 #EXTINF:-1,mayakfm_mp3_128kbps
 https://icecast-vgtrk.cdnvideo.ru/mayakfm_mp3_128kbps
 #EXTINF:-1,Mcreative
@@ -1371,8 +1371,6 @@ http://213.141.131.10:8004/oceania
 https://s0.radioheart.ru:8000/office
 #EXTINF:-1,Oldies
 http://79.120.77.11:8000/oldies
-#EXTINF:-1,Omsk FM
-http://www.omskfm.ru:8000/881-128.mp3
 #EXTINF:-1,orchestre national de Russie
 https://rnor.ru/data/radioRNO/radio128.mp3
 #EXTINF:-1,Orthodox
@@ -1447,8 +1445,6 @@ https://a8.radioheart.io:9023/RH78131
 http://79.120.12.130:8000/progelectronic
 #EXTINF:-1,provodach
 https://station.waveradio.org/provodach
-#EXTINF:-1,Psy Radio
-http://cast.ru.eu.org/psy
 #EXTINF:-1,Pub Rock - Caprice Radio
 http://79.120.12.130:8000/pubrock
 #EXTINF:-1,Pump
@@ -2464,8 +2460,6 @@ https://nashe1.hostingradio.ru/ultra-256
 #EXTINF:-1,Radio Uniton
 https://online.uniton.ru/uniton/started_at_1781438719135
 #EXTINF:-1,Radio Vanya
-https://omskfm.ru:8443/881-128.mp3
-#EXTINF:-1,Radio Vanya
 http://icecast-radiovanya.cdnvideo.ru/radiovanya
 #EXTINF:-1,Radio Vesna (Smolensk)
 http://91.203.176.214:8000/vesnafm
@@ -2505,10 +2499,6 @@ https://radiorecord.hostingradio.ru/techno96.aacp
 http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_192kbps
 #EXTINF:-1,RadioSpinner - Buddha Bar Chill -om
 https://statics-v3.streema.com/static/audios/sample.ea78c3d52389.mp3
-#EXTINF:-1,Radonezh
-http://icecast.radonezh.cdnvideo.ru:8000/rad128
-#EXTINF:-1,Radonezh
-https://icecast-radonezh.cdnvideo.ru/rad128
 #EXTINF:-1,RapCap - Healing
 http://213.141.131.10:8002/healing
 #EXTINF:-1,RCMdeep
@@ -2569,14 +2559,10 @@ http://air4.amgradio.ru/RemixFM
 https://replaynewsru.ice.infomaniak.ch/replaynewsru-128.mp3
 #EXTINF:-1,RES: REWIND
 https://res.lirz.ru/listen/rewind/radio.mp3
-#EXTINF:-1,RES: Rewind
-https://cst.res.ad/rw320
 #EXTINF:-1,retro
 https://retro.hostingradio.ru:8043/retro256.mp3
 #EXTINF:-1,Retrowave.One Radio
 http://77.108.192.88:8000/stream
-#EXTINF:-1,REVOLUTION Radio
-https://revolutionradio.ru:8443/live.mp3
 #EXTINF:-1,Riddim Dubstep
 http://79.111.119.111:8000/riddimdubstep
 #EXTINF:-1,Road Radio 91.2

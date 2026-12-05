@@ -21,8 +21,6 @@ https://stream.100p.nl/web02_mp3
 http://server-27.stream-server.nl:8192/stream
 #EXTINF:-1,192 Radio Nederland
 http://server-27.stream-server.nl:8192/192radio
-#EXTINF:-1,192 Radio Veronica
-http://server-14.stream-server.nl:8030/
 #EXTINF:-1,192 Radio Veronica - Goed idee
 https://192radio.stream-server.nl/stream
 #EXTINF:-1,1Achterhoek
@@ -87,6 +85,8 @@ https://stream.90sa.live/90s-alive.mp3
 https://mediaserv68.live-streams.nl:18007/stream
 #EXTINF:-1,A.D.M. Hardstyle Radio
 http://kathy.torontocast.com:2450/stream
+#EXTINF:-1,A1 Radio
+https://www.a1mediagroep.nl/a1radio_256
 #EXTINF:-1,A1Lounge
 http://radio.a1lounge.com/
 #EXTINF:-1,Aalburg FM
@@ -315,28 +315,34 @@ https://caster04.streampakket.com/proxy/8031/stream
 https://i2.cdn.jetstre.am:8000/sz=RCOLiveWebradio=mp3-192?token=574b9ab1904fb5420aa2eaeae31feff2&time=6703887c
 #EXTINF:-1,Concertzender
 http://streams.greenhost.nl:8080/live
-#EXTINF:-1,Concertzender - De Gehoorde Stilte
-http://streams.greenhost.nl:8080/gehoordestilte
-#EXTINF:-1,Concertzender Crosslinks
-http://streams.greenhost.nl:8080/pop
-#EXTINF:-1,Concertzender Filmmuziek
-http://streams.greenhost.nl:8080/film
-#EXTINF:-1,Concertzender Folk it!
-http://streams.greenhost.nl:8080/folkit
-#EXTINF:-1,Concertzender Geen dag zonder Bach
-http://streams.greenhost.nl:8080/bach
+#EXTINF:-1,Concertzender Baroque
+http://streams.greenhost.nl:8080/barok
 #EXTINF:-1,Concertzender Gregoriaans
 http://streams.greenhost.nl:8080/gregoriaans
+#EXTINF:-1,Concertzender Jazz
+http://streams.greenhost.nl:8080/jazz
 #EXTINF:-1,Concertzender Jazznotjazz
 http://streams.greenhost.nl:8080/jazznotjazz
+#EXTINF:-1,ConcertZender Klassieke Muziek
+http://streams.greenhost.nl:8080/klassiek
+#EXTINF:-1,Concertzender Nieuwe Muziek
+http://streams.greenhost.nl:8080/nieuwemuziek
 #EXTINF:-1,Concertzender November Music
 http://streams.greenhost.nl:8080/novembermusic
 #EXTINF:-1,Concertzender Oude Muziek
 http://streams.greenhost.nl:8080/oudemuziek
+#EXTINF:-1,Concertzender Raakvlakken
+http://streams.greenhost.nl:8080/raakvlakken
 #EXTINF:-1,Concertzender Radiophonics
 http://streams.greenhost.nl:8080/radiophonics
+#EXTINF:-1,Concertzender Utrecht Muziek
+http://streams.greenhost.nl:8080/vredenburg
+#EXTINF:-1,Concertzender Wereldmuziek
+http://streams.greenhost.nl:8080/wereldmuziek
 #EXTINF:-1,Cool Dance Radio
 https://stream.cooldanceradio.com/stream1/stream.mp3
+#EXTINF:-1,Cool Radio Station no ads
+https://live.omroeplingewaard.nl/flac
 #EXTINF:-1,Country Station
 https://stream.amghosting.com/listen/countrystation/country.mp3
 #EXTINF:-1,Crazy Raccoon
@@ -619,6 +625,8 @@ https://eu-player-redirect.streamtheworld.com/api/livestream-redirect/GPRCLASSIC
 https://eu-playerservices.streamtheworld.com/api/livestream-redirect/GPRDANCEAAC.aac?lsid=app%3Abrowser-1711892652042l1lq6akqk
 #EXTINF:-1,Grandprix radio - http
 http://playerservices.streamtheworld.com/api/livestream-redirect/GRAND_PRIX_RADIO.mp3
+#EXTINF:-1,Groeistad Radio
+http://213.202.241.176:8564/stream
 #EXTINF:-1,Grolloo Radio
 https://uk1.streamingpulse.com/ssl/grollooradio
 #EXTINF:-1,Groot Nieuws Radio
@@ -677,8 +685,6 @@ http://stream.laut.fm/hardstylefm
 https://mediaserv33.live-streams.nl:8056/stream
 #EXTINF:-1,Heimatradio.nl
 https://live.heimatradio.nl/stream
-#EXTINF:-1,Henk's Streaming Audio.
-https://home.henksplace.nl:8443/HSA
 #EXTINF:-1,Het Noorder Geluid
 https://stream01.dns-cloud.nl:8004/stream
 #EXTINF:-1,Hete Hits
@@ -891,6 +897,8 @@ https://streams.automates.media/jumboradio
 http://eu8.fastcast4u.com:3296/stream
 #EXTINF:-1,jungletrain.net - 24/7 drum and bass
 https://stream.josh-hill.nl:8000/?v=1795616123212
+#EXTINF:-1,K-Rock Europe
+https://s12.myradiostream.com/7958/listen.mp3
 #EXTINF:-1,Kaas FM
 https://kaas-fm.radiocult.fm/stream
 #EXTINF:-1,KBC Radio
@@ -1079,6 +1087,8 @@ https://mixperfectradio.nl:9443/stream
 https://mixperfectradio.nl:9443/stream
 #EXTINF:-1,MixPerfect Radio
 https://mixperfectradio.nl:9443/stream
+#EXTINF:-1,MixStream Radio - Nederlandstalig
+https://radio.mixstream.nl/nl.mp3
 #EXTINF:-1,ML5 Radio
 https://mediacp.audiostreamen.nl:2000/stream/8182
 #EXTINF:-1,Moonlight-Radio
@@ -1129,8 +1139,6 @@ https://stream.noderunnersradio.com/stream
 https://a2.asurahosting.com:7890/radio.mp3
 #EXTINF:-1,Noise Radio
 https://a2.asurahosting.com:7890/radio.mp3?refresh=1769858154192
-#EXTINF:-1,Non-Stop Cobra Team
-https://server-67.stream-server.nl:8496/relay
 #EXTINF:-1,Noordkop Centraal
 https://radiostreams.noordkopcentraal.nl:9443/noordkop
 #EXTINF:-1,Noordvaarder instrumental
@@ -1601,10 +1609,14 @@ http://22713.live.streamtheworld.com/TLPSTR16_SC
 http://28973.live.streamtheworld.com/TLPSTR21_SC
 #EXTINF:-1,Radio 794
 https://ats.jammfm.nl:20080/radio794/
+#EXTINF:-1,Radio 80
+https://nlpo.stream.vip/rtv80/mp3-192/nlpo
 #EXTINF:-1,Radio 80 (Nonstop)
 http://81.169.251.143:7900/live
 #EXTINF:-1,Radio 954
 https://mediaserv33.live-streams.nl:8113/stream
+#EXTINF:-1,Radio A-FM
+https://nlpo.stream.vip/radioafm/mp3-192/nlpo.stream.vip/
 #EXTINF:-1,Radio Aa en Hunze
 https://icecast.radioenhunze.nl/stream
 #EXTINF:-1,Radio Aalsmeer
@@ -1719,8 +1731,6 @@ https://stream.radiogfm.nl:8200/high.aac
 https://d2od87akyl46nm.cloudfront.net/icecast/omroepgelderland/radiogelderland
 #EXTINF:-1,Radio Golfbreker
 http://149.202.83.114:8240/stream
-#EXTINF:-1,Radio Goud van oud
-http://server-23.stream-server.nl:8118/stream
 #EXTINF:-1,Radio Grensland
 https://digistreamer.nl:8030/radio.mp3
 #EXTINF:-1,Radio Halloo
@@ -2037,8 +2047,6 @@ https://caster04.streampakket.com/proxy/8009/stream
 https://azuraserv3.live-streams.nl/listen/relentless_grace_radio/radio.mp3
 #EXTINF:-1,REPLAY NEWS - Nederlands
 https://replaynewsnl.ice.infomaniak.ch/replaynewsnl-128.mp3
-#EXTINF:-1,Revival FM
-https://stream.wildfm.nl/RevivalFM
 #EXTINF:-1,RFM Radio (NL)
 http://77.165.92.45:8000/audio.mp3
 #EXTINF:-1,RHYTHM 21 Zwolle
@@ -2141,6 +2149,8 @@ https://live.schlager.nl/schlagernl
 https://caster05.streampakket.com/proxy/jeroen15?mp=%2Fstream
 #EXTINF:-1,Seven FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/SEVENFM_SC
+#EXTINF:-1,SFM
+https://az11.yesstreaming.net:8770/live
 #EXTINF:-1,SH Radio
 https://cc6.beheerstream.com/proxy/shradio?mp=/stream;listen.pls
 #EXTINF:-1,Shine Radio
@@ -2231,8 +2241,6 @@ http://streaming.slam.nl/web11_aac
 https://stream1.slowradio.com/
 #EXTINF:-1,Slow Radio Gold
 https://stream11.slowradio.com/
-#EXTINF:-1,SmelneFM
-https://smelnefm_icecast.streampartner.nl/live
 #EXTINF:-1,SmileFM
 https://streaming.live365.com/a93730
 #EXTINF:-1,Smooth
@@ -2437,11 +2445,3 @@ https://mscp2.live-streams.nl:8122/radio
 https://nlpo.stream.vip/vughtseomroep/mp3-192/nlpo.stream.vip/
 #EXTINF:-1,Wagenbergtotaal
 https://server-28.stream-server.nl:8826/stream
-#EXTINF:-1,Waterland Radio
-https://waterlandradio.beheerstream.nl:7020/stream
-#EXTINF:-1,Waterland Radio (320k)
-https://loa.beheerstream.nl:8034/stream
-#EXTINF:-1,Waterstad FM
-https://stream.waterstadfm.nl/waterstadfm
-#EXTINF:-1,Waterstad FM
-http://stream.waterstadfm.nl/waterstadfm

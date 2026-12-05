@@ -57,6 +57,8 @@ http://ice.abradio.cz:8000/citymi128.mp3
 https://icecast8.play.cz/classic128.mp3
 #EXTINF:-1,Classic Praha
 http://icecast8.play.cz/classic128.mp3
+#EXTINF:-1,Club
+http://sc.ipip.cz:7996/stream
 #EXTINF:-1,COLOR Music Radio
 https://icecast8.play.cz/color128.mp3
 #EXTINF:-1,Comedy Club R@dio DIANA
@@ -287,10 +289,14 @@ https://cz.radio-streamhosting.com:8443/metalheartradio128mp3
 http://ice.abradio.cz/metalomanie128.mp3
 #EXTINF:-1,Mňau TV
 https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8
+#EXTINF:-1,MOBILE ONE
+https://mobile-one-audio-staging.up.railway.app/live/mobile-one/index.m3u8
 #EXTINF:-1,MUSIC BOX CLASSIC
 https://dash2.antik.sk/live/mb_classic/index.m3u8
 #EXTINF:-1,Music Dreamer
 https://icecast9.play.cz/music-dreamer.mp3
+#EXTINF:-1,Netro Life Radio 100,8 FM
+https://icecast9.play.cz/netro-life-radio.mp3
 #EXTINF:-1,no name
 http://12901.cloudrad.io:9306/live
 #EXTINF:-1,Óčko

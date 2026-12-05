@@ -177,6 +177,8 @@ https://www.ayuntamientodeazuaga.es:8443/radioazuagafm
 https://azura5.emisiononline.es:8000/azulfm986
 #EXTINF:-1,Babyradio Cuentos Infantiles
 https://srv6022.dns-lcinternet.com:8049/stream
+#EXTINF:-1,Babyradio España
+https://26313.live.streamtheworld.com:443/SAM04AAC34_SC
 #EXTINF:-1,Babyradio Latinoamérica
 https://14223.live.streamtheworld.com:443/SAM04AAC33_SC
 #EXTINF:-1,Babyradio Nanas
@@ -639,6 +641,8 @@ https://wecast-bl01.flumotion.com/copesedes/gerona.mp3
 https://wecast-bl01.flumotion.com/copesedes/laspalmas.mp3
 #EXTINF:-1,Cope Granada
 http://flucast13-h-cloud.flumotion.com/cope/net1.mp3
+#EXTINF:-1,COPE Granada-Sta.Fe
+https://granada-copesedes-rrcast.flumotion.com/copesedes/granada-low.mp3
 #EXTINF:-1,COPE Guadalajara
 https://wecast-bl01.flumotion.com/copesedes/guadalajara.mp3
 #EXTINF:-1,COPE Guadix
@@ -693,6 +697,8 @@ https://wecast-bl01.flumotion.com/copesedes/pamplona.mp3
 https://s37.derstream.net/cope_pirineos.mp3
 #EXTINF:-1,COPE Pontevedra
 https://wecast-bl01.flumotion.com/copesedes/pontevedra.mp3
+#EXTINF:-1,Cope Puertollano
+http://copepuertollano.ddns.me:8000/stream
 #EXTINF:-1,COPE Radio Sureste
 https://sonic.mediatelekom.net/8538/live
 #EXTINF:-1,COPE Ribadeo
@@ -741,8 +747,6 @@ https://eu1.lhdserver.es:9169/stream
 https://wecast-bl01.flumotion.com/copesedes/zaragoza.mp3
 #EXTINF:-1,copealhama
 https://eu1.lhdserver.es:3197/stream
-#EXTINF:-1,copesal
-https://salamanca-copesedes-rrcast.flumotion.com/copesedes/salamanca-low.mp3
 #EXTINF:-1,Corazón FM 89.2
 https://stream2.emisorasmusicales.net/listen/corazon_fm/corazonfm.mp3
 #EXTINF:-1,Costa Blanca FM
@@ -907,6 +911,10 @@ https://axarquia.emisiononline.es/radio/8000/radio.mp3
 https://livestreaming3.esradio.fm/stream64.mp3
 #EXTINF:-1,ES RADIO LAS PALMAS 91.1
 http://uk1.streamingpulse.com:7039/stream
+#EXTINF:-1,Esencia Radio
+http://stream.zenolive.com/qaxnuxap0rquv
+#EXTINF:-1,Esencia Radio Tres Cantos
+http://stream.zenolive.com/51nrp77pbsquv
 #EXTINF:-1,Espacio 4 FM
 https://stream.zeno.fm/fz0bc82wn0hvv
 #EXTINF:-1,Espacio4FM
@@ -1067,8 +1075,6 @@ http://stream.zeno.fm/h60er015v68uv
 http://stream.zeno.fm/gzaf75yevceuv
 #EXTINF:-1,FRONTERA RADIO
 https://relay.stream.enacast-cloud.com:30284/fronteraradioHD.mp3
-#EXTINF:-1,GameOver Music Radio
-https://gameover-radio.com:8000/gameover-radio
 #EXTINF:-1,Gaymas Maspalomas
 https://escucha.calima.fm/cero
 #EXTINF:-1,Gaztea Irratia
@@ -1283,6 +1289,8 @@ https://radio.josema.zapto.org:8443/listen/msx/radio
 https://radio.josema.zapto.org:8443/listen/retro/radio
 #EXTINF:-1,K-Rock Europe
 http://tv.radiohosting.online:8982/stream
+#EXTINF:-1,K-Rock Europe
+http://s12.myradiostream.com:7958/stream
 #EXTINF:-1,KAIBO RADIO
 https://ibizasonica.streaming-pro.com:8013/kaiboradio
 #EXTINF:-1,Kairos FM
@@ -1371,6 +1379,8 @@ https://server2.ejeserver.com:8400/stream
 https://sunaer-stream.com:7113/LA_MUEVE_CADENA_HD
 #EXTINF:-1,La Patrona 102.9 FM
 https://lapatrona-zikoxweb2.radioca.st/stream
+#EXTINF:-1,LA PENCA RADIO FM
+http://82.145.63.6:5746/stream
 #EXTINF:-1,La Plana Ràdio
 https://enacast.com/laplanaradio/streams/HD
 #EXTINF:-1,La Que Suena
@@ -1711,8 +1721,6 @@ https://usa3.lhdserver.es:8199/stream?type=.mp3
 https://pr1cen101.emisionlocal.com/proxy/ondabierzo?mp=/stream
 #EXTINF:-1,Onda Cádiz Radio
 https://ondacadiztv.es:30443/ocr/directo_radio/playlist.m3u8
-#EXTINF:-1,Onda Capital
-https://server1.radiocast.es/listen/onda_capital/capitalweb
 #EXTINF:-1,Onda Cero (Eventos 1)
 https://atres-live.ondacero.es/live/ondaceroeventos1/bitrate_1.m3u8
 #EXTINF:-1,Onda Cero A Coruña
@@ -2253,6 +2261,8 @@ https://radio.eduneu.eu/hls/radio1/live.m3u8
 https://radio.eduneu.eu:8020/radio.mp3
 #EXTINF:-1,Radio El Palmar
 http://topradio.one:8027/autodj
+#EXTINF:-1,Radio El Roi
+https://radio.radioelroi.com/listen/radio_elroi/radio.mp3
 #EXTINF:-1,Ràdio el Vendrell
 https://enacast.com/rtvelvendrell/streams/SD
 #EXTINF:-1,Radio en Yecla
@@ -2345,10 +2355,14 @@ http://stream.zeno.fm/ra4a8ebe0rhvv
 https://s5.radio.co/s58f5759a4/listen
 #EXTINF:-1,Radio Hostafrancs 
 https://radiohostafrancs.cat/directe.mp3
+#EXTINF:-1,Radio Humor FM
+https://stream.radiohumorfm.com/stream
 #EXTINF:-1,Radio Ibizing
 https://a8.asurahosting.com:6850/radio.mp3
 #EXTINF:-1,Ràdio Igualada
 https://srv7031.dns-lcinternet.com/8024/stream
+#EXTINF:-1,Radio Ilíberis
+https://streaming2.elitecomunicacion.es:8074/stream?type=.mp3
 #EXTINF:-1,Radio Inter
 https://radioserver12.profesionalhosting.com/proxy/pkg156993/stream
 #EXTINF:-1,Radio Intercontinental - Madrid
@@ -2419,6 +2433,8 @@ https://radiolinguas.eu:8001/radiolinguas
 https://stream.serviciospararadios.es/radio/8310/litoralfm.mp3
 #EXTINF:-1,Ràdio Litoral Oro
 https://stream.serviciospararadios.es/listen/litoral_oro/litoral-oro.mp3
+#EXTINF:-1,Ràdio Llançà
+https://relay.stream.enacast-cloud.com:40323/radiollancaHD.mp3
 #EXTINF:-1,Radio Logroño
 https://stream.zeno.fm/19buxw48djlvv
 #EXTINF:-1,Radio Luna Ser
@@ -2503,6 +2519,8 @@ http://142.4.219.8:8350/stream
 https://enacast.com/radiomolinsderei/streams/HD
 #EXTINF:-1,Ràdio Molins de Rei
 http://streaming.enantena.com:8000/radiomolins.mp3
+#EXTINF:-1,Ràdio Mollet
+http://streaming.enantena.com:8000/radiomollet56.mp3
 #EXTINF:-1,Radio Monóvar
 https://radioserver12.profesionalhosting.com/proxy/pkg155112/stream
 #EXTINF:-1,Ràdio Montblanc
@@ -2609,6 +2627,8 @@ http://streaming.enantena.com:8000/radiopremiademar128.mp3
 https://cdn-rtpa.watchity.net/wct-3545e416-1a16-44b5-b0db-481136ecacc9/continuous/7be5c015-1da2-4927-a49b-8d232faa69be/radio/index.m3u8
 #EXTINF:-1,Radio Puebla
 https://server10.emitironline.com:9321/
+#EXTINF:-1,Radio Puerto
+https://enacast.com/radiopuerto/streams/HD
 #EXTINF:-1,Ràdio Puig-reig
 https://enacast.com/puigreig/streams/SD
 #EXTINF:-1,Radio QK
@@ -2705,6 +2725,8 @@ https://centova.streamrdm.com:4449/stream
 http://streaming2.elitecomunicacion.es:8202/;
 #EXTINF:-1,Radio Studio 88 Cantabria
 https://hisparadio.duckdns.org/stream/2/stream.mp3
+#EXTINF:-1,Radio Surco Tomelloso
+https://carina.streamerr.co:8032/surco
 #EXTINF:-1,Radio Taberna
 http://stream.zeno.fm/7h0bc4fb5tqvv
 #EXTINF:-1,Ràdio Tàrrega
@@ -2859,8 +2881,6 @@ https://stream.radiopermu.org/listen/radiopermu/radio.mp3
 http://server10.emitironline.com:9321/radio
 #EXTINF:-1,Radiosilenci
 https://enacast.com/radiosilenci/streams/HD
-#EXTINF:-1,RadioTop20 Terrassa
-https://app.sonicpanelradio.com/8448/stream
 #EXTINF:-1,RadioTop20.es
 https://sonic.sistemahost.es/8014/stream
 #EXTINF:-1,RadioVoz
@@ -2985,6 +3005,8 @@ https://stream.radio-pv.com/
 https://srv7031.dns-lcinternet.com/8044/stream
 #EXTINF:-1,RTV Mogán
 https://streaming.elitecomunicacion.cloud:8334/stream
+#EXTINF:-1,RTVCE
+https://5924d3ad0efcf.streamlock.net/ceutaradio/ceutaradiolive/playlist.m3u8
 #EXTINF:-1,RTVE 24h
 https://ztnr.rtve.es/ztnr/1694255.m3u8
 #EXTINF:-1,Rumba FM
@@ -3211,6 +3233,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/SER_VILLENA.mp
 https://playerservices.streamtheworld.com/api/livestream-redirect/SER_VITORIA.mp3
 #EXTINF:-1,SER Xàtiva
 https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_XATIVA.mp3
+#EXTINF:-1,SER Zaragoza
+https://zaragoza-copesedes-rrcast.flumotion.com/copesedes/zaragoza-low.mp3
 #EXTINF:-1,Sevilla FC Radio
 https://open.http.mp.streamamg.com/p/3001314/sp/300131400/playManifest/entryId/0_ye0b8tc0/format/applehttp/protocol/https/uiConfId/30026292/a.m3u8
 #EXTINF:-1,Shock FM

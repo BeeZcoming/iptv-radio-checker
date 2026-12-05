@@ -122,6 +122,8 @@ http://regiocast.streamabc.net/regc-80s80sdm4383853-mp3-192-4947593?sABC=6o0s672
 #EXTINF:-1,80s80s Wave
 http://streams.80s80s.de/wave/mp3-192/streams.80s80s.de/
 #EXTINF:-1,89.0 RTL
+https://stream.89.0rtl.de/live/mp3-128/surfmusik/
+#EXTINF:-1,89.0 RTL
 http://fhhalle.streamabc.net/fhhal-rtllive-mp3-256-6495671?sABC=6o0s9prr%230%236q8s7o7o3p7411o9n0871834qs5r90so%23qverxgyvaxUC&aw_0_1st.playerid=direktlinkHP&amsparams=playerid:direktlinkHP;skey:1796185326
 #EXTINF:-1,89.0 RTL - 2000er
 http://stream.89.0rtl.de/2000er/mp3-256
@@ -439,6 +441,12 @@ http://streams.bigfm.de/bigfm-hiphop-128-mp3
 http://streams.bigfm.de/bigfm-latinbeats-64-aac
 #EXTINF:-1,bigFM Latin Beats
 http://streams.bigfm.de/bigfm-latinbeats-128-mp3
+#EXTINF:-1,bigFM Mashup
+http://streams.bigfm.de/bigfm-mashup-128-mp3
+#EXTINF:-1,bigFM Mashup
+http://streams.bigfm.de/bigfm-mashup-128-aac
+#EXTINF:-1,bigFM Mashup
+http://streams.bigfm.de/bigfm-mashup-64-aac
 #EXTINF:-1,Bizwebradio
 http://us1.streamingpulse.com:7104/stream
 #EXTINF:-1,BMRADIO.DE - 24/7 The finest in Black Music
@@ -1603,12 +1611,16 @@ http://streams.regenbogen.de/rr-top40-64-aac
 http://streams.regenbogen.de/rr-unplugged-128-mp3
 #EXTINF:-1,Radio Regenbogen - Unplugged
 http://streams.regenbogen.de/rr-unplugged-64-aac
+#EXTINF:-1,Radio Regenbogen - Workout
+http://streams.regenbogen.de/rr-workout-64-aac
 #EXTINF:-1,Radio Regenbogen 100.4 Karlsruhe
 http://streams.regenbogen.de/rr-karlsruhe-64-aac
 #EXTINF:-1,Radio Regenbogen 101.1 Freiburg
 http://streams.regenbogen.de/rr-freiburg-64-aac
 #EXTINF:-1,Radio Regenbogen 102.8 Mannheim
 http://streams.regenbogen.de/rr-mannheim-64-aac
+#EXTINF:-1,Radio Regenbogen in the Mix
+http://streams.regenbogen.de/rr-inthemix-128-mp3
 #EXTINF:-1,radio rociana
 http://streaming.radiorociana.com:8000/;stream.mp3
 #EXTINF:-1,Radio Rur
@@ -1799,6 +1811,14 @@ https://listen.radioking.com/radio/230044/stream/273727
 http://streams.rsa-sachsen.de/rsa-live/mp3-192/mediaplayerrsa
 #EXTINF:-1,RTL -  Deutschlands Hit-Radio
 https://stream.rtlradio.de/rtl-de-national/mp3-128/surfmusikDE/
+#EXTINF:-1,RTL - Deutschlands Hit-Radio
+http://stream.rtlradio.de/rtl-de-national/mp3-192
+#EXTINF:-1,RTL - Deutschlands Hit-Radio
+http://stream.rtlradio.de/rtl-de-national/aac-64
+#EXTINF:-1,RTL - Deutschlands Hit-Radio / Regional
+http://stream.rtlradio.de/rtl-de-ukw/aac-64
+#EXTINF:-1,RTL - Deutschlands Hit-Radio / Regional
+http://stream.rtlradio.de/rtl-de-ukw/mp3-192
 #EXTINF:-1,RTL Radio Lëtzebuerg
 http://sc-rtllive.newmedia.lu/;stream.nvs
 #EXTINF:-1,RTS La Première
@@ -1819,26 +1839,6 @@ http://stream.laut.fm/satzentrale-deluxe
 http://stream.laut.fm/schallgrenzen
 #EXTINF:-1,Schattenspiel
 http://stream.laut.fm/schattenspiel
-#EXTINF:-1,SchlagerPlanet - 100% Best Of Karneval
-http://streams.schlagerplanetradio.com/karneval/mp3-192
-#EXTINF:-1,SchlagerPlanet - 100% Deutsch
-http://streams.schlagerplanetradio.com/deutsch/mp3-192
-#EXTINF:-1,SchlagerPlanet - 100% Roland Kaiser
-http://streams.schlagerplanetradio.com/kaiser/mp3-192
-#EXTINF:-1,SchlagerPlanet - 100% Schlager
-http://streams.schlagerplanetradio.com/schlager/mp3-192
-#EXTINF:-1,SchlagerPlanet - 100% Volksmusik
-http://streams.schlagerplanetradio.com/volksmusik/mp3-192
-#EXTINF:-1,SchlagerPlanet Radio - 100 % Best Of 2017
-http://streams.schlagerplanetradio.com/best16/mp3-192
-#EXTINF:-1,SchlagerPlanet Radio - 100% Andrea Berg
-http://streams.schlagerplanetradio.com/andrea/mp3-192
-#EXTINF:-1,SchlagerPlanet Radio - 100% Partyschlager
-http://streams.schlagerplanetradio.com/partyschlager/mp3-192
-#EXTINF:-1,SchlagerPlanet Radio - 100% Weihnachtsschlager
-http://streams.schlagerplanetradio.com/weihnachten/mp3-192
-#EXTINF:-1,SchlagerPlanet Radio - 100%Helene Fischer
-http://streams.schlagerplanetradio.com/hf/mp3-192
 #EXTINF:-1,Schranz.in
 http://schranz.in:8000/;stream/1
 #EXTINF:-1,Schranz.in - Hardtechno
@@ -1991,7 +1991,3 @@ http://virtualdjradio.com:8000/channel1.mp3/;
 http://webradio.vlr.dk/vlrkolding
 #EXTINF:-1,Vside-Radio
 http://boogie.vside-radio.com:7355/stream
-#EXTINF:-1,Wartburg-Radio - Offener Hörfunkkanal Eisenach e.V.
-http://tbradio.de/wartburgradio
-#EXTINF:-1,Wattwerker
-http://stream.dar.fm/108607

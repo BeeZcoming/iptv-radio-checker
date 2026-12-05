@@ -55,6 +55,8 @@ http://goldfm.cn:8000/goldfm
 http://funradio.cn:8000/funradio
 #EXTINF:-1,AsiaFM亚洲经典台
 https://lhttp.qingting.fm/live/5021912/64k.mp3
+#EXTINF:-1,AsiaFM亚洲音乐台
+https://lhttp.qingting.fm/live/4581/64k.mp3
 #EXTINF:-1,AsiaFM亚洲音乐台(新)
 https://live.xmcdn.com/live/764/64.m3u8
 #EXTINF:-1,AsiaFM郫都区综合广播
@@ -273,6 +275,8 @@ https://lhttp-hw.qtfm.cn/live/5022624/64k.mp3
 http://lhttp.qingting.fm/live/5022382/64k.mp3
 #EXTINF:-1,Fm891线上音乐台
 https://lhttp.qtfm.cn/live/20500215/64k.mp3
+#EXTINF:-1,FM93
+https://lhttp.qingting.fm/live/4522/64k.mp3
 #EXTINF:-1,FM97 舟山交通音乐广播
 https://lhttp.qingting.fm/live/1161/64k.mp3
 #EXTINF:-1,FM98.3如皋人民广播电台
@@ -329,10 +333,16 @@ https://lhttp.qingting.fm/live/1650/64k.mp3
 https://lhttp.qingting.fm/live/1646/64k.mp3
 #EXTINF:-1,Hk
 https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/master.m3u8
-#EXTINF:-1,HKI
-http://player4.juyun.tv/camera/158562106.m3u8
 #EXTINF:-1,Hong Kong Radio Community
 https://stream.hkcr.live/audio/stream.m3u8
+#EXTINF:-1,Hotse Music Radio
+http://live.hznet.tv:1935/live/live918/32K/tzwj_video.m3u8
+#EXTINF:-1,Hotse News Radio
+http://live.hznet.tv:1935/live/live875/32K/tzwj_video.m3u8
+#EXTINF:-1,Hotse Traffic Radio
+http://live.hznet.tv:1935/live/live948/32K/tzwj_video.m3u8
+#EXTINF:-1,Hotse TV-2 Public
+http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8
 #EXTINF:-1,house remix set2023
 https://stream.zeno.fm/seq238fmesytv
 #EXTINF:-1,https://satellitepull.cnr.cn/live/wxahjtgb/playlist.m3u8?wsSession=99789a08add4ecdbfe9421e3-173752435390509&wsIPSercert=74983ed8210fffe44d53c2a258bb9a5d
@@ -535,5 +545,3 @@ https://radio.universalhealthradio.org/uhr-zh.mp3
 http://ls.qingting.fm/live/1923.m3u8
 #EXTINF:-1,VOK 库尔勒梨城之声 FM105.3
 https://lhttp-hw.qtfm.cn/live/20212425/64k.mp3
-#EXTINF:-1,Wangtsing TV
-http://stream5.jlntv.cn/wq/sd/live.m3u8
