@@ -453,8 +453,6 @@ https://s1.slotex.pl:7146/stream
 http://cast.magicstreams.gr:9111/stream
 #EXTINF:-1,Norda FM
 http://ls.tkchopin.pl:1935/norda/nordafm_aac_128/playlist.m3u8
-#EXTINF:-1,Offradio Kraków
-http://stream4.nadaje.com:13332/offradiokrakow
 #EXTINF:-1,Pallotti.fm
 http://s1.slotex.pl:7074/stream
 #EXTINF:-1,Pallotyńskie Radio Ewangelizacyjne Pallotti.FM
@@ -847,12 +845,8 @@ http://graj.radiokolobrzeg.pl:8000/
 http://graj.radiokolobrzeg.pl:8000/;
 #EXTINF:-1,Radio Kolor
 https://stream.rcs.revma.com/zbq79057xd3vv
-#EXTINF:-1,Radio Kradów z Tarnowa
-http://stream3.nadaje.com:9118/radiokrakow
 #EXTINF:-1,Radio Krakow
 http://stream3.nadaje.com:9116/radiokrakow
-#EXTINF:-1,Radio Kraków - Sport
-http://stream3.nadaje.com:9128/radiokrakow
 #EXTINF:-1,Radio Kraków Kultura
 http://stream4.nadaje.com:9776/RKKultura
 #EXTINF:-1,Radio Krupski Młyn
@@ -1177,6 +1171,8 @@ https://s1.slotex.pl/shoutcast/7556/stream
 http://158.75.34.231:8000/sfera.mp3
 #EXTINF:-1,Radio Sierpc
 https://ssl-1.radiohost.pl:10700/stream
+#EXTINF:-1,Radio Silesia
+http://s1.slotex.pl:7926/
 #EXTINF:-1,Radio Silesia 96.2 FM
 https://s1.slotex.pl/shoutcast/7926/stream?sid=1
 #EXTINF:-1,Radio Slask
@@ -1239,8 +1235,6 @@ http://stream3.nadaje.com:8200/szczecinfm
 https://radiotangouno-online.pl/radio/8000/radio.mp3
 #EXTINF:-1,Radio Tatry
 http://stream.radiotatry.com:6820/radiotatry.mp3
-#EXTINF:-1,Radio TCZEW
-http://195.191.180.5:8000/live
 #EXTINF:-1,Radio TEN
 https://s5.radio.co/s96abd7aaf/listen
 #EXTINF:-1,Radio ThomCarst
@@ -1767,6 +1761,8 @@ https://bcast.vigormultimedia.com:48888/sjcompl64aac
 http://s1.slotex.pl:7494/
 #EXTINF:-1,Spinacz
 http://cinemamovies.pl:8563/
+#EXTINF:-1,Stacja EsaidFM
+https://smartstream.myautodj.com:8092/stream
 #EXTINF:-1,Strefa FM
 http://play.strefa.fm:8000/strefa.mp3
 #EXTINF:-1,Studenckie Radio Żak Politechniki Łódzkiej

@@ -181,6 +181,8 @@ https://azuracast.ssl-stream.com/radio/8050/64AAC+.mp3
 http://azuracast.ssl-stream.com/radio/8050/256.mp3
 #EXTINF:-1,80s Forever - We Keep The 80s Alive
 https://premium.shoutcastsolutions.com/radio/8050/256.mp3
+#EXTINF:-1,80s Forever Radio - We Keep The 80s Alive
+https://s2.ssl-stream.com/listen/80s_forever/256.mp3
 #EXTINF:-1,80s Forever Radio - We Keep The 80s Alive  (2. Stream)
 https://s2.ssl-stream.com/listen/80s_forever/64.aac
 #EXTINF:-1,A Fine Jazz Gumbo Radio
@@ -599,10 +601,56 @@ http://stream.radio1.ch/128k.m3u
 https://stream.radio1.ch/128k
 #EXTINF:-1,Radio 1 Zürich
 https://stream.radio1.ch/128k?utm_source=chatgpt.com
+#EXTINF:-1,Radio 24
+https://stream.streambase.ch/radio24/mp3-192/direct/
+#EXTINF:-1,Radio 24 2000er Hits
+https://stream.streambase.ch/2000er/mp3-192/
+#EXTINF:-1,Radio 24 2010er Hits
+https://stream.streambase.ch/2010er/mp3-192/
+#EXTINF:-1,Radio 24 60er Hits
+https://stream.streambase.ch/60er/mp3-192/
+#EXTINF:-1,Radio 24 70er Hits
+https://stream.streambase.ch/70er/mp3-192/
+#EXTINF:-1,Radio 24 80er Hits
+https://stream.streambase.ch/80er/mp3-192/
+#EXTINF:-1,Radio 24 90er Hits
+https://stream.streambase.ch/90er/mp3-192/
+#EXTINF:-1,Radio 24 ABBA
+https://stream.streambase.ch/abba/mp3-192/
+#EXTINF:-1,Radio 24 Beatles
+https://stream.streambase.ch/beatles/mp3-192/
+#EXTINF:-1,Radio 24 Bon Jovi
+https://stream.streambase.ch/bonjovi/mp3-192/
+#EXTINF:-1,Radio 24 Charts
+https://stream.streambase.ch/charts/mp3-192/
+#EXTINF:-1,Radio 24 Coldplay
+https://stream.streambase.ch/coldplay/mp3-192/
+#EXTINF:-1,Radio 24 Ed Sheeran
+https://stream.streambase.ch/edsheer/mp3-192/
+#EXTINF:-1,Radio 24 Hot
+https://stream.streambase.ch/fm1hot/mp3-192/
+#EXTINF:-1,Radio 24 Michael Jackson
+https://stream.streambase.ch/jackson/mp3-192/
+#EXTINF:-1,Radio 24 Pink
+https://stream.streambase.ch/pink/mp3-192/
+#EXTINF:-1,Radio 24 Queen
+https://stream.streambase.ch/queen/mp3-192/
+#EXTINF:-1,Radio 24 Shape
+https://stream.streambase.ch/r24shape/mp3-192/
+#EXTINF:-1,Radio 24 Sommer-Hits
+https://stream.streambase.ch/sommer/mp3-192/
+#EXTINF:-1,Radio 24 Taylor Swift
+https://stream.streambase.ch/rollings/mp3-192/
+#EXTINF:-1,Radio 24 Tina Turner
+https://stream.streambase.ch/TinaT/mp3-192/
 #EXTINF:-1,Radio 2Go
 https://uksoutha.streaming.broadcast.radio/radio2go
 #EXTINF:-1,Radio 2Go
 https://uksoutha.streaming.broadcast.radio:15830/radio2go
+#EXTINF:-1,Radio 32
+https://stream.streambase.ch/radio32/mp3-192/chmedia-today-web
+#EXTINF:-1,Radio 32 Goldies
+https://stream.streambase.ch/r32goldies/mp3-192/direct/
 #EXTINF:-1,Radio 3D
 https://stream.laut.fm/radio3d
 #EXTINF:-1,Radio 3FACH
@@ -635,6 +683,8 @@ https://stream.streambase.ch/LoveRelx/mp3-192/
 https://stream.streambase.ch/b1party/mp3-192/
 #EXTINF:-1,Radio Bollwerk
 https://radio.radio-bollwerk.ch/listen/radio_bollwerk/radio.mp3
+#EXTINF:-1,Radio Bus
+https://radiobus.ice.infomaniak.ch/radiobus-high.mp3
 #EXTINF:-1,Radio Canal 3
 https://stream.canal3.ch/live/mp3-192/radiobrowser/
 #EXTINF:-1,Radio Chablais
@@ -1171,6 +1221,8 @@ https://stream.srg-ssr.ch/srgssr/srf4news/mp3/128
 https://audiokanzlei.ice.infomaniak.ch/audiokanzlei-128.mp3
 #EXTINF:-1,Sunradio - Best international Music
 http://87.237.169.24:8000/live
+#EXTINF:-1,Sunshine Radio (Switzerland)
+https://stream.streambase.ch/rsunshine/mp3-192/chmedia-radio-web/1699795900047_8633080
 #EXTINF:-1,Superyachtradio
 https://stream.radio.co/s43a403d3a/listen
 #EXTINF:-1,Swiss Biker Week
@@ -1217,8 +1269,6 @@ https://toxicfm.ice.infomaniak.ch/toxicfm-128.mp3
 http://toxicfm.ice.infomaniak.ch/toxicfm-128.mp3
 #EXTINF:-1,toxic.fm
 http://toxicfm.ice.infomaniak.ch/toxicfm-128
-#EXTINF:-1,TRANSITION RADIO
-https://a9.asurahosting.com/listen/transition_radio/radio.mp3
 #EXTINF:-1,Trasformatorio
 https://radio.dyne.org/trasformatorio-archives.mp3
 #EXTINF:-1,Traxx FM - Ambient
