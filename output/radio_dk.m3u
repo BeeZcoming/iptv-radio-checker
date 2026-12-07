@@ -159,6 +159,8 @@ https://drliveradio1.akamaized.net/hls/live/2097651/p5bornholm/masterab.m3u8
 https://live-icy.dr.dk/A/A26H.mp3
 #EXTINF:-1,DR P5 Esbjerg (AAC)
 https://drliveradio1.akamaized.net/hls/live/2097651/p5esbjerg/masterab.m3u8
+#EXTINF:-1,DR P5 Esbjerg AAC 320 kbps
+https://drliveradio2.akamaized.net/hls/live/2118698/p5esbjerg/playlist-320000.m3u8
 #EXTINF:-1,DR P5 Fyn
 https://live-icy.dr.dk/A/A02H.mp3
 #EXTINF:-1,DR P5 Fyn (AAC)
@@ -241,6 +243,8 @@ https://hits1-audiomediaradio.radioca.st/hits1?dk=
 http://ca6.rcast.net:4058/;stream
 #EXTINF:-1,Julekanalen (Classic FM Jul)
 https://netradio.julekanalen.dk/julekanalen
+#EXTINF:-1,Kalaallit Nunaata Radioa
+https://knr.gl/radiolivestream
 #EXTINF:-1,København Jazz Radio 
 https://asima.out.airtime.pro:8000/radiojazzcopenhagen_a
 #EXTINF:-1,Limfjord Mix
@@ -273,6 +277,8 @@ http://fluo.muzaiko.saluton.dk:8000/radio.mp3
 http://s2.radio.co/s0f2948883/listen
 #EXTINF:-1,myROCK
 https://live-bauerdk.sharp-stream.com/myrock_dk_mp3
+#EXTINF:-1,Naestved Lokalradio
+https://solid67.streamupsolutions.com/proxy/wcwmpntf?mp=%2Fstream
 #EXTINF:-1,NM Server
 https://nm-server.stream.laut.fm/nm-server
 #EXTINF:-1,NMRadio
@@ -319,6 +325,8 @@ https://live-bauerdk.sharp-stream.com/radio100-premium_96.aac
 https://stream.radio10fm.dk/stream
 #EXTINF:-1,Radio 40plus
 http://stream.radiosolutions.dk/radio40plus
+#EXTINF:-1,Radio 7 Ravensburg
+https://streams.radio7.de/rv/mp3-192/web/
 #EXTINF:-1,Radio ABC
 http://netradio.radioabc.dk/
 #EXTINF:-1,Radio ABC
@@ -413,6 +421,8 @@ http://stream02.radioplayback.dk/stream
 https://stream02.radioplayback.dk/stream
 #EXTINF:-1,Radio Ringkøbing
 http://netradio.radioringkobing.dk:8000/;
+#EXTINF:-1,Radio Sabur
+https://dzemat.sabur.dk/radio/radio.mp3
 #EXTINF:-1,Radio Silkeborg
 https://radioserver.dk/silkeborg
 #EXTINF:-1,Radio Skive
@@ -517,5 +527,3 @@ https://stream.vinylhits.dk/vinylmp3
 http://stream.vinylhits.dk/vinylmp3
 #EXTINF:-1,VIPradio One World
 https://usa6.fastcast4u.com/proxy/vipradio_one?mp=%2F1
-#EXTINF:-1,Vox Pop
-http://stream.midlar.fo/voxpop-128

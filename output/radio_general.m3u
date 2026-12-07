@@ -121,6 +121,22 @@ http://regiocast.streamabc.net/regc-80s80sevent014441101-mp3-128-1407618?sABC=6o
 http://regiocast.streamabc.net/regc-80s80sdm4383853-mp3-192-4947593?sABC=6o0s672p%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1796171564
 #EXTINF:-1,80s80s Wave
 http://streams.80s80s.de/wave/mp3-192/streams.80s80s.de/
+#EXTINF:-1,89.0 RTL
+https://stream.89.0rtl.de/live/mp3-128/surfmusik/
+#EXTINF:-1,89.0 RTL
+http://fhhalle.streamabc.net/fhhal-rtllive-mp3-256-6495671?sABC=6o0s9prr%230%236q8s7o7o3p7411o9n0871834qs5r90so%23qverxgyvaxUC&aw_0_1st.playerid=direktlinkHP&amsparams=playerid:direktlinkHP;skey:1796185326
+#EXTINF:-1,89.0 RTL - 2000er
+http://stream.89.0rtl.de/2000er/mp3-256
+#EXTINF:-1,89.0 RTL - Chill Zone
+http://stream.89.0rtl.de/chill-zone/mp3-256
+#EXTINF:-1,89.0 RTL - Christmas
+http://stream.89.0rtl.de/christmas/mp3-256
+#EXTINF:-1,89.0 RTL - Club-EDM
+http://stream.89.0rtl.de/club-edm/mp3-256
+#EXTINF:-1,89.0 RTL - Deutsch Rap
+http://stream.89.0rtl.de/deutsch-rap/mp3-256
+#EXTINF:-1,89.0 RTL - Workout
+http://stream.89.0rtl.de/workout/mp3-256
 #EXTINF:-1,92.9 Radio Muelheim
 https://edge07.streamonkey.net/wf-radiomuelheim
 #EXTINF:-1,94,3 rs2 2000er
@@ -387,6 +403,8 @@ http://streams.bigfm.de/bigfm-nitroxedm-64-aac
 http://streams.bigfm.de/bigfm-groovenight-128-aac
 #EXTINF:-1,bigFM Groove Night
 http://streams.bigfm.de/bigfm-groovenight-64-aac
+#EXTINF:-1,bigFM Groove Night
+http://streams.bigfm.de/bigfm-groovenight-128-mp3
 #EXTINF:-1,bigFM Hip Hop
 http://streams.bigfm.de/bigfm-hiphop-64-aac
 #EXTINF:-1,bigFM Hip Hop
@@ -927,8 +945,6 @@ http://icefmrap.stream.laut.fm/icefmrap?uuid=7acb03cd-2d56-d5df-6cfe-7b33b756c18
 http://icefmrap.stream.laut.fm/icefmrap
 #EXTINF:-1,ido
 http://69.46.75.98/
-#EXTINF:-1,Idobi
-http://idobianthm.idobi.com/
 #EXTINF:-1,Illerkanal
 http://illerkanal.stream.laut.fm/illerkanal
 #EXTINF:-1,Illertal Fm
@@ -1333,22 +1349,6 @@ http://regiocast.streamabc.net/regc-radiobobsouthernrock8560476-mp3-192-3976810?
 http://stream.laut.fm/radio_boogie-woogie
 #EXTINF:-1,Radio Brent
 https://patmos.cdnstream.com/proxy/radiobre/?mp=/stream
-#EXTINF:-1,Radio Brocken - 90er
-http://stream.radiobrocken.de/90er/mp3-256
-#EXTINF:-1,Radio Brocken - Best of
-http://stream.radiobrocken.de/bestof/mp3-256
-#EXTINF:-1,Radio Brocken - Chart-Hits
-http://stream.radiobrocken.de/chart-hits/mp3-256
-#EXTINF:-1,Radio Brocken - Kinderzeit
-http://stream.radiobrocken.de/kinderzeit/mp3-256
-#EXTINF:-1,Radio Brocken - Lovesongs
-http://stream.radiobrocken.de/love/mp3-256
-#EXTINF:-1,Radio Brocken - Osthits
-http://stream.radiobrocken.de/osthits/mp3-256
-#EXTINF:-1,Radio Brocken - Ü30 Partymix
-http://stream.radiobrocken.de/partymix/mp3-256
-#EXTINF:-1,Radio Brocken - Weihnachtsradio
-http://stream.radiobrocken.de/weihnachtsradio/mp3-256
 #EXTINF:-1,Radio C
 http://online.radioc.ru:8000/radioc
 #EXTINF:-1,Radio Caprice - Big Bands
@@ -1775,14 +1775,16 @@ http://streams.rpr1.de/rpr-90er-64-aac
 http://streams.rpr1.de/rpr-90er-128-mp3
 #EXTINF:-1,RPR1.Country
 http://streams.rpr1.de/rpr-country-64-aac
+#EXTINF:-1,RPR1.Country
+http://streams.rpr1.de/rpr-country-128-mp3
 #EXTINF:-1,RPR1.Deutsch-Pop
 http://streams.rpr1.de/rpr-deutschpop-128-mp3
-#EXTINF:-1,RPR1.Deutsch-Pop
-http://streams.rpr1.de/rpr-deutschpop-64-aac
+#EXTINF:-1,RPR1.Heavy Metal
+http://streams.rpr1.de/rpr-metal-64-aac
 #EXTINF:-1,rpsfm2
 https://listen.radioking.com/radio/230044/stream/273727
-#EXTINF:-1,RSH Live
-http://streams.rsh.de/rsh-live/mp3-128/streams.rsh.de
+#EXTINF:-1,RTL -  Deutschlands Hit-Radio
+https://stream.rtlradio.de/rtl-de-national/mp3-128/surfmusikDE/
 #EXTINF:-1,RTL Radio Lëtzebuerg
 http://sc-rtllive.newmedia.lu/;stream.nvs
 #EXTINF:-1,RTS La Première
@@ -1807,6 +1809,8 @@ http://stream.laut.fm/schattenspiel
 http://schranz.in:8000/;stream/1
 #EXTINF:-1,Schranz.in - Hardtechno
 http://schranz.in:8000/stream
+#EXTINF:-1,Schwany 2
+https://schwany2schlager.hoamatwelle.de/
 #EXTINF:-1,Sequence FM
 http://163.172.37.18:8000/sequence-annecy.mp3
 #EXTINF:-1,Serenade Radio

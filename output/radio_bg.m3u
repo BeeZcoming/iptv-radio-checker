@@ -30,15 +30,21 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/AVTORADIOAAC_L
 #EXTINF:-1,Bad Rock Radio 1
 https://play-radio0.jump.bg:7028/live
 #EXTINF:-1,BadRock Classic Rock
+https://streams.badrockradio.net/classic-rock?station=badrock-classic-rock
+#EXTINF:-1,BadRock Classic Rock
 https://streams.badrockradio.net/classic-rock
 #EXTINF:-1,Badrock Golden Era
 https://streams.badrockradio.net/golden-era
 #EXTINF:-1,Badrock Hard & Heavy
 https://streams.badrockradio.net/hard-heavy
 #EXTINF:-1,BadRock Radio
+https://streams.badrockradio.net/national?station=badrock
+#EXTINF:-1,BadRock Radio
 https://radio.jump.bg:7028/live
 #EXTINF:-1,BadRock Radio
 https://streams.badrockradio.net/national
+#EXTINF:-1,BadRock Radio National
+https://streams.badrockradio.net/national?station=badrock-national
 #EXTINF:-1,BadRock Radio National
 https://radiocp.jump.bg/proxy/stan1?mp=/live
 #EXTINF:-1,Balkan Radio

@@ -41,6 +41,8 @@ http://media.srb-streaming.com:9078/stream
 http://176.9.30.66/cool64
 #EXTINF:-1,Cool Radio Serbia
 http://live.coolradio.rs/cool320
+#EXTINF:-1,Dah provincije
+https://stream.iradio.pro/proxy/radioforca?mp=/stream
 #EXTINF:-1,Dasko i Mladja
 http://172.105.250.193:8000/stream
 #EXTINF:-1,Decibel
@@ -89,8 +91,6 @@ http://91.228.254.72:7000/;stream.nsv
 http://91.228.254.72:8000/;stream.nsv
 #EXTINF:-1,Internet Radio Pingvin
 https://uzivo.radiopingvin.com/domaci1
-#EXTINF:-1,Ivanjički Radio
-https://redakcija-ivanjica.duckdns.org/
 #EXTINF:-1,Jack folk radio
 https://media.radioexs.com/stream/jackfolkradio
 #EXTINF:-1,Jack radio Varvarin
@@ -305,6 +305,8 @@ https://stream.playradio.rs:8443/urban.mp3
 https://radio.ndnlmusic.com/stream
 #EXTINF:-1,Potok Radio
 http://51.195.100.203:15895/;
+#EXTINF:-1,ProRadio Srbija
+https://stream.iradio.pro/proxy/proradio?mp=/stream
 #EXTINF:-1,Prvi radio Subotica
 https://prvionairsubotica-masterasfm.radioca.st/stream
 #EXTINF:-1,Prvi radio Užice

@@ -1161,8 +1161,6 @@ https://air.unmixed.ru/lradio256
 http://79.120.39.202:8000/leftfield
 #EXTINF:-1,Legend Fm
 https://legendfm.in/player/relaying.php
-#EXTINF:-1,Leopard Radio - A Spotty Sound
-http://radio-server.imfurry.ru:8000/iceleo192
 #EXTINF:-1,LFM
 https://s05.volnorez.com/live-app/900927
 #EXTINF:-1,LightRadio
@@ -1173,10 +1171,6 @@ http://s0.radioheart.ru:8000/like36tuner
 http://95.47.244.172:8000/live
 #EXTINF:-1,Lo-Fi
 http://79.111.14.76:8000/lo-fi
-#EXTINF:-1,loFi Радио
-http://live.lofiradio.ru:8000/lofi_mp3_320
-#EXTINF:-1,Lofi-1
-https://live.lofiradio.ru/lofi_mp3_128
 #EXTINF:-1,Love City 3D
 http://radio.lovecity3d.com:4100/stream
 #EXTINF:-1,love radio
@@ -1373,6 +1367,8 @@ http://213.141.131.10:8004/oceania
 https://s0.radioheart.ru:8000/office
 #EXTINF:-1,Oldies
 http://79.120.77.11:8000/oldies
+#EXTINF:-1,Omsk FM
+http://www.omskfm.ru:8000/881-128.mp3
 #EXTINF:-1,orchestre national de Russie
 https://rnor.ru/data/radioRNO/radio128.mp3
 #EXTINF:-1,Orthodox
@@ -1447,6 +1443,8 @@ https://a8.radioheart.io:9023/RH78131
 http://79.120.12.130:8000/progelectronic
 #EXTINF:-1,provodach
 https://station.waveradio.org/provodach
+#EXTINF:-1,Psy Radio
+http://cast.ru.eu.org/psy
 #EXTINF:-1,Pub Rock - Caprice Radio
 http://79.120.12.130:8000/pubrock
 #EXTINF:-1,Pump
@@ -2431,8 +2429,6 @@ https://stream1.radiord.ru:8000/live128.aac
 http://radio-holding.ru:9000/rus
 #EXTINF:-1,Radio Salyut
 http://stream.salyutfm.ru:8000/stream
-#EXTINF:-1,RADIO SARATOV MUSIC
-http://radiosaratovmusic.com:1060/stream
 #EXTINF:-1,Radio Sfera
 http://radio.radioshansonplus.com:8010/radio
 #EXTINF:-1,Radio Shanson Plus
@@ -2461,6 +2457,8 @@ https://radio.transmit.ru/listen/transmit/transmit_192.mp3
 https://nashe1.hostingradio.ru/ultra-256
 #EXTINF:-1,Radio Uniton
 https://online.uniton.ru/uniton/started_at_1781438719135
+#EXTINF:-1,Radio Vanya
+https://omskfm.ru:8443/881-128.mp3
 #EXTINF:-1,Radio Vanya
 http://icecast-radiovanya.cdnvideo.ru/radiovanya
 #EXTINF:-1,Radio Vesna (Smolensk)
@@ -2565,8 +2563,6 @@ https://res.lirz.ru/listen/rewind/radio.mp3
 https://retro.hostingradio.ru:8043/retro256.mp3
 #EXTINF:-1,Retrowave.One Radio
 http://77.108.192.88:8000/stream
-#EXTINF:-1,REVOLUTION Radio
-https://revolutionradio.ru:8443/live.mp3
 #EXTINF:-1,Riddim Dubstep
 http://79.111.119.111:8000/riddimdubstep
 #EXTINF:-1,Road Radio 91.2
@@ -2705,6 +2701,8 @@ http://segenswelle.de:8000/russisch
 https://seva.ru/radio/stream
 #EXTINF:-1,Sevastopol FM
 http://air6.amgradio.ru/SFM
+#EXTINF:-1,Shanson TV / Шансон ТВ
+https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/playlist.m3u8
 #EXTINF:-1,Shoot`em Up Radio Station
 https://stream.shmupradio.com/320
 #EXTINF:-1,Sideline FM
@@ -2863,5 +2861,3 @@ https://stream.cassiopeia-station.ru:1175/stream
 https://listen5.myradio24.com/nvolna
 #EXTINF:-1,VOLOSATOE RADIO (Eurodance)
 http://93.92.207.107:8008/euro.opus
-#EXTINF:-1,VostokFM-MSK
-https://air2.volna.top/VostokFM-MSK

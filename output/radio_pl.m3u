@@ -67,8 +67,6 @@ https://an.cdn.eurozet.pl/ant-web.mp3?t=1703697029993
 https://radio-arche.stream.laut.fm/radio-arche
 #EXTINF:-1,AWANGARDA.FM
 https://stream.zeno.fm/mf9ewmbuaq8uv
-#EXTINF:-1,AwiroFM
-https://s4.awiro.xyz/stream
 #EXTINF:-1,BayerFM
 https://streaming.radio5.com.pl:8888/bayerfm
 #EXTINF:-1,Beat City Gdańsk
@@ -159,8 +157,6 @@ https://stream.24dubstep.pl/listen/dubstep24h/live
 https://ssl-1.radiohost.pl:11250/stream
 #EXTINF:-1,Egida
 https://s3.slotex.pl:7536/;?type=http&nocache=57713
-#EXTINF:-1,El Radio
-http://kazpar.pl:8888/elradio_raw
 #EXTINF:-1,EL-Stacja
 http://radio.el-stacja.pl:8000/elstacja320.ogg
 #EXTINF:-1,EL-Stacja
@@ -293,8 +289,6 @@ https://grouaistream.com/radio.m3u8
 https://s3.slotex.pl/shoutcast/7496/stream
 #EXTINF:-1,Heimat
 http://s1.slotex.pl:7430/type=mp3
-#EXTINF:-1,Hero Radio (Poland)
-https://a2.asurahosting.com:6790/poland.mp3
 #EXTINF:-1,Hit radio
 http://51.255.8.139:9090/;
 #EXTINF:-1,Hitradio
@@ -309,8 +303,6 @@ http://zt01.cdn.eurozet.pl/zet-old.mp3?redirected=01
 https://s3.slotex.pl:7150/stream
 #EXTINF:-1,Idź Pod Prąd FM
 http://idzpodprad.out.airtime.pro:8000/idzpodprad_a
-#EXTINF:-1,Informatics Productions Radio
-http://radio.lttstore.pl:8000/radio
 #EXTINF:-1,Internetowe Radio Skoczow
 https://azuracast.radio.skoczow.pl/listen/radior1/radio.mp3
 #EXTINF:-1,Italo4you
@@ -453,6 +445,8 @@ https://s1.slotex.pl:7146/stream
 http://cast.magicstreams.gr:9111/stream
 #EXTINF:-1,Norda FM
 http://ls.tkchopin.pl:1935/norda/nordafm_aac_128/playlist.m3u8
+#EXTINF:-1,Offradio Kraków
+http://stream4.nadaje.com:13332/offradiokrakow
 #EXTINF:-1,Pallotti.fm
 http://s1.slotex.pl:7074/stream
 #EXTINF:-1,Pallotyńskie Radio Ewangelizacyjne Pallotti.FM
@@ -845,8 +839,12 @@ http://graj.radiokolobrzeg.pl:8000/
 http://graj.radiokolobrzeg.pl:8000/;
 #EXTINF:-1,Radio Kolor
 https://stream.rcs.revma.com/zbq79057xd3vv
+#EXTINF:-1,Radio Kradów z Tarnowa
+http://stream3.nadaje.com:9118/radiokrakow
 #EXTINF:-1,Radio Krakow
 http://stream3.nadaje.com:9116/radiokrakow
+#EXTINF:-1,Radio Kraków - Sport
+http://stream3.nadaje.com:9128/radiokrakow
 #EXTINF:-1,Radio Kraków Kultura
 http://stream4.nadaje.com:9776/RKKultura
 #EXTINF:-1,Radio Krupski Młyn
@@ -1235,6 +1233,8 @@ http://stream3.nadaje.com:8200/szczecinfm
 https://radiotangouno-online.pl/radio/8000/radio.mp3
 #EXTINF:-1,Radio Tatry
 http://stream.radiotatry.com:6820/radiotatry.mp3
+#EXTINF:-1,Radio TCZEW
+http://195.191.180.5:8000/live
 #EXTINF:-1,Radio TEN
 https://s5.radio.co/s96abd7aaf/listen
 #EXTINF:-1,Radio ThomCarst
@@ -1847,21 +1847,3 @@ https://stream.ujot.fm/
 https://ic2.smcdn.pl/6490-1.aac
 #EXTINF:-1,VirtualMix
 https://radio.castpol.pl:8060/radio
-#EXTINF:-1,VOX DJ Mix
-http://waw.ic.smcdn.pl/6020-1.mp3
-#EXTINF:-1,VOX FM
-http://ic2.smcdn.pl/3990-1.mp3
-#EXTINF:-1,VOX FM 128kbps
-https://pldm.one.pl/radio?url=https://www.eskago.pl/radio/vox-fm
-#EXTINF:-1,VOX FM BEST LISTA 
-http://ic1.smcdn.pl/6100-1.mp3
-#EXTINF:-1,VOX FM BEST LISTA
-https://ic1.smcdn.pl/6100-1.mp3
-#EXTINF:-1,VOX FM DISCO 90
-http://ic1.smcdn.pl/6170-1.mp3
-#EXTINF:-1,VOX FM DISCO PARTY
-http://ic1.smcdn.pl/6180-1.mp3
-#EXTINF:-1,VOX FM HIT 22
-http://ic1.smcdn.pl/6020-1.mp3
-#EXTINF:-1,VOX FM Polska
-https://ic2.smcdn.pl/3990-1.mp3

@@ -227,6 +227,8 @@ https://cast1.torontocast.com:4450/;?type=http&nocache=1745625391
 http://s2.voscast.com:9530/
 #EXTINF:-1,Absoluut FM
 https://absoluutfm.stream.laut.fm/absoluutfm
+#EXTINF:-1,Acadie Web Radio
+https://shout.acadiewebradio.ca:8004/stream
 #EXTINF:-1,Acton
 https://arcq.streamb.live/SB00261?ver=231837
 #EXTINF:-1,Addictive-50s
@@ -243,8 +245,6 @@ https://stream.radio.reorg.dev/listen/humour-en/radio.mp3
 https://radio.aimetalradio.com/stream.mp3?src=radiobrowser
 #EXTINF:-1,AI Metal Radio
 https://radio.aimetalradio.com/stream.mp3?src=radiobrowser&v=2
-#EXTINF:-1,Air
-https://goldenwest.leanstream.co/CFITFM-MP3?args=tunein_02
 #EXTINF:-1,Airtime
 https://wdjyfm.out.airtime.pro/wdjyfm_b
 #EXTINF:-1,Alberta Radio 
@@ -613,8 +613,6 @@ http://newcap.leanstream.co/CFCWFM
 https://newcap.leanstream.co/CFCWAM
 #EXTINF:-1,CFCY 95.1 Charlottetown, PE
 http://mbsradio.leanstream.co/CFCYFM-MP3
-#EXTINF:-1,CFCY 95.1 Charlottetown, PE
-https://mbsradio.leanstream.co/CFCYFM-MP3
 #EXTINF:-1,CFDA "Plaisir101.9"  Victoriaville, QC 
 https://14223.live.streamtheworld.com/CFDA_FM_SC
 #EXTINF:-1,CFDC 104.9 "Country 105" Shelburne, ON (MP3 Stream)
@@ -653,6 +651,8 @@ https://stream.statsradio.com:8142/stream
 https://goldenwest.leanstream.co/CFITFM
 #EXTINF:-1,CFIX-FM "Rouge FM 96.9" Saguenay, QC  
 https://26363.live.streamtheworld.com/CFIXFMAAC_SC
+#EXTINF:-1,CFJB-FM 95.7 "Rock 95" Barrie, ON
+https://cob-ais.leanstream.co/CFJBFM
 #EXTINF:-1,CFJU 90.1 "Route 17" Kedgewick, NB
 http://stream2.statsradio.com:8040/stream
 #EXTINF:-1,CFLN 97.9 "Big Land - Labrador's FM" Happy Valley-Goose Bay, NL
@@ -753,8 +753,6 @@ https://s15.myradiostream.com/:14808/stream.mp3?_=1
 https://rogers-hls.leanstream.co/rogers/tor680.stream/playlist.m3u8
 #EXTINF:-1,CFUV 101.9 University of Victoria, BC
 http://cfuv.streamon.fm:8000/CFUV-64k.aac
-#EXTINF:-1,CFUZ-FM 88.7 "Peach City Radio" Penticton, BC
-http://167.114.11.80:5073/peachcityradio
 #EXTINF:-1,CFVR "Mix 103.7" Fort McMurray, AB
 http://cfvr.streamon.fm/stream/CFVR-64k.aac
 #EXTINF:-1,CFWD 96.3 "CRUZ FM" Saskatoon, SK
@@ -811,8 +809,6 @@ https://stream.jpbgdigital.com/CHBW/HEAAC/48k/playlist.m3u8
 https://stream.jpbgdigital.com/CHBZ.m3u8
 #EXTINF:-1,CHCQ-FM 100.1 "Cool 100" Belleville, ON 
 https://torres-media.streamb.live/SB00159
-#EXTINF:-1,CHCR 102.9 / 104.5 FM "Canadian Homegrown Community Radio" Killaloe, Ontario
-https://canada1.reliastream.com/proxy/canadian?mp=/stream
 #EXTINF:-1,CHDI "Sonic 102.9" Edmonton, AB
 http://rogers-hls.leanstream.co:8000/rogers/edm1029.stream/48k/playlist.m3u8
 #EXTINF:-1,CHDR-FM "102.9 Rewind Radio" Cranbrook, BC  
@@ -1173,8 +1169,6 @@ https://ice5.securenetsystems.net/CIRV
 http://ec4.yesstreaming.net:1990/stream
 #EXTINF:-1,CIRX-FM 94.3 "The Goat" Prince George, BC 
 https://vistaradio.streamb.live/SB00066
-#EXTINF:-1,CISB 106.3 Sandy Bay, Manitoba
-https://cast5.my-control-panel.com/proxy/michell2/live
 #EXTINF:-1,CISF 107.7 "Pulse FM" Surrey, BC
 http://cisffm.streamon.fm/stream/CISFFM-48k.aac
 #EXTINF:-1,CISL "Sportsnet 650" Richmond, BC
@@ -1225,8 +1219,6 @@ http://ample-10.radiojar.com/21tqgmrvsbruv
 https://streams.radiomast.io/5fcb1172-3cfc-48e2-92d8-8ff86401c1bd
 #EXTINF:-1,CIWS-FM 102.9 "Whistle FM" Stoufville, ON  (alternative stream)
 https://audio-edge-qse4n.yyz.g.radiomast.io/5fcb1172-3cfc-48e2-92d8-8ff86401c1bd
-#EXTINF:-1,CIWV-FM "Wave 98.3" Vancouver, BC
-https://stream2.statsradio.com:8152/stream
 #EXTINF:-1,CIXF "Boom 101,1" Brooks, AB
 http://newcap.leanstream.co/CIXFFM
 #EXTINF:-1,CIXK "MIX 106.5" Owen Sound, ON
@@ -1271,8 +1263,6 @@ http://live.leanstream.co/CJBQAM-MP3
 https://stream.jpbgdigital.com/CJBZ.m3u8
 #EXTINF:-1,CJCA AM930 The Light
 https://shinefm.streamguys1.com/cjca
-#EXTINF:-1,CJCB 1270 Sydney, NS
-https://mbsradio.leanstream.co/CJCBAM-MP3
 #EXTINF:-1,CJCB 1270 Sydney, NS
 http://mbsradio.leanstream.co/CJCBAM-MP3
 #EXTINF:-1,CJCD-FM 100.1 "True North FM" Yellowknife, NT
@@ -1389,8 +1379,6 @@ https://vistaradio.streamb.live/SB00093
 https://rogers-hls.leanstream.co/rogers/for933.stream/playlist.m3u8
 #EXTINF:-1,CJOY
 https://live.leanstream.co/CJOYAM
-#EXTINF:-1,CJOY 1460 "Greatest Hits" Guelph, ON
-http://live.leanstream.co/CJOYAM
 #EXTINF:-1,CJPB-FM 90.7 "La Voix de St-Lo" Saint-Laurent, QC 
 https://listen.radioking.com/radio/11310/stream/22574
 #EXTINF:-1,CJPE 99.3 "County FM" Picton, Ontario
@@ -1677,6 +1665,8 @@ http://ckluradio.laurentian.ca:88/broadwave.mp3
 http://22983.live.streamtheworld.com:3690/CKLWAMAAC_SC
 #EXTINF:-1,CKLZ-FM 104.7 "The Lizard" Kelowna, BC 
 https://stream.jpbgdigital.com/CKLZ.m3u8
+#EXTINF:-1,CKMB 107.5 "KOOL FM" Barrie, ON
+https://cob-ais.leanstream.co/CKMBFM
 #EXTINF:-1,CKMH "105.3 Rock" Medicine Hat, AB
 https://rogers-hls.leanstream.co/rogers/med1053.stream/playlist.m3u8
 #EXTINF:-1,CKMN 96.5 FM
@@ -2285,8 +2275,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/CKKXFMAAC_SC
 https://stream.knvbc.com:8443/listen
 #EXTINF:-1,KONA Stream
 http://jenny.torontocast.com:9002/stereo
-#EXTINF:-1,Kool 98
-https://mbsradio-ais.leanstream.co/CJYCFM-MP3?args=web_01
 #EXTINF:-1,KracRadio
 https://stream.kracradio.com/listen/kracradio/radio.mp3
 #EXTINF:-1,KracRadio Ambient
@@ -2311,8 +2299,6 @@ https://stream.kracradio.com/listen/postpunk/radio.mp3
 https://stream.kracradio.com/listen/rock/radio.mp3
 #EXTINF:-1,Krosswave Radio
 https://usa5.fastcast4u.com/proxy/mcbnkwave?mp=%2F1
-#EXTINF:-1,KSKQ Community Radio
-https://streams.radiomast.io/517bd02e-89a3-46aa-83ec-a49122a08c4a
 #EXTINF:-1,KX 94.7
 http://16603.live.streamtheworld.com/CHKXFMAAC_SC
 #EXTINF:-1,KX96
@@ -2415,6 +2401,8 @@ http://kathy.torontocast.com:2820/;?type=http&nocache=1594751889
 http://streaming.coolmusicradio.com:8060/radio
 #EXTINF:-1,Midnight in the Desert (Art Bell) - DOPEBEAT
 https://radio.dopebeat.xyz/MITD
+#EXTINF:-1,Mix
+https://bayshore.leanstream.co/CIXKFM
 #EXTINF:-1,Mix 103.9 FM
 https://fsn-ais-relay3.leanstream.co/goldenwest/CJAWFM.stream/playlist.m3u8
 #EXTINF:-1,Mix 96 HD4
@@ -2683,8 +2671,12 @@ https://rcavliveaudio.akamaized.net/hls/live/2006973/P-2OTOR0_TOR/master.m3u8
 https://rcavliveaudio.akamaized.net/hls/live/2006976/P-2OWDR0_WDR/master.m3u8
 #EXTINF:-1,Radio Comet
 https://streaming.live365.com/a62709
+#EXTINF:-1,Radio Country Acadienne
+https://shout.radiocountryacadienne.com:8004/
 #EXTINF:-1,Radio Country Acadienne 
 http://shout.radiocountryacadienne.com:8004/index.html?sid=1
+#EXTINF:-1,Radio Country Acadienne
+https://shout.radiocountryacadienne.com:8004/index.html?sid=1
 #EXTINF:-1,Radio Crescendo
 https://maggie.torontocast.com:8154/stream
 #EXTINF:-1,Radio Diaspora Inter -RDITV
@@ -2799,8 +2791,6 @@ http://allrelays.rainwave.cc/covers.ogg
 http://allrelays.rainwave.cc/ocremix.ogg
 #EXTINF:-1,Rainwave OC Remix
 http://allrelays.rainwave.cc/ocremix.mp3
-#EXTINF:-1,Rcmv radio
-https://stream3.hosting-quebec.ca/radio/rcmv-radio/stream
 #EXTINF:-1,RDMIX ITALIAN VINTAGE 70 80 90
 https://maggie.torontocast.com:2020/stream/rdmixitalianvintage
 #EXTINF:-1,RDMIX LOVE SONGS
@@ -2837,10 +2827,14 @@ https://stream.zeno.fm/mfm1zq8kh5zuv
 https://listen.ritmo.torontocast.stream/
 #EXTINF:-1,Riverwood Radio (All-Hits) 1
 https://a12.asurahosting.com/listen/riverwood_radio/mp3stream.mp3
+#EXTINF:-1,Riverwood Radio (Country) 3
+https://a12.asurahosting.com/listen/riverwood_radio/country.mp3
 #EXTINF:-1,Riverwood Radio (Oldies) 2
 https://a12.asurahosting.com/listen/riverwood_radio/oldies.mp3
 #EXTINF:-1,Rock 94
 https://ais-sa1.streamon.fm/7097_32k.aac
+#EXTINF:-1,Rock 95
+https://cob-ais.leanstream.co/CFJBFM-MP3?args=tunein_01
 #EXTINF:-1,Roots Reggae Radio
 https://edge.mixlr.com/channel/nibnd
 #EXTINF:-1,Royalty Free Music 24/7 - AAC-LC - 128K Stereo
@@ -2881,8 +2875,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/CFOMFMAAC_SC
 https://usa15.fastcast4u.com/proxy/salsaint?mp=%2F1
 #EXTINF:-1,Sandblast Channel
 https://servidor31-2.brlogic.com:7052/live?identifier=Streaming%20on%20Sandblast%20Channel&source=6692
-#EXTINF:-1,Sankofa Radio Toronto 
-https://srtlive.duckdns.org/listen/sankofaradiotoronto/radio.mp3
 #EXTINF:-1,SayRadio
 https://stream1.senecapolytechnic.ca:8000/CSCA.mp3?starttime=1778453242
 #EXTINF:-1,sci.radio
@@ -3059,8 +3051,6 @@ https://s2.stationplaylist.com:7126/listen.aac
 https://s44.myradiostream.com:6488/listen.mp3
 #EXTINF:-1,The Taint
 https://radio.thetaint.ca/listen/the_taint/radio.mp3
-#EXTINF:-1,The Tri City's Alternative
-https://conestoga.leanstream.co/CJIQFM?args=3rdparty_01&starttime=1605211812
 #EXTINF:-1,The Ultimate Radio of Toronto... Cheer Radio
 https://listen.radioking.com/radio/512161/stream/570022
 #EXTINF:-1,The Wolf 104.9 (CFWF)
@@ -3105,8 +3095,6 @@ https://str3.openstream.co/2342?aw_0_1st.collectionid%3D6266%26stationId%3D6266%
 https://stream.triplec.fm/stream.mp3
 #EXTINF:-1,Tripletail FM
 https://radio.blueberry.coffee/listen/tripletail/radio.mp3
-#EXTINF:-1,trixfm
-https://fm.trix.quest/desu
 #EXTINF:-1,Tropical FM Canada
 https://usest-sp1.golivestream.net/8004/stream
 #EXTINF:-1,Tropical FM Canada - AIR
@@ -3161,15 +3149,5 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/CHRDFM.mp3
 https://14223.live.streamtheworld.com/CHOA_FM.mp3
 #EXTINF:-1,Viva Rimouski CJOI-FM 102,9
 https://playerservices.streamtheworld.com/api/livestream-redirect/CJOIFM.mp3
-#EXTINF:-1,VOCM
-https://stingray.leanstream.co/VOCMAM-MP3?args=mobile_02&uid=026891e0-a318-42c2-bcd2-24093e736a00&user_hash=7yHEqhmImwfxVYH0A3EJbvf3zLvj8ldD&aw_0_req.gdpr=true&gdpr=true&listenerid=196b4b4bc1d1ac4f52fcf98eeff4e532&awparams=companionAds%3Atrue
-#EXTINF:-1,VOCM (560 AM)
-https://stingray.leanstream.co/VOCMAM?args=web_01&uid=e340272b-119a-4c4d-9b0e-1a0f51543721&user_hash=FqvcOjIUkH7a0gXXGKVaWEUnJl0UEMsi&aw_0_req.gdpr=true&gdpr=true
-#EXTINF:-1,VOCM-AM 590 St. John's, NL
-http://newcap.leanstream.co/VOCMAM
-#EXTINF:-1,VOCM-FM 97.5 "K-Rock" St. John's, NL
-http://newcap.leanstream.co/VOCMFM
 #EXTINF:-1,Voice of Bonne Bay Community Radio
 https://cast6.my-control-panel.com/proxy/voiceofb/stream
-#EXTINF:-1,VotV Community Broadcaster
-https://radio.votvbroadcast.com/votv.mp3
