@@ -1,62 +1,62 @@
 # 流媒体源检测报告
 
-生成时间: 2026-12-07 11:18:52 UTC
-耗时: 38.8 分钟
+生成时间: 2026-12-08 13:08:09 UTC
+耗时: 36.5 分钟
 
 ## 摘要
-- 电视源总数: **11595**
-- 电视有效源 (含 CORS): **845**
+- 电视源总数: **11444**
+- 电视有效源 (含 CORS): **809**
 - 电视因 CORS 被拦截: 81
 - 电台总数: **60000**
-- 电台有效源: **58110**
+- 电台有效源: **58114**
 
 ## 电视按分类统计 (Top 20)
 | 分类 | 数量 | 文件 |
 | :--- | ---: | :--- |
 | General | 190 | `tv_general.m3u` |
-| Undefined | 95 | `tv_undefined.m3u` |
-| News | 69 | `tv_news.m3u` |
-| Music | 63 | `tv_music.m3u` |
-| Entertainment | 57 | `tv_entertainment.m3u` |
-| Sports | 55 | `tv_sports.m3u` |
-| Movies | 49 | `tv_movies.m3u` |
+| Undefined | 90 | `tv_undefined.m3u` |
+| News | 67 | `tv_news.m3u` |
+| Music | 60 | `tv_music.m3u` |
+| Entertainment | 53 | `tv_entertainment.m3u` |
+| Sports | 52 | `tv_sports.m3u` |
+| Movies | 39 | `tv_movies.m3u` |
 | Religious | 34 | `tv_religious.m3u` |
-| Series | 30 | `tv_series.m3u` |
-| Kids | 26 | `tv_kids.m3u` |
-| Documentary | 23 | `tv_documentary.m3u` |
-| Lifestyle | 14 | `tv_lifestyle.m3u` |
+| Series | 29 | `tv_series.m3u` |
+| Kids | 27 | `tv_kids.m3u` |
+| Documentary | 20 | `tv_documentary.m3u` |
 | Animation;Kids | 14 | `tv_animation_kids.m3u` |
+| Lifestyle | 12 | `tv_lifestyle.m3u` |
 | Animation | 12 | `tv_animation.m3u` |
+| Culture | 10 | `tv_culture.m3u` |
 | Business | 10 | `tv_business.m3u` |
-| Culture | 9 | `tv_culture.m3u` |
 | Education | 8 | `tv_education.m3u` |
 | Outdoor | 7 | `tv_outdoor.m3u` |
-| Cooking | 6 | `tv_cooking.m3u` |
-| General;Public | 6 | `tv_general_public.m3u` |
+| General;Public | 7 | `tv_general_public.m3u` |
+| Shop | 5 | `tv_shop.m3u` |
 
 ## 电台按分类统计 (Top 20)
 | 分类 | 数量 | 文件 |
 | :--- | ---: | :--- |
-| US | 9732 | `radio_us.m3u` |
-| DE | 6215 | `radio_de.m3u` |
-| FR | 2937 | `radio_fr.m3u` |
-| BR | 2334 | `radio_br.m3u` |
-| GB | 1876 | `radio_gb.m3u` |
-| MX | 1794 | `radio_mx.m3u` |
-| IT | 1732 | `radio_it.m3u` |
-| ES | 1688 | `radio_es.m3u` |
-| AU | 1667 | `radio_au.m3u` |
-| CA | 1576 | `radio_ca.m3u` |
-| GR | 1559 | `radio_gr.m3u` |
-| RU | 1429 | `radio_ru.m3u` |
-| CO | 1344 | `radio_co.m3u` |
-| NL | 1227 | `radio_nl.m3u` |
-| AR | 1150 | `radio_ar.m3u` |
-| General | 978 | `radio_general.m3u` |
-| PL | 924 | `radio_pl.m3u` |
-| RO | 886 | `radio_ro.m3u` |
-| TR | 738 | `radio_tr.m3u` |
-| CL | 723 | `radio_cl.m3u` |
+| US | 9747 | `radio_us.m3u` |
+| DE | 6266 | `radio_de.m3u` |
+| FR | 2943 | `radio_fr.m3u` |
+| BR | 2320 | `radio_br.m3u` |
+| GB | 1875 | `radio_gb.m3u` |
+| MX | 1799 | `radio_mx.m3u` |
+| IT | 1733 | `radio_it.m3u` |
+| ES | 1690 | `radio_es.m3u` |
+| AU | 1671 | `radio_au.m3u` |
+| CA | 1571 | `radio_ca.m3u` |
+| GR | 1562 | `radio_gr.m3u` |
+| RU | 1420 | `radio_ru.m3u` |
+| CO | 1328 | `radio_co.m3u` |
+| NL | 1228 | `radio_nl.m3u` |
+| AR | 1146 | `radio_ar.m3u` |
+| General | 1016 | `radio_general.m3u` |
+| PL | 923 | `radio_pl.m3u` |
+| RO | 842 | `radio_ro.m3u` |
+| TR | 742 | `radio_tr.m3u` |
+| IN | 713 | `radio_in.m3u` |
 
 ## 电视源详细结果 (前 50 条)
 | 频道 | 状态 | 原因 | UA |
@@ -64,14 +64,12 @@
 | 00s Replay | ❌ | No segments | - |
 | 1+1 International HD | ❌ | No segments | - |
 | 1+1 Marafon (1080p) | ❌ | No segments | - |
-| like Gecko) Chrome/1 | ❌ | Playlist HTTP 403 | - |
 | 1-2-3.tv (270p) | ❌ | No segments | - |
 | 1AlmereTV (720p) | ❌ | No segments | - |
 | 1HD Music Television | ❌ | Playlist HTTP 404 | - |
-| 1KZN TV (576p) | ❌ | Cannot connect to host cdn.f | - |
+| 1KZN TV (576p) | ❌ | Timeout | - |
 | 1TV (720p) | ❌ | No segments | - |
 | 1Twente TV (1080p) | ❌ | No segments | - |
-| like Gecko) Chrome/1 | ❌ | Playlist HTTP 403 | - |
 | 2GB (1080p) | ❌ | No segments | - |
 | 2M (576p) | ❌ | No segments | - |
 | 2M Monde (360p) | ❌ | Playlist HTTP 403 | - |
@@ -103,11 +101,13 @@
 | 3TV (1080p) [Geo-blo | ✅ | OK | Mozilla/5.0 (Windo… |
 | 3.16 Channel (1080p) | ❌ | No segments | - |
 | 4 Afghanistan | ❌ | No segments | - |
-| 4Dmas Noticias TV (1 | ❌ | No segments | - |
+| 4Dmas Noticias TV (1 | ❌ | Playlist HTTP 404 | - |
 | 4E (1080p) | ❌ | No segments | - |
-| 4ever Cinema (1080p) | ❌ | Playlist HTTP 403 | - |
-| 4ever Drama (1080p) | ❌ | Playlist HTTP 403 | - |
-| 4ever Music (1080p) | ❌ | Playlist HTTP 403 | - |
-| 4ever Theater (1080p | ❌ | Playlist HTTP 403 | - |
 | 4 Fun Dance | ✅ | OK | Mozilla/5.0 (Windo… |
 | 4 Fun Kids (576i) | ❌ | No segments | - |
+| 4 Fun TV (288p) [Not | ❌ | No segments | - |
+| 4Kurd | ❌ | No segments | - |
+| 4 Music | ❌ | No segments | - |
+| 4TV News (576p) | ❌ | No segments | - |
+| 4U TV (720p) | ❌ | No segments | - |
+| 5AAB TV (720p) [Not  | ❌ | No segments | - |

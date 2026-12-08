@@ -79,10 +79,6 @@ https://streaming.brf.be/brf2-high.mp3
 https://rrr.sz.xlcdn.com/?account=fmbrussel&file=fmb988.mp3&type=live&service=icecast&protocol=https&port=8000&output=pls
 #EXTINF:-1,BRUZZ
 https://ice.cr6.streamzilla.xlcdn.com:8000/sz=fmbrussel=fmb988.mp3
-#EXTINF:-1,BUZZ RADIO
-https://buzzradio.ice.infomaniak.ch/buzzradio-128.mp3?ua=Buzz%20Radio%20-%20audio%20player%201
-#EXTINF:-1,BX1
-https://bx1radio.ice.infomaniak.ch/bx1radio.mp3?4376
 #EXTINF:-1,BXFM
 https://bxfmradio.ice.infomaniak.ch/bxfmradio-192.mp3
 #EXTINF:-1,c_dance
@@ -93,6 +89,8 @@ https://s45.myradiostream.com/:18304/;
 https://broadcast.sksgroup.com/kif_mcl_aac
 #EXTINF:-1,Cabaret del Diavolo
 https://stream.zeno.fm/f9bd6n2k7yzuv
+#EXTINF:-1,Candie
+https://clubfmserver.be/pink.mp3
 #EXTINF:-1,Charleking Radio
 http://charlekingradio.ice.infomaniak.ch/ckradio-192.mp3
 #EXTINF:-1,Chérie Belgique
@@ -355,8 +353,6 @@ https://radio.alexandrem.be/listen/libre_radio_by_alexandrem.be/radio.mp3
 http://stream.rcs.revma.com/th89pet3pzzuv
 #EXTINF:-1,Lokale Radio Lanaken
 http://s2.ssl-stream.com:8070/1;
-#EXTINF:-1,LouïZ
-https://louizradio.ice.infomaniak.ch/louizradio-128.aac
 #EXTINF:-1,m789
 https://listen.radioking.com/radio/407248/stream/459655
 #EXTINF:-1,Magic Radio Herentals
@@ -511,8 +507,14 @@ https://r-team.stream.laut.fm/r-team
 http://listen.openstream.co/4628/audio
 #EXTINF:-1,radio - paradisio
 https://listen.radioking.com/radio/697661/stream/762602
+#EXTINF:-1,Radio 1
+https://icecast.vrtcdn.be/radio1-mid.mp3
 #EXTINF:-1,Radio 100%
 http://live2.radiostudio.be:8000/pros
+#EXTINF:-1,RADIO 2
+https://quantumcast.vrtcdn.be/ra2ant/mp3-128/quantumcast.vrtcdn.be/
+#EXTINF:-1,Radio 2 Bene Bene
+http://icecast.vrtcdn.be/radio2_benebene-high.mp3
 #EXTINF:-1,Radio 4910
 https://radio7.pro-fhi.net:19073/stream.mp3
 #EXTINF:-1,Radio 700
@@ -565,14 +567,6 @@ http://163.172.96.134:8172/
 https://france1.coollabel-productions.com/proxy/radiobonheur317/stream
 #EXTINF:-1,Radio BOO
 https://stream03.level27.be/;stream.mp3https://stream03.level27.be/;stream.mp3
-#EXTINF:-1,radio campus
-http://streamer.radiocampus.be/stream.mp3
-#EXTINF:-1,Radio Campus BXL 92.1 [AAC+]
-http://164.15.252.129:8000/stream.aacplus
-#EXTINF:-1,Radio Campus BXL 92.1 [AAC+]
-https://www.radiocampus.be/stream/stream.aacplus
-#EXTINF:-1,Radio Campus BXL 92.1 [Ogg HQ]
-https://www.radiocampus.be/stream/stream_hi.ogg
 #EXTINF:-1,radio centraal
 http://streams.movemedia.eu/centraal
 #EXTINF:-1,Radio Centraal 106.7FM
@@ -661,8 +655,6 @@ http://stream.radiomaria.be:8000/RadioMaria-96
 http://dreamsiteradiocp.com:8042/stream
 #EXTINF:-1,Radio Martel en Tete
 https://listen.radioking.com/radio/101989/stream/140782
-#EXTINF:-1,Radio Media 107 FM (new stream)
-https://as.fm1.be/media
 #EXTINF:-1,Radio Melinda - Middelkerke, be
 https://vps.melindafm.be:8443/1
 #EXTINF:-1,Radio Memory
@@ -801,8 +793,6 @@ https://listen.radioking.com/radio/407869/stream/460312
 http://radioutopia.beheerstream.nl:8030/stream
 #EXTINF:-1,Radio Valencia 105 FM - Meer, Be
 https://stream.radiovalencia.be/
-#EXTINF:-1,Radio Vibration
-https://vibrationbelgique.ice.infomaniak.ch/vibrationbelgique-high.mp3
 #EXTINF:-1,Radio Victoria
 https://streamer1.radiovictoria.be/
 #EXTINF:-1,Radio Vintage Plus
@@ -875,58 +865,10 @@ http://streams.movemedia.eu:8440/
 http://server7.radio-streams.net:8157/stream
 #EXTINF:-1,Rowyna Music (nw.strm)
 https://server7.radio-streams.net/proxy/rowynamu/stream
-#EXTINF:-1,RTBF - Musiq3 Baroque
-https://radios.rtbf.be/wr-m3-baroque-128.mp3
 #EXTINF:-1,RTBF Classic 21
-https://radios.rtbf.be/classic21-64.aac
-#EXTINF:-1,RTBF Classic 21
-https://radios.rtbf.be/classic21-128.mp3
-#EXTINF:-1,RTBF Classic 21 - 60's
-https://radios.rtbf.be/wr-c21-60-128.mp3
-#EXTINF:-1,RTBF Classic 21 - 80's
-https://radios.rtbf.be/wr-c21-80-128.mp3
-#EXTINF:-1,RTBF Classic 21 - 90's
-https://radios.rtbf.be/wr-c21-90-128.mp3
-#EXTINF:-1,RTBF Classic 21 - Live
-https://radios.rtbf.be/wr-c21-live-128.mp3
-#EXTINF:-1,RTBF Classic 21 - Metal
-https://radios.rtbf.be/wr-c21-metal-128.mp3
-#EXTINF:-1,RTBF Classic 21 - Reggae
-https://radios.rtbf.be/wr-eventradio-128.mp3
-#EXTINF:-1,RTBF Classic 21 - Route 66
-https://radios.rtbf.be/wr-c21-route66-128.mp3
-#EXTINF:-1,RTBF Classic 21 - Soul Power
-https://radios.rtbf.be/wr-c21-soul-128.mp3
-#EXTINF:-1,RTBF Classic 21 - Underground
-https://radios.rtbf.be/wr-c21-underground-128.mp3
-#EXTINF:-1,RTBF Jam.
-https://radios.rtbf.be/jam-128.mp3
-#EXTINF:-1,RTBF La Première
-https://radios.rtbf.be/laprem1ere-64.aac
-#EXTINF:-1,RTBF Musiq3
-https://radios.rtbf.be/musiq3-128.aac
-#EXTINF:-1,RTBF Pure FM
-https://radios.rtbf.be/pure-64.aac
-#EXTINF:-1,RTBF Tarmac
-https://radios.rtbf.be/tarmac-128.mp3
-#EXTINF:-1,RTBF Tipik
-https://radio.rtbf.be/tipik/mp3-160/me
-#EXTINF:-1,RTBF Viva+
-https://radios.rtbf.be/vivaplus-128.mp3
-#EXTINF:-1,RTBF VivaCité Bruxelles
-https://radios.rtbf.be/vivabxl-64.aac
-#EXTINF:-1,RTBF VivaCité Charleroi
-https://radios.rtbf.be/vivacharleroi-64.aac
-#EXTINF:-1,RTBF VivaCité Hainaut
-https://radios.rtbf.be/vivahainaut-64.aac
-#EXTINF:-1,RTBF Vivacité Liège
-https://redbeemedia.streamabc.net/redbm-vivaliege-aac-128-4751338
-#EXTINF:-1,RTBF VivaCité Liège
-https://radios.rtbf.be/vivaliege-64.aac
-#EXTINF:-1,RTBF VivaCité Luxembourg
-https://radios.rtbf.be/vivalux-64.aac
-#EXTINF:-1,RTBF VivaCité Namur & Brabant Wallon
-https://radios.rtbf.be/vivanamurbw-64.aac
+http://radio.rtbf.be/c21/aac-128/fl
+#EXTINF:-1,RTBF Mix
+http://radio.rtbf.be/mix/aac-128/fl
 #EXTINF:-1,scorpio
 https://stream.radioscorpio.be/stream
 #EXTINF:-1,Sea Fun
@@ -991,10 +933,6 @@ http://cast3.my-control-panel.com:8170/stream
 https://cast3.asurahosting.com/proxy/breakou1/stream
 #EXTINF:-1,The world for Jesus Christ
 https://listen.radioking.com/radio/113059/stream/152191
-#EXTINF:-1,Tip!k
-https://radios.rtbf.be/pure-128.mp3
-#EXTINF:-1,Tipik à l'ancienne (RTBF)
-http://radio.rtbf.be/tipik-al/mp3-128/rb
 #EXTINF:-1,TO Dance Station
 https://stream.laut.fm/todancestation
 #EXTINF:-1,Tomorrowland - Daybreak Sessions
@@ -1061,8 +999,6 @@ https://streams.radiohuis.com/vbro2
 https://playerservices.streamtheworld.com/api/livestream-redirect/TOPVERSUZ.mp3
 #EXTINF:-1,Versuz Radio
 https://playerservices.streamtheworld.com/api/livestream-redirect/TOPVERSUZ.mp3?dist=onlineradiobox
-#EXTINF:-1,Vibration.FM Be
-http://vibrationbelgique.ice.infomaniak.ch/vibrationbelgique-high
 #EXTINF:-1,Villa Bota
 https://caster04.streampakket.com/proxy/8186/stream
 #EXTINF:-1,Vlaamse Wonderjaren

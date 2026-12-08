@@ -925,6 +925,8 @@ http://wdr-1live-djsession.icecast.wdr.de/wdr/1live/djsession/mp3/128/stream.mp3
 http://wdr-1live-fiehe.icecast.wdr.de/wdr/1live/fiehe/mp3/128/stream.mp3
 #EXTINF:-1,1LIVE Mix der Woche
 https://wdr-1live-mixderwoche.icecast.wdr.de/wdr/1live/mixderwoche/mp3/128/stream.mp3
+#EXTINF:-1,1Live Originale
+https://icecast.wdr.de/wdr/1live/originale/mp3/128/stream.mp3
 #EXTINF:-1,1LIVE RnB & Hip Hop
 https://wdr-1live-hiphoprnb.icecast.wdr.de/wdr/1live/hiphoprnb/mp3/128/stream.mp3
 #EXTINF:-1,1LIVE Rock Hits
@@ -1243,10 +1245,56 @@ https://stream.laut.fm/90er-revival
 https://neunzugmilradio.out.airtime.pro/neunzugmilradio_a
 #EXTINF:-1,90s
 https://90s.stream.laut.fm/90s
+#EXTINF:-1,90s 90s Dance
+http://streams.90s90s.de/eurodance/mp3-192/vradio
 #EXTINF:-1,90s Mix Radio
 https://schlagermusik.stream.laut.fm/schlagermusik
+#EXTINF:-1,90s90s
+http://streams.90s90s.de/pop/mp3-192
+#EXTINF:-1,90s90s - Radio DAB national Simulcast
+http://streams.90s90s.de/dab-national/mp3-192/streams.90s90s.de/
+#EXTINF:-1,90s90s Black & RnB HQ
+http://streams.90s90s.de/rnb/mp3-192/
+#EXTINF:-1,90s90s Boygroups
+http://streams.90s90s.de/boygroup/mp3-192/streams.90s90s.de/
+#EXTINF:-1,90s90s Christmas
+http://streams.90s90s.de/xmas/mp3-192/streams.90s90s.de/
+#EXTINF:-1,90s90s Dance
+http://streams.90s90s.de/eurodance/mp3-128/radiode/
+#EXTINF:-1,90s90s Dance HQ
+http://streams.90s90s.de/eurodance/mp3-192/radiode/
+#EXTINF:-1,90s90s Grunge
+http://streams.90s90s.de/grunge/mp3-192/streams.90s90s.de/
+#EXTINF:-1,90s90s Grunge
+http://streams.90s90s.de/grunge/mp3-192/
+#EXTINF:-1,90s90s HipHop & Rap
+http://streams.90s90s.de/hiphop/mp3-128/streams.90s90s.de/
+#EXTINF:-1,90s90s HipHop & Rap
+http://streams.90s90s.de/hiphop/mp3-192/streams.90s90s.de/
+#EXTINF:-1,90s90s Hiphop deutsch
+http://regiocast.streamabc.net/regc-90s90shiphopger1075276-mp3-192-7006589?sABC=6o0s3r85%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.90f90f.qr&aw_0_1st.playerid=streams.90s90s.de&amsparams=playerid:streams.90s90s.de;skey:1796161157
+#EXTINF:-1,90s90s Hits
+http://streams.90s90s.de/pop/mp3-192/streams.90s90s.de/
+#EXTINF:-1,90s90s Hits | aac 64k
+http://streams.90s90s.de/pop/aac-64/streams.90s90s.de/
+#EXTINF:-1,90s90s Hits Mid Quality
+http://streams.90s90s.de/pop/mp3-128/radiode/
+#EXTINF:-1,90s90s In The Mix
+http://regiocast.streamabc.net/regc-90s90sinthemix9775729-mp3-192-4658440?sABC=6o0s8632%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.90f90f.qr&aw_0_1st.playerid=streams.90s90s.de&amsparams=playerid:streams.90s90s.de;skey:1796179506
+#EXTINF:-1,90s90s In The Mix | aac 64k
+http://streams.90s90s.de/inthemix/aac-64/streams.90s90s.de/
+#EXTINF:-1,90s90s Reggae
+http://streams.90s90s.de/reggae/mp3-192/streams.90s90s.de/
 #EXTINF:-1,90s90s Rock (HLS)
 https://streams.90s90s.de/rock/mp3-192/streams.90s90s.de/play.m3u8
+#EXTINF:-1,90s90s Soul RNB
+http://streams.90s90s.de/soulrnb/mp3-192/radiode/
+#EXTINF:-1,90s90s Techno
+http://streams.90s90s.de/techno/mp3-128/radiode/
+#EXTINF:-1,90s90s Techno HQ
+http://streams.90s90s.de/techno/mp3-192/radiode/
+#EXTINF:-1,90s90s The Beat
+http://streams.90s90s.de/main/mp3-192/streams.90s90s.de/
 #EXTINF:-1,91.7 ODERWELLE
 http://oderwelle.radionetz.de/oderwelle.mp3
 #EXTINF:-1,917xfm
@@ -1447,6 +1495,8 @@ https://server4.streamserver24.com/proxy/agfradio?mp=/stream
 https://stream.zeno.fm/v0ptet4xm2zuv
 #EXTINF:-1,ahoy
 https://s37.derstream.net/ahoy-radio.mp3
+#EXTINF:-1,AI.OnAir
+https://stream.novaporta.de/listen/ai.onair/radio.mp3
 #EXTINF:-1,AIDA Radio
 https://edge11.streamonkey.net/aidaradio-meergefuehl?aggregator=website&aw_0_req.gdpr=false
 #EXTINF:-1,AIDA Radio. Meer Gefühl.
@@ -2043,6 +2093,8 @@ https://radiophoenixx.spcast.eu/stream
 https://live.aymeva.com/listen/aymeva/chill.aac
 #EXTINF:-1,AYMEVA Deep
 https://live.aymeva.com/listen/aymeva/deep.aac
+#EXTINF:-1,AYMEVA Oriental
+https://live.aymeva.com/listen/oriental/oriental.aac
 #EXTINF:-1,Ayurveda Lounge
 https://stream.laut.fm/ayurveda-lounge
 #EXTINF:-1,B-N Radio
@@ -2435,12 +2487,50 @@ https://stream.bigfm.de/nrw/mp3-128/private
 https://stream.bigfm.de/oldschooldeutschrap/aac-128
 #EXTINF:-1,bigFM Old School Deutschrap (AAC 64)
 https://stream.bigfm.de/oldschooldeutschrap/aac-64
+#EXTINF:-1,bigFM Oldschool Rap 
+https://streams.bigfm.de/bigfm-oldschool-128-mp3
+#EXTINF:-1,bigFM Rap Feature
+http://streams.bigfm.de/bigfm-rapfeature-128-mp3?usid=0-0-H-M-D-60
+#EXTINF:-1,bigFM Rheinland-Pfalz
+http://streams.bigfm.de/bigfm-rlp-128-aac?usid=0-0-H-A-D-01
+#EXTINF:-1,bigFM Rheinland-Pfalz
+https://stream.bigfm.de/rlp/mp3-128/radio-browser
+#EXTINF:-1,bigFM Rihanna
+https://stream.bigfm.de/rihanna/mp3-128/radiobrowser
+#EXTINF:-1,bigFM Saarland
+https://stream.bigfm.de/saarland/mp3-128/private
+#EXTINF:-1,BigFM Saarland
+https://streams.bigfm.de/bigfm-saarland-128-mp3
+#EXTINF:-1,bigFM SES
+https://stream.bigfm.de/turkey/aac-128/liveradioie
+#EXTINF:-1,bigFM Slow Jamz
+https://stream.bigfm.de/slowjamz/mp3-128/radiobrowser
+#EXTINF:-1,bigFM Snoop Dogg
+https://stream.bigfm.de/snoopdogg/mp3-128/radiobrowser
+#EXTINF:-1,BigFM Sunset Lounge
+http://streams.bigfm.de/bigfm-sunsetlounge-128-mp3?usid=0-0-H-M-D-12
+#EXTINF:-1,bigFM Throwback
+https://stream.bigfm.de/throwback/aac-128/radiobrowser
+#EXTINF:-1,bigFM TikTok Charts
+https://stream.bigfm.de/tiktokcharts/mp3-128/radiobrowser
+#EXTINF:-1,bigFM TikTok Charts
+https://stream.bigfm.de/tiktokcharts/mp3-128/surfmusik?1707016354
+#EXTINF:-1,bigFM Tomorrowland One World Radio
+https://stream.bigfm.de/tomorrowland/mp3-128/radiobrowser
+#EXTINF:-1,bigFM Trashpop
+https://stream.bigfm.de/trashpop/mp3-128/radiobrowser
+#EXTINF:-1,bigFM US Rap & Hip-Hop
+https://stream.bigfm.de/ushiphop/mp3-128/tingfm
+#EXTINF:-1,bigFM Worldbeats
+http://streams.bigfm.de/bigfm-worldbeats-128-aac
+#EXTINF:-1,bigFM Xmas
+https://stream.bigfm.de/xmas/mp3-128/radiobrowser
 #EXTINF:-1,Biggestbeats
 https://biggestbeats.stream.laut.fm/biggestbeats
+#EXTINF:-1,bigGPT
+https://stream.bigfm.de/gpt/aac-128/stream.bigfm.de/
 #EXTINF:-1,BigTimeFM
 https://stream.bigtimefm.de/stream.mp3
-#EXTINF:-1,Billy Billmaier Rock Radio
-https://stream.starfm.de/bbrock/mp3-192/stream.starfm.de/
 #EXTINF:-1,Bit Express Digital Radio - Erlangen
 http://streaming.bitexpress.de:8010/heaac
 #EXTINF:-1,bizarre Radio
@@ -2505,12 +2595,6 @@ https://stream.radio-unicc.de:8000/bn-radio.aacp
 http://stream.bn-radio.de:8000/bn-radio.mp3
 #EXTINF:-1,BN-Radio
 http://stream.bn-radio.de:8000/bn-radio.aacp
-#EXTINF:-1,BOB Hair Metal
-https://streams.radiobob.de/hairmetal/mp3-192/
-#EXTINF:-1,BOB! Best of Rock
-https://streams.radiobob.de/bob-bestofrock/mp3-192/homepage/
-#EXTINF:-1,BOB! Metallica
-https://streams.radiobob.de/metallica/mp3-192/homepage/
 #EXTINF:-1,Bomfisch Radio
 http://bomfisch-radio.stream.laut.fm/bomfisch-radio?uuid=2ecca6cc-0f44-8654-61a6-79db41321e3a&t302=2026-12-02_10-38-18
 #EXTINF:-1,Bonn Rhein Sieg direkt
@@ -2677,6 +2761,8 @@ http://campfm.radionetz.de:8000/campfm.mp3
 http://5.9.16.111:8510/campusfm
 #EXTINF:-1,CampusFM
 http://stream.campusfm.de/
+#EXTINF:-1,Campusradio Karlsruhe
+https://campusradio.forum.kit.edu:8443/campusradiokitbib
 #EXTINF:-1,Campusradio Leipzig
 https://ukw.hoerradar.de/DESNLEJ002APO08920
 #EXTINF:-1,Can and More Radio
@@ -3455,8 +3541,6 @@ https://dominikwagner.stream.laut.fm/dominikwagner
 http://dispatcher.rndfnk.com/domradio/1000/mp3/128/stream.mp3
 #EXTINF:-1,DomVi
 http://stream.laut.fm/domvi
-#EXTINF:-1,Donald's Radio
-https://radio.donald.cat/listen/donalds_radio/radio.mp3
 #EXTINF:-1,Donau 3 FM
 https://frontend.streamonkey.net/donau3fm-live/stream/mp3?aggregator=website
 #EXTINF:-1,Donau3FM
@@ -4049,8 +4133,6 @@ http://stream.laut.fm/esounds
 https://stream.regenbogen2.de/etradio/mp3-128/radiobrowser
 #EXTINF:-1,ETS Radio 2
 https://etsradio-2.stream.laut.fm/etsradio-2
-#EXTINF:-1,euer-radio (www.Euer - Radio.DE)
-http://s2.euer.tv/audio320
 #EXTINF:-1,Euro Radio
 https://euroradio.stream.laut.fm/euroradio
 #EXTINF:-1,Euro Smooth Jazz
@@ -4217,6 +4299,8 @@ https://finesthiphopradio.stream.laut.fm/finesthiphopradio
 https://stream.laut.fm/finnradioone
 #EXTINF:-1,Fire-Base-Sound-Radio
 http://stream.laut.fm/fbsr
+#EXTINF:-1,Fireradio
+https://radio.fireradio.fm:8080/live
 #EXTINF:-1,Fischersbräutigam
 https://fischersbraeutigam.stream.laut.fm/fischersbraeutigam?uuid=d740ab00-a2fe-3ccb-216a-53bbbf3b8fa3&t302=2026-12-01_13-56-07
 #EXTINF:-1,Fischtown Pinguins
@@ -4537,28 +4621,14 @@ https://fluxmusic.api.radiosphere.io/channels/fluxfm-finest/stream.aac?quality=1
 https://fluxmusic.api.radiosphere.io/channels/fluxfm-finest/stream.mp3?quality=1
 #EXTINF:-1,FluxFM Hamburg
 https://streams.fluxfm.de/flux-hamburg/aac-64/audio/
-#EXTINF:-1,FluxFM Hamburg 
-https://streams.fluxfm.de/flux-hamburg/mp3-320/audio/
-#EXTINF:-1,FluxFM Indie Disco | 320k AAC
-https://fluxmusic.api.radiosphere.io/channels/indiedisco/stream.aac?quality=10
-#EXTINF:-1,FluxFM Indie Disco | 64k MP3
-https://fluxmusic.api.radiosphere.io/channels/indiedisco/stream.mp3?quality=1
 #EXTINF:-1,FluxFM Listen To Berlin | 320k AAC
 https://fluxmusic.api.radiosphere.io/channels/listen-to-berlin/stream.aac?quality=10
 #EXTINF:-1,FluxFM Listen To Berlin | 320k MP3
 https://fluxmusic.api.radiosphere.io/channels/listen-to-berlin/stream.mp3?quality=10
+#EXTINF:-1,FluxFM Listen To Berlin | 64k MP3
+https://fluxmusic.api.radiosphere.io/channels/listen-to-berlin/stream.mp3?quality=1
 #EXTINF:-1,FluxFM Lofi
 http://fluxfm.streamabc.net/flx-chillhop-mp3-320-1595440?sABC=67ro1385#0#o85r63q5277541404r46600rnrpr4642#&aw_0_1st.playerid=&amsparams=playerid:;skey:1743459205
-#EXTINF:-1,FluxFM Radio Alternative | 64k MP3
-https://fluxmusic.api.radiosphere.io/channels/alternative/stream.mp3?quality=1
-#EXTINF:-1,FluxFM Sachsen
-https://streams.fluxfm.de/fallback-simulcast/mp3-320
-#EXTINF:-1,FluxFM traumerei | 320k AAC
-https://fluxmusic.api.radiosphere.io/channels/traumerei/stream.aac?quality=10
-#EXTINF:-1,FluxFM Yoga Sounds | 64k AAC
-https://fluxmusic.api.radiosphere.io/channels/yoga-sounds/stream.aac?quality=1
-#EXTINF:-1,FluxKompensator
-http://streams.fluxfm.de/fluxkompensator/mp3-128/fluxfm.de_webplayer/
 #EXTINF:-1,flyflew radio
 https://flyflew.stream.laut.fm/flyflew?ref=web-app&start_time=1732694806477
 #EXTINF:-1,Flyflewradio
@@ -4801,8 +4871,6 @@ http://germanyworship.stream.laut.fm/germanyworship
 https://gesundheitsradio.stream.laut.fm/gesundheitsradio
 #EXTINF:-1,Get Ready To Rock
 http://streamer.radio.co/s24ae1285c/listen
-#EXTINF:-1,Gewandhaus Radio
-https://streams.gewandhausradio.de/live/mp3-256/streams.gewandhausradio.de
 #EXTINF:-1,GEWC
 https://gewc.stream.laut.fm/gewc
 #EXTINF:-1,GGRN - Global German Radio Network
@@ -5985,8 +6053,6 @@ https://radio.krawallradio.com/listen/krawallradio/radio.mp3
 http://mdr-284350-0.cast.mdr.de/mdr/284350/0/mp3/high/stream.mp3
 #EXTINF:-1,Kritikulum
 https://stream.laut.fm/kritikulum
-#EXTINF:-1,Kronehit Dance
-https://kronehit.streamabc.net/50-fschannel39-aac-128-3397335
 #EXTINF:-1,KTC Groovy Greetings
 https://ktcgroovygreetings.stream.laut.fm/ktcgroovygreetings
 #EXTINF:-1,KTL Oldies-Radio
@@ -6087,6 +6153,10 @@ http://music-hall.stream.laut.fm/music-hall?t302=2026-12-02_02-30-01&uuid=46f173
 https://after-hours.stream.laut.fm/after-hours?t302=2019-09-27_06-07-17&uuid=64f3acda-820a-4912-9df6-fe85b9cd99a2
 #EXTINF:-1,Laut.FM - Chiliguerilla
 https://chiliguerilla.stream.laut.fm/chiliguerilla?1735142890284=&t302=2024-12-25_16-08-10&uuid=e211741c-3970-413c-a099-fdd330787564
+#EXTINF:-1,laut.fm - clubhits
+http://stream.laut.fm/clubhits
+#EXTINF:-1,laut.fm - Country FM24
+https://laut.fm/country-fm24?autoplay=1
 #EXTINF:-1,Laut.fm - Easylounge
 https://stream.laut.fm/easylounge
 #EXTINF:-1,laut.fm - Eis-Radio
@@ -6103,8 +6173,6 @@ https://soft-lounge-cinema.stream.laut.fm/soft-lounge-cinema?uuid=dfb29bed-c1fd-
 https://stream.laut.fm/80s90sfm
 #EXTINF:-1,Laut.fm | Elektroradio
 https://stream.laut.fm/elektroradio
-#EXTINF:-1,Laut.FM 1 HITS 70s
-http://stream.laut.fm/1-hits70s
 #EXTINF:-1,Laut.FM 1000 Oldies
 http://1000oldies.stream.laut.fm/1000oldies?t302=2018-01-16_15-40-29&uuid=37780fea-d865-4439-9a4a-66f3ec1715a0
 #EXTINF:-1,Laut.FM 80er-Zone
@@ -6175,6 +6243,8 @@ http://eurobeat.stream.laut.fm/eurobeat
 http://stream.laut.fm/eurodance
 #EXTINF:-1,Laut.fm F4biX
 http://stream.laut.fm/f4bix
+#EXTINF:-1,laut.fm Fantasyradio
+http://stream.laut.fm/fantasyradio
 #EXTINF:-1,laut.fm Freakout
 http://freakout.stream.laut.fm/freakout
 #EXTINF:-1,laut.fm Freakout
@@ -6203,18 +6273,22 @@ http://stream.laut.fm/hotrod
 http://stream.laut.fm/house_beatz_and_waves
 #EXTINF:-1,Laut.FM House-Nation
 http://stream.laut.fm/house-nation
-#EXTINF:-1,Laut.fm houseschuh
-http://stream.laut.fm/houseschuh
+#EXTINF:-1,Laut.fm Housebomb
+http://housebomb-fn.stream.laut.fm/housebomb-fn?t302=2018-02-10_16-10-52&uuid=bff87322-9a02-49f3-9ac6-a2c1457286dc
+#EXTINF:-1,Laut.fm ifm
+http://stream.laut.fm/ifm
 #EXTINF:-1,Laut.fm ifmde
 http://stream.laut.fm/ifmde
 #EXTINF:-1,laut.fm jradio
 http://stream.laut.fm/jradio
+#EXTINF:-1,Laut.FM Jukebox
+http://stream.laut.fm/jukebox
+#EXTINF:-1,laut.fm Kakerlakenradio
+http://stream.laut.fm/kakerlakenradio
 #EXTINF:-1,laut.fm Karneval
 http://karneval.stream.laut.fm/karneval?uuid=5cd24f9a-f979-753d-2db6-07a2d1e57ced&t302=2026-12-02_01-25-26
 #EXTINF:-1,laut.fm Katzenpuff
 http://stream.laut.fm/katzenpuff
-#EXTINF:-1,Laut.FM Kinderradio
-http://stream.laut.fm/kinderradio
 #EXTINF:-1,laut.fm Megamixer 
 http://stream.laut.fm/megamixer
 #EXTINF:-1,laut.fm melodic
@@ -6243,12 +6317,12 @@ https://stream.laut.fm/post-rock
 http://stream.laut.fm/psytrancelicious
 #EXTINF:-1,Laut.FM Radio-Ahaus
 http://stream.laut.fm/radio-ahaus
-#EXTINF:-1,Laut.FM Radio-Legden
-http://stream.laut.fm/radio-legden
 #EXTINF:-1,laut.fm Radio-Mülfort
 http://radio-muelfort.stream.laut.fm/radio-muelfort?t302=2026-12-02_04-36-50&uuid=cae8edff-ad29-8660-3014-71e4a2e94037
 #EXTINF:-1,laut.fm Radio-Weihnacht
 https://radio-weihnacht.stream.laut.fm/radio-weihnacht?t302=2018-12-13_20-18-51&uuid=eb287bfb-fed0-4200-8702-c70ca537756b
+#EXTINF:-1,Laut.FM RadioRock
+http://stream.laut.fm/radiorock
 #EXTINF:-1,Laut.FM Raus
 http://stream.laut.fm/raus
 #EXTINF:-1,laut.fm Schattenreich - The Gothic Radio
@@ -6309,6 +6383,8 @@ http://stream.laut.fm/funksoulbrother
 http://stream.laut.fm/handsup
 #EXTINF:-1,Laut.fm/radioparty
 http://radioparty.stream.laut.fm/radioparty?uuid=8aad88aa-6271-a3d9-6ca1-08ba53707972&t302=2026-12-02_16-17-01
+#EXTINF:-1,Laut.fm/radioparty
+http://radioparty.stream.laut.fm/radioparty
 #EXTINF:-1,Laute
 https://laute.stream.laut.fm/laute
 #EXTINF:-1,Lauter Bautz'ner Radio
@@ -6861,6 +6937,10 @@ https://stream.laut.fm/meloknight
 https://memoryhits.stream.laut.fm/memoryhits
 #EXTINF:-1,memoryradio 1
 http://www.memoryradio.de:4000/
+#EXTINF:-1,Memoryradio 1
+http://www.memoryradio.de/radio1
+#EXTINF:-1,Memoryradio 2
+http://www.memoryradio.de/radio2
 #EXTINF:-1,memoryradio 2
 http://www.memoryradio.de:5000/
 #EXTINF:-1,MemoryRadio 32 kbit/s
@@ -7837,6 +7917,14 @@ https://pulp-fm.stream.laut.fm/pulp-fm
 http://punk4all.stream.laut.fm/punk4all
 #EXTINF:-1,PUNKRATZ
 http://punkratz.stream.laut.fm/punkratz
+#EXTINF:-1,Punkrockers Radio
+https://stream.punkrockers-radio.de:8443/prr.flac
+#EXTINF:-1,Punkrockers Radio
+http://stream.punkrockers-radio.de:8000/mp3
+#EXTINF:-1,Punkrockers Radio
+https://stream.punkrockers-radio.de:8443/ogg?1727422503
+#EXTINF:-1,punkrockers-radio
+https://stream.punkrockers-radio.de:8443/prr.flac
 #EXTINF:-1,PUNKTum HD - Regionalfernsehen Mansfeld-Südharz
 https://h056.video-stream-hosting.de/medienasa-live/_definst_/mp4:punktum_high/playlist.m3u8
 #EXTINF:-1,Pure FM
@@ -8447,8 +8535,62 @@ https://streams.radiobob.de/donots/mp3-192/streams.radiobob.de/
 https://streams.radiobob.de/electrorock/mp3-192/streams.radiobob.de/
 #EXTINF:-1,RADIO BOB! EMO
 https://regiocast.streamabc.net/regc-radiobobemo1934616-mp3-192-5631513?sABC=6o0s9s22%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1796185890
+#EXTINF:-1,RADIO BOB! Fury in the Slaughterhouse
+https://streams.radiobob.de/fury/mp3-192/
+#EXTINF:-1,Radio BOB! Grunge
+https://streams.radiobob.de/bob-grunge/mp3-192/streams.radiobob.de/
+#EXTINF:-1,RADIO BOB! Guitar Heroes
+https://streams.radiobob.de/guitarheroes/mp3-192/
+#EXTINF:-1,Radio BOB! Harte Saite
+https://streams.radiobob.de/bob-hartesaite/mp3-192/streams.radiobob.de/
+#EXTINF:-1,Radio BOB! Iron Maden
+https://streams.radiobob.de/bob-ironmaiden/mp3-192/
+#EXTINF:-1,RADIO BOB! KISS
+https://streams.radiobob.de/kiss/mp3-192/
+#EXTINF:-1,Radio BOB! Live
+http://streams.radiobob.de/bob-live/aac-64/mediaplayer
 #EXTINF:-1,Radio Bob! Livestream Hessen
 http://regiocast.streamabc.net/regc-boblivehessen-mp3-192-4115873?sABC=6o0sq1q2%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1796198866
+#EXTINF:-1,Radio Bob! M. Sammet
+http://streams.radiobob.de/sammet/mp3-192/mediaplayer/
+#EXTINF:-1,Radio BOB! Metal (192kbps)
+https://streams.radiobob.de/bob-metal/mp3-192/streams.radiobob.de/
+#EXTINF:-1,Radio BOB! Mittelalter-Rock
+http://streams.radiobob.de/mittelalter/mp3-192/mediaplayer
+#EXTINF:-1,RADIO BOB! Nordrhein-Westfalen (NRW)
+https://streams.radiobob.de/live-nrw-mitte/mp3-192/streams.radiobob.de/
+#EXTINF:-1,Radio Bob! Nu Metal
+https://streams.radiobob.de/numetal/mp3-192/streams.radiobob.de/
+#EXTINF:-1,RADIO BOB! Rock made in Germany
+https://streams.radiobob.de/rockmadeingermany/mp3-192/
+#EXTINF:-1,Radio Bob! Rockt NRW
+http://streams.radiobob.de/live-nrw-mitte/mp3-192/mediaplayer
+#EXTINF:-1,RADIO BOB! rockt Schleswig-Holstein
+http://streams.radiobob.de/bob-shlive/mp3-192/mediaplayer
+#EXTINF:-1,RADIO BOB! Rolling Stones
+https://streams.radiobob.de/rollingstones/mp3-192/
+#EXTINF:-1,Radio BOB! SH Livestream
+http://streams.radiobob.de/bob-shlive/mp3-192/mediaplayer/
+#EXTINF:-1,RADIO BOB! Ska
+https://streams.radiobob.de/ska/mp3-192/mediaplayer/
+#EXTINF:-1,Radio BOB! Southern Rock
+https://streams.radiobob.de/southernrock/mp3-192/streams.radiobob.de/
+#EXTINF:-1,Radio BOB! Stoner Rock
+https://streams.radiobob.de/stonerrock/mp3-192/streams.radiobob.de/
+#EXTINF:-1,RADIO BOB! The BossHoss Rockshow
+https://streams.radiobob.de/bosshoss/mp3-192/
+#EXTINF:-1,Radio Bob! unplugged
+http://streams.radiobob.de/bob-chillout/mp3-192/mediaplayer/
+#EXTINF:-1,Radio BOB! Wacken Nonstop
+http://streams.radiobob.de/bob-wacken/mp3-192/radiode/
+#EXTINF:-1,RADIO BOB! Wacken Radio
+http://streams.radiobob.de/bob-wacken/mp3-192/mediaplayer
+#EXTINF:-1,Radio Bob! Woodstock
+https://streams.radiobob.de/woodstock/mp3-192/streams.radiobob.de/
+#EXTINF:-1,Radio Bob. Metalcore 
+http://streams.radiobob.de/metalcore/mp3-192/mediaplayer
+#EXTINF:-1,Radio Bobs Christmas Rock
+https://streams.radiobob.de/bob-christmas/mp3-128/radiode
 #EXTINF:-1,Radio Bochum
 https://edge59.streamonkey.net/wf-radiobochum
 #EXTINF:-1,Radio Bochum - Lounge
@@ -8489,34 +8631,6 @@ https://icecast.radiobremen.de/rb/bremeneins/live/mp3/128/stream.mp3
 https://icecast.radiobremen.de/rb/bremenvier/live/mp3/128/stream.mp3
 #EXTINF:-1,RADIO BRENNER
 https://radiobrenner.stream.laut.fm/radiobrenner?uuid=fb832b07-edc6-78d9-4c4e-acefb7b5ed23&t302=2026-12-02_15-06-48
-#EXTINF:-1,Radio Brocken 2023
-https://stream.radiobrocken.de/live/mp3-256
-#EXTINF:-1,Radio Brocken 80er
-https://stream.radiobrocken.de/80er/mp3-256
-#EXTINF:-1,Radio Brocken 90er
-https://stream.radiobrocken.de/90er/mp3-256
-#EXTINF:-1,Radio Brocken 93.5 FM
-https://stream.radiobrocken.de/live-hal-lei/mp3-256/
-#EXTINF:-1,Radio Brocken Chart-Hits
-https://stream.radiobrocken.de/chart-hits/mp3-256
-#EXTINF:-1,Radio Brocken Fetenhits
-https://stream.radiobrocken.de/fete/mp3-256
-#EXTINF:-1,Radio Brocken Kinderzeit
-https://stream.radiobrocken.de/kinderzeit/mp3-256
-#EXTINF:-1,Radio Brocken Lovesongs
-https://stream.radiobrocken.de/love/mp3-256
-#EXTINF:-1,Radio Brocken Osthits
-https://stream.radiobrocken.de/osthits/mp3-256
-#EXTINF:-1,Radio Brocken Region Altmark
-https://stream.radiobrocken.de/live-altmark/mp3-256
-#EXTINF:-1,Radio Brocken Region Dessau-Roßlau/Wittenberg
-https://stream.radiobrocken.de/live-de-wb/mp3-256
-#EXTINF:-1,Radio Brocken Region Magdeburg/Harz
-https://stream.radiobrocken.de/live-md-harz/mp3-256
-#EXTINF:-1,Radio Brocken Sommer Hits
-https://stream.radiobrocken.de/bestof/mp3-256
-#EXTINF:-1,Radio Brocken Ü30-Partymix
-https://stream.radiobrocken.de/partymix/mp3-256
 #EXTINF:-1,Radio Brooklin - Classic Rock
 http://streaming03.hstbr.net:8096/live
 #EXTINF:-1,Radio Budowlaniec
@@ -8921,8 +9035,6 @@ http://mp3.radiogong963.c.nmdn.net/ps-radiogong963/livestream.mp3
 http://gong.info/gongsw
 #EXTINF:-1,Radio Gong Würzburg
 https://gong.info/gonglivemp3
-#EXTINF:-1,Radio Grammo
-https://icecast.multhielemedia.de/radio/8060/grammo
 #EXTINF:-1,Radio GUDE
 https://stream.radiostreamserver.de/listen/radiogude/radio.mp3
 #EXTINF:-1,Radio Gütersloh
@@ -9149,6 +9261,8 @@ http://rnrw.cast.addradio.de/rnrw-016F/deinevent/high/stream.mp3
 https://stream.lokalradio.nrw/4454253?t=1770038635975
 #EXTINF:-1,Radio Lippewelle Hamm
 https://stream.lokalradio.nrw/4454253?t=1782131925909
+#EXTINF:-1,Radio Loccum
+http://server37177.streamplus.de:10354/stream.mp3
 #EXTINF:-1,RADIO LOHRO
 http://stream.lohro.de/lohro_opus.ogg
 #EXTINF:-1,Radio LORA
@@ -9561,6 +9675,8 @@ https://streaming.radio-r.net/radio-r
 http://rb-stream.de:8000/rrb_128.mp3
 #EXTINF:-1,Radio Saalewelle
 https://listen.radioking.com/radio/404938/stream/457153
+#EXTINF:-1,Radio Sailung
+http://live.itech.host:9174/live
 #EXTINF:-1,Radio Salü
 http://internetradio.salue.de:8000/salue.mp3
 #EXTINF:-1,Radio Salü in the Mix
@@ -9911,8 +10027,6 @@ http://stream.radio-rum.de:8000/rum.mp3
 http://stream.radio-unicc.de:8000/unicc_hq.mp3
 #EXTINF:-1,Radio Vamos
 http://stream.laut.fm/radio-vamos
-#EXTINF:-1,Radio Vari
-https://radiovari.stream.laut.fm/radio_vari
 #EXTINF:-1,Radio Velbert
 https://stream.laut.fm/radiovelbert
 #EXTINF:-1,Radio Veseljaci,Radio Veseljaci
@@ -10977,6 +11091,14 @@ https://streams.rsa-sachsen.de/rsa-live/mp3-128/streams.rsa-sachsen.de/
 https://streams.rsa-sachsen.de/rsa-live/mp3-192/streams.rsa-sachsen.de/
 #EXTINF:-1,RSD-Radio
 https://server4.streamserver24.com:43630/stream
+#EXTINF:-1,RSH Kids
+http://streams.rsh.de/kids/mp3-192/homepage/
+#EXTINF:-1,RSH Live
+http://streams.rsh.de/rsh-live/mp3-128/streams.rsh.de/
+#EXTINF:-1,RSH Radio Schleswig-Holstein AAC 64 kBit
+http://streams.rsh.de/rsh-live/aac-64/mediaplayer
+#EXTINF:-1,RSH Sylt
+http://streams.rsh.de/rsh-sylt/aac-64/streams.rsh.de/
 #EXTINF:-1,RSMUSIC
 http://rsmusic.stream.laut.fm/rsmusic?uuid=6483baca-5a40-5b33-2aa4-d192e2a75c42&t302=2026-12-02_00-18-45
 #EXTINF:-1,RSMUSIC. The Happiness Radio! Das gute Laune Radio!
@@ -11005,12 +11127,14 @@ http://rt1.radio/infya
 https://frontend.streamonkey.net/rt1-ch23/stream/mp3?aggregator=radiobrowser&aw_0_1st.playerid=radiobrowser
 #EXTINF:-1,RT1 Rock
 https://frontend.streamonkey.net/rt1-ch24/stream/mp3?aggregator=rt1_web&aw_0_1st.playerid=rt1_web&aw_0_1st.source=imsuden_web
-#EXTINF:-1,RTBF Classic 21 - 70's
-https://radios.rtbf.be/wr-c21-70-128.mp3
 #EXTINF:-1,rtl 80
 http://streams.bcs-systems.de/hrrtl/80er/sachsen/mp3/web
+#EXTINF:-1,RTL 93.3 - 97.0
+http://stream.rtlradio.de/rtl-de-ukw/mp3-128/konsole/
 #EXTINF:-1,RTL NFL Radio
 https://stream.rtlradio.de/rtlnfl/mp3-128/website/
+#EXTINF:-1,RTL Radio
+http://stream.rtlradio.de/rtl-de-beste-hits/mp3-192/vtuner
 #EXTINF:-1,RTL Radio - Die besten Hits aller Zeiten
 https://stream.rtlradio.de/rtl-de-beste-hits/mp3-192/
 #EXTINF:-1,RTL Radio - Feel Good Music
@@ -11037,12 +11161,8 @@ http://m21.instainternet.com:8165/
 https://ruhrtal-fm.stream.laut.fm/ruhrtal-fm
 #EXTINF:-1,RuinNation Arts Radio
 http://radio.monsterpants-amalgamated.com:8000/ruinnation.ogg
-#EXTINF:-1,Rundfunk-Kombinat Sachsen (320kbps)
-http://stream0.datenkollektiv.net/rfk
 #EXTINF:-1,Rundfunkautist
 https://rundfunkautist.stream.laut.fm/rundfunkautist?uuid=c3adc51f-c894-43aa-5a21-0868c098458b&t302=2026-12-02_09-15-40
-#EXTINF:-1,Rundfunkkombinat
-https://streaming.fueralle.org/rfk
 #EXTINF:-1,RWOR - ROCK RADIO
 https://stream.laut.fm/token-rwor
 #EXTINF:-1,Saalewelle
@@ -11093,6 +11213,8 @@ http://stream.laut.fm/satzentrale
 http://stream.laut.fm/satzentrale-retro
 #EXTINF:-1,SATzentrale Technikradio
 https://stream.laut.fm/satzentrale
+#EXTINF:-1,Sawt Al Farah
+https://radio.garden/api/ara/content/listen/TBbZ87vu/channel.mp3
 #EXTINF:-1,Saxnwelle 
 http://stream.laut.fm/saxnwelle
 #EXTINF:-1,SBTST
@@ -11875,6 +11997,8 @@ https://liveradio.swr.de/sw890cl/swr1rp/
 https://liveradio.swr.de/sw282p3/swr1bw/play.mp3
 #EXTINF:-1,SWR1 Musik Klub Rock
 https://liveradio.swr.de/sw331ch/raka14/
+#EXTINF:-1,SWR1 Rheinland/Pfalz
+https://dispatcher.rndfnk.com/swr/swr1/rp/mp3/128/stream.mp3
 #EXTINF:-1,SWR1 RP
 https://liveradio.swr.de/sw282p3/swr1rp/
 #EXTINF:-1,SWR1 Webradio: X-Mas
@@ -12085,8 +12209,6 @@ https://stream.laut.fm/templeofpoetz
 https://terahertzwellen.stream.laut.fm/terahertzwellen
 #EXTINF:-1,TEST-Station
 http://klassikr.streamabc.net/klr-krdnational-aacplus-64-8291420
-#EXTINF:-1,TeutoRadio
-https://teuto.streamabc.net/teuto-radioosnabrck-mp3-192-8541649
 #EXTINF:-1,The Artist
 http://theartist.stream.laut.fm/theartist
 #EXTINF:-1,The Beat Goes On
@@ -12113,12 +12235,6 @@ http://mp3.theradio.cc/
 https://radiostream.radiobutler.com/live
 #EXTINF:-1,The Rocking Dutchman
 https://stream.laut.fm/rockingdutchman
-#EXTINF:-1,the wave - relaxing radio
-http://stream.thewaveradio.de/wave-live/mp3-128/radio-browser.info/
-#EXTINF:-1,The Wave - Relaxing Radio [64kbs AAC]
-http://stream.thewaveradio.de/wave-live/aac-64/
-#EXTINF:-1,The wave radio
-https://stream.thewaveradio.de/wave-live/mp3-128/kontakt/
 #EXTINF:-1,The WOLF - New Country and the Legends
 https://radio21.streamabc.net/radio21-radio21dabns-mp3-192-3908190
 #EXTINF:-1,The WOLF - Nordhessen
@@ -12417,17 +12533,3 @@ https://streams.fluxfm.de/Vocal/mp3-320/streams.fluxfm.de/
 https://stream.laut.fm/voerdelive
 #EXTINF:-1,Vogtland Radio
 https://edge16.streamonkey.net/vr-vogtland
-#EXTINF:-1,Volkseigener Rundfunk Sachsen
-http://116.203.69.202/rfk
-#EXTINF:-1,Volksmusik 24
-https://volksmusik24.stream.laut.fm/volksmusik24
-#EXTINF:-1,VolksmusikRadio
-https://volksmusikradio.stream.laut.fm/volksmusikradio
-#EXTINF:-1,Volksmusikwelle
-http://stream.laut.fm/volksmusikwelle
-#EXTINF:-1,VoltFM
-https://jannikjbi.stream.laut.fm/jannikjbi?t302=2026-12-02_22-46-48&uuid=fdb0da0e-4d58-b30c-5047-4aa029ab8a8e
-#EXTINF:-1,VolXmusik
-https://volxmusik.stream.laut.fm/volxmusik
-#EXTINF:-1,volXmusik.de
-http://stream.laut.fm/volxmusik

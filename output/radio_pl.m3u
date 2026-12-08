@@ -67,6 +67,8 @@ https://an.cdn.eurozet.pl/ant-web.mp3?t=1703697029993
 https://radio-arche.stream.laut.fm/radio-arche
 #EXTINF:-1,AWANGARDA.FM
 https://stream.zeno.fm/mf9ewmbuaq8uv
+#EXTINF:-1,AwiroFM
+https://s4.awiro.xyz/stream
 #EXTINF:-1,BayerFM
 https://streaming.radio5.com.pl:8888/bayerfm
 #EXTINF:-1,Beat City Gdańsk
@@ -607,8 +609,6 @@ https://stream.radiocalisia.fm:5654/stream
 http://shot4.inten.pl:8888/rcfm.mp3
 #EXTINF:-1,Radio Centrum Lublin
 https://stream12.hosterion.pl/stream/akademickieradiocentrum
-#EXTINF:-1,Radio Chrystusa Króla
-http://radiochrystusakrola.pl:8080/;stream.mp3
 #EXTINF:-1,Radio Chrześcijanin
 https://stream20.hosterion.pl:8588/mountpoint
 #EXTINF:-1,Radio Chrzescijanin - 2
@@ -1359,6 +1359,8 @@ https://stream.rcs.revma.com/k7z0hu129s3vv
 https://s1.cmp3.eu/edm
 #EXTINF:-1,RadioCmp3.eu - Kanał Główny
 https://s1.cmp3.eu/stream128
+#EXTINF:-1,RadioCmp3.eu - Klubowe Sety Dj, Mix | Kanal DjSet
+https://s.radiocmp3.eu/djset256
 #EXTINF:-1,RadioDanceMaxMusic
 https://s3.slotex.pl:7468/stream?icy=http
 #EXTINF:-1,RadioFEST
@@ -1829,8 +1831,6 @@ https://stream.trendyradio.pl/m
 http://stream.trendyradio.pl:8000/h
 #EXTINF:-1,trip radio
 https://a13.asurahosting.com/listen/trip-radio/radio.mp3
-#EXTINF:-1,TUROWSKY RADIO
-https://stream.turowsky.com/studio.mp3
 #EXTINF:-1,Twoja Polska Stacja
 https://sluchaj2.radiopark.biz.pl:8443/tpsapp
 #EXTINF:-1,Twoje Radio Szczecin
@@ -1845,5 +1845,3 @@ http://stream.zeno.fm/n8yr1d9g9whvv
 https://stream.ujot.fm/
 #EXTINF:-1,VibeFM
 https://ic2.smcdn.pl/6490-1.aac
-#EXTINF:-1,VirtualMix
-https://radio.castpol.pl:8060/radio

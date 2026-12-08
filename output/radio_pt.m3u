@@ -129,6 +129,8 @@ http://centova.radio.com.pt:9460/;
 http://centova.radio.com.pt:9470/stream/
 #EXTINF:-1,DMR - Dance Mix
 https://stream.zeno.fm/0tc6vdd57p8uv
+#EXTINF:-1,DriftWave — Flow, Deep & Calm (Focus & Ambient)
+https://driftwave.org/stream.mp3
 #EXTINF:-1,ESR - East Side Radio
 https://ice.ether.esr.li/esr-ch1.aac
 #EXTINF:-1,Estação Diária
@@ -389,6 +391,8 @@ https://centova.radio.com.pt/proxy/184?mp=%2Fstream
 http://centova.radio.com.pt:8467/;
 #EXTINF:-1,Radio Cova Da Beira
 https://centova.radio.com.pt/proxy/467?mp=%2Fstream
+#EXTINF:-1,Rádio Cova da Beira
+https://centova.radios.pt/proxy/467?mp=/stream/;
 #EXTINF:-1,Radio Despertar
 https://stream.zeno.fm/fx5n4m0xkwzuv
 #EXTINF:-1,Rádio do Concelho de Mafra
@@ -673,6 +677,8 @@ http://centova.radio.com.pt:9542/;
 https://radio.softshell-octatonic.ts.net/stream
 #EXTINF:-1,Rádio Santiago
 http://eu6.fastcast4u.com:5002/stream
+#EXTINF:-1,Rádio Saudade
+https://nl.digitalrm.pt:8068/stream
 #EXTINF:-1,Radio Sempre Alegre
 https://stream.zenolive.com/af3em5gbm0quv
 #EXTINF:-1,Radio Sénior da Misericórdia de Pampilhosa da Serra
@@ -803,8 +809,12 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RFMAAC_SC
 https://22593.live.streamtheworld.com/RFMAAC.aac
 #EXTINF:-1,RFM
 https://23603.live.streamtheworld.com/RFMAAC.aac
+#EXTINF:-1,RFM 80s
+https://playerservices.streamtheworld.com/api/livestream-redirect/GR80SRFMAAC.aac
 #EXTINF:-1,RFM DANCE IT
 https://25453.live.streamtheworld.com/DANCEONTHEFLOORAAC.aac
+#EXTINF:-1,RFM JAZZY
+https://27753.live.streamtheworld.com/RFM_JAZZYAAC.aac
 #EXTINF:-1,RFM LATINAS
 https://25693.live.streamtheworld.com/RFM_LATINASAAC.aac
 #EXTINF:-1,RFM NOVAS

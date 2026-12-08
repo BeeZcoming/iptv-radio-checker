@@ -61,8 +61,6 @@ https://cdn.akra.media/akracanli2/_definst_/livestream_aac/playlist.m3u8
 https://d3r5bwwuab2v60.cloudfront.net/akracanli2/_definst_/livestream_aac/playlist.m3u8
 #EXTINF:-1,AKTİF FM
 https://radyo.yayindakiler.com:3164/stream
-#EXTINF:-1,Alanya FM
-https://radyo.yayin.com.tr:5156/stream?
 #EXTINF:-1,Alem Fm
 https://turkmedya.radyotvonline.net/alemfmaac
 #EXTINF:-1,ALTIN SARKILAR
@@ -77,8 +75,6 @@ https://radyo.yayindakiler.com:3016/renk
 http://stream.34bit.net/ar.mp3
 #EXTINF:-1,Apacik Radyo
 http://stream.34bit.net/ar.aac
-#EXTINF:-1,Arabesk FM
-https://yayin.radyodurak.com/8016/stream
 #EXTINF:-1,Arabesk FM
 http://yayin.arabeskfm.biz:8042/
 #EXTINF:-1,Arabesk Türkiye
@@ -117,6 +113,8 @@ https://barisfm.ozelip.com:9588/stream
 https://yayin2.canliyayin.org:9350/stream?/;stream.mp3
 #EXTINF:-1,BATI RADYO
 https://sslyayin.netyayin.net:10902/
+#EXTINF:-1,BAU RADYO
+https://ssl120.radyotelekom.com.tr/8106/stream.mp4
 #EXTINF:-1,Bayram FM
 https://sslyayin.netyayin.net:10962/320.mp3
 #EXTINF:-1,Bayram FM
@@ -133,6 +131,8 @@ https://wowza3.radyotvonline.com/best/bestkina.stream/playlist.m3u8
 https://ssldyg2.radyotvonline.com/live/bestofyabanci.stream/chunklist_w273426829.m3u8
 #EXTINF:-1,BEST RAP
 https://wowza3.radyotvonline.com/best/bestgicir.stream/playlist.m3u8
+#EXTINF:-1,BEST SLOW
+https://hepsibest.radyotvonline.net/bestslow
 #EXTINF:-1,BesteFM
 https://stream.zeno.fm/tnvnovtgozstv
 #EXTINF:-1,BesteFM Mix
@@ -143,8 +143,6 @@ https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
 https://radyo1.radyo-dinle.tc/8142/stream
 #EXTINF:-1,BİGA FM
 https://radyo.yayin.com.tr:5896/
-#EXTINF:-1,Bil Web Radyo
-https://radyohost.ugnhosting.com/8014/stream
 #EXTINF:-1,BİLECİK FM TURKEY
 http://bilecikfm.kesintisizyayin.com:9980/
 #EXTINF:-1,Birlik FM Radyo
@@ -489,6 +487,10 @@ https://yayin.istanbulfm.com.tr/istanbulfm/playlist.m3u8
 https://live.radyofenomen.com/istanbulfm/128/playlist.m3u8
 #EXTINF:-1,Jazzland
 https://moondigitaledge.radyotvonline.net/jazzland/playlist.m3u8
+#EXTINF:-1,Joy Fm
+http://27823.live.streamtheworld.com/JOY_FMAAC_SC
+#EXTINF:-1,Joy FM Istanbul
+http://21633.live.streamtheworld.com/JOY_FM128AAC.aac
 #EXTINF:-1,JOY TÜRK FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_ITUNES.mp3
 #EXTINF:-1,JOY TÜRK TURKEY
@@ -497,6 +499,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/
 http://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_AKUSTIK128AAC.aac
 #EXTINF:-1,JoyTürk Rock
 http://23613.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac
+#EXTINF:-1,JoyTürk Rock
+http://21633.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac?/;stream.mp3
 #EXTINF:-1,Kafa Radyo
 https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8
 #EXTINF:-1,Kafa Radyo
@@ -607,6 +611,8 @@ https://radio.guventechnology.com:7003//stream/radyomarin
 https://mastika1.80.yayin.com.tr/
 #EXTINF:-1,Max FM
 http://live2.radyotvonline.com:8025/
+#EXTINF:-1,Max Fm 95.8 ‘Maximum Music' 
+https://maxfm.radyotvonline.net/stream/164/;
 #EXTINF:-1,MaxFM
 http://live.radyotvonline.com:8090/;
 #EXTINF:-1,Mayday Records
@@ -615,6 +621,8 @@ https://stream.maydayrecords.net/radio/8000/maydayrecords.mp3
 https://stream.maydayrecords.net/radio/8000/maydayrecords.mp3?1781007629
 #EXTINF:-1,MAZİDEN BİR DEMET
 http://37.247.98.8/stream/25/
+#EXTINF:-1,MealFM
+https://eu4.fastcast4u.com/proxy/ilahifm/stream
 #EXTINF:-1,Med Radyo
 http://medradyo.kesintisizyayin.com:8062/stream
 #EXTINF:-1,Mega Radyo FM 97.7
@@ -635,6 +643,8 @@ https://radyomelodi.80.yayin.com.tr/
 http://uydu.radyotvyayini.com:8016/
 #EXTINF:-1,meteorolojinin sesi
 http://radyomgm.canliyayinda.com/;stream.mp3
+#EXTINF:-1,Metro FM
+http://28033.live.streamtheworld.com:3690/METRO_FMAAC_SC
 #EXTINF:-1,Metro fm turkey
 https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FM_SC?
 #EXTINF:-1,Mihr Radio Ankara
@@ -1003,8 +1013,6 @@ https://radyo.yayindakiler.com:4096/
 https://canli.radyofresh.com/stream
 #EXTINF:-1,Radyo General Zonguldak
 https://anadolu.liderhost.com.tr/8014/stream
-#EXTINF:-1,Radyo Gerçek
-https://radyogercek.ozelip.com:8368/
 #EXTINF:-1,Radyo Gökçeada
 https://radyo.yayin.com.tr:6179/;
 #EXTINF:-1,Radyo Göktürk
@@ -1019,6 +1027,8 @@ https://radyo.gonulmisralari.com/listen/canli/radio.mp3
 https://live.radyositesihazir.com/8030/stream
 #EXTINF:-1,Radyo Gül
 http://yayin2.canliyayin.org:8866/;*.mp3
+#EXTINF:-1,Radyo Güneş 94.8 FM
+https://stream.turkiyeradyolari.com:9390/stream
 #EXTINF:-1,RADYO GÜVEN
 https://radyo.yayin.com.tr:4098/
 #EXTINF:-1,Radyo Hakkın Sesi
@@ -1187,8 +1197,6 @@ https://live.radyo.in/8006/stream
 https://yayin.radyotalya.com:9424/stream
 #EXTINF:-1,Radyo Tatlıses
 https://sslyayin.radyoyayini.com:7009/default
-#EXTINF:-1,Radyo Tezene
-https://radio.ithouse24.de/listen/radyo-tezene/radio.mp3
 #EXTINF:-1,Radyo Trafik İstanbul
 http://37.247.100.118/stream/157/
 #EXTINF:-1,Radyo Trio

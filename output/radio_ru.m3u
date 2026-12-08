@@ -37,8 +37,6 @@ http://62.213.14.14:8000/stream192.aac
 http://ic4.101.ru:8000/stream/air/aac/64/200
 #EXTINF:-1,..:: KIDS HIT - ДЕТСКИЙ ХИТ - РЕЗЕРВ ::..
 https://deti.amgradio.ru/Deti
-#EXTINF:-1,(( RES ))
-https://res.lirz.ru/listen/res/radio.mp3
 #EXTINF:-1,[GTA IV] Electro Choc [GTARadio.net]
 https://audio.gtaradio.net/4/dance_mix
 #EXTINF:-1,[GTA IV] Fusion FM [GTARadio.net]
@@ -125,8 +123,6 @@ https://srv01.gpmradio.ru/stream/pro/aac/64/128
 https://srv01.gpmradio.ru/stream/pro/aac/64/52
 #EXTINF:-1,101.ru Modern Talking
 https://srv01.gpmradio.ru/stream/pro/aac/64/115
-#EXTINF:-1,101.ru Mylene Farmer
-https://srv01.gpmradio.ru:8443/stream/pro/aac/64/166
 #EXTINF:-1,101.ru Neoclassical
 http://pub0101.101.ru:8000/stream/pro/aac/64/275?
 #EXTINF:-1,101.ru opéra
@@ -141,30 +137,20 @@ https://srv01.gpmradio.ru/stream/pro/aac/64/179
 https://srv01.gpmradio.ru/stream/pro/aac/64/113
 #EXTINF:-1,101.ru Trance
 http://pub0101.101.ru:8000/stream/trust/mp3/128/19?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpcCI6Ijc5LjI1My4xMy43MSIsInVzZXJhZ2VudCI6Ik1vemlsbGFcLzUuMCAoWDExOyBMaW51eCB4ODZfNjQ7IHJ2Ojk0LjApIEdlY2tvXC8yMDEwMDEwMSBGaXJlZm94XC85NC4wIiwidWlkX2NoYW5uZWwiOiIxOSIsInR5cGVfY2hhbm5lbCI6ImNoYW5uZWwiLCJleHAiOjE2MzY4ODYwMzJ9.0vfq2B5eNRtuEwE42pHUS9Sf_GosTmrQs0aHcPvbFj8
-#EXTINF:-1,101.ru Агата Кристи
-https://srv01.gpmradio.ru:8443/stream/pro/aac/64/139
 #EXTINF:-1,101.ru Алексей Брянцев
 https://pub0102.101.ru:8443/stream/personal/aacp/64/661332
 #EXTINF:-1,101.ru Алексей Брянцев
 https://pub0102.101.ru:8443/stream/personal/aacp/64/927583
-#EXTINF:-1,101.ru ДДТ
-https://pub0101.101.ru/stream/pro/aac/64/112
-#EXTINF:-1,101.ru Любэ
-https://pub0101.101.ru/stream/pro/aac/64/158
 #EXTINF:-1,101.ru Михаил Боярский (Mikhail Boyarsky)
 https://srv02.gpmradio.ru:8443/stream/personal/aacp/64/1786150
 #EXTINF:-1,101.ru МИХАИЛ и ИРИНА КРУГ
 https://pub0102.101.ru:8443/stream/personal/aacp/64/931360
 #EXTINF:-1,101.ru Музыка и песни из советских фильмов
 https://pub0102.101.ru:8443/stream/personal/aacp/64/661332?
-#EXTINF:-1,101.ru Муслим Магомаев
-https://srv01.gpmradio.ru/stream/pro/aac/64/156
 #EXTINF:-1,101.ru Парк Горького (Gorky Park)
 https://srv02.gpmradio.ru:8443/stream/pro/aac/64/182
 #EXTINF:-1,101.ru Сонная
 https://pub0201.101.ru:8443/stream/pro/aac/64/391
-#EXTINF:-1,101.ru Чайф
-https://srv01.gpmradio.ru:8443/stream/pro/aac/64/106
 #EXTINF:-1,106.9 FM
 https://online2.106i9fm.ru/106i9
 #EXTINF:-1,16Bit.FM B.T.M.
@@ -317,6 +303,8 @@ https://radiorecord.hostingradio.ru/armin96.aacp
 https://listen7.myradio24.com/artcity
 #EXTINF:-1,ART City Radio
 https://listen7.myradio24.com/artcity
+#EXTINF:-1,Ascior FM
+https://api.ascior.pw/ascior.mp3
 #EXTINF:-1,ASMR
 https://live.lofiradio.ru/asmr_mp3_320
 #EXTINF:-1,atmoradio
@@ -669,8 +657,6 @@ http://listen1.myradio24.com:9000/dfm106
 http://online2.gkvr.ru:8000/dfm_rnd_64.aac
 #EXTINF:-1,DFM РУССКИЙ РЕЙВ
 https://dfm-russianrave.hostingradio.ru/russianrave96.aacp
-#EXTINF:-1,DFM Смоленск 105.6 FM
-http://92.241.103.200:8081/dfm_sm
 #EXTINF:-1,DFM Сыктывкар 103.2 FM
 https://cast.severmedia.ru:5443/DIFM_11_01
 #EXTINF:-1,Dharma1937
@@ -697,6 +683,8 @@ https://radio.discomagic.ru/mood-novogodnee
 https://radio.discomagic.ru/top
 #EXTINF:-1,Discothec 80-90
 https://listen4.myradio24.com/dance80
+#EXTINF:-1,DJ DIGITAL RADIO
+https://myradio24.org/djdigital
 #EXTINF:-1,Django Manouche
 http://79.120.77.11:8002/manouche
 #EXTINF:-1,DJIN FM
@@ -1161,6 +1149,8 @@ https://air.unmixed.ru/lradio256
 http://79.120.39.202:8000/leftfield
 #EXTINF:-1,Legend Fm
 https://legendfm.in/player/relaying.php
+#EXTINF:-1,Leopard Radio - A Spotty Sound
+http://radio-server.imfurry.ru:8000/iceleo192
 #EXTINF:-1,LFM
 https://s05.volnorez.com/live-app/900927
 #EXTINF:-1,LightRadio
@@ -2499,6 +2489,10 @@ https://radiorecord.hostingradio.ru/techno96.aacp
 http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_192kbps
 #EXTINF:-1,RadioSpinner - Buddha Bar Chill -om
 https://statics-v3.streema.com/static/audios/sample.ea78c3d52389.mp3
+#EXTINF:-1,Radonezh
+http://icecast.radonezh.cdnvideo.ru:8000/rad128
+#EXTINF:-1,Radonezh
+https://icecast-radonezh.cdnvideo.ru/rad128
 #EXTINF:-1,RapCap - Healing
 http://213.141.131.10:8002/healing
 #EXTINF:-1,RCMdeep
@@ -2557,8 +2551,6 @@ https://pub0101.101.ru/stream/pro/aac/64/358
 http://air4.amgradio.ru/RemixFM
 #EXTINF:-1,REPLAY NEWS - Русский
 https://replaynewsru.ice.infomaniak.ch/replaynewsru-128.mp3
-#EXTINF:-1,RES: REWIND
-https://res.lirz.ru/listen/rewind/radio.mp3
 #EXTINF:-1,retro
 https://retro.hostingradio.ru:8043/retro256.mp3
 #EXTINF:-1,Retrowave.One Radio
@@ -2701,10 +2693,6 @@ http://segenswelle.de:8000/russisch
 https://seva.ru/radio/stream
 #EXTINF:-1,Sevastopol FM
 http://air6.amgradio.ru/SFM
-#EXTINF:-1,Shanson TV / Шансон ТВ
-https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/playlist.m3u8
-#EXTINF:-1,Shoot`em Up Radio Station
-https://stream.shmupradio.com/320
 #EXTINF:-1,Sideline FM
 https://air.volna.top/SideLine48
 #EXTINF:-1,silverrain
@@ -2855,9 +2843,3 @@ http://79.120.12.130:8000/visualkei
 http://vladfm.ru:8000/vfm
 #EXTINF:-1,VladivostokFM_4
 https://audio.gtaradio.net/4/vladivostok
-#EXTINF:-1,Voices of the Univerce
-https://stream.cassiopeia-station.ru:1175/stream
-#EXTINF:-1,Volna FM
-https://listen5.myradio24.com/nvolna
-#EXTINF:-1,VOLOSATOE RADIO (Eurodance)
-http://93.92.207.107:8008/euro.opus

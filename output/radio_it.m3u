@@ -33,6 +33,8 @@ https://nr8.newradio.it:19574/stream
 http://shoutcast3.streamingmedia.it:3038/;
 #EXTINF:-1,70s 80s DiscoFunk ModernSoul Boogie
 http://my.streamingmedia.it:8020/play
+#EXTINF:-1,80s Remix Radio
+https://a10.asurahosting.com:8350/radio.mp3
 #EXTINF:-1,92100 Radio Station
 http://sr10.inmystream.it:8039/stream
 #EXTINF:-1,ABC Music
@@ -529,8 +531,6 @@ https://ice20.fluidstream.net/ric.mp3?FLID=8&aw_0_req.gdpr=true&type=.mp3
 https://nrf1.newradio.it:10328/alfaanime
 #EXTINF:-1,Kiss Kiss History Lounge
 https://kk.fluidstream.eu/kk_history_lounge.mp3
-#EXTINF:-1,Kiss kiss italia
-http://wma07.fluidstream.net:3616/;stream.nsv
 #EXTINF:-1,Kiss Kiss Soft
 https://kk.fluidstream.eu/kk_soft.mp3?id=OJi2H7QVWz&FLID=1
 #EXTINF:-1,Kristall Radio
@@ -805,8 +805,6 @@ https://stream.laut.fm/powerstationitaly
 http://onair20.xdevel.com:8336/;
 #EXTINF:-1,Primaradio
 http://onair18.xdevel.com:8126/;stream.mp3
-#EXTINF:-1,Primocanale TV
-https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/chunklist_w1626804143.m3u8
 #EXTINF:-1,PromoRadio
 http://nr1.newradio.it:9112/stream
 #EXTINF:-1,Promoradio Network
@@ -953,6 +951,10 @@ http://onair15.xdevel.com:8342/;
 https://streamsrv2.nets-sr.com:8004/stream
 #EXTINF:-1,Radio 906
 https://stream.rcs.revma.com/e580f9f39yuvv
+#EXTINF:-1,Radio A
+https://nr14.newradio.it:8862/stream
+#EXTINF:-1,Radio A - Lunigiana e Golfo dei Poeti
+https://nr14.newradio.it/proxy/associa8/stream
 #EXTINF:-1,Radio A.R.C.
 https://arclibrary.grausof.it/stream
 #EXTINF:-1,Radio Activity
@@ -1527,8 +1529,6 @@ http://onair15.xdevel.com:8088/stream
 http://onair11.xdevel.com:10020/;
 #EXTINF:-1,RADIO EVANGELO PIEMONTE
 https://dreamsiteradiocp3.com/proxy/radioevangelo?mp=/stream
-#EXTINF:-1,Radio Evangelo Rimini
-https://broadcast.shoutcheap.com/proxy/vpodrini/stream
 #EXTINF:-1,Radio Everest
 https://stream.radioeverest.it/listen/radio_everest/radio.mp3
 #EXTINF:-1,Radio Faleria Mare
@@ -1563,6 +1563,8 @@ https://sr14.inmystream.it/stream/radiofirenze/stream
 https://stream.tmwradio.com/rfviola.mp3
 #EXTINF:-1,Radio Flash
 http://onair15.xdevel.com:9230/listen.pls
+#EXTINF:-1,Radio Flash Passione Italiana
+https://stream2.xdevel.com/audio3s194-46/stream/icecast.audio
 #EXTINF:-1,Radio Flash Sud
 http://nr9.newradio.it:9023/;
 #EXTINF:-1,Radio Flo
@@ -1577,6 +1579,8 @@ https://nr6.newradio.it/proxy/radiofal?mp=/stream
 http://nr9.newradio.it:9362/stream
 #EXTINF:-1,Radio Forever 80
 https://stream.laut.fm/forever80
+#EXTINF:-1,Radio Forte Prenestino
+https://blimp.streampunk.cc/_stream/RadioForte.ogg
 #EXTINF:-1,Radio Francavilla
 https://stream.zeno.fm/dexgphisfw4uv
 #EXTINF:-1,Radio Frate Sole
@@ -1835,8 +1839,6 @@ http://streaminglattemiele.lemcloud.net:12200/lemsicilia2.mp3
 https://ice09.fluidstream.net/lm_cagliari.mp3?FLID=8
 #EXTINF:-1,Radio LatteMiele Rete Sud
 http://streaminglattemiele.lemcloud.net:12200/lembasilicata2.mp3
-#EXTINF:-1,Radio Laziale 
-https://router.xdevel.com/video5s975363-2398/stream/playlist.m3u8
 #EXTINF:-1,Radio Laziale 88.100 FM
 https://stream9.xdevel.com/audio3s975363-2397/stream/icecast.audio
 #EXTINF:-1,Radio Legends
@@ -2803,8 +2805,6 @@ https://cast3.server89.com:8110/radio.mp3
 http://stream.laut.fm/radiogaia
 #EXTINF:-1,RADIOGAMMA5
 https://ice05.fluidstream.net/fluid0510.mp3
-#EXTINF:-1,RadiogrAMma
-https://stream.radiospore.oziosi.org:8003/zirudela.ogg?n=84fd45ac00e0d8b39c6f
 #EXTINF:-1,RadioGs
 https://stream.zeno.fm/f384h3c0r98uv
 #EXTINF:-1,Radiolina
@@ -2987,6 +2987,8 @@ http://dreamsiteradiocp3.com:8110/stream
 http://94.23.67.172:9375/stream
 #EXTINF:-1,rete radio azzurra
 https://reteradioazzurra.radioca.st/stream
+#EXTINF:-1,Rete Radio Network
+https://s4.shoutitaly.com/listen/acicastelloonline/radio.mp3
 #EXTINF:-1,Rete Toscana Classica
 https://nr12.newradio.it/stream/8744
 #EXTINF:-1,Rete Toscana Classica
@@ -3109,6 +3111,8 @@ https://stream.studiocentrale.it/radio/8020/radio.mp3?_=1
 http://www.shoutcastitalia.com:8068/;
 #EXTINF:-1,RSS Radio Santo Stefano
 https://nr8.newradio.it:19556/;
+#EXTINF:-1,RT Web Radio - 70 80 90 Funky Soul
+https://radio.mipanel.stream:6872/stream.mp3
 #EXTINF:-1,RTA Planet
 https://ice43.fluidstream.net/rta_planet.aac
 #EXTINF:-1,RTL 102.5
@@ -3203,10 +3207,6 @@ https://soulcitythebeat.stream.laut.fm/soulcitythebeat
 https://stream10.xdevel.com/audio3s975559-2094/stream/icecast.audio
 #EXTINF:-1,Spazio Radio
 http://s3.mediastreaming.it:7190/;stream.mp3
-#EXTINF:-1,Spore
-https://stream.radiospore.oziosi.org:8003/spore.ogg
-#EXTINF:-1,Spore LQ
-http://upstream.radiospore.oziosi.org:8000/spore_LQ.ogg
 #EXTINF:-1,Stadtradio Meran
 http://94.23.66.155:9250/srmhigh
 #EXTINF:-1,Stardust Radio Energy Station
@@ -3261,6 +3261,8 @@ https://stream.suedtirol1.it/live/mp3-192/direct/?utm_source=chatgpt.com
 https://funkhaus-st.streamabc.net/106-suedtirol1-mp3-192-7572619
 #EXTINF:-1,Südtirol 1
 https://stream.suedtirol1.it/live/aac-64/app/
+#EXTINF:-1,Sunshine.it
+https://live.sunshine.it/
 #EXTINF:-1,Sweet'n'Sour
 https://sweetnsour.stream.laut.fm/sweetnsour
 #EXTINF:-1,Sweet'n'Sour Radio

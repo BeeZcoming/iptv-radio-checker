@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1,00's Hits
 https://live-bauerdk.sharp-stream.com/DK_HQ_RP07.aac
+#EXTINF:-1,00's Hits (original stream)
+https://live-bauerdk.sharp-stream.com/DK_HQ_RP07.aac?direct=true&aisGetOriginalStream=true
 #EXTINF:-1,10's Hits
 https://live-bauerdk.sharp-stream.com/DK_HQ_RP13.aac
 #EXTINF:-1,100% Kim Larsen
@@ -27,6 +29,8 @@ http://stream.anr.dk/anr
 https://live-bauerdk.sharp-stream.com/RP10_premium_96.aac
 #EXTINF:-1,Charlie Classical
 https://ec6.yesstreaming.net:4365/stream
+#EXTINF:-1,Charlie Hit Radio
+https://stream.ocea.dk/radio/b1b81725-203f-4847-88c3-29ad711e8151/95661600-b4b9-438f-a3d3-09e246f5be67/320.mp3
 #EXTINF:-1,Charlie Tourist (Sydvest)
 https://ec6.yesstreaming.net:4385/stream
 #EXTINF:-1,Classic 80s Rock
