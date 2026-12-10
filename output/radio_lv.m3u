@@ -41,8 +41,6 @@ http://stream.ehrhiti.lv:8000/Stream_12.mp3
 http://stream.ehrhiti.lv:8000/Stream_32.mp3
 #EXTINF:-1,EHR Rise & Shine
 http://stream.ehrhiti.lv:8000/Stream_36.mp3
-#EXTINF:-1,EHR Superhits (Radio SuperHits)
-https://27943.live.streamtheworld.com/EHR_SUPERHITS.mp3
 #EXTINF:-1,EHR TOP 40
 http://stream.europeanhitradio.com:8000/Stream_27.mp3
 #EXTINF:-1,EHR TOP-40
@@ -51,8 +49,6 @@ http://stream.europeanhitradio.com:8000/Stream_27.aac
 https://stream.ehrhiti.lv:8000/khr.aac
 #EXTINF:-1,EHR+ RU Remixes
 https://stream.ehrhiti.lv:8000/Stream_35.aac
-#EXTINF:-1,EHR+ RU Top 40
-https://23543.live.streamtheworld.com/EHR_RU_TOP_40AAC.aac
 #EXTINF:-1,Eiropas Hītu Radio
 http://stream.europeanhitradio.com:8000/ehr.mp3
 #EXTINF:-1,eNJOY Radio Latvia
@@ -117,8 +113,6 @@ http://www.radiolg.lv:8000/128_aac
 https://stream.ehrhiti.lv:8000/Stream_22.aac
 #EXTINF:-1,Latviešu Hiti - LIDO Garšu Hiti
 https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_LIDO_GARSU_HITIAAC.aac
-#EXTINF:-1,Latviešu Hiti Deju Hiti
-https://28933.live.streamtheworld.com/LATVIESU_HITI_DEJU_HITIAAC.aac
 #EXTINF:-1,Latviešu hiti Prāta Vētra
 https://playerservices.streamtheworld.com/api/livestream-redirect/LATVIESU_HITI_ZELTA_HITIAAC.aac
 #EXTINF:-1,Latvijas Kristīgais Radio
@@ -133,6 +127,8 @@ https://muste.latvijasradio.lv/shoutcast/mp4:naba.stream/playlist.m3u8
 https://muste.latvijasradio.lv/shoutcast/mp4:lr1a.stream/playlist.m3u8
 #EXTINF:-1,Latvijas Radio 2
 https://muste.latvijasradio.lv/shoutcast/mp4:lr2a.stream/playlist.m3u8
+#EXTINF:-1,Latvijas Radio 3 - Klasika
+https://60766ff53d5e6.streamlock.net/liveALR3/mp4:klasika/playlist.m3u8
 #EXTINF:-1,Latvijas Radio 5 - Pieci.lv
 https://muste.latvijasradio.lv/pieci/smil:k2.smil/playlist.m3u8
 #EXTINF:-1,LOUNGE FM
@@ -159,3 +155,17 @@ https://play.radioking.io/nordic-chillout-radio/736489
 https://stream.rcast.net/63684
 #EXTINF:-1,OMH (Our Music History)
 http://omh.sytes.net:8000/;
+#EXTINF:-1,Pieci - Latvieši
+https://muste.latvijasradio.lv/pieci/smil:k6.smil/playlist.m3u8
+#EXTINF:-1,Pieci - Ukraiņu mūzika
+https://muste.latvijasradio.lv/pieci/smil:k9.smil/playlist.m3u8
+#EXTINF:-1,Pieci Hiti
+https://muste.latvijasradio.lv/pieci/smil:k3.smil/playlist.m3u8
+#EXTINF:-1,Pieci Latgalieši
+https://muste.latvijasradio.lv/pieci/smil:k5.smil/playlist.m3u8
+#EXTINF:-1,Power FM
+https://radio.powerfm.lv:1095/stream
+#EXTINF:-1,Radio 7
+https://listen.radio7.lv:2053/Radio7
+#EXTINF:-1,Radio 7
+http://stream.radio7.lv:8024/Radio7

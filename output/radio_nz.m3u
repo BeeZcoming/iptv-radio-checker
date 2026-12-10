@@ -7,6 +7,8 @@ http://uk4-vn.mixstream.net:8066/stream/1/
 http://uk4-vn.mixstream.net:8066/
 #EXTINF:-1,2XS FM Palmerston North
 http://125.236.204.178:8001/listen.mp3
+#EXTINF:-1,3ZE
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_42AAC.aac
 #EXTINF:-1,531pi - AAC
 https://playerservices.streamtheworld.com/api/livestream-redirect/531PIAAC_SC
 #EXTINF:-1,531pi - MP3
@@ -241,3 +243,31 @@ https://live.accessmedia.nz/Otago.stream/playlist.m3u8
 https://live.accessmedia.nz/Otago.stream_aac/chunklist_w1332745084.m3u8
 #EXTINF:-1,One Christian Radio
 https://radio.wanderingsheep.net:33001/onechristianradio
+#EXTINF:-1,Paekakariki
+http://icecast.groundtruth.co.nz:8000/paekakfm.mp3
+#EXTINF:-1,Paekakariki 88.2FM
+https://icecast.groundtruth.co.nz/paekakfm.aac
+#EXTINF:-1,Plains FM
+https://live.accessmedia.nz/plains.stream_aac/playlist.m3u8
+#EXTINF:-1,Plains FM 96.9
+https://live.accessmedia.nz/plains.stream/playlist.m3u8
+#EXTINF:-1,Plains FM 96.9
+http://live.accessmedia.nz/plains.stream_aac/playlist.m3u8
+#EXTINF:-1,Planet FM 104.6 - AAC
+https://live.accessmedia.nz/PlanetFM.stream_aac/playlist.m3u8
+#EXTINF:-1,Planet FM 104.6 - MP3
+https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8
+#EXTINF:-1,Positively Morrinsville 87.7FM
+https://c16.radioboss.fm:8262/stream?1652324863134
+#EXTINF:-1,Puketapu Radio 
+https://a.tunzilla.com/http://usa3.fastcast4u.com:1892/;
+#EXTINF:-1,RadiJohan
+http://69.30.214.54:13740/;?type=http&nocache=1708209708?0.5747864581171453
+#EXTINF:-1,Radio - X
+https://playerservices.streamtheworld.com/api/livestream-redirect/SAM02AAC65_SC?dist=onlineradiobox
+#EXTINF:-1,Radio A
+https://play.radioking.io/radio-a-music
+#EXTINF:-1,Radio Bolly Bop
+http://s3.radio.co/s2f19d44d0/listen
+#EXTINF:-1,Radio Bollybop
+https://s3.radio.co/s2f19d44d0/listen

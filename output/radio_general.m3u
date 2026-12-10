@@ -7,8 +7,6 @@ https://listen.reyfm.de/nightlife_192kbps.mp3
 http://stream.laut.fm/fallout
 #EXTINF:-1,[laut.fm] ruleofthree
 http://stream.laut.fm/ruleofthree
-#EXTINF:-1,1
-http://streaming2.locucionar.com:8312/stream
 #EXTINF:-1,100,5 Das Hitradio
 https://stream.dashitradio.de/dashitradio/mp3-128/stream.mp3
 #EXTINF:-1,100'5 Das Hitradio
@@ -85,6 +83,8 @@ http://stream.revma.ihrhls.com/zc2740
 https://s2.radio.co/sdd9757d9b/listen
 #EXTINF:-1,123.fm
 http://stream.161fm.ru:8000/256
+#EXTINF:-1,1310 The Ticket
+http://17643.live.streamtheworld.com:3690/KTCKAM_SC
 #EXTINF:-1,181.FM
 http://uplink.duplexfx.com:8046/
 #EXTINF:-1,181.fm Awsome 80's
@@ -123,6 +123,34 @@ http://streams.80s80s.de/wave/mp3-192/streams.80s80s.de/
 https://stream.89.0rtl.de/live/mp3-128/surfmusik/
 #EXTINF:-1,92.9 Radio Muelheim
 https://edge07.streamonkey.net/wf-radiomuelheim
+#EXTINF:-1,93,6 JAM FM 2010er
+http://stream.jam.fm/2010er/mp3-192
+#EXTINF:-1,93,6 JAM FM 90er
+http://stream.jam.fm/90er/mp3-192
+#EXTINF:-1,93,6 JAM FM Black Label
+http://stream.jam.fm/jamfm-bl/mp3-192
+#EXTINF:-1,93,6 JAM FM Charts
+http://stream.jam.fm/charts/mp3-192
+#EXTINF:-1,93,6 JAM FM Chill
+http://stream.jam.fm/chill/mp3-192
+#EXTINF:-1,93,6 JAM FM DJ Cooper
+http://stream.jam.fm/djcooper/mp3-192
+#EXTINF:-1,93,6 JAM FM Elektro
+http://stream.jam.fm/elektro/mp3-192
+#EXTINF:-1,93,6 JAM FM Live
+http://stream.jam.fm/jamfm-live/mp3-192
+#EXTINF:-1,93,6 JAM FM New Music
+http://stream.jam.fm/jamfm-nmr/mp3-192
+#EXTINF:-1,93,6 JAM FM Party
+http://stream.jam.fm/party/mp3-192
+#EXTINF:-1,93,6 JAM FM Rap
+http://stream.jam.fm/rap/mp3-192
+#EXTINF:-1,93,6 JAM FM Russkiye Khity
+http://stream.jam.fm/russkiye/mp3-192
+#EXTINF:-1,93,6 JAM FM Study
+http://stream.jam.fm/study/mp3-192
+#EXTINF:-1,93,6 JAM FM Workout
+http://stream.jam.fm/workout/mp3-192
 #EXTINF:-1,94,3 rs2 2000er
 https://stream.rs2.de/rs2-2000er/mp3-192
 #EXTINF:-1,94,3 rs2 Ed Sheeran
@@ -295,8 +323,6 @@ http://hagfm.streamakaci.com/parole-de-dieu.mp3
 http://ice.bassdrive.net/stream32
 #EXTINF:-1,Basstime
 http://basstime.stream.laut.fm/basstime?uuid=14773792-0f8b-c28c-4789-533844aa6625&t302=2026-12-02_09-10-12
-#EXTINF:-1,Bavarias Rock Ballads
-https://laut.fm/bavarias-rock-ballads
 #EXTINF:-1,bavarias-best-ballads
 http://stream.laut.fm/bavarias-best-ballads
 #EXTINF:-1,BB Radio 2000er
@@ -428,9 +454,17 @@ http://streams.bigfm.de/bigfm-rlp-128-mp3
 #EXTINF:-1,bigFM RnB
 http://streams.bigfm.de/bigfm-rnb-64-aac
 #EXTINF:-1,bigFM RnB
-http://streams.bigfm.de/bigfm-rnb-128-aac
+http://streams.bigfm.de/bigfm-rnb-128-mp3
+#EXTINF:-1,bigFM Rock am Ring
+http://streams.bigfm.de/bigfm-rockamring-128-mp3
 #EXTINF:-1,bigFM Rock am Ring
 http://streams.bigfm.de/bigfm-rockamring-128-aac
+#EXTINF:-1,bigFM Rock am Ring
+http://streams.bigfm.de/bigfm-rockamring-64-aac
+#EXTINF:-1,BigFM Sunset Lounge
+http://streams.bigfm.de/bigfm-sunsetlounge-64-aac
+#EXTINF:-1,BigFM Sunset Lounge
+http://streams.bigfm.de/bigfm-sunsetlounge-128-aac
 #EXTINF:-1,Bizwebradio
 http://us1.streamingpulse.com:7104/stream
 #EXTINF:-1,BMRADIO.DE - 24/7 The finest in Black Music
@@ -1205,3 +1239,157 @@ http://flashback-oldie-fm.stream.laut.fm/flashback-oldie-fm
 http://oldoldies.stream.laut.fm/oldoldies
 #EXTINF:-1,One World Radio - Daybreak Sessions
 https://playerservices.streamtheworld.com/api/livestream-redirect/OWR_DAYBREAK.mp3
+#EXTINF:-1,Orbital
+http://centova.radios.pt:8401/stream.mp3/1
+#EXTINF:-1,Ostseewelle - Soft Hits
+http://streamosw.ir-media-tec.com/chillout/mp3-128
+#EXTINF:-1,Ostseewelle - Weihnachts Hits
+http://streamosw.ir-media-tec.com/weihnachtshits/mp3-128
+#EXTINF:-1,Ostseewelle - West
+http://ostseewelle-west.cast.addradio.de/ostseewelle/west/mp3/high
+#EXTINF:-1,Otaku no Radio
+http://radio.otakunopodcast.com:8000/otakunoradio
+#EXTINF:-1,OZ Urban Radio
+http://streaming.radio.co/s53f27469e/listen
+#EXTINF:-1,P6 Rock
+https://p6.p4groupaudio.com/P06_AH
+#EXTINF:-1,Paisley FM 107.5
+http://radio.canstream.co.uk:8123/live.mp3
+#EXTINF:-1,Pal Doğa
+http://shoutcast.radyogrup.com:1040/;stream/1
+#EXTINF:-1,Pal Nostalji
+http://shoutcast.radyogrup.com:1010/;
+#EXTINF:-1,Partyradio24
+http://server.rmnradio.de/partyradio24
+#EXTINF:-1,Planet Radio
+http://mp3.planetradio.de/planetradio/livestream.aac
+#EXTINF:-1,Planet Radio black beats
+http://mp3.planetradio.de/plrchannels/blackbeats.aac
+#EXTINF:-1,Planet Radio iTunes hot 40
+http://mp3.planetradio.de/plrchannels/hqitunes.mp3
+#EXTINF:-1,Planet Radio iTunes hot 40
+http://mp3.planetradio.de/plrchannels/itunes.aac
+#EXTINF:-1,Planet Radio nightwax
+http://mp3.planetradio.de/plrchannels/nightwax.aac
+#EXTINF:-1,Planet Radio oldschool
+http://mp3.planetradio.de/plrchannels/oldschool.aac
+#EXTINF:-1,Planet Radio the club
+http://mp3.planetradio.de/plrchannels/djbeats.aac
+#EXTINF:-1,planetradio
+http://mp3.planetradio.de/planetradio/hqlivestream.mp3?aw_0_req.gdpr=true
+#EXTINF:-1,Planetradio:the club
+http://mp3.planetradio.de/plrchannels/hqtheclub.mp3
+#EXTINF:-1,PLEIN COEUR VESOUL
+http://pleincoeur.ice.infomaniak.ch/pleincoeur-128.mp3
+#EXTINF:-1,Podcast
+http://podcast.stream.laut.fm/podcast?uuid=0bce9fa6-369c-4339-90b2-b62f9b008eb1&t302=2026-12-02_12-04-50
+#EXTINF:-1,PonyvilleFM - Europe (Opus)
+http://dj.bronyradio.com:8000/pvfmopus.ogg
+#EXTINF:-1,POWERHITZ.COM
+http://66.85.88.174/1power
+#EXTINF:-1,POWERHITZ.COM - 90's Area
+http://jbmedia-edge1.cdnstream.com/90sarea
+#EXTINF:-1,PRIDE1
+http://stream.pride1.de/PRIDE1_96k_Stereo.mp3
+#EXTINF:-1,Puls FM
+http://icepool.silvacast.com/PULSFM.aac
+#EXTINF:-1,PULSE 87 NY
+https://s2.yesstreaming.net:17039/PULSE-87
+#EXTINF:-1,Pulse EDM
+http://naxos.cdnstream.com/1373_128
+#EXTINF:-1,PulsRadio 90's
+http://213.251.190.165/puls90HD.mp3
+#EXTINF:-1,Q104.3
+https://stream.revma.ihrhls.com/zc1465
+#EXTINF:-1,QUB
+http://26413.live.streamtheworld.com/QUB_RADIO_SC
+#EXTINF:-1,R.SA - Country
+http://streams.rsa-sachsen.de/country/mp3-192
+#EXTINF:-1,R.SA - Sclager
+http://streams.rsa-sachsen.de/schlager/mp3-192
+#EXTINF:-1,R.SA Maxis Maximal
+http://streams.rsa-sachsen.de/maxis/mp3-192/mediaplayerrsa/
+#EXTINF:-1,R.SH - Sommerhits
+http://streams.rsh.de/sommerhits/mp3-192
+#EXTINF:-1,R.SH - Sommerhits
+http://streams.rsh.de/sommerhits/aac-64
+#EXTINF:-1,R.SH - Weinachten
+http://streams.rsh.de/rsh-event02/aac-64
+#EXTINF:-1,R.SH - Weinachten
+http://streams.rsh.de/rsh-event02/mp3-192
+#EXTINF:-1,Radia Network Relay
+http://radia.out.airtime.pro:8000/radia_a
+#EXTINF:-1,Radio - Melodie
+https://radiomelodie.schlagerparadies.de/radiomelodie
+#EXTINF:-1,radio 1
+http://stream80.metacast.eu:8000/radio1128
+#EXTINF:-1,RADIO 1
+http://live.radio1.si/Radio1
+#EXTINF:-1,Radio 1
+http://stream.radioreklama.bg/radio1128
+#EXTINF:-1,radio 1
+https://live.radio.si/Radio1
+#EXTINF:-1,radio 1 slo
+https://live.radio.si/Radio1VE
+#EXTINF:-1,Radio 10 80's hits
+https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR18.mp3?dist=tunein
+#EXTINF:-1,Radio 10 90's hits
+https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR22.mp3?dist=tunein
+#EXTINF:-1,Radio 10 Disco Classics
+https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR23.mp3?dist=tunein
+#EXTINF:-1,Radio 10 Love Songs
+https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR04.mp3?dist=tunein
+#EXTINF:-1,Radio 31 2000s
+http://2000er.stream.laut.fm/2000er?t302=2018-03-11_09-46-13&uuid=4aedf967-8bec-4e7f-9eff-f44434694924
+#EXTINF:-1,Radio 404
+http://www.radioking.com/play/radio404
+#EXTINF:-1,Radio 538
+http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO538AAC.aac
+#EXTINF:-1,Radio 66
+http://ice3.abradio.cz/route128.mp3
+#EXTINF:-1,Radio Andrychów
+http://s1.slotex.pl:7424/stream/1/;?type=http
+#EXTINF:-1,Radio Armonía
+http://audio.armonia.cl:3032/1.mp3
+#EXTINF:-1,Radio Art - Cool Jazz
+http://live.radioart.com/fCool_jazz.mp3
+#EXTINF:-1,Radio Art - Current Jazz
+http://live.radioart.com/fCurrent_jazz.mp3
+#EXTINF:-1,Radio Art Kids
+http://air.radioart.com/fGreek_art_for_kids.mp3?dlid=
+#EXTINF:-1,Radio B2
+http://mp3ad.radiob2.c.nmdn.net/ps-radiob2regionalmv/livestream.mp3
+#EXTINF:-1,Radio Bavaria International
+http://radio-bavaria-international.stream.laut.fm/radio-bavaria-international?t302=2026-12-02_01-16-08&uuid=c9e651b9-6e1b-fe17-de87-535309225038
+#EXTINF:-1,Radio Beograd
+http://rtsradio-live.morescreens.com/RTS_2_001/audio/chunklist.m3u8
+#EXTINF:-1,Radio Blaník
+https://ice.abradio.cz/blanikfm64.mp3
+#EXTINF:-1,Radio bob
+http://streams.radiobob.de/bob-national/aac-64/mediaplayer
+#EXTINF:-1,Radio Bob Classic Rock
+http://streams.radiobob.de/bob-classicrock/mp3-192
+#EXTINF:-1,Radio Bob Classic Rock
+http://streams.radiobob.de/bob-classicrock/aac-64
+#EXTINF:-1,Radio BOB Metalcore
+http://streams.radiobob.de/metalcore/mp3-128
+#EXTINF:-1,Radio BOB Metalcore
+http://streams.radiobob.de/metalcore/aac-64
+#EXTINF:-1,Radio BOB Metalcore
+http://streams.radiobob.de/metalcore/mp3-192
+#EXTINF:-1,Radio BOB Metallica
+http://streams.radiobob.de/metallica/aac-64
+#EXTINF:-1,Radio BOB Metallica
+http://streams.radiobob.de/metallica/mp3-192
+#EXTINF:-1,Radio BOB Metallica
+http://streams.radiobob.de/metallica/mp3-128
+#EXTINF:-1,Radio BOB Punk
+http://streams.radiobob.de/bob-punk/aac-64/mediaplayer
+#EXTINF:-1,RADIO BOB! 80er Rock
+http://streams.radiobob.de/bob-80srock/aac-64/streams.radiobob.de/
+#EXTINF:-1,RADIO BOB! BOBs Hardrock
+http://regiocast.streamabc.net/regc-radiobobhardrock4572019-mp3-192-8919919?sABC=6o0sn9po%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1796188619
+#EXTINF:-1,RADIO BOB! BOBs Southern Rock
+http://regiocast.streamabc.net/regc-radiobobsouthernrock8560476-mp3-192-3976810?sABC=6o0s80qp%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1796178140
+#EXTINF:-1,Radio Boogie Woogie
+http://stream.laut.fm/radio_boogie-woogie

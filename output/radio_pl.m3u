@@ -21,6 +21,8 @@ https://s1.slotex.pl/shoutcast/7102/stream
 https://myradio24.org/2455
 #EXTINF:-1,Affi Radio
 https://affiradio.pl/listen/radio-browser/stream.mp3
+#EXTINF:-1,Akademickie Radio Centrum (Lublin)
+https://radio.centrum.fm/live
 #EXTINF:-1,Akademickie Radio LUZ
 https://stream.radioluz.pl:8443/luz_hifi.mp3?1744349689809
 #EXTINF:-1,Akademickie Radio LUZ
@@ -67,8 +69,6 @@ https://an.cdn.eurozet.pl/ant-web.mp3?t=1703697029993
 https://radio-arche.stream.laut.fm/radio-arche
 #EXTINF:-1,AWANGARDA.FM
 https://stream.zeno.fm/mf9ewmbuaq8uv
-#EXTINF:-1,AwiroFM
-https://s4.awiro.xyz/stream
 #EXTINF:-1,BayerFM
 https://streaming.radio5.com.pl:8888/bayerfm
 #EXTINF:-1,Beat City Gdańsk
@@ -151,6 +151,8 @@ https://s1.slotex.pl/shoutcast/7432/stream?sid=1
 https://s1.slotex.pl/shoutcast/7432/stream
 #EXTINF:-1,DiscoParty.pl - Lata 90s
 https://s3.slotex.pl/shoutcast/7170/stream?sid=1
+#EXTINF:-1,Distracted Flow Radio AI
+https://radio.distractedflow.pl/live
 #EXTINF:-1,Dubstep24h
 https://stream.24dubstep.pl/listen/dubstep24h/live
 #EXTINF:-1,DzikieRadio
@@ -269,8 +271,6 @@ https://s3.slotex.pl:7414/stream
 https://streaming.g-news.pl:8030/fr1
 #EXTINF:-1,FOREVERMUSIC
 https://s3.slotex.pl:7316/index
-#EXTINF:-1,FSSPX Radio Internetowe
-http://radio.fsspx.pl:8000/radio.mp3
 #EXTINF:-1,FUTRZAK.FM
 https://audio.futrzak.fm/futrzakfm-128
 #EXTINF:-1,FUTRZAK.FM - 320kbps
@@ -289,6 +289,8 @@ https://grouaistream.com/radio.m3u8
 https://s3.slotex.pl/shoutcast/7496/stream
 #EXTINF:-1,Heimat
 http://s1.slotex.pl:7430/type=mp3
+#EXTINF:-1,Hero Radio (Poland)
+https://a2.asurahosting.com:6790/poland.mp3
 #EXTINF:-1,Hit radio
 http://51.255.8.139:9090/;
 #EXTINF:-1,Hitradio
@@ -305,8 +307,6 @@ https://s3.slotex.pl:7150/stream
 http://idzpodprad.out.airtime.pro:8000/idzpodprad_a
 #EXTINF:-1,Informatics Productions Radio
 http://radio.lttstore.pl:8000/radio
-#EXTINF:-1,Internetowe Radio Skoczow
-https://azuracast.radio.skoczow.pl/listen/radior1/radio.mp3
 #EXTINF:-1,Italo4you
 https://ssl-1.radiohost.pl:8018/stream
 #EXTINF:-1,Jazz Kultura
@@ -445,3 +445,153 @@ http://cast.magicstreams.gr:9111/stream
 http://ls.tkchopin.pl:1935/norda/nordafm_aac_128/playlist.m3u8
 #EXTINF:-1,Offradio Kraków
 http://stream4.nadaje.com:13332/offradiokrakow
+#EXTINF:-1,Pallotti.fm
+http://s1.slotex.pl:7074/stream
+#EXTINF:-1,Pallotyńskie Radio Ewangelizacyjne Pallotti.FM
+http://s1.slotex.pl:7074/stream/
+#EXTINF:-1,Paranormalium
+http://shoutcast.paranormalium.pl:8000/5
+#EXTINF:-1,Paranormalium {very low bitrate)
+https://azuracast.paranormalium.pl/listen/radio_paranormalium/opus8
+#EXTINF:-1,Park FM
+https://sluchaj2.radiopark.biz.pl:8443/stream
+#EXTINF:-1,Pawarota
+https://pawarota-radio-c82a7d2e.radiocult.fm/stream
+#EXTINF:-1,PLANETA FM
+http://pl01.cdn.eurozet.pl/pla-net.mp3
+#EXTINF:-1,PLUS
+http://plus-gdansk-01.eurozet.pl:8500/
+#EXTINF:-1,Plus Radio  Legnica.FM
+https://player.legnica.fm/listen/radio_plus_legnica/radio256.mp3
+#EXTINF:-1,Polish Radio Second - Classical
+https://stream12.polskieradio.pl/pr2/pr2.sdp/playlist.m3u8
+#EXTINF:-1,Polmax 2
+http://stream.zeno.fm/szxcunxzbceuv
+#EXTINF:-1,Polmax 3
+http://stream.zeno.fm/2p4yw9sd8yzuv
+#EXTINF:-1,Polmax FM
+http://stream.zeno.fm/1gg3kbnzbceuv
+#EXTINF:-1,Polmax Kolędy
+https://stream.zeno.fm/vorzdeodup8uv
+#EXTINF:-1,PolNexus Radio
+https://polnexus.pl/listen.mp3
+#EXTINF:-1,Polskie Radio - Chopin
+https://stream85.polskieradio.pl/live/rytm.sdp/playlist.m3u8
+#EXTINF:-1,Polskie Radio Bialystok
+http://stream4.nadaje.com:15476/radiobialystok
+#EXTINF:-1,Polskie Radio Czwórka
+https://stream14.polskieradio.pl/pr4/pr4.sdp/playlist.m3u8
+#EXTINF:-1,Polskie Radio dla Ukrainy/Польське Радіо для України
+https://stream85.polskieradio.pl/radio_ukraina/ukraina.stream/playlist.m3u8
+#EXTINF:-1,Polskie Radio Dzieciom
+https://stream85.polskieradio.pl/live/radio_dzieciom.sdp/playlist.m3u8
+#EXTINF:-1,Polskie Radio Katowice
+http://stream4.nadaje.com:9212/radiokatowice
+#EXTINF:-1,Polskie Radio Koszalin
+http://stream6.nadaje.com:8502/
+#EXTINF:-1,Polskie Radio OLSZTYN
+https://rostr1.radioolsztyn.pl:8443/RO
+#EXTINF:-1,Polskie Radio Poznań
+http://stream4.nadaje.com:8578/poznan
+#EXTINF:-1,Polskie Radio Trójka
+https://stream13.polskieradio.pl/pr3/pr3.sdp/chunklist_w476233979.m3u8
+#EXTINF:-1,POP Radio 92,8 FM
+https://sluchaj.link:5443/popradio
+#EXTINF:-1,PR DWOJKA HLS
+https://stream12.polskieradio.pl/pr2/pr2.sdp/chunklist_w869575357.m3u8
+#EXTINF:-1,PR KIEROWCÓW 
+https://stream10.polskieradio.pl/prk/rdk.sdp/playlist.m3u8
+#EXTINF:-1,PR TRÓJKA 
+https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8
+#EXTINF:-1,Przystan
+https://s3.slotex.pl:7372/stream/1/
+#EXTINF:-1,Punk Radio Underground
+https://s1.slotex.pl/shoutcast/7604/stream?sid=1;
+#EXTINF:-1,R357
+https://radio357.s3.eu-central-1.amazonaws.com/stream/29ce0221-3d37-47d9-97b9-559cfad16ed3.m3u8
+#EXTINF:-1,radi/u/
+https://radio.dangeru.us:8000/stream.ogg
+#EXTINF:-1,Radia Zet 
+http://zt.cdn.eurozet.pl/zet-old.mp3
+#EXTINF:-1,Radio 1.7
+https://emisja.radio17.pl/stream
+#EXTINF:-1,RADIO 100
+https://s3.slotex.pl:7278/stream/
+#EXTINF:-1,RADIO 24PL
+https://stream15.polskieradio.pl/pr24/pr24.sdp/playlist.m3u8
+#EXTINF:-1,Radio 30 lat RMF FM
+https://rs202-krk-cyfronet.rmfstream.pl/20LAT
+#EXTINF:-1,Radio 357
+https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0
+#EXTINF:-1,Radio 357
+https://stream.radio357.pl/
+#EXTINF:-1,Radio 4youfm
+https://s3.slotex.pl/shoutcast/7078/stream?sid=1
+#EXTINF:-1,Radio 5
+https://streaming.radio5.com.pl:8888/radio5suwalki
+#EXTINF:-1,Radio 7
+http://137.74.5.240:443/;stream.mp3
+#EXTINF:-1,radio 7 mlawa
+http://137.74.5.240:443/;
+#EXTINF:-1,Radio 7 Poland
+https://stream.radio7.pl/;
+#EXTINF:-1,Radio 90 Rybnik
+http://streams.radio90.pl:8000/radio90_128kbps_stereo.mp3
+#EXTINF:-1,Radio 92,9
+https://radio.929.lu/aac
+#EXTINF:-1,Radio 92,9
+http://radio.929.lu:9290/mp3
+#EXTINF:-1,Radio Afera
+http://radio.afera.com.pl/afera128.mp3
+#EXTINF:-1,Radio Afera
+https://radio.afera.com.pl/afera128.ogg
+#EXTINF:-1,Radio Afera 98,6 MHz
+https://radio.afera.com.pl/afera128.mp3?no_cache=0.982752767360271
+#EXTINF:-1,Radio Ain Karim 104,4 FM
+https://stream1.dabcom.pl/radioainkarim
+#EXTINF:-1,Radio AKADERA
+http://stream4.nadaje.com:11846/;
+#EXTINF:-1,Radio Akord
+http://s1.slotex.pl:7122/
+#EXTINF:-1,Radio Aktywne
+https://listen.radioaktywne.pl/ramp3
+#EXTINF:-1,Radio Alex
+http://proxima.shoutca.st:9045/stream
+#EXTINF:-1,Radio Alex
+https://frradioq.radioca.st/stream
+#EXTINF:-1,Radio Andrychow
+https://s1.slotex.pl:7424/stream/1/?sid=1
+#EXTINF:-1,Radio Anime 24
+http://91.232.4.33:7028/stream/
+#EXTINF:-1,Radio Anime24
+http://91.232.4.33:7028/;
+#EXTINF:-1,Radio Aniołek
+http://stream.zeno.fm/nvz73r6m7yzuv
+#EXTINF:-1,Radio Arkadia
+https://s1.slotex.pl/shoutcast/7238/stream
+#EXTINF:-1,Radio Armageddon
+https://ssl-1.radiohost.pl:11608/
+#EXTINF:-1,Radio Asymetria
+https://evcast.mediacp.eu:1290/
+#EXTINF:-1,Radio Bahary
+https://s1.slotex.pl/shoutcast/7838/stream
+#EXTINF:-1,Radio Baobab
+http://stream.radiobaobab.pl:8000/radiobaobab.mp3
+#EXTINF:-1,Radio Baobab
+http://stream.radiobaobab.pl:8000/radiobaobab.ogg
+#EXTINF:-1,Radio Bercik Silesia
+http://s3.slotex.pl:7770/listen.xtl?sid=1
+#EXTINF:-1,Radio BEST
+https://www.radiobest.pl/stream1
+#EXTINF:-1,RADIO BEZPIECZNA PODRÓŻ 
+https://ssl-1.radiohost.pl:9344/live
+#EXTINF:-1,Radio Bezpieczna Podroz
+https://ssl-1.radiohost.pl:9162/stream
+#EXTINF:-1,Radio Biedrzychowice
+http://195.164.158.230:9070/stream
+#EXTINF:-1,Radio Bielsko
+https://stream.rcs.revma.com/062uq3z3kwzuv
+#EXTINF:-1,Radio Bieszczady
+http://stream3.nadaje.com:8950/radiobieszczady
+#EXTINF:-1,Radio Bogoria
+https://ssl-1.radiohost.pl:6050/mp3

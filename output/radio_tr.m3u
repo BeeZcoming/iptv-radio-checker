@@ -5,8 +5,6 @@ http://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8
 http://yayin1.canliyayin.org:9482/stream
 #EXTINF:-1, LİDER FM - 87.5 ALEMİN LİDERİ
 https://wowza1.radyotvonline.com/shoutcast/liderfm.stream/chunklist_w1344400302.m3u8
-#EXTINF:-1, POP 90
-http://23613.live.streamtheworld.com/POP90AAC_SC
 #EXTINF:-1,(93.0) IGDIR FM
 https://yayin.yayindakiler.com:4158/;
 #EXTINF:-1,101.4 HATAY TEMPO FM
@@ -113,6 +111,8 @@ https://sslyayin.netyayin.net:10990/
 https://barisfm.ozelip.com:9588/stream
 #EXTINF:-1,Barış Radyo 104.8
 https://yayin2.canliyayin.org:9350/stream?/;stream.mp3
+#EXTINF:-1,BATI RADYO
+https://sslyayin.netyayin.net:10902/
 #EXTINF:-1,BAU RADYO
 https://ssl120.radyotelekom.com.tr/8106/stream.mp4
 #EXTINF:-1,Bayram FM
@@ -153,18 +153,8 @@ http://yayin2.canliyayin.org:7082/stream.nsv
 https://ssl22.radyotelekom.com:8172/;
 #EXTINF:-1,Bizim Fm Şile
 https://stream.turkiyeradyolari.com/9300/stream?_t=1786859250066
-#EXTINF:-1,Bizim İller Radio
-https://radyo.yayindakiler.com:4078/stream
-#EXTINF:-1,Bizim İller Radyo
-http://yayin.yayindakiler.com:4078/
 #EXTINF:-1,Bizim Radyo 
 https://ip132.ozelip.com:7017/
-#EXTINF:-1,Bizimiller Radio
-http://yayin.yayindakiler.com:4078/stream
-#EXTINF:-1,Bizimiller Radyo
-http://yayin.yayindakiler.com:4078/;
-#EXTINF:-1,Bizimİller Radyo
-http://yayin.yayindakiler.com:4078/stream
 #EXTINF:-1,Bloomberg HT Radyo
 https://bloomberghtradyo.radyotvonline.net/bloomberghtradyo
 #EXTINF:-1,BloombergHTradyo 
@@ -341,8 +331,6 @@ https://radyo.yayindakiler.com:3044/;
 https://sslyayin.netyayin.net/elazigezgiradyo/stream/;
 #EXTINF:-1,Fakir Fm
 https://live.radyositesihazir.com/1025/stream/
-#EXTINF:-1,fark radyo
-https://farkradyo.ozelip.com.tr:8058/stream
 #EXTINF:-1,Fenomen 2010'lar 256
 https://live.radyofenomen.com/fenomen2010/256/chunks.m3u8
 #EXTINF:-1,Fenomen 256
@@ -429,8 +417,6 @@ https://ciner.daioncdn.net/haberturktv/haberturktv_1080p.m3u8?sid=67dy0kx38l3a&a
 https://anadolu.liderhost.com.tr:10876/;
 #EXTINF:-1,Halk Tv
 https://halktv.daioncdn.net/halktv/halktv_1080p.m3u8?sid=6vahxsup0jxl&app=c86957d3-74a7-44da-9ad2-dc358c769609&ce=3
-#EXTINF:-1,Halkın Sesi Radyo
-https://halkinse.80.yayin.com.tr/;
 #EXTINF:-1,Hamsi FM
 https://anadolu.liderhost.com.tr/8028/stream
 #EXTINF:-1,Harbi Damar FM
@@ -502,8 +488,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/
 #EXTINF:-1,JoyTürk Akustik
 http://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_AKUSTIK128AAC.aac
 #EXTINF:-1,JoyTürk Rock
-http://23613.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac
-#EXTINF:-1,JoyTürk Rock
 http://21633.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac?/;stream.mp3
 #EXTINF:-1,Kafa Radyo
 https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8
@@ -533,20 +517,8 @@ https://anadolu.liderhost.com.tr:10906/
 http://yayin.radyomadyo.com:8002/stream
 #EXTINF:-1,Kilis Sultan Radyo
 https://kilissul.80.yayin.com.tr//stream
-#EXTINF:-1,KİSS GENÇ
-https://dijimedya.radyotvonline.net/gncradyo
-#EXTINF:-1,KİSS GOLD TÜRK
-https://dijimedya.radyotvonline.net/goldturk
-#EXTINF:-1,KİSS MUSİKİ
-https://dijimedya.radyotvonline.net/radyomusiki
 #EXTINF:-1,KİSS SLOW
 https://radyo.slmbilisim.net/8004/stream
-#EXTINF:-1,KISS SPEED UP
-https://dijimedya.radyotvonline.net/speedup
-#EXTINF:-1,Kiss Türk
-https://kiss.radyotvonline.net/kissturk
-#EXTINF:-1,KİSS TÜRK SLOW
-http://dijimedya.radyotvonline.net/turkslow
 #EXTINF:-1,Kıyı Caz
 http://caz.radioca.st/
 #EXTINF:-1,Kıyı Caz
@@ -563,8 +535,6 @@ https://kiyiturk.radioca.st/stream
 http://37.247.98.8/stream/32/
 #EXTINF:-1,Konya İsra FM
 https://yayin2.canliyayin.org:8210/;stream
-#EXTINF:-1,Köroğlu FM
-https://yayin.turkhosted.com:6068/stream?/;stream.mp3
 #EXTINF:-1,KRAL FM
 https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8?listenerid=29d0a6a85b59cea2ca801b70d2a3ebaf&awparams=companionAds%3Atrue
 #EXTINF:-1,KRAL FM
@@ -625,6 +595,8 @@ https://stream.maydayrecords.net/radio/8000/maydayrecords.mp3
 https://stream.maydayrecords.net/radio/8000/maydayrecords.mp3?1781007629
 #EXTINF:-1,MAZİDEN BİR DEMET
 http://37.247.98.8/stream/25/
+#EXTINF:-1,MealFM
+https://eu4.fastcast4u.com/proxy/ilahifm/stream
 #EXTINF:-1,Med Radyo
 http://medradyo.kesintisizyayin.com:8062/stream
 #EXTINF:-1,Mega Radyo FM 97.7
@@ -661,16 +633,12 @@ https://live.sinirsizhost.com.tr/8028/stream
 https://stream-157.zeno.fm/0cfiqwdkobavv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwY2ZpcXdka29iYXZ2IiwiaG9zdCI6InN0cmVhbS0xNTcuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ik1kcEtfTUtQUm5xS3N4Mk8yXzl5YnciLCJpYXQiOjE3MzEyNzQ1ODIsImV4cCI6MTczMTI3NDY0Mn0.0eDtTzJb2qydtHkWls4Op4nmAZvg_Q9AyObMw0XOy50
 #EXTINF:-1,MPL Radyo
 https://canli.hidayetradyolari.com/listen/mpl_radyo/radio.mp3
-#EXTINF:-1,Mydonose Türk
-https://27913.live.streamtheworld.com/MYDONOSE_TURK128AAC.aac?/;stream.mp3
 #EXTINF:-1,Nostalji Keyif Radyo
 https://yayin5.radyohizmeti.com:10795/stream.mp3
 #EXTINF:-1,NTV Radyo
 http://ntvrdwmp.radyotvonline.com/
 #EXTINF:-1,NTV Radyo
 http://46.20.3.207/listen.pls
-#EXTINF:-1,Number 1 Türk Rap
-https://dijimedya.radyotvonline.net/turkrap
 #EXTINF:-1,Nur FM
 https://yayin5.radyohizmeti.com/8106/stream
 #EXTINF:-1,NUR Radyo
@@ -681,3 +649,91 @@ https://stream.radyoodtu.com.tr/canli
 https://radyo.yayin.com.tr:5892/
 #EXTINF:-1,ÖMÜR RADYO
 https://live.sinirsizhost.com/8036/stream
+#EXTINF:-1,Onur Radyo
+http://anadolu.liderhost.com.tr:8094/
+#EXTINF:-1,Ostim Radyo
+https://stream.netradyom.com/radio/8010/radio.mp3%22
+#EXTINF:-1,oyunpiyat
+https://yayin.hostwin.net/8888/stream%20%20oyunpiyatfm
+#EXTINF:-1,Özel FM
+https://ozelfm.80.yayin.com.tr/;stream/1
+#EXTINF:-1,Pal Doğa
+http://shoutcast.radyogrup.com:1040/;*.mp3
+#EXTINF:-1,Pal Fm
+https://ssl4.radyotvonline.com/radyohome/palfmhome.stream/playlist.m3u8
+#EXTINF:-1,Pal FM
+https://ssl4.radyotvonline.com/radyohome/palfmhome.stream_aac/playlist.m3u
+#EXTINF:-1,PAL Nostalji
+https://moondigitaledge.radyotvonline.net/palnostalji/playlist.m3u8
+#EXTINF:-1,Pal Nostalji
+https://moondigitalmaster.radyotvonline.net/palnostalji/playlist.m3u8
+#EXTINF:-1,Pal Station
+https://moondigitaledge.radyotvonline.net/palstation/playlist.m3u8
+#EXTINF:-1,Pal station
+http://shoutcast.radyogrup.com:1020/
+#EXTINF:-1,Park Fm
+http://yayin.netradyom.com:8050/PARKFM/
+#EXTINF:-1,PashPash
+https://hits.pashpashradio.com:7000/stream.nsv
+#EXTINF:-1,Pir Yolu
+http://radyopiryolu.canliyayinda.com:8165/
+#EXTINF:-1,POP 90
+https://playerservices.streamtheworld.com/api/livestream-redirect/POP90128AAC.aac
+#EXTINF:-1,pop 90 turkey
+http://25703.live.streamtheworld.com/POP90AAC_SC
+#EXTINF:-1,POP HOME
+https://moondigitalmaster.radyotvonline.net/pophome/playlist.m3u8
+#EXTINF:-1,POP LAND
+https://moondigitaledge.radyotvonline.net/popland/playlist.m3u8
+#EXTINF:-1,Pop90
+http://25443.live.streamtheworld.com/POP90128AAC_SC
+#EXTINF:-1,Power Dance
+https://listen.powerapp.com.tr/powerdance/mpeg/icecast.audio
+#EXTINF:-1,Power dance
+https://listen.powerapp.com.tr/powerdance/abr/powerdance/128/playlist.m3u8
+#EXTINF:-1,Power Deep
+https://listen.powerapp.com.tr/powerdeep/abr/powerdeep/128/playlist.m3u8
+#EXTINF:-1,POWER EARTH
+http://listen.powerapp.com.tr/powerearth/abr/playlist.m3u8
+#EXTINF:-1,Power Gold TR
+https://live.powerapp.com.tr/powergold/abr/playlist.m3u8
+#EXTINF:-1,Power love
+https://listen.powerapp.com.tr/powerlove/abr/powerlove/128/playlist.m3u8
+#EXTINF:-1,power love
+https://listen.powerapp.com.tr/powerlove/abr/playlist.m3u8
+#EXTINF:-1,Power Love
+https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
+#EXTINF:-1,power plus
+https://listen.powerapp.com.tr/powerplus/abr/playlist.m3u8
+#EXTINF:-1,Power POP
+https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8
+#EXTINF:-1,Power R&B Hip-Hop
+https://listen.powerapp.com.tr/powerrbhiphop/256/chunks.m3u8
+#EXTINF:-1,POWER TÜRK DANS TÜRKİYE
+https://listen.powerapp.com.tr/powerturkdans/abr/powerturkdans/128/playlist.m3u8
+#EXTINF:-1,POWER TÜRK FM
+https://live.powerapp.com.tr/powerturk/abr/powerturk/128/playlist.m3u8
+#EXTINF:-1,POWER XL TURKEY
+https://listen.powerapp.com.tr/powerextralounge/abr/powerextralounge/96/playlist.m3u8
+#EXTINF:-1,powerturk
+https://live.powerapp.com.tr/powerturk/abr/playlist.m3u8
+#EXTINF:-1,PowerTürk Akustik
+https://listen.powerapp.com.tr/powerturkakustik/abr/playlist.m3u8
+#EXTINF:-1,PowerTürk Dans
+https://listen.powerapp.com.tr/powerturkdans/abr/playlist.m3u8
+#EXTINF:-1,Powerturk R&B Hip Hop
+https://listen.powerapp.com.tr/powerrbhiphop/abr/playlist.m3u8
+#EXTINF:-1,PowerTürk Rap
+https://live.powerapp.com.tr/powerturkrap/abr/playlist.m3u8
+#EXTINF:-1,POWERTÜRK SLOW
+https://listen.powerapp.com.tr/powerturkslow/mpeg/icecast.audio
+#EXTINF:-1,POWERTÜRK TAPTAZE
+https://listen.powerapp.com.tr/powerturktaptaze/abr/playlist.m3u8
+#EXTINF:-1,Radio 2019
+http://31.210.157.103/stream/494/;stream.mp3
+#EXTINF:-1,Radio Antalya
+https://my.radiolize.com/radio/8000/radio.mp3
+#EXTINF:-1,Radio Apex
+https://radio.cast.click/radio/8000/radioapex.flac
+#EXTINF:-1,Radio Ava Turkiye
+http://play.markaradyo.com:8002/stream

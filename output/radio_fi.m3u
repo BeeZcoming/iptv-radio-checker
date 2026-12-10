@@ -47,6 +47,8 @@ http://stream.kaaosradio.fi:8000/chip
 http://stream.kaaosradio.fi:8000/stream2
 #EXTINF:-1,Kaaosradio - 24h
 http://stream.kaaosradio.fi:8000/stream
+#EXTINF:-1,Kaaosradio Chiptune
+https://kaaosradio.fi:8001/chip
 #EXTINF:-1,Kantriradio
 https://aud-stream-kantriradio.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
 #EXTINF:-1,Karjalainen Syke
@@ -77,3 +79,13 @@ https://djuplink.com/ninjabox.mp3
 https://stream-redirect.bauermedia.fi/nostalgia/nostalgia_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
 #EXTINF:-1,NRJ
 https://stream-redirect.bauermedia.fi/nrj/nrj_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+#EXTINF:-1,POP fm
+http://stream.nsp.se:8000/pop
+#EXTINF:-1,Pride Radio
+https://streaming.radioplay.fi/fi_pride_128.mp3
+#EXTINF:-1,Radio 957
+https://stream-redirect.bauermedia.fi/radio957/radio957_128.mp3?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+#EXTINF:-1,Radio Auran Aallot
+https://streaming.radioplay.fi/fi_auranaallot_128.mp3
+#EXTINF:-1,Radio Boofi
+https://radio.iranian.fi/listen/vip/radio.mp3
