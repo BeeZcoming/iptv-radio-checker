@@ -23,8 +23,6 @@ https://amg19223-amg19223c11-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-
 http://181.78.211.244:8005/play/a09u/index.m3u8
 #EXTINF:-1,Canal N (1080p)
 http://38.250.174.39:8199/play/a03o/index.m3u8
-#EXTINF:-1,CNA International (1080p)
-https://freem3u.xyz/api/live/play.m3u8?vid=112
 #EXTINF:-1,CNews (1080p)
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8
 #EXTINF:-1,CNN Headlines (1080p) [Geo-blocked]
@@ -53,8 +51,6 @@ https://redirector.dps.live/hls/pinguinotv/playlist.m3u8
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8
 #EXTINF:-1,Fox News Radio (720p)
 https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
-#EXTINF:-1,France 24 (1080p)
-https://freem3u.xyz/api/live/play.m3u8?vid=10007
 #EXTINF:-1,France 24 English (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=96
 #EXTINF:-1,Free Speech TV (720p)
@@ -107,6 +103,8 @@ https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 https://redirector.dps.live/hls/t13/playlist.m3u8
 #EXTINF:-1,Telesur (1080p)
 http://181.78.211.244:8005/play/a0cc/index.m3u8
+#EXTINF:-1,ThePOINT (1080p)
+https://live2.tensila.com/kusg-v-1.choice/hls/master.m3u8
 #EXTINF:-1,Times Brasil (720p)
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
 #EXTINF:-1,Top Stories by Newsy (720p)

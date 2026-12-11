@@ -483,6 +483,8 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/997BRIDGEFM.mp3
 https://radio12.shoutcast.net.au:8000/stream
 #EXTINF:-1,A.i.R Station
 https://listen.autismo.biz/radio.mp3
+#EXTINF:-1,ABA X Radio
+https://a3.asurahosting.com:7670/radio.mp3
 #EXTINF:-1,ABC 106.5MHz FM Mount Isa QLD Northwest Queensland Local Radio
 https://mediaserviceslive.akamaized.net/hls/live/2038355/localmtisa/masterhq.m3u8
 #EXTINF:-1,ABC 540kHz AM Longreach QLD Western Queensland Local Radio 20220701
@@ -819,14 +821,22 @@ https://streaming.radio.co/s5ea3fdd1c/low
 http://abm21.com.au:8000/CONTAINER99
 #EXTINF:-1,Australian Digital Radio Network - 1940s (MP3)
 http://abm21.com.au:8000/CONTAINER100
+#EXTINF:-1,Australian Digital Radio Network - 1940s Band Remotes (MP3)
+http://abm21.com.au:8000/CONTAINER6
+#EXTINF:-1,Australian Digital Radio Network - 1950s Pop Charting (MP3)
+http://abm21.com.au:8000/CONTAINER76
 #EXTINF:-1,Australian Digital Radio Network - 1950s Pop Number 1s (MP3)
 http://abm21.com.au:8000/CONTAINER75
 #EXTINF:-1,Australian Digital Radio Network - 1960s Alternative (MP3)
 http://abm21.com.au:8000/CONTAINER79
+#EXTINF:-1,Australian Digital Radio Network - 1960s Pop Charting (MP3)
+http://abm21.com.au:8000/CONTAINER78
 #EXTINF:-1,Australian Digital Radio Network - 1960s Pop Number 1s (MP3)
 http://abm21.com.au:8000/CONTAINER77
 #EXTINF:-1,Australian Digital Radio Network - 1970s Alternative (MP3)
 http://abm21.com.au:8000/CONTAINER83
+#EXTINF:-1,Australian Digital Radio Network - 1970s Pop Charting (MP3)
+http://abm21.com.au:8000/CONTAINER82
 #EXTINF:-1,Australian Digital Radio Network - 1970s Pop Number 1s (MP3)
 http://abm21.com.au:8000/CONTAINER81
 #EXTINF:-1,Australian Digital Radio Network - 1980s Alternative (MP3)
@@ -839,18 +849,26 @@ http://abm21.com.au:8000/CONTAINER12
 http://abm21.com.au:8000/CONTAINER16
 #EXTINF:-1,Australian Digital Radio Network - 1980s Pop Charting (MP3)
 http://abm21.com.au:8000/CONTAINER86
+#EXTINF:-1,Australian Digital Radio Network - 1980s Pop Number 1s (MP3)
+http://abm21.com.au:8000/CONTAINER85
 #EXTINF:-1,Australian Digital Radio Network - 1990s Alternative (MP3)
 http://abm21.com.au:8000/CONTAINER91
 #EXTINF:-1,Australian Digital Radio Network - 1990s Dance (MP3)
 http://abm22.com.au:8000/CONTAINER41
 #EXTINF:-1,Australian Digital Radio Network - 1990s Pop Charting (MP3)
 http://abm21.com.au:8000/CONTAINER90
+#EXTINF:-1,Australian Digital Radio Network - 2000s Noughties Dance (MP3)
+http://abm22.com.au:8000/CONTAINER42
 #EXTINF:-1,Australian Digital Radio Network - 2000s Noughties Pop Charting (MP3)
 http://abm21.com.au:8000/CONTAINER95
 #EXTINF:-1,Australian Digital Radio Network - 2000s Noughties Pop Number 1s (MP3)
 http://abm21.com.au:8000/CONTAINER94
 #EXTINF:-1,Australian Digital Radio Network - 2010s Pop Charting (MP3)
 http://abm21.com.au:8000/CONTAINER97
+#EXTINF:-1,Australian Digital Radio Network - 2010s Pop Number 1s (MP3)
+http://abm21.com.au:8000/CONTAINER96
+#EXTINF:-1,Australian Digital Radio Network - 24/7 News (MP3)
+http://abm22.com.au:8000/CONTAINER169
 #EXTINF:-1,Australian Digital Radio Network - ABBA
 http://abm21.com.au:8000/CONTAINER150
 #EXTINF:-1,Australian Digital Radio Network - ABBA (MP3)
@@ -883,6 +901,8 @@ http://www.abmbackup.com.au:8000/ACR
 http://abm21.com.au:8000/CONTAINER70
 #EXTINF:-1,Australian Digital Radio Network - Aussie Jazz Radio
 http://www.abmbackup.com.au:8000/AJR
+#EXTINF:-1,Australian Digital Radio Network - Aussie Talent Shows (MP3)
+http://abm21.com.au:8000/CONTAINER63
 #EXTINF:-1,Australian Digital Radio Network - Balearica House (MP3)
 http://abm22.com.au:8000/CONTAINER4
 #EXTINF:-1,Australian Digital Radio Network - Barbra Streisand (MP3)
@@ -917,10 +937,10 @@ http://abm22.com.au:8000/CONTAINER99
 http://abm21.com.au:8000/CONTAINER32
 #EXTINF:-1,Australian Digital Radio Network - Britpop British Invasion 1960s (MP3)
 http://abm21.com.au:8000/CONTAINER72
-#EXTINF:-1,Australian Digital Radio Network - Bruce Springsteen (MP3)
-http://abm22.com.au:8000/CONTAINER76
 #EXTINF:-1,Australian Digital Radio Network - Bruno Mars (MP3)
 http://abm22.com.au:8000/CONTAINER113
+#EXTINF:-1,Australian Digital Radio Network - Bryan Adams (MP3)
+http://abm22.com.au:8000/CONTAINER121
 #EXTINF:-1,Australian Digital Radio Network - Cat Stevens (MP3)
 http://abm22.com.au:8000/CONTAINER95
 #EXTINF:-1,Australian Digital Radio Network - Celine Dion (MP3)
@@ -977,6 +997,8 @@ http://abm21.com.au:8000/CONTAINER140
 http://abm21.com.au:8000/CONTAINER133
 #EXTINF:-1,Australian Digital Radio Network - Country - Unsigned (MP3)
 http://abm21.com.au:8000/CONTAINER139
+#EXTINF:-1,Australian Digital Radio Network - Country Hits of 2010 (MP3)
+http://abm21.com.au:8000/CONTAINER53
 #EXTINF:-1,Australian Digital Radio Network - Country Hits of 2011 (MP3)
 http://abm21.com.au:8000/CONTAINER54
 #EXTINF:-1,Australian Digital Radio Network - Country Hits of 2012 (MP3)
@@ -985,6 +1007,10 @@ http://abm21.com.au:8000/CONTAINER55
 http://abm21.com.au:8000/CONTAINER56
 #EXTINF:-1,Australian Digital Radio Network - Country Hits of 2014 (MP3)
 http://abm21.com.au:8000/CONTAINER57
+#EXTINF:-1,Australian Digital Radio Network - Country Hits of 2015 (MP3)
+http://abm21.com.au:8000/CONTAINER58
+#EXTINF:-1,Australian Digital Radio Network - Country Hits of 2016 (MP3)
+http://abm21.com.au:8000/CONTAINER59
 #EXTINF:-1,Australian Digital Radio Network - Country Hits of 2017 (MP3)
 http://abm21.com.au:8000/CONTAINER60
 #EXTINF:-1,Australian Digital Radio Network - Country Hits of 2018 (MP3)
@@ -1061,14 +1087,14 @@ http://abm21.com.au:8000/CONTAINER1
 http://abm22.com.au:8000/CONTAINER126
 #EXTINF:-1,Australian Digital Radio Network - Doris Day (MP3)
 http://abm21.com.au:8000/CONTAINER162
+#EXTINF:-1,Australian Digital Radio Network - Drum N Bass (MP3)
+http://abm22.com.au:8000/CONTAINER22
 #EXTINF:-1,Australian Digital Radio Network - Dub (MP3)
 http://abm22.com.au:8000/CONTAINER56
 #EXTINF:-1,Australian Digital Radio Network - Dubstep (MP3)
 http://abm22.com.au:8000/CONTAINER23
 #EXTINF:-1,Australian Digital Radio Network - Easy Instrumental (MP3)
 http://abm21.com.au:8000/CONTAINER119
-#EXTINF:-1,Australian Digital Radio Network - Easy Mix 2 (MP3)
-http://abm22.com.au:8000/CONTAINER175
 #EXTINF:-1,Australian Digital Radio Network - Easy Oldies (MP3)
 http://abm21.com.au:8000/CONTAINER122
 #EXTINF:-1,Australian Digital Radio Network - Easy Vocal (MP3)
@@ -1089,6 +1115,8 @@ http://abm21.com.au:8000/CONTAINER172
 http://abm22.com.au:8000/CONTAINER106
 #EXTINF:-1,Australian Digital Radio Network - Eurobeat (MP3)
 http://abm22.com.au:8000/CONTAINER26
+#EXTINF:-1,Australian Digital Radio Network - Eurodance (MP3)
+http://abm22.com.au:8000/CONTAINER27
 #EXTINF:-1,Australian Digital Radio Network - European Music (MP3)
 http://abm21.com.au:8000/CONTAINER107
 #EXTINF:-1,Australian Digital Radio Network - Eurovision - 2000s Noughties (MP3)
@@ -1141,8 +1169,6 @@ http://abm22.com.au:8000/CONTAINER34
 http://abm22.com.au:8000/CONTAINER33
 #EXTINF:-1,Australian Digital Radio Network - Hip Hop (MP3)
 http://abm21.com.au:8000/CONTAINER66
-#EXTINF:-1,Australian Digital Radio Network - House (MP3)
-http://abm22.com.au:8000/CONTAINER35
 #EXTINF:-1,Australian Digital Radio Network - Ibiza Club (MP3)
 http://abm22.com.au:8000/CONTAINER36
 #EXTINF:-1,Australian Digital Radio Network - Indie Dance (MP3)
@@ -1193,6 +1219,8 @@ http://abm21.com.au:8000/CONTAINER154
 http://abm22.com.au:8000/CONTAINER68
 #EXTINF:-1,Australian Digital Radio Network - Latin Music (MP3)
 http://abm21.com.au:8000/CONTAINER104
+#EXTINF:-1,Australian Digital Radio Network - Led Zeppelin (MP3)
+http://abm21.com.au:8000/CONTAINER147
 #EXTINF:-1,Australian Digital Radio Network - Lil Wayne (MP3)
 http://abm22.com.au:8000/CONTAINER118
 #EXTINF:-1,Australian Digital Radio Network - Linda Ronstadt (MP3)
@@ -1275,6 +1303,8 @@ http://abm21.com.au:8000/CONTAINER44
 http://abm21.com.au:8000/CONTAINER45
 #EXTINF:-1,Australian Digital Radio Network - Pop Hits of 2013 (MP3)
 http://abm21.com.au:8000/CONTAINER46
+#EXTINF:-1,Australian Digital Radio Network - Pop Hits of 2014 (MP3)
+http://abm21.com.au:8000/CONTAINER47
 #EXTINF:-1,Australian Digital Radio Network - Pop Hits of 2015 (MP3)
 http://abm21.com.au:8000/CONTAINER48
 #EXTINF:-1,Australian Digital Radio Network - Pop Hits of 2016 (MP3)
@@ -1293,6 +1323,8 @@ http://abm22.com.au:8000/CONTAINER178
 http://abm22.com.au:8000/CONTAINER181
 #EXTINF:-1,Australian Digital Radio Network - Pop Hits of 2023 (MP3)
 http://abm22.com.au:8000/CONTAINER184
+#EXTINF:-1,Australian Digital Radio Network - Pop Hits of 2024 (MP3)
+http://abm22.com.au:8000/CONTAINER187
 #EXTINF:-1,Australian Digital Radio Network - Pop Hits of 2025 (MP3)
 http://abm22.com.au:8000/CONTAINER190
 #EXTINF:-1,Australian Digital Radio Network - Progressive House (MP3)
@@ -1301,6 +1333,8 @@ http://abm22.com.au:8000/CONTAINER49
 http://abm22.com.au:8000/CONTAINER69
 #EXTINF:-1,Australian Digital Radio Network - Punk (MP3)
 http://abm21.com.au:8000/CONTAINER19
+#EXTINF:-1,Australian Digital Radio Network - Punk and Metal Mix (MP3)
+http://abm21.com.au:8000/CONTAINER18
 #EXTINF:-1,Australian Digital Radio Network - Queen (MP3)
 http://abm21.com.au:8000/CONTAINER151
 #EXTINF:-1,Australian Digital Radio Network - R.E.M. (MP3)
@@ -1321,10 +1355,6 @@ http://abm22.com.au:8000/CONTAINER136
 http://abm22.com.au:8000/CONTAINER134
 #EXTINF:-1,Australian Digital Radio Network - Radio Darwin (MP3)
 http://abm22.com.au:8000/CONTAINER134
-#EXTINF:-1,Australian Digital Radio Network - Radio Hobart
-http://abm22.com.au:8000/CONTAINER137
-#EXTINF:-1,Australian Digital Radio Network - Radio Hobart (MP3)
-http://abm22.com.au:8000/CONTAINER137
 #EXTINF:-1,Australian Digital Radio Network - Radio Melbourne
 http://abm22.com.au:8000/CONTAINER140
 #EXTINF:-1,Australian Digital Radio Network - Radio Melbourne (MP3)
@@ -1341,8 +1371,6 @@ http://abm22.com.au:8000/CONTAINER129
 http://abm21.com.au:8000/CONTAINER114
 #EXTINF:-1,Australian Digital Radio Network - Rhythm & Blues (MP3)
 http://abm21.com.au:8000/CONTAINER65
-#EXTINF:-1,Australian Digital Radio Network - Rihanna (MP3)
-http://abm22.com.au:8000/CONTAINER81
 #EXTINF:-1,Australian Digital Radio Network - Robbie Williams (MP3)
 http://abm22.com.au:8000/CONTAINER133
 #EXTINF:-1,Australian Digital Radio Network - Rod Stewart (MP3)
@@ -1359,6 +1387,8 @@ http://abm22.com.au:8000/CONTAINER110
 http://abm22.com.au:8000/CONTAINER104
 #EXTINF:-1,Australian Digital Radio Network - Ska (MP3)
 http://abm21.com.au:8000/CONTAINER20
+#EXTINF:-1,Australian Digital Radio Network - Soulful House (MP3)
+http://abm22.com.au:8000/CONTAINER47
 #EXTINF:-1,Australian Digital Radio Network - Space Exploration (MP3)
 http://abm21.com.au:8000/CONTAINER26
 #EXTINF:-1,Australian Digital Radio Network - Sport Music (MP3)
@@ -1379,8 +1409,6 @@ http://abm22.com.au:8000/CONTAINER18
 http://abm22.com.au:8000/CONTAINER19
 #EXTINF:-1,Australian Digital Radio Network - Teen Superstars (MP3)
 http://abm21.com.au:8000/CONTAINER98
-#EXTINF:-1,Australian Digital Radio Network - The Beach Boys (MP3)
-http://abm22.com.au:8000/CONTAINER89
 #EXTINF:-1,Australian Digital Radio Network - The Beatles (MP3)
 http://abm21.com.au:8000/CONTAINER142
 #EXTINF:-1,Australian Digital Radio Network - The Bee Gees (MP3)
@@ -1441,8 +1469,6 @@ http://abm22.com.au:8000/CONTAINER64
 http://abm22.com.au:8000/CONTAINER63
 #EXTINF:-1,Australian Digital Radio Network - Usher (MP3)
 http://abm21.com.au:8000/CONTAINER156
-#EXTINF:-1,Australian Digital Radio Network - Van Halen (MP3)
-http://abm22.com.au:8000/CONTAINER112
 #EXTINF:-1,Australian Digital Radio Network - Vocal House (MP3)
 http://abm22.com.au:8000/CONTAINER62
 #EXTINF:-1,Australian Digital Radio Network - Warehouse House (MP3)
@@ -1545,6 +1571,8 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/1WAY.mp3
 http://ic2489.c1788.fast-serv.com/stream
 #EXTINF:-1,Capital Community Radio 101.7FM
 http://ic2463.c1788.fast-serv.com/stream
+#EXTINF:-1,Casey Radio 97.7 FM - Community Radio for Melbourne's South-East
+https://28863.live.streamtheworld.com/3SERAAC.aac
 #EXTINF:-1,Cassette Disco
 https://casseta-disco.ru:6275/stream
 #EXTINF:-1,CFA District 14 Victoria
@@ -1661,14 +1689,12 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/ARN_CRUISE1323A
 http://playerservices.streamtheworld.com/api/livestream-redirect/ARN_CRUISE1323.mp3
 #EXTINF:-1,Curtin Radio
 https://playerservices.streamtheworld.com/api/livestream-redirect/6NRAAC.aac
-#EXTINF:-1,Curtin Radio - A lifetime of music
-https://usa7.fastcast4u.com/proxy/curtinfm?mp=%2F1
-#EXTINF:-1,Curtin Radio - Perth - 100.1 FM (AAC+)
-http://usa7.fastcast4u.com/proxy/curtinfm?mp=%2F1
 #EXTINF:-1,Dance Hits
 https://sa46.scastream.com.au/live/2dance_128.stream/playlist.m3u8?
 #EXTINF:-1,Darwin FM 91.5 FM
 http://stream.radiolarrakia.org:8000/darwinfm
+#EXTINF:-1,DBCR Donnybrook Balingup Community Radio 102.1
+https://28853.live.streamtheworld.com/DBCRAAC.aac
 #EXTINF:-1,DCFM 88.9 - Dubbo - 88.9 FM (AAC)
 http://cast1.asurahosting.com/proxy/dcfmandr/stream
 #EXTINF:-1,Denmark FM 99.7
@@ -1875,6 +1901,8 @@ https://radio.sanbroz.com/listen/harman_radio_australia/radio.mp3
 http://harmanradio.net:8000/channel1_HQ.mp3
 #EXTINF:-1,HarryOnCountryRadio - Brisbane (MP3)
 http://stream.zeno.fm/9xtwxx5ugs8uv
+#EXTINF:-1,Harvey Community Radio 96.5
+https://28863.live.streamtheworld.com/6HRVAAC.aac
 #EXTINF:-1,Hawkesbury Radio
 https://streaming.starterfm.com/radio/8070/ghr48
 #EXTINF:-1,Hawkesbury Radio - Sydney (MP3)
@@ -1907,6 +1935,8 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/ARN_1047HITAAC.
 http://playerservices.streamtheworld.com/api/livestream-redirect/ARN_1047HIT.mp3
 #EXTINF:-1,Hobart FM
 https://radio12.shoutcast.net.au:8032/;
+#EXTINF:-1,Hope 103.2 Sydney
+https://28853.live.streamtheworld.com/2CBAAAC.aac
 #EXTINF:-1,Hope St Radio
 https://hope-st-radeio.radiocult.fm/stream
 #EXTINF:-1,Hot 100 - Darwin - 100.1 FM (AAC)
@@ -1941,8 +1971,6 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT9.mp3
 http://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT11AAC.aac
 #EXTINF:-1,iHeartRadio Countdown Australia (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT11.mp3
-#EXTINF:-1,IMC Country Radio
-https://servidor36.brlogic.com:7050/live
 #EXTINF:-1,Indie & Alt
 https://sa46.scastream.com.au/live/7indieandalternative_128.stream/playlist.m3u8?
 #EXTINF:-1,Indie Pop
@@ -2337,6 +2365,8 @@ https://puma.streemlion.com:3950/stream
 https://cast3.torontocast.com:1235/stream
 #EXTINF:-1,MBS Light - Brisbane
 https://stream.4mbs.com.au/mbslight
+#EXTINF:-1,Meander Valley Community Radio
+https://28803.live.streamtheworld.com/MVFMAAC.aac
 #EXTINF:-1,Memphis Mayhem Radio - Tweed Heads West - 101.3 FM (MP3 320k)
 http://memphis.radioca.st/;
 #EXTINF:-1,MIBL Radio
@@ -2503,8 +2533,6 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_THROWBACK_
 http://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_THROWBACK_AAC.aac
 #EXTINF:-1,Nova Throwbacks (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_THROWBACK.mp3
-#EXTINF:-1,Oak FM - Wangaratta - 101.3 FM (MP3)
-http://www.oakfm.com.au/stream/
 #EXTINF:-1,OBSRadio (MP3)
 http://stream.zeno.fm/2wvf2v34ekhvv
 #EXTINF:-1,OCR FM - Colac - 98.3 FM (MP3)
@@ -2636,7 +2664,7 @@ https://play.radioking.io/radio432/849906
 #EXTINF:-1,Radio 4CC - AM 927 - Gladstone, QLD
 http://playerservices.streamtheworld.com/api/livestream-redirect/GLA_4CCAAC.aac
 #EXTINF:-1,Radio 4YOU 98.5 FM 
-http://23163.live.streamtheworld.com/4YOUAAC_SC
+http://27273.live.streamtheworld.com/4YOUAAC_SC
 #EXTINF:-1,Radio 567 - XRN Australia
 https://us01.xrn.com.au/listen/r567/R567Sd
 #EXTINF:-1,RADIO ADELAIDE
@@ -2653,3 +2681,589 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/2BLU.mp3
 http://playerservices.streamtheworld.com/api/livestream-redirect/2BLUAAC.aac
 #EXTINF:-1,Radio Blue Mountains - Katoomba - 89.1 FM (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/2BLU.mp3
+#EXTINF:-1,Radio Byron
+https://stream.radiojar.com/s7nbn8e80p5tv
+#EXTINF:-1,Radio Carrum
+https://streams.radio.co/s7dbbf9f9f/listen
+#EXTINF:-1,Radio Dimensione Australia
+http://nr8.newradio.it:9024/stream
+#EXTINF:-1,Radio Dungog 107.9
+https://28853.live.streamtheworld.com/RADIO_DUNGOGAAC.aac
+#EXTINF:-1,Radio Eastern FM - Croydon, Melbourne - 98.1 FM (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/3ECBAAC.aac
+#EXTINF:-1,Radio ENA
+https://c3.radioboss.fm:8238/320
+#EXTINF:-1,Radio Ena XTRA
+https://c3.radioboss.fm:8044/stream
+#EXTINF:-1,Radio FM 88 Australia
+https://securestreams6.autopo.st:2460/broadwave.mp3?src=1&rate=1
+#EXTINF:-1,Radio Freedom (MP3)
+http://stream.zeno.fm/sbm7c72dbkhvv
+#EXTINF:-1,Radio Gefyra
+http://platpub.com:8000/stream
+#EXTINF:-1,Radio Geraldton (MP3)
+http://listen.radioking.com/radio/708113/stream/773624
+#EXTINF:-1,Radio Great Southern - AM 1422 Wagin WA
+http://procyon.shoutca.st:8377/stream
+#EXTINF:-1,Radio Italia Uno
+https://s8.myradiostream.com/:58720/listen.mp3
+#EXTINF:-1,Radio Italiana 531
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOITALIANA.mp3
+#EXTINF:-1,Radio Italiana 531
+http://5rti.igateway.com.au:8000/stream
+#EXTINF:-1,Rádio Kaff Country Australia
+https://stream-175.surfernetwork.com/ynr4rv9qanvuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5bnI0cnY5cWFudnV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ilh2MGFLdGhJU2NDSlNtdXBTbzZXOUEiLCJpYXQiOjE3OTYxOTY0ODEsImV4cCI6MTc5NjE5NjU0MX0.GX1QT5pu5OMBt9I4-CJwAt-zCnwPHjWTglkn5Zhgnpk
+#EXTINF:-1,Radio MAMA
+http://firstnationsmedia.stream/8002/stream
+#EXTINF:-1,Radio Mansfield - Mansfield / Tolmie / Woods Point - 99.7 FM / 88.7 FM / 90.1 FM (MP3)
+http://c7.radioboss.fm:18291/stream
+#EXTINF:-1,Radio Mansfield 99.7FM
+https://c7.radioboss.fm:18291/stream
+#EXTINF:-1,Radio Margaret River 101.9
+https://28803.live.streamtheworld.com/RADIO_MARGARET_RIVERAAC.aac
+#EXTINF:-1,Radio Melodia Adelaide
+http://s18.myradiostream.com:4476/
+#EXTINF:-1,Radio Metro
+http://stream.radiometro.com.au:7777/
+#EXTINF:-1,Radio National NT
+https://mediaserviceslive.akamaized.net/hls/live/2038332/rnnt/index.m3u8
+#EXTINF:-1,Radio National SA
+https://mediaserviceslive.akamaized.net/hls/live/2038318/rnnsw/masterhq.m3u8
+#EXTINF:-1,Radio Simple Minds
+https://radio.mediacp.eu/stream/radiosimpleminds/stream
+#EXTINF:-1,Radio Skid Row 88.9
+https://28803.live.streamtheworld.com/2RSRAAC.aac
+#EXTINF:-1,Radio Trainwreck Live
+https://stream.radiotrainwreck.live/live
+#EXTINF:-1,Radio Upper Murray - Walwa / Corryong / Tumbarumba - 88.7 FM / 98.9 FM / 107.7 FM (MP3)
+http://stream.mjm-webhosting.com.au:8036/;
+#EXTINF:-1,Radio Viva Italia
+https://app.radiovivaitalia.com.au/live.mp3
+#EXTINF:-1,Radio Wow - XRN Australia
+https://us01.xrn.com.au/listen/rw/RwSd
+#EXTINF:-1,Radio X AU (AAC)
+http://streaming.radio.co/s1aab82e80/listen
+#EXTINF:-1,radio.sydney
+https://cast3.asurahosting.com/proxy/radiosyd/stream
+#EXTINF:-1,Radio.Sydney (MP3 320k)
+http://cast3.asurahosting.com/proxy/radiosyd/stream
+#EXTINF:-1,Radio319.Rock - Newcastle (MP3 320k)
+http://s4.yesstreaming.net:7011//stream
+#EXTINF:-1,RAMfm - Goulburn - 103.3 FM (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/2GCRAAC.aac
+#EXTINF:-1,RAMfm - Goulburn - 103.3 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/2GCR.mp3
+#EXTINF:-1,Ravenz Radio - Melbourne (MP3)
+http://radio.torchwoodhosting.com:8028/;
+#EXTINF:-1,Raw FM (MP3)
+http://203.35.197.78:8000/Raw1-MB.mp3
+#EXTINF:-1,Reading Radio
+https://streams.radiomast.io/2416c895-f32d-4faa-90a6-b2cf9212488d?referer=onlinetingfm
+#EXTINF:-1,Real FM Mudgee 93.1
+https://usa3.fastcast4u.com/proxy/realfm/stream
+#EXTINF:-1,Rebel FM - 95.9 FM (AAC)
+https://s8.yesstreaming.net:17099/RblCNQ
+#EXTINF:-1,Rebel FM - Gold Coast - 99.4 FM (AAC)
+https://s8.yesstreaming.net:17099/RblGC
+#EXTINF:-1,Rebel FM - Gold Coast - 99.4 FM (AAC) [HQ]
+https://s8.yesstreaming.net:17145/RblGC_hq
+#EXTINF:-1,Rebel FM - Logan - 90.5 FM (AAC)
+https://s8.yesstreaming.net:17099/RblLgn
+#EXTINF:-1,Rebel FM - Miles - 94.5 FM (AAC)
+https://s8.yesstreaming.net:17099/RblDD
+#EXTINF:-1,Rebel FM - Wide Bay - 106.7 FM (AAC)
+https://s8.yesstreaming.net:17099/RblWB
+#EXTINF:-1,Rebel FM Century Mine
+http://s8.yesstreaming.net:7099/RblCNQ
+#EXTINF:-1,REG FM Radio East Gippsland
+https://regfm.radioca.st/stream
+#EXTINF:-1,Rekt Network
+https://stream.rekt.network/rekt.ogg
+#EXTINF:-1,Rete Italia
+https://nicherad.radioca.st/stream
+#EXTINF:-1,Rhema Central Coast - Gosford - 94.9 FM (MP3)
+http://stream2.rhema.cc/stream2.rhema.cc
+#EXTINF:-1,Rhema FM - 2RFM
+https://playerservices.streamtheworld.com/api/livestream-redirect/RHEMA_FMAAC_SC
+#EXTINF:-1,Rhema FM - Newcastle - 99.7 FM (AAC)
+http://playerservices.streamtheworld.com/api/livestream-redirect/RHEMA_FMAAC.aac
+#EXTINF:-1,Rhema FM - Newcastle - 99.7 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/RHEMA_FM.mp3
+#EXTINF:-1,Rich Nigga Radio
+https://richnigga.wtf/radio/stream
+#EXTINF:-1,Rim FM - Boonah - 100.1 FM (MP3)
+http://streaming.rimfm.org/rimfmlive.mp3
+#EXTINF:-1,Rim FM 100.1
+https://streaming.rimfm.org/rimfmlive.mp3
+#EXTINF:-1,Riot FM 87.6 Port Stephens 
+http://120.151.150.56:88/broadwave.mp3?src=1&rate=1&ref=http%3A%2F%2Fwww.riotfm.com.au%2F
+#EXTINF:-1,River 1467 - Mildura - 1467 AM (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/MIL_RIVER1467AAC.aac
+#EXTINF:-1,River 1467 - Mildura - 1467 AM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/MIL_RIVER1467.mp3
+#EXTINF:-1,River 94.9
+http://playerservices.streamtheworld.com/api/livestream-redirect/IPS_RIVER949AAC.aac
+#EXTINF:-1,River 94.9
+http://playerservices.streamtheworld.com/api/livestream-redirect/IPS_RIVER949AAC.m3u8
+#EXTINF:-1,River FM
+http://mp3-128k.riverfm.com.au/stream.mp3?_=1
+#EXTINF:-1,River FM - Lismore - 92.9 FM (AAC)
+http://streams.radiomast.io/2317de18-b1e4-4472-bc63-366b1d785252
+#EXTINF:-1,Rockeasyradio.com - Perth (MP3)
+http://cast2.my-control-panel.com/proxy/steve12/stream
+#EXTINF:-1,Roll of Renown (MP3)
+http://stream.zeno.fm/jaq1pxq5c8stv
+#EXTINF:-1,ROQ FM
+https://cast4.asurahosting.com/proxy/exaltmed/stream
+#EXTINF:-1,ROQ FM - Australia's Favourite ROQ (MP3 320k)
+http://cast4.asurahosting.com/proxy/exaltmed/stream
+#EXTINF:-1,Rose City FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/4SDBAAC.aac
+#EXTINF:-1,Rose City FM - Warwick - 89.3 FM (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/4SDBAAC.aac
+#EXTINF:-1,Rose City FM - Warwick - 89.3 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/4SDB.mp3
+#EXTINF:-1,Rox FM Roxby Downs 105.5
+https://stream-291.surfernetwork.com/0psw13g10a0uv
+#EXTINF:-1,RPP FM
+https://streaming.radio.co/sfbd79db12/listen
+#EXTINF:-1,RPP FM - Mornington, Melbourne - 98.7 FM (MP3)
+http://streaming.radio.co/sfbd79db12/listen
+#EXTINF:-1,RSN 927 Racing & Sport
+https://dg6dce7w867bz.cloudfront.net/playlist.m3u8
+#EXTINF:-1,RSN Extra
+https://d1j02mmlpi2jw3.cloudfront.net/playlist.m3u8
+#EXTINF:-1,RTR FM 92.1
+https://live.rtrfm.com.au/stream1
+#EXTINF:-1,Rust Radio (MP3)
+http://stream.zeno.fm/28geuebxafhvv
+#EXTINF:-1,RUSTRALIA Radio (MP3)
+http://stream.zeno.fm/wure6q3q008uv
+#EXTINF:-1,Rythmos
+https://stream.radiojar.com/80ywsf43knuvv
+#EXTINF:-1,sa rock radio
+https://sarock.radioca.st/stream
+#EXTINF:-1,SAFM - Adelaide
+https://sa47.scastream.com.au/live/5ssa_128.stream/playlist.m3u8
+#EXTINF:-1,Salt 106.5
+https://23093.live.streamtheworld.com/4CLGAAC.aac
+#EXTINF:-1,Samadhi HiFI 
+https://studio19.radiolize.com/radio/8030/radio.mp3
+#EXTINF:-1,Sapphire FM Merimbula 97.5 
+https://stream.sapphirefm.au/live
+#EXTINF:-1,Savage Hits (MP3)
+http://stream.zeno.fm/h2yqc7dn1uhvv
+#EXTINF:-1,Sawt Sydney كل الفرق
+https://usa10.fastcast4u.com/nada22
+#EXTINF:-1,SBS Chill
+http://sbs-ice.streamguys1.com/sbschill
+#EXTINF:-1,SBS PopAsia
+https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web
+#EXTINF:-1,SBS PopDesi
+http://sbs-ice.streamguys1.com/sbs-popdesi
+#EXTINF:-1,SEN Track
+https://dz6km2a0p7nzg.cloudfront.net/playlist.m3u8
+#EXTINF:-1,SEN Turf Perth
+https://d21j2uzdwtkre2.cloudfront.net/playlist.m3u8
+#EXTINF:-1,SENQ
+https://d2dgwrtikgx7lx.cloudfront.net/playlist.m3u8
+#EXTINF:-1,Seymour FM
+https://seymourfm.radioca.st/stream
+#EXTINF:-1,Seymour FM - Seymour - 103.9 FM (MP3)
+http://albireo.shoutca.st:8112/stream
+#EXTINF:-1,Shack Radio Gippsland
+https://usa19.fastcast4u.com/theshack
+#EXTINF:-1,Sky News Australia Radio (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_SKYNEWSAAC.aac
+#EXTINF:-1,Sky News Australia Radio (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_SKYNEWS.mp3
+#EXTINF:-1,Sky.FM Radio (MP3)
+http://stream.zeno.fm/7tswe28kxrhvv
+#EXTINF:-1,Smart FM - Swan Hill - 99.1 FM (MP3)
+http://110.143.21.104:88/broadwave.mp3
+#EXTINF:-1,Smooth 80s Australia (AAC+ 128k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC128.aac
+#EXTINF:-1,Smooth 80s Australia (AAC+ 320k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC320.aac
+#EXTINF:-1,Smooth 80s Australia (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC.aac
+#EXTINF:-1,Smooth 80s Australia (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S.mp3
+#EXTINF:-1,Smooth Chill - Music to chill to
+https://media-ssl.musicradio.com/SmoothChill
+#EXTINF:-1,Smooth FM 91.5 - Melbourne - 91.5 FM (AAC+ 128k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915_AAC128.aac
+#EXTINF:-1,Smooth FM 91.5 - Melbourne - 91.5 FM (AAC+ 320k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915_AAC320.aac
+#EXTINF:-1,Smooth FM 91.5 - Melbourne - 91.5 FM (AAC+ 48k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915_AAC48.aac
+#EXTINF:-1,Smooth FM 91.5 - Melbourne - 91.5 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH915.mp3
+#EXTINF:-1,Smooth FM 95.3
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953_AAC48.aac?src=neweb
+#EXTINF:-1,Smooth FM 95.3 - Sydney - 95.3 FM (AAC+ 128k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953_AAC128.aac
+#EXTINF:-1,Smooth FM 95.3 - Sydney - 95.3 FM (AAC+ 320k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953_AAC320.aac
+#EXTINF:-1,Smooth FM 95.3 - Sydney - 95.3 FM (AAC+ 48k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953_AAC48.aac
+#EXTINF:-1,Smooth FM 95.3 - Sydney - 95.3 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953.mp3
+#EXTINF:-1,Smooth FM Adelaide (AAC+ 128k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE_AAC128.aac
+#EXTINF:-1,Smooth FM Adelaide (AAC+ 320k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE_AAC320.aac
+#EXTINF:-1,Smooth FM Adelaide (AAC+ 48k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE_AAC48.aac
+#EXTINF:-1,Smooth FM Adelaide (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_ADELAIDE.mp3
+#EXTINF:-1,Smooth FM Brisbane (AAC+ 128k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_BRISBANE_AAC128.aac
+#EXTINF:-1,Smooth FM Brisbane (AAC+ 320k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_BRISBANE_AAC320.aac
+#EXTINF:-1,Smooth FM Brisbane (AAC+ 48k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_BRISBANE_AAC48.aac
+#EXTINF:-1,Smooth FM Brisbane (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_BRISBANE.mp3
+#EXTINF:-1,Smooth FM Perth (AAC+ 128k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_PERTH_AAC128.aac
+#EXTINF:-1,Smooth FM Perth (AAC+ 320k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_PERTH_AAC320.aac
+#EXTINF:-1,Smooth FM Perth (AAC+ 48k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_PERTH_AAC48.aac
+#EXTINF:-1,Smooth FM Perth (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_PERTH.mp3
+#EXTINF:-1,Smooth Relax Australia (AAC+ 128k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHRELAX_SYD_AAC128.aac
+#EXTINF:-1,Smooth Relax Australia (AAC+ 320k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHRELAX_SYD_AAC320.aac
+#EXTINF:-1,Smooth Relax Australia (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHRELAX_SYD_AAC.aac
+#EXTINF:-1,Smooth Relax Australia (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHRELAX_SYD.mp3
+#EXTINF:-1,Smooth Sailing Radio
+https://s44.myradiostream.com/9144/listen.mp3
+#EXTINF:-1,Smooth Vintage Australia (AAC+ 128k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHVINTAGE_SYD_AAC128.aac
+#EXTINF:-1,Smooth Vintage Australia (AAC+ 320k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHVINTAGE_SYD_AAC320.aac
+#EXTINF:-1,Smooth Vintage Australia (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHVINTAGE_SYD_AAC.aac
+#EXTINF:-1,Smooth Vintage Australia (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTHVINTAGE_SYD.mp3
+#EXTINF:-1,Snow DAB+ - Canberra (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SNOW_DABAAC.aac
+#EXTINF:-1,Snow FM 97.7 Snowy Mountains - Cooma - 97.7 FM (AAC)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SNOW_FMAAC.aac
+#EXTINF:-1,Softnezee
+http://135.148.34.128:9041/;stream.nsv
+#EXTINF:-1,Softnezee
+http://135.148.34.128:9041/
+#EXTINF:-1,Sonic Radio Rocks
+https://radiohosts.xyz:8000/radio.mp3
+#EXTINF:-1,Sonshine (98.5FM)
+https://playerservices.streamtheworld.com/api/livestream-redirect/6SONAAC_SC
+#EXTINF:-1,SonshineFM
+https://playerservices.streamtheworld.com/api/livestream-redirect/6SONAAC.aac
+#EXTINF:-1,SonshineFM Extra
+https://playerservices.streamtheworld.com/api/livestream-redirect/6SON_DABAAC.aac
+#EXTINF:-1,Sound of Hope Australia Cantonese
+https://sohcan.out.airtime.pro:8000/sohcan_a
+#EXTINF:-1,Sound of Hope Australia Mandarin
+https://ozvoice.out.airtime.pro/ozvoice_a
+#EXTINF:-1,Sounds of the Mountains - THE LOCAL RADIO STATION FOR THE SNOWY VALLEYS & COOTAMUNDRA-GUNDAGAI REGIONAL COUNCIL AREAS
+https://stream.mjm-webhosting.com.au:8342/
+#EXTINF:-1,South Coast FM
+http://listen.southcoastfm.au:881/aac
+#EXTINF:-1,Southern FM
+http://stream.swifthosting.com.au:8080/stream
+#EXTINF:-1,Sparx Radio
+https://sparxradio.dpdns.org:18443/listen/sparxradio/mp3
+#EXTINF:-1,Sport FM
+https://stream.lava.net.au/au_wa_6wsm_sportfm
+#EXTINF:-1,SSR1
+https://systrum.net:8443/SSR1
+#EXTINF:-1,STA FM - Inverell - 91.9 FM (AAC)
+http://playerservices.streamtheworld.com/api/livestream-redirect/2STAAAC.aac
+#EXTINF:-1,STA FM - Inverell - 91.9 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/2STA.mp3
+#EXTINF:-1,Star 101.9 - Mackay - 101.9 FM (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/MAC_STAR1019AAC.aac
+#EXTINF:-1,Star 101.9 - Mackay - 101.9 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/MAC_STAR1019.mp3
+#EXTINF:-1,Star 102.7 - Cairns - 102.7 FM (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/CAI_STAR1027AAC.aac
+#EXTINF:-1,Star 102.7 - Cairns - 102.7 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/CAI_STAR1027.mp3
+#EXTINF:-1,Star 104.5 - Gosford - 104.5 FM (AAC 128k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/STARFM_AAC128.aac
+#EXTINF:-1,Star 104.5 - Gosford - 104.5 FM (AAC 128k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/STARFM_AAC320.aac
+#EXTINF:-1,Star 104.5 - Gosford - 104.5 FM (AAC 48k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/STARFM_AAC48.aac
+#EXTINF:-1,Star 104.5 - Gosford - 104.5 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/STARFM.mp3
+#EXTINF:-1,Star 106.3 - Townsville - 106.3 FM (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/TOW_STAR1063AAC.aac
+#EXTINF:-1,Star 106.3 - Townsville - 106.3 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/TOW_STAR1063.mp3
+#EXTINF:-1,Star 106.3MHz FM Townsville QLD Todays Best Music 20220701
+https://playerservices.streamtheworld.com/api/livestream-redirect/TOW_STAR1063AAC.m3u8?
+#EXTINF:-1,Star 90.7 - The Whitsundays - 90.7 FM (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/MAC_STAR_907AAC.aac
+#EXTINF:-1,Star 90.7 - The Whitsundays - 90.7 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/MAC_STAR_907.mp3
+#EXTINF:-1,Star FM Tasmania
+https://s6.myradiostream.com:11056/
+#EXTINF:-1,Starter FM
+https://streaming.starterfm.com/radio/8010/starter192
+#EXTINF:-1,Starter FM
+http://streaming.starterfm.com:8010/starter320
+#EXTINF:-1,Station X - XRN Australia
+https://us01.xrn.com.au/listen/stx/StxSd
+#EXTINF:-1,Stereo 10 Brisbane
+http://s47.myradiostream.com:15786/stream
+#EXTINF:-1,Sunshine FM - Buderim - 104.9 FM (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/4SFMAAC.aac
+#EXTINF:-1,Sunshine FM - Buderim - 104.9 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/4SFM.mp3
+#EXTINF:-1,Sunshine FM 104.9
+https://playerservices.streamtheworld.com/api/livestream-redirect/4SFM_SC?dist=onlineradiobox
+#EXTINF:-1,Super Nova - Melbourne Radio (MP3)
+http://stream.zeno.fm/2syaot0dnvvtv
+#EXTINF:-1,SuperMix (MP3)
+http://stream.zeno.fm/rzzn86qvyv8uv
+#EXTINF:-1,Surf FM
+https://video1.getstreamhosting.com:8386/stream
+#EXTINF:-1,Surf FM 87.6
+http://video1.getstreamhosting.com:8386/stream
+#EXTINF:-1,Sweet FM 97.1MHz Community Radio Burdekin Queensland
+https://onlineradiobox.com/json/au/971sweet/play?platform=web%22%20streamType=%22mp3
+#EXTINF:-1,Swell FM
+https://ny.mysonicserver.com/8018/stream
+#EXTINF:-1,Swingtime Radio
+https://15113.live.streamtheworld.com/SAM04AAC169.mp3
+#EXTINF:-1,Switch Brisbane 1197 AM
+http://radio.caama.com.au:8001/stream.ogg
+#EXTINF:-1,SWR 99.9 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SWRFMAAC.aac
+#EXTINF:-1,SWR 99.9 FM - Blacktown - 99.9 FM (AAC)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SWRFMAAC.aac
+#EXTINF:-1,SWR 99.9 FM - Blacktown - 99.9 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SWRFM.mp3
+#EXTINF:-1,SYN FM
+https://23153.live.streamtheworld.com/3SYNAAC_SC
+#EXTINF:-1,Systrum Sistum (SSR2)
+https://systrum.net:8443/SSR2
+#EXTINF:-1,TAFE Radio
+http://s3.voscast.com:9674/stream.aac
+#EXTINF:-1,Tamar FM 95.3 George Town
+http://stream2.tamarfm.net:8425/stream
+#EXTINF:-1,Tamworth's 88.9 FM - Tamworth - 88.9 FM (AAC)
+https://stream.889fmtamworth.com.au/stream
+#EXTINF:-1,Tamworth's 88.9 FM - Tamworth (AAC)
+https://stream.889fmtamworth.com.au:8443/stream
+#EXTINF:-1,Tank FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/2WETAAC_SC
+#EXTINF:-1,Tank FM - Kempsey - 103.1 FM (AAC)
+http://playerservices.streamtheworld.com/api/livestream-redirect/2WETAAC.aac
+#EXTINF:-1,Tank FM - Kempsey - 103.1 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/2WET.mp3
+#EXTINF:-1,TEABBA RADIO
+https://firstnationsmedia.stream/8014/stream
+#EXTINF:-1,Ten FM - Tenterfield - 89.7 FM (AAC+)
+https://stream.tcom.net.au/2ten
+#EXTINF:-1,Territory FM
+http://138.80.128.234:8000/TerritoryFM
+#EXTINF:-1,The 80s iHeartRadio Australia (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT8AAC.aac
+#EXTINF:-1,The 90s iHeartRadio Australia (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT10.mp3
+#EXTINF:-1,The Breeze - Canungra - 92.9 FM (AAC)
+https://s8.yesstreaming.net:17065/BrzGC
+#EXTINF:-1,The Breeze - Gloucester - 97.7 FM (AAC)
+https://s8.yesstreaming.net:17065/BrzMNC
+#EXTINF:-1,The Breeze - Kooralbyn - 103.3 FM (AAC)
+https://s8.yesstreaming.net:17065/BrzLgn
+#EXTINF:-1,The Breeze - Tenterfield - 102.5 FM (AAC)
+https://s8.yesstreaming.net:17065/BrzDD
+#EXTINF:-1,The Breeze - Wide Bay - 102.5 FM (AAC)
+https://s8.yesstreaming.net:17099/BrzWB
+#EXTINF:-1,The Breeze 100.6
+https://s8.yesstreaming.net:17145/BrzGC_hq?1634069197774
+#EXTINF:-1,The Bull FM88
+http://s2.stationplaylist.com:7084/listen.mp3
+#EXTINF:-1,The Buzzz
+https://c22.radioboss.fm:18205/stream
+#EXTINF:-1,The Engineered Network
+https://stream.engineered.network:8002/stream
+#EXTINF:-1,The Fox
+https://sa46.scastream.com.au/live/3fox_128.stream/playlist.m3u8
+#EXTINF:-1,The Hellenic Radio Station of Australia
+https://radio.plegma.host/radio/8000/greekradio.mp3
+#EXTINF:-1,The Lamp Radio 300
+https://fire.doscast.com:8222/stream
+#EXTINF:-1,The Local Radio Channel (MP3)
+http://stream.zeno.fm/hmcx0p9t91zuv
+#EXTINF:-1,The Positive Alternative - Gympie (AAC+)
+http://s2.stationplaylist.com:7050/listen.aac
+#EXTINF:-1,The Prog Rock Machine
+https://theproganrockmachine.out.airtime.pro/theproganrockmachine_b
+#EXTINF:-1,The Wolf Australia
+http://procyon.shoutca.st:8193/stream
+#EXTINF:-1,Three D Radio
+http://sounds.threedradio.com:8000/stream
+#EXTINF:-1,Tiktok Trending
+https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT16AAC.aac
+#EXTINF:-1,TLC FM - Lower Clarence Community Radio - Yamba - 93.5 FM (AAC)
+http://s7.viastreaming.net:8880/;
+#EXTINF:-1,TLC FM The Lower Clarence Valley Yamba NSW Australia
+http://s7.viastreaming.net:8880/;?_=0.0037967189374782384
+#EXTINF:-1,TMFM 95.5 Tamworth
+https://usa21.fastcast4u.com:1040/;
+#EXTINF:-1,Totally Radio - 00s (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_00S_S01AAC.aac
+#EXTINF:-1,Totally Radio - 00s (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_00S_S01.mp3
+#EXTINF:-1,Totally Radio - 60s (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_60S_S01AAC.aac
+#EXTINF:-1,Totally Radio - 60s (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_60S_S01.mp3
+#EXTINF:-1,Totally Radio - 70s (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_70S_S01AAC.aac
+#EXTINF:-1,Totally Radio - 70s (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_70S_S01.mp3
+#EXTINF:-1,Totally Radio - 80s (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_80S_S01AAC.aac
+#EXTINF:-1,Totally Radio - 80s (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_80S_S01.mp3
+#EXTINF:-1,Totally Radio - 90s (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_90S_S01AAC.aac
+#EXTINF:-1,Totally Radio - 90s (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_90S_S01.mp3
+#EXTINF:-1,Totally Radio - Christmas
+http://playerservices.streamtheworld.com/api/livestream-redirect/TOTALLYXMAS_S01.mp3
+#EXTINF:-1,Totally Radio - Classical
+https://playerservices.streamtheworld.com/api/livestream-redirect/TOTALLY_RADIO_CLASSICAL_S01.mp3
+#EXTINF:-1,Totally Radio - Country (AAC)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_COUNTRY_S01AAC.aac
+#EXTINF:-1,Totally Radio - Country (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_COUNTRY_S01.mp3
+#EXTINF:-1,Totally Radio - Easy (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_EASY_S01AAC.aac
+#EXTINF:-1,Totally Radio - Greatest Hits (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_GRTST_HITS_S01.mp3
+#EXTINF:-1,Totally Radio - Hits (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_HITS_S01AAC.aac
+#EXTINF:-1,Totally Radio - Pop (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_POP_S01AAC.aac
+#EXTINF:-1,Totally Radio - Pop (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_POP_S01.mp3
+#EXTINF:-1,Totally Radio - Rock (AAC)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_ROCK_S01AAC.aac
+#EXTINF:-1,Totally Radio - Rock (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_ROCK_S01.mp3
+#EXTINF:-1,Totally Radio - Throwbacks
+https://playerservices.streamtheworld.com/api/livestream-redirect/TOTALLY_RADIO_THROWBACKS_S01.mp3
+#EXTINF:-1,Totally Radio (MP3)
+http://stream.zeno.fm/76ehbdmxtzutv
+#EXTINF:-1,Totally Radio Christmas)
+http://23193.live.streamtheworld.com/TOTALLYXMAS_S01AAC_SC
+#EXTINF:-1,Tradie Radio
+https://stream.dulcet.cloud/tradie
+#EXTINF:-1,Trax FM Port Pirie
+https://stream01.sigile.net/traxfm-64-aac
+#EXTINF:-1,Treasure Emporium Christmas Radio - Central Coast (MP3)
+http://stream.zeno.fm/5z3f8h42c48uv
+#EXTINF:-1,Treasure Emporium Christmas Radio (MP3)
+http://stream.zeno.fm/gker4h42c48uv
+#EXTINF:-1,Triple A - Brisbane - 98.9 FM (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/989FMAAC.aac
+#EXTINF:-1,Triple A - Brisbane - 98.9 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/989FM.mp3
+#EXTINF:-1,Triple A FM - Wagga Wagga - 107.1 FM (HTTP) (MP3)
+http://stream.tripleafm.com.au//
+#EXTINF:-1,Triple A FM - Wagga Wagga - 107.1 FM (HTTPS) (MP3)
+https://stream.tripleafm.com.au//
+#EXTINF:-1,Triple A FM - Wagga Wagga - 107.1 FM (MP3)
+http://stream.mjm-webhosting.com.au:8040/;
+#EXTINF:-1,Triple H - Hornsby Ku-ring-gai Radio - 100.1 FM (MP3)
+http://c17.radioboss.fm:18193/stream
+#EXTINF:-1,Triple H - Horsham - 96.5 FM (AAC+)
+http://playerservices.streamtheworld.com/api/livestream-redirect/3HHHAAC.aac
+#EXTINF:-1,Triple H - Horsham - 96.5 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/3HHH.mp3
+#EXTINF:-1,Triple H FM
+https://c17.radioboss.fm:18193/stream
+#EXTINF:-1,Triple J
+http://abc.streamguys1.com/live/triplejnsw/icecast.audio
+#EXTINF:-1,Triple J
+http://abc.streamguys1.com/live/triplejnsw/icecast.audio
+#EXTINF:-1,triple j (NSW)
+https://mediaserviceslive.akamaized.net/hls/live/2038308/triplejnsw/master.m3u8
+#EXTINF:-1,Triple J (WA)
+http://mediaserviceslive.akamaized.net/hls/live/2109461/triplejwa/v0-221.m3u8
+#EXTINF:-1,Triple j Hottest
+https://mediaserviceslive.akamaized.net/hls/live/2100183/triplejhottest/masterhq.m3u8
+#EXTINF:-1,Triple M 80s
+http://legacy.scahw.com.au/280s_32
+#EXTINF:-1,Triple M 90s
+http://legacy.scahw.com.au/290s_32
+#EXTINF:-1,Triple M Adelaide
+https://legacy.scahw.com.au/5mmm_32
+#EXTINF:-1,Triple M Brisbane
+https://sa47.scastream.com.au/live/4mmm_128.stream/playlist.m3u8?listeningSessionID=692f0d2f013be492_16910808_cXvVLSYa_NjYuODUuODkuMTcyOjgw_000000nmU6U&downloadSessionID=0
+#EXTINF:-1,Triple M Classic Rock
+https://sa47.scastream.com.au/live/2classicrock_128.stream/playlist.m3u8
+#EXTINF:-1,Triple M Country
+https://sa47.scastream.com.au/live/2country_128.stream/playlist.m3u8
+#EXTINF:-1,Triple M Melbourne
+https://sa47.scastream.com.au/live/3mmm_128.stream/playlist.m3u8
+#EXTINF:-1,Triple M Sydney
+http://legacy.scahw.com.au/2mmm_128
+#EXTINF:-1,Triple M The Border
+https://sa47.scastream.com.au/live/2bdr_128.stream/playlist.m3u8
+#EXTINF:-1,Triple M Tradie Radio
+https://sa47.scastream.com.au/live/tradie-radio.stream/playlist.m3u8
+#EXTINF:-1,Triple R
+https://ondemand.rrr.org.au/getstream?id=web1
+#EXTINF:-1,Triple R - Melbourne - 102.7 FM (AAC)
+http://ondemand.rrr.org.au/getstream
+#EXTINF:-1,Triple R 102.7FM
+https://ondemand.rrr.org.au/getstream?id=wshq
+#EXTINF:-1,Triple T - Townsville - 103.9 FM (MP3)
+http://159.196.29.55:7000/TripleTFM
+#EXTINF:-1,Triple U - Shoalhaven Community Radio - Nowra - 104.5 FM (MP3)
+http://stream.tripleu.org.au/live
+#EXTINF:-1,Triple Y
+https://playerservices.streamtheworld.com/api/livestream-redirect/5YYY_SC
+#EXTINF:-1,TrustFM
+https://trust-canberra-b3c69c68.radiocult.fm/stream
+#EXTINF:-1,Tune FM
+https://28793.live.streamtheworld.com/2UNEAAC.aac
+#EXTINF:-1,Tune1 Perth
+https://stream.aiir.com/tjxdl0dy3viuv
+#EXTINF:-1,Turath Mazloum
+https://stream.tafaseer.net/english.mp3
+#EXTINF:-1,UCFM 87.8 - Canberra - 87.8 FM (MP3)
+http://www.radioking.com/play/ucfm/631505
+#EXTINF:-1,UGFM Radio Murrindindi 106.9 
+https://radio.turbo.net.au:8443/ugfm-live
+#EXTINF:-1,ultra106five
+https://stream2.cnmns.net/106five
+#EXTINF:-1,UltraCool Radio
+http://us1.internet-radio.com:11024/live
+#EXTINF:-1,V1 RADIO
+https://stream.v1radio.net:2540/1
+#EXTINF:-1,Valley FM - Parkes & Forbes - 97.9 FM (MP3)
+http://valleyfmstream.primcast.com:6674/;stream.mp3
+#EXTINF:-1,Valley FM - Tuggeranong - 89.5 FM (AAC)
+http://playerservices.streamtheworld.com/api/livestream-redirect/1VFMAAC.aac
+#EXTINF:-1,Valley FM - Tuggeranong - 89.5 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/1VFM.mp3
+#EXTINF:-1,Vibe Nation Radio
+https://listen.vibenation.live/vibe
+#EXTINF:-1,Vintage FM
+https://stream.radio.co/sd60e90ab1/listen
+#EXTINF:-1,Vintage FM - Camden - 88.7 FM (AAC)
+http://stream.radio.co/sd60e90ab1/listen

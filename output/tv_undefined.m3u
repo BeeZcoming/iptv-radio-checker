@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1,3TV (1080p) [Geo-blocked]
 https://amg00312-amg00312c59-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c59-amgplt0022/playlist.m3u8
-#EXTINF:-1,An Ninh TV HD (1080p)
-https://freem3u.xyz/api/live/play.m3u8?vid=20
 #EXTINF:-1,Beteve (1080p)
 https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
 #EXTINF:-1,CampusTV (720p) [Not 24/7]
@@ -39,6 +37,8 @@ https://l5.cloudskep.com/hellenictv/htv/playlist.m3u8
 https://amg00090-blueantcanada-amg00090c4-samsung-au-819.playouts.now.amagi.tv/playlist/amg00090-blueantfast-homefulworldwide-samsungau/playlist.m3u8
 #EXTINF:-1,Icel TV (720p) [Not 24/7]
 https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8
+#EXTINF:-1,Invasiva TV (720p)
+https://tv-omega-nine.vercel.app/hls/live.m3u8
 #EXTINF:-1,KTOO 360TV KTOO-TV (1080p)
 https://api.v3.invintus.com/StreamURI/persis/2147483647/KTOO360TV.stream/media.m3u8
 #EXTINF:-1,Mediavision TV (576i)
@@ -115,8 +115,6 @@ http://45.238.141.222:8000/play/a0pf/index.m3u8
 http://200.115.120.1:8000/play/ca016/index.m3u8
 #EXTINF:-1,TeleFormula (720p)
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
-#EXTINF:-1,Teleganes (720p)
-https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8
 #EXTINF:-1,Telemicro Internacional (720p)
 http://45.228.234.60:8880/play/a05f/index.m3u8
 #EXTINF:-1,Telestar1
@@ -171,6 +169,8 @@ https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/utivi/usergenck9ast
 http://92.83.151.161:8808/play/a054/index.m3u8
 #EXTINF:-1,Vea Canal (720p)
 http://181.78.106.127:5000/play/ca090/index.m3u8
+#EXTINF:-1,Via X (576p)
+http://45.170.130.224:8000/play/a025/index.m3u8
 #EXTINF:-1,Viasat True Crime
 http://92.114.85.87:8010/play/a00a/index.m3u8
 #EXTINF:-1,Vitebsk (720p)
@@ -181,3 +181,5 @@ https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 https://rumble.com/live-hls-dvr/QK6l2_u7Kds/playlist.m3u8
 #EXTINF:-1,Yu-Gi-Oh! en espanol (1080p)
 https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8
+#EXTINF:-1,Zona Latina (576p)
+http://45.170.130.224:8000/play/a00x/index.m3u8

@@ -1,14 +1,10 @@
 #EXTM3U
-#EXTINF:-1, 澳門電台 FM100.7
-https://globallive.tdm.com.mo/live/rch2a.live/chunklist_w603131197.m3u8
 #EXTINF:-1,101.1 BIG HEART FM
 http://162.220.162.10:8011/stream
 #EXTINF:-1,101.1 Smooth FM
 https://stream-icy.bauermedia.pt/smooth.aac
 #EXTINF:-1,91.5 HIT FM MACAU (成都）
 http://lhttp.qingting.fm/live/15318703/64k.mp3
-#EXTINF:-1,Asia FM 106.9
-https://lhttp.qingting.fm/live/20071/64k.mp3
 #EXTINF:-1,CityFM Macau - 90.5 FM
 https://lhttp.qtfm.cn/live/20500153/64k.mp3
 #EXTINF:-1,CityFM Macau - 90.5 FM（HLS）
@@ -23,3 +19,11 @@ https://stream-icy.bauermedia.pt/m8080.aac
 https://stream-icy.bauermedia.pt/m8090.aac
 #EXTINF:-1,M80 Radio Macau - Rock
 https://stream-icy.bauermedia.pt/m80rock.aac
+#EXTINF:-1,RADIO MARIA MACAU
+http://dreamsiteradiocp2.com:8038/stream
+#EXTINF:-1,Radio Top 80 Macau 強電台 - 89.9 FM
+http://live.top80.fm:8086/;
+#EXTINF:-1,RTP Macau - 97.1 FM
+https://radiocast.rtp.pt/antena1madeira80a.mp3
+#EXTINF:-1,SZR 城市 FM 97.1 Macau - HD2
+https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8

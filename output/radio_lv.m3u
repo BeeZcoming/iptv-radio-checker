@@ -15,78 +15,26 @@ https://myradio24.org/97045
 https://live.dkradio.lv/01
 #EXTINF:-1,Dunaburg FM
 https://dunaburgfm.s02.radio-tochka.com:1345/stream
-#EXTINF:-1,EHR
-https://stream.ehrhiti.lv:8000/ehr.aac
-#EXTINF:-1,EHR Dance
-http://stream.europeanhitradio.com:8000/Stream_24.mp3
-#EXTINF:-1,EHR Darbam
-http://stream.ehrhiti.lv:8000/Stream_23.mp3
-#EXTINF:-1,EHR Fresh
-http://stream.europeanhitradio.com:8000/Stream_25.aac
-#EXTINF:-1,EHR Fresh
-http://stream.ehrhiti.lv:8000/Stream_25.mp3
-#EXTINF:-1,EHR Gold
-http://stream.ehrhiti.lv:8000/Stream_64.mp3
-#EXTINF:-1,EHR Ice Ice Party
-http://stream.ehrhiti.lv:8000/Stream_67.mp3
-#EXTINF:-1,EHR iDeal Music
-http://stream.ehrhiti.lv:8000/Stream_78.mp3
 #EXTINF:-1,EHR Latviešu Hiti
 https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_LATVIESU_HITI.mp3
 #EXTINF:-1,EHR Latviešu Hiti - LV Reps
 https://25643.live.streamtheworld.com/LATVIESU_HITI_LV_REPSAAC.aac
-#EXTINF:-1,EHR Party Service
-http://stream.ehrhiti.lv:8000/Stream_12.mp3
-#EXTINF:-1,EHR Remixes
-http://stream.ehrhiti.lv:8000/Stream_32.mp3
-#EXTINF:-1,EHR Rise & Shine
-http://stream.ehrhiti.lv:8000/Stream_36.mp3
-#EXTINF:-1,EHR TOP 40
-http://stream.europeanhitradio.com:8000/Stream_27.mp3
-#EXTINF:-1,EHR TOP-40
-http://stream.europeanhitradio.com:8000/Stream_27.aac
-#EXTINF:-1,EHR+
-https://stream.ehrhiti.lv:8000/khr.aac
-#EXTINF:-1,EHR+ RU Remixes
-https://stream.ehrhiti.lv:8000/Stream_35.aac
-#EXTINF:-1,Eiropas Hītu Radio
-http://stream.europeanhitradio.com:8000/ehr.mp3
 #EXTINF:-1,eNJOY Radio Latvia
 https://live.njoyradio.lv/01
 #EXTINF:-1,EUROPA+
 https://live-radioliepaja.lv/listen/europa/radio
-#EXTINF:-1,European Hit Radio
-http://stream.europeanhitradio.com:8000/ehr.aac
 #EXTINF:-1,European Hit Radio - C&C Radio
 https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_IDEAL_MUSICAAC.aac
-#EXTINF:-1,European Hit Radio - Dance
-http://stream.europeanhitradio.com:8000/Stream_24.aac
-#EXTINF:-1,European Hit Radio - Darbam
-http://stream.europeanhitradio.com:8000/Stream_23.aac
-#EXTINF:-1,European Hit Radio - Eurochart
-http://stream.europeanhitradio.com:8000/Stream_31.aac
 #EXTINF:-1,European Hit Radio - KOOL hits
 https://25583.live.streamtheworld.com/EHR_KOOLAAC.aac
-#EXTINF:-1,European Hit Radio - Latviešu Hiti
-http://stream.europeanhitradio.com:8000/Stream_22.aac
 #EXTINF:-1,European Hit Radio - LMT Straume
 https://28993.live.streamtheworld.com/EHR_LMT_STRAUMEAAC.aac
-#EXTINF:-1,European Hit Radio - Party Service
-http://stream.europeanhitradio.com:8000/Stream_12.aac
-#EXTINF:-1,European Hit Radio - Russkie Hiti
-http://stream.europeanhitradio.com:8000/khr.aac
-#EXTINF:-1,European Hit Radio - SuperHits
-http://stream.europeanhitradio.com:8000/Stream_21.aac
 #EXTINF:-1,European Hit Radio - SuperHits Chillout Hits
 https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_SUPER_HITS_CHILLOUTAAC.aac
 #EXTINF:-1,European Hit Radio - SuperHits Gold
 https://29053.live.streamtheworld.com/EHR_SUPERHITS_GOLDAAC.aac
 #EXTINF:-1,European Hit Radio - SuperHits HipHop & RnB
 https://25633.live.streamtheworld.com/EHR_SUPERHITS_HIPHOP_RNBAAC.aac
-#EXTINF:-1,European Hit Radio - TikTok Hits
-https://stream.ehrhiti.lv:8000/Stream_38.aac
-#EXTINF:-1,European Hit Radio - Top 40 RU
-https://stream.ehrhiti.lv:8000/Stream_33.aac
 #EXTINF:-1,European Hit Radio - Urban
 https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_SUPERHITS_HIPHOP_RNBAAC.aac
 #EXTINF:-1,Flash Sound radio (LV)
@@ -109,8 +57,6 @@ http://www.kurmislv.info:8000/live-kurmislv-hq.mp3
 http://31.170.16.6:8000/
 #EXTINF:-1,Latgales Radio
 http://www.radiolg.lv:8000/128_aac
-#EXTINF:-1,Latviešu hiti
-https://stream.ehrhiti.lv:8000/Stream_22.aac
 #EXTINF:-1,Latviešu Hiti - LIDO Garšu Hiti
 https://playerservices.streamtheworld.com/api/livestream-redirect/EHR_LIDO_GARSU_HITIAAC.aac
 #EXTINF:-1,Latviešu hiti Prāta Vētra
@@ -167,5 +113,105 @@ https://muste.latvijasradio.lv/pieci/smil:k5.smil/playlist.m3u8
 https://radio.powerfm.lv:1095/stream
 #EXTINF:-1,Radio 7
 https://listen.radio7.lv:2053/Radio7
-#EXTINF:-1,Radio 7
-http://stream.radio7.lv:8024/Radio7
+#EXTINF:-1,Radio Energy - Hit Music Radio
+http://radioenergy.lv:8000/;stream.mp3
+#EXTINF:-1,Radio Energy - Russian Radio
+http://radioenergy.lv:9000/;stream.mp3
+#EXTINF:-1,Radio ENERGY.LV
+http://radio2.radioenergy.lv:9000/
+#EXTINF:-1,Radio ENERGY.LV - Russian
+http://radio1.radioenergy.lv:8000/
+#EXTINF:-1,Radio Liepāja
+https://stream.radioliepaja.lv/live/playlist.m3u8
+#EXTINF:-1,RADIO MARIA LATVIA
+http://dreamsiteradiocp2.com:8046/stream
+#EXTINF:-1,Radio Marija Latvija
+https://dreamsiteradiocp2.com/proxy/rmlatvia?mp=/stream
+#EXTINF:-1,Radio Melodija
+https://live.relaxfm.lv/08
+#EXTINF:-1,Radio Nemiers
+https://stream.radionemiers.com/nmrs/playlist.m3u8
+#EXTINF:-1,Radio Roks
+https://live.relaxfm.lv/06
+#EXTINF:-1,Radio Skonto 70's, 80's, 90's
+https://streams.radioskonto.lv:8443/skonto-70-80-90
+#EXTINF:-1,Radio Skonto Chill
+https://streams.radioskonto.lv:8443/chill
+#EXTINF:-1,Radio Skonto Mūsējie
+https://streams.radioskonto.lv:8443/skonto-musejie
+#EXTINF:-1,Radio Skonto Plus
+https://stream.radioskontoplus.lv:8443/st128
+#EXTINF:-1,Radio SWH
+http://80.232.162.149:8000/swh96mp3
+#EXTINF:-1,Radio SWH - Spin FM
+http://80.232.162.149:8000/spin96mp3
+#EXTINF:-1,Radio SWH Gold
+http://80.232.162.149:8000/gold96mp3
+#EXTINF:-1,Radio SWH LV
+https://live.radioswh.lv:8443/swh_lv
+#EXTINF:-1,Radio SWH Rock
+http://80.232.162.149:8000/rock96mp3
+#EXTINF:-1,Radio SWH Spin
+https://live.radioswh.lv:8443/spinmp3
+#EXTINF:-1,Radio SWH+
+https://live.radioswh.lv:8443/plusmp3
+#EXTINF:-1,Radio SWH+
+http://80.232.162.149:8000/plus96mp3
+#EXTINF:-1,Radio Talsi .:: Electronic ::.
+http://kuums.lv:6555/;
+#EXTINF:-1,Radio Talsi .:: Future ::.
+http://kuums.lv:7555/;
+#EXTINF:-1,Radio Talsi .:: Lounge ::.
+http://kuums.lv:5555/;
+#EXTINF:-1,Radio Talsi .:: Misc ::.
+http://radio.kuums.lv:4555/;
+#EXTINF:-1,Radio TEV
+https://stream.radiotev.lv:8443/radiov
+#EXTINF:-1,Radio TEV
+http://stream.radiotev.lv:8002/radiov
+#EXTINF:-1,Radio TEV Dance
+https://streams.radiotev.lv:8443/dance
+#EXTINF:-1,Radio TEV LV
+https://streams.radiotev.lv:8443/lv
+#EXTINF:-1,Radio Viens
+https://radioviens.lv/live
+#EXTINF:-1,Relax 
+https://live.relaxfm.lv/02
+#EXTINF:-1,Relax FM Latvija
+https://live.relaxfm.lv/01
+#EXTINF:-1,Retro FM 70s 80s 90s
+https://25443.live.streamtheworld.com/RETRO_LATVIJA_FM_70_80_90S.mp3
+#EXTINF:-1,Retro FM 90's
+https://playerservices.streamtheworld.com/api/livestream-redirect/RETRO_LATVIJA_FM_70_80_90SAAC.aac
+#EXTINF:-1,Retro FM Disco
+https://22653.live.streamtheworld.com/RETRO_FM_LATVIJA_DISCO.mp3
+#EXTINF:-1,Schlager Time Radio
+http://schlagers.org:8760/
+#EXTINF:-1,Skonto 
+https://stream.radioskonto.lv:8443/stereo
+#EXTINF:-1,SKONTO hiti
+https://streams.radioskonto.lv:8443/skonto-hiti
+#EXTINF:-1,SKONTONS
+https://streams.radioskonto.lv:8443/skonto-juniors
+#EXTINF:-1,Star Fm
+http://starfm.live.advailo.com/audio/mp3/icecast.audio
+#EXTINF:-1,Star FM Latvia
+https://live.advailo.com/audio/live/playlist.m3u8
+#EXTINF:-1,StarFM
+https://live.advailo.com/audio/mp3/icecast.audio
+#EXTINF:-1,SWH
+http://80.232.162.149:8000/swh96mp3
+#EXTINF:-1,SWHPlus
+http://80.232.162.149:8000/plus96mp3
+#EXTINF:-1,Talsi Lounge
+http://radio.kuums.lv:5555/;
+#EXTINF:-1,Talsi Lounge Radio
+http://radio.kuums.lv:5555/;stream.mp3
+#EXTINF:-1,Talsi Remix
+http://radio.kuums.lv:5555/
+#EXTINF:-1,Tīrkultūra
+https://s3.radio.co/s216811754/listen
+#EXTINF:-1,TOP radio
+https://topradio.live.advailo.com/topradio/mp3/icecast.audio
+#EXTINF:-1,TOP radio lv
+https://live.advailo.com/topradio/live/playlist.m3u8
