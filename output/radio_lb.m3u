@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1, صوت كل لبنان
 https://audio.osina.cloud:9323/stream
+#EXTINF:-1,1st FM Lebanon
+https://stream.zeno.fm/t1uewtx4uhhvv
 #EXTINF:-1,91.7FM Al Nour Radio - 91.9 / 92.2    إذاعة النور :: رائدة الصوت والكلمة :: بيروت - لبنان
 http://audiostreaming.itworkscdn.com:9066/
 #EXTINF:-1,ABC Red FM
@@ -89,8 +91,14 @@ https://lbioldies-lbnet2.radioca.st/stream
 http://dione.shoutca.st:8165/;
 #EXTINF:-1,Libano
 https://c7.radioboss.fm:18299/stream
+#EXTINF:-1,Light FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/LIGHTFMAAC_SC
+#EXTINF:-1,Light FM 90.5 & 90.7 Beirut
+http://25703.live.streamtheworld.com/LIGHTFMAAC_SC
 #EXTINF:-1,Lob Anan Radio
 https://listen.radioking.com/radio/152170/stream/192625
+#EXTINF:-1,Maestro FM 90.9
+https://cast5.my-control-panel.com/proxy/tripoli1/stream
 #EXTINF:-1,Matrix FM 103.5 Lebanon
 https://play.matrixfmlebanon.com:8003/;stream.mp3
 #EXTINF:-1,Mazaj Music 98.7 FM
@@ -157,6 +165,8 @@ https://streams.radiomast.io/69a2563f-dc86-4b76-a823-a4c314b08bdf?referer=online
 https://radiorama-lbnet2.radioca.st/rama
 #EXTINF:-1,Radio Reve Lebanon
 http://eu9.fastcast4u.com:5072/
+#EXTINF:-1,Radio Sawt El Noujoum
+https://radiozahle.net/proxy/rzoldies/;stream/1
 #EXTINF:-1,Radio YaSour
 https://yasourfm.radioca.st/stream
 #EXTINF:-1,Sabah Radio

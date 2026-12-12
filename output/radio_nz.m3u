@@ -208,9 +208,9 @@ https://live.accessmedia.nz/MPR.stream/playlist.m3u8
 #EXTINF:-1,Mushroom Escape
 https://cast3.my-control-panel.com/proxy/jonatha1/escape?1664781783632
 #EXTINF:-1,Mushroom Escape
-http://65.108.124.70:8676/escape
+http://listen.mushroomfm.com/escape-plain
 #EXTINF:-1,Mushroom FM
-http://65.108.124.70:8676/live
+http://listen.mushroomfm.com/live-plain
 #EXTINF:-1,My Dee Jay Radio
 https://radio.mydeejayradio.com/listen/my_dee_jay_radio/radio.mp3
 #EXTINF:-1,New Zealand Chinese
@@ -259,6 +259,10 @@ https://live.accessmedia.nz/PlanetFM.stream_aac/playlist.m3u8
 https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8
 #EXTINF:-1,Positively Morrinsville 87.7FM
 https://c16.radioboss.fm:8262/stream?1652324863134
+#EXTINF:-1,Power Hit FM 87.8
+https://pstnet1.shoutcastnet.com:16104/stream
+#EXTINF:-1,Power Hit FM 87.8 - Christchurch, NZ
+http://listen.powerhitfm.co.nz:16100/stream
 #EXTINF:-1,Puketapu Radio 
 https://a.tunzilla.com/http://usa3.fastcast4u.com:1892/;
 #EXTINF:-1,RadiJohan
@@ -441,5 +445,3 @@ http://203.118.136.79:88/broadwave.mp3
 http://stream.truelightfm.co.nz:8000/stream
 #EXTINF:-1,UP FM 107.5
 https://stream.upfm.live/radio/8000/radio.mp3
-#EXTINF:-1,Vinyl Radio NZ
-https://s40.myradiostream.com:17794/listen.aac?

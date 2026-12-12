@@ -1,10 +1,12 @@
 #EXTM3U
+#EXTINF:-1, Kamakura FM
+https://stream.laut.fm/kamakura
 #EXTINF:-1,#Architectural*Noise
 https://cast.architectural-n.net/listen/nerurus_room_rest/radio.mp3
 #EXTINF:-1,83.4MHz FMSETAGAYA
 https://fmsetagaya834.out.airtime.pro/fmsetagaya834_a
 #EXTINF:-1,A Radio for ACG & others
-https://hkradio.myaddr.io/listen/new_radio/radio.aac
+https://hkradio.myaddr.io/listen/new_radio/radio.mp3
 #EXTINF:-1,AFN 360 Tokyo
 https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_TKO_SC
 #EXTINF:-1,AFN GO TOKYO
@@ -107,12 +109,12 @@ https://kathy.torontocast.com:3330/;
 http://kathy.torontocast.com:3330/stream/1/?esPlayer&cb=82181.mp3
 #EXTINF:-1,JPopsuki Radio
 http://65.21.170.149:8000/stream
+#EXTINF:-1,Justplay
+https://justplay.stream.laut.fm/justplay
 #EXTINF:-1,Kawaii Anime Radio
 http://158.69.227.214:8137/stream
 #EXTINF:-1,Listen.Moe JPop Vorbis
 https://listen.moe/stream
-#EXTINF:-1,Miku Radio
-https://miku.fm/listen/miku/aac-320
 #EXTINF:-1,MILCpod
 https://radio.milradio.info:9000/milcpod.m3u8
 #EXTINF:-1,Moon Mission
@@ -243,6 +245,8 @@ https://stream2.rcast.net/70945
 https://streamer.radio.co/s83eb8ff39/listen
 #EXTINF:-1,Tactacめ
 https://stream.zeno.fm/692dbdr067zuv
+#EXTINF:-1,The Maestro Radio – Japan
+https://radio.themaestroradio.com/listen/maestro_japan/radio.mp3
 #EXTINF:-1,tilderadio
 https://tilderadio.org/listen
 #EXTINF:-1,True Life in God Radio Japanese

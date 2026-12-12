@@ -37,6 +37,8 @@ http://62.213.14.14:8000/stream192.aac
 http://ic4.101.ru:8000/stream/air/aac/64/200
 #EXTINF:-1,..:: KIDS HIT - ДЕТСКИЙ ХИТ - РЕЗЕРВ ::..
 https://deti.amgradio.ru/Deti
+#EXTINF:-1,(( RES ))
+https://res.lirz.ru/listen/res/radio.mp3
 #EXTINF:-1,[GTA IV] Electro Choc [GTARadio.net]
 https://audio.gtaradio.net/4/dance_mix
 #EXTINF:-1,[GTA IV] Fusion FM [GTARadio.net]
@@ -105,6 +107,10 @@ https://stream.1000hit.ru:8000/stream128
 https://listen7.myradio24.com/12818
 #EXTINF:-1,101 Fresh
 https://srv01.gpmradio.ru/stream/pro/aac/64/148
+#EXTINF:-1,101.ru - Deep House
+https://pub0101.101.ru/stream/trust/mp3/128/173
+#EXTINF:-1,101.ru - House
+https://pub0201.101.ru:8443/stream/trust/mp3/128/10
 #EXTINF:-1,101.RU - Дискотека СССР
 https://pub0201.101.ru/stream/pro/aac/64/144
 #EXTINF:-1,101.ru ABBA
@@ -217,6 +223,8 @@ https://stream.pcradio.app/Chelentano-med
 http://79.120.39.202:8000/afrobeat
 #EXTINF:-1,AIST TV
 http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
+#EXTINF:-1,AK Laboratory
+http://anklab.ru/stream/sc.ogg
 #EXTINF:-1,Alex
 https://myradio24.org/walcon
 #EXTINF:-1,Alex - Best Lounge Music
@@ -242,7 +250,7 @@ http://79.111.14.76:8000/ambientdub
 #EXTINF:-1,Ambient House
 http://79.120.12.130:8000/ambienthouse
 #EXTINF:-1,AMG Radio
-http://mega.amgradio.ru/mega
+http://rusongs.amgradio.ru/rusongs
 #EXTINF:-1,ANDEAN / SOUTH AMERICAN MUSIC - Radio Caprice
 http://213.141.131.10:8000/andean
 #EXTINF:-1,AngelsRadio
@@ -425,6 +433,8 @@ https://a5.radioheart.ru:9002/RH4016
 https://listen7.myradio24.com/cityeden
 #EXTINF:-1,Christian Radio City of Eden
 http://listen7.myradio24.com/cityeden
+#EXTINF:-1,City FM
+https://city.stream.laut.fm/city?t302=2025-02-08_16-05-58&uuid=44ff3f84-de6c-4f43-aa58-260037e9025b
 #EXTINF:-1,Clarinet, oboe, bassoon
 http://213.141.131.10:8002/clarinet
 #EXTINF:-1,Clarinet/Bassoon/Oboe - Radio Caprice
@@ -800,7 +810,7 @@ http://misato.ru-hoster.com:8038/live
 #EXTINF:-1,Everhoof
 http://everhoof.ru:8000/320
 #EXTINF:-1,Everhoof Radio
-http://everhoof.ru:8000/128
+http://everhoof.ru:8000/32
 #EXTINF:-1,Experimental/Avant Rock, Radio Caprice
 http://213.141.131.10:8004/avantrock
 #EXTINF:-1,Far Eastern Traditional Music - Radio Caprice
@@ -1106,7 +1116,7 @@ https://stream.pcradio.ru/Joe_Dassin-hi
 #EXTINF:-1,Joy
 https://uk5.internet-radio.com/proxy/joyradio?mp=/stream;
 #EXTINF:-1,Joy Hits
-https://joyhits.online/joyhits.aac
+http://joyhits.online/joyhits2.aac
 #EXTINF:-1,JoyRadio
 http://airtime.joyradio.cc:8000/airtime_192.mp3
 #EXTINF:-1,Jump Blues - Caprice Radio
@@ -2299,8 +2309,6 @@ https://mc-mcbossa.hostingradio.ru/mcbossa96.aacp?listening-from-radio-garden=16
 http://montecarlo.hostingradio.ru/golfcup96.aacp
 #EXTINF:-1,Radio Muzyka Moyego Goroda
 https://webradio.mcm.fm:10443/hit128
-#EXTINF:-1,Radio Myata
-http://radio.dline-media.com/myata
 #EXTINF:-1,Radio Myata - Gold Hits
 https://radio.dline-media.com/gold
 #EXTINF:-1,Radio Myata XTRA
@@ -2409,6 +2417,8 @@ https://rodniki.hostingradio.ru/rodniki128.mp3?cache-ignore=1741424716148
 https://stream1.radiord.ru:8000/live128.aac
 #EXTINF:-1,Radio RUS Belgorod
 http://radio-holding.ru:9000/rus
+#EXTINF:-1,Radio Salyut
+http://stream.salyutfm.ru:8000/stream
 #EXTINF:-1,Radio Sfera
 http://radio.radioshansonplus.com:8010/radio
 #EXTINF:-1,Radio Shanson Plus
@@ -2492,7 +2502,7 @@ https://online.rockarsenal.ru/rockarsenal
 #EXTINF:-1,Rebyachya Respublika
 http://live.radio7.su:9000/deti256
 #EXTINF:-1,Record
-https://radio-srv1.11one.ru/record192k.mp3
+https://radio-srv1.11one.ru/rec64k
 #EXTINF:-1,Record 80-х
 https://radiorecord.hostingradio.ru/198096.aacp
 #EXTINF:-1,Record Chill House
@@ -2541,10 +2551,14 @@ https://pub0101.101.ru/stream/pro/aac/64/358
 http://air4.amgradio.ru/RemixFM
 #EXTINF:-1,REPLAY NEWS - Русский
 https://replaynewsru.ice.infomaniak.ch/replaynewsru-128.mp3
+#EXTINF:-1,RES: REWIND
+https://res.lirz.ru/listen/rewind/radio.mp3
 #EXTINF:-1,retro
 https://retro.hostingradio.ru:8043/retro256.mp3
 #EXTINF:-1,Retrowave.One Radio
 http://77.108.192.88:8000/stream
+#EXTINF:-1,REVOLUTION Radio
+https://revolutionradio.ru:8443/live.mp3
 #EXTINF:-1,Riddim Dubstep
 http://79.111.119.111:8000/riddimdubstep
 #EXTINF:-1,Road Radio 91.2
@@ -2681,6 +2695,8 @@ http://segenswelle.de:8000/russisch
 https://seva.ru/radio/stream
 #EXTINF:-1,Sevastopol FM
 http://air6.amgradio.ru/SFM
+#EXTINF:-1,Shoot`em Up Radio Station
+https://stream.shmupradio.com/320
 #EXTINF:-1,Sideline FM
 https://air.volna.top/SideLine48
 #EXTINF:-1,silverrain
@@ -2731,8 +2747,6 @@ https://nfw.ria.ru/flv/audio.aspx?ID=68862011&amp;type=mp3
 https://pub0102.101.ru:8443/stream/pro/aac/64/447
 #EXTINF:-1,STAR 33 RadioStation
 https://online.star33radio.com:1115/stream
-#EXTINF:-1,Strana FM
-https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/99ee104b38f852cdee1e10c0807eda2c--stranafm--stranafm_hd.sdp--tracks-v1a1--mono.m3u8?hls_proxy_host=4cf1db3cb92056e052625ba031e2e718
 #EXTINF:-1,Street Beat FM
 https://stream.streetbeatfm.ru/online
 #EXTINF:-1,STUDIO 21
@@ -2747,6 +2761,8 @@ https://ec5.yesstreaming.net:2590/stream
 http://aska.ru-hoster.com:8000/stream
 #EXTINF:-1,SUPER RADIO remix
 https://listen2.myradio24.com/serz
+#EXTINF:-1,Super Радио
+https://stream.salyutfm.ru:8080/hls/channel_4/playlist.m3u8
 #EXTINF:-1,super-radio
 http://aska.ru-hoster.com:8000/stream
 #EXTINF:-1,Superrock KYOI 
@@ -2762,7 +2778,7 @@ http://79.111.14.76:8000/symphony
 #EXTINF:-1,Synthradio
 https://live.synth-radio.ru/live192
 #EXTINF:-1,SynthWay Radio
-https://ac.synthway.com/listen/radio/radio_256.mp3
+https://ac.synthway.com/listen/radio/radio_192.mp3
 #EXTINF:-1,Tanz FM
 https://listen6.myradio24.com/61733
 #EXTINF:-1,TatarRadiosi 100.5 FM
@@ -2775,6 +2791,8 @@ http://213.141.131.10:8000/techtrance
 http://79.111.14.76:8000/texasblues
 #EXTINF:-1,The first railway radio - RocK channel
 http://1zd.su:8030/radio
+#EXTINF:-1,The Maestro Radio – Russia
+https://radio.themaestroradio.com/listen/maestro_russia/radio.mp3
 #EXTINF:-1,THE RAVE ZONE
 http://stream.radio-zone.ru:8000/rz_de_low_mp3_64
 #EXTINF:-1,Thrash Heavy Metal - Caprice Radio

@@ -23,6 +23,8 @@ https://ice4.abradio.cz/bojler_room_128.aac
 http://live.topradio.cz:8000/calimero192
 #EXTINF:-1,Čas Rock Natvrdo
 https://stream.sepia.sk:8000/rnt128.mp3
+#EXTINF:-1,České rádio pasov
+https://stream.laut.fm/ceske-radio-pasov
 #EXTINF:-1,Český Impuls
 https://stream.sepia.sk/ceskyimpuls128.mp3
 #EXTINF:-1,Český rozhlas Brno
@@ -145,6 +147,8 @@ https://stream.deecibel.com/one
 https://stream.deecibel.com/rock
 #EXTINF:-1,E-RÁDIO JAZZINEC
 https://ice3.abradio.cz/jazzinec128.mp3
+#EXTINF:-1,ELLIS
+http://stream.laut.fm/ellis
 #EXTINF:-1,Evropa 2 - aac
 https://playerservices.streamtheworld.com/api/livestream-redirect/EVROPA2AAC.aac
 #EXTINF:-1,Evropa 2 - Actve
@@ -214,7 +218,7 @@ https://ice.abradio.cz/cernahora64.mp3
 #EXTINF:-1,Hitrádio Černá Hora 128
 https://ice.abradio.cz/cernahora128.mp3
 #EXTINF:-1,Hitrádio City 93.7 FM
-http://25503.live.streamtheworld.com:3690/HITRADIO_CITY_PRAHA_SC
+http://25553.live.streamtheworld.com/HITRADIO_CITY_PRAHA_SC
 #EXTINF:-1,Hitrádio City Brno
 http://ice.abradio.cz/magicbrno128.mp3
 #EXTINF:-1,hitradio City zona Lasky
@@ -235,6 +239,8 @@ http://ice.abradio.cz/hitradiofm128.mp3
 http://ice.abradio.cz/crystal128.mp3
 #EXTINF:-1,Hitrádio North Music
 https://ice.abradio.cz/hitradiofm128.mp3
+#EXTINF:-1,Hitradio Oldies
+https://hitradiooldies.stream.laut.fm/hitradiooldies?uuid=78df8cc1-262d-d864-e6d1-5bd330d62bfd&t302=2026-12-11_20-14-41
 #EXTINF:-1,Hitrádio Osmdesátka
 https://ice.abradio.cz/hit80128.mp3
 #EXTINF:-1,Hitrádio Osmdesátka
@@ -292,7 +298,7 @@ https://icecast9.play.cz/music-dreamer.mp3
 #EXTINF:-1,Netro Life Radio 100,8 FM
 https://icecast9.play.cz/netro-life-radio.mp3
 #EXTINF:-1,no name
-http://12901.cloudrad.io:9306/live
+https://audio.cloudrad.io/97e05041/live
 #EXTINF:-1,Óčko
 http://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist/cze/live_lq.m3u8
 #EXTINF:-1,Óčko Expres
@@ -524,7 +530,7 @@ https://stream.radiojar.com/2h1bhm7zhxquv
 #EXTINF:-1,RADIO.IPIP.CZ: Cherry80
 https://icecast.beatzone.cz/radio/8630/cherry.mp3
 #EXTINF:-1,RADIO1
-http://icecast2.play.cz/radio1-64.mp3
+http://icecast2.play.cz/radio1-192.mp3
 #EXTINF:-1,Radio7
 http://icecast8.play.cz/radio7-32aac
 #EXTINF:-1,RadioB
@@ -583,6 +589,8 @@ http://icecast8.play.cz/skyrock128.mp3
 https://stream.slagr-radio.cz/mp3
 #EXTINF:-1,Slow Down Rádijo
 http://icecast9.play.cz/slowdown.mp3
+#EXTINF:-1,Slymacks Radio
+https://stream.slymacks.com/
 #EXTINF:-1,Spin
 https://icecast4.play.cz/spin128.mp3
 #EXTINF:-1,Stanice Hvězda

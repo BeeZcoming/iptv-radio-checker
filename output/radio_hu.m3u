@@ -9,8 +9,6 @@ https://radio.adventnet.hu:8443/stream
 http://aktivradio.hu:8000/aktiv.mp3
 #EXTINF:-1,All-Star Radio 70's
 https://a2.asurahosting.com:7620/radio.mp3
-#EXTINF:-1,All-Star Radio 80's
-https://a3.asurahosting.com/listen/all-star_radio_80s_disco/radio.mp3
 #EXTINF:-1,AnikoFmClub
 https://radio.bekescomputer.hu/anikoradioja
 #EXTINF:-1,Argentine Tango Radio
@@ -233,6 +231,8 @@ https://www.live.fluxwaveradio.com/main-mp3
 https://stream.rockradio.hu/
 #EXTINF:-1,FM90 Campus Rádió
 http://stream.fm90.hu:8000/;
+#EXTINF:-1,Folkrádio
+https://stream.folkradio.hu/folkradio.mp3
 #EXTINF:-1,Forrás radio
 http://91.82.85.44:1630/forrasradio.mp3
 #EXTINF:-1,Frekvenci - Chill
@@ -298,7 +298,7 @@ https://radio.musorok.org/listen/jazzysoul/jazzysoul.mp3
 #EXTINF:-1,Juventus
 http://s2.audiostream.hu:8080/juventus_192k
 #EXTINF:-1,Kalóz Rádió
-https://stream-177.surfernetwork.com/s9gg29m2g18uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzOWdnMjltMmcxOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im1TYUFCdFhWU2tPQVB6alduVGgxLUEiLCJpYXQiOjE3OTYxMjcyMDEsImV4cCI6MTc5NjEyNzI2MX0.HdIvQHAuCJ5ZhUlPBTs0v70iJOGWqMNq5kgmzdyb-V4
+https://stream-177.surfernetwork.com/s9gg29m2g18uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzOWdnMjltMmcxOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im5OWWIzUmlKUWpHYTVDQXNLQ0FXdUEiLCJpYXQiOjE3OTcwMjA3NjgsImV4cCI6MTc5NzAyMDgyOH0.gtE4qxigsBzMhPQPmmu76PHziTriENo5gl1QLrGgIh0
 #EXTINF:-1,Klasszik Rádió 92.1
 https://radio.musorok.org/listen/klasszik/radio.mp3
 #EXTINF:-1,Klubrádió
@@ -371,8 +371,12 @@ https://melody-trail.online/listen/melody_trail/radio.mp3
 https://stream.zeno.fm/skm3k46p7yzuv
 #EXTINF:-1,Mera
 https://stream.radio.co/s3fd8d173f/listen
+#EXTINF:-1,Mercy Rádió
+http://stream.mercyradio.eu/mercyradio.mp3
 #EXTINF:-1,Mercy Rádió - Kabaré
 http://stream.mercyradio.eu/kabare.mp3
+#EXTINF:-1,Mercy Rádió - Mulatós
+http://stream.mercyradio.eu/mulatos.mp3
 #EXTINF:-1,MiamiFM
 https://stream.zeno.fm/udvtbum3238uv
 #EXTINF:-1,MiRádiónkat
@@ -398,7 +402,7 @@ https://mr-stream.connectmedia.hu/4746/mr5.mp3
 #EXTINF:-1,MR7 - Dankó Rádió
 https://mr-stream.connectmedia.hu/4748/mr7.mp3
 #EXTINF:-1,Mulassunk
-https://stream-177.surfernetwork.com/btekhvvwifuuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJidGVraHZ2d2lmdXV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkZ5ZXRBYlYtUU9pMjRTZ1pDX19vbWciLCJpYXQiOjE3OTYxMjcyMDEsImV4cCI6MTc5NjEyNzI2MX0.AtQqDrnrjAJolcoVMMW-EePTbL5wCHsaQypFJN6Tjlg
+https://stream-177.surfernetwork.com/btekhvvwifuuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJidGVraHZ2d2lmdXV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlBWdEZvMjhzVEx5ZDF2WFZlRGNRZFEiLCJpYXQiOjE3OTcwMzg3MzIsImV4cCI6MTc5NzAzODc5Mn0.-F7LLQ7UE585pAtiM5avxxUt6MCqb5U8P77I4BZWs9g
 #EXTINF:-1,Mustár Rádió
 http://193.138.125.14:8500/;
 #EXTINF:-1,Nemzetiségi adások
@@ -408,13 +412,13 @@ https://stream.zeno.fm/q52f6x75038uv
 #EXTINF:-1,Next FM
 https://stream.nextfm.hu/radio/8000/nextfmhu.mp3?1590416039
 #EXTINF:-1,Nonstop Radio
-https://stream-177.surfernetwork.com/d3yzcvuetuhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkM3l6Y3Z1ZXR1aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im8tb2JQLVRwUnltTElpeXZBa055aXciLCJpYXQiOjE3OTYxMjcyMTcsImV4cCI6MTc5NjEyNzI3N30.wZ-ZWkmpUnOKF5e8i9XhEA6DLaQBL19z31qpNbG7ONM
+https://stream-177.surfernetwork.com/d3yzcvuetuhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkM3l6Y3Z1ZXR1aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImxSU3ZQSTEzUnNtSFFVNGdxM1d2dkEiLCJpYXQiOjE3OTcwMTkyOTEsImV4cCI6MTc5NzAxOTM1MX0.rptnnx9-GNh-NTNy3FGTvSosj2HdSPBctDlLXah5b6Q
 #EXTINF:-1,Nóta FM - 128k MP3
 http://live.notafm.hu:8000/notafm.mp3
 #EXTINF:-1,Nóta FM - 48k AAC+
 http://live.notafm.hu:8000/notafm
 #EXTINF:-1,Nóta Rádió
-https://stream-176.surfernetwork.com/vnn3ytjntvpvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2bm4zeXRqbnR2cHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkhZdGNNREVmUTlTTjJnTnUwUmdHMEEiLCJpYXQiOjE3OTYxMjcyMTYsImV4cCI6MTc5NjEyNzI3Nn0.amVrt78YVbWexztRhB_Wr1df4GCXdGlLv4YlBkbnHzw
+https://stream-176.surfernetwork.com/vnn3ytjntvpvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2bm4zeXRqbnR2cHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikk1akhkX1Y5UVVhVkZyTWhOMUtRQXciLCJpYXQiOjE3OTcwMTcyMjQsImV4cCI6MTc5NzAxNzI4NH0.y-ZlOsvYa6xfdTZQaZh1LxXyTzHc_3U0wQZDki6WJfk
 #EXTINF:-1,NST Music FM
 https://free.rcast.net/70948
 #EXTINF:-1,ONLY1 - Electro

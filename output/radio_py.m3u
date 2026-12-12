@@ -17,8 +17,6 @@ http://cp9.serverse.com:7221/amambayfm
 https://cp9.serverse.com/proxy/fmamambay?mp=%2Fstream
 #EXTINF:-1,Amazing 90s Music
 https://stream.zeno.fm/ytvegfm048quv
-#EXTINF:-1,Aranduka 87.9 FM Paraguay
-http://tigocloud.desdeparaguay.net/movaranduka/movaranduka.stream/playlist.m3u8
 #EXTINF:-1,Aspen FM 102.7 Paraguay
 https://copaco.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8
 #EXTINF:-1,Cardinal Romance 98.5 FM
@@ -57,6 +55,8 @@ https://radio.host.com.py:7181/
 https://radio.host.com.py:7239/stream
 #EXTINF:-1,Manantial 96.1 Fm
 https://streamsoymedios.com/8102/stream
+#EXTINF:-1,MAS FULL MUSIC
+https://masfullmusic.stream.laut.fm/mas_full_music?t302=2026-12-02_12-30-54&uuid=2484c66f-9c3b-bf73-edba-450c6c114b47
 #EXTINF:-1,Monte Horeb Fm
 https://streamsoymedios.com/8042/stream
 #EXTINF:-1,Monumental 1080 AM
@@ -117,10 +117,10 @@ https://tigocloud.desdeparaguay.net/mov1330/mov1330.stream/chunklist_w1397196983
 https://server5.hostipy.com:2020/stream/8018/stream
 #EXTINF:-1,Radio Concierto 89.1
 https://radio.host.com.py/9572/stream
-#EXTINF:-1,Radio Conquistador 89.1 FM
-https://tigocloud.desdeparaguay.net/movconquistador/movconquistador.stream/chunklist_w1215257311.m3u8
 #EXTINF:-1,Radio Corazón 99.1
 http://cast1.asurahosting.com:7056/stream
+#EXTINF:-1,Radio Cristiana Paraguay
+https://stream.zeno.fm/mm6pgx5xcfhvv
 #EXTINF:-1,Radio Digital 88.5 Fm Paraguay 
 http://streaming.camaronhosting.com:8036/
 #EXTINF:-1,Radio Disney Paraguay FM 96.5
@@ -204,7 +204,7 @@ http://stream.zeno.fm/z07vyxbqz8quv
 #EXTINF:-1,Radio Victoria Online
 http://streamsoymedios.com:8006/stream
 #EXTINF:-1,Radio Web Clasicos
-https://stream-179.surfernetwork.com/x1et8y8xh2zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4MWV0OHk4eGgyenV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkItVXBDU0FRUWRLLUZJUU15RWVsR2ciLCJpYXQiOjE3OTYyMTYxNDgsImV4cCI6MTc5NjIxNjIwOH0.hHXsU_zxxx7xTsbAVyOXzlcoGKsWnd7UCCsJvquCK74
+https://stream-179.surfernetwork.com/x1et8y8xh2zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4MWV0OHk4eGgyenV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkN2aF9NLWloUzMyVmVnUkwyeE5tU0EiLCJpYXQiOjE3OTcwMjY0MDQsImV4cCI6MTc5NzAyNjQ2NH0.6A9BnoP3iKnSqTlHfyjEBfDzT19JB60Cq0yFUHbqXpc
 #EXTINF:-1,Radio Ysapy
 https://streamsoymedios.com/8014/stream
 #EXTINF:-1,Radio Ysapy 90.7 FM
@@ -223,8 +223,6 @@ https://stream.zeno.fm/ge6pacdcreruv
 https://ddycmnicl95kp.cloudfront.net/live/ekhafm3q14dj/master.m3u8
 #EXTINF:-1,Satelital FM
 https://radio.host.com.py/8102/stream
-#EXTINF:-1,Sin Fronteras 98.5 FM
-http://tigocloud.desdeparaguay.net/movsinfronteras/movsinfronteras.stream/playlist.m3u8
 #EXTINF:-1,Stereo Pop
 https://laradiossl.online:10740/
 #EXTINF:-1,super radio
@@ -232,7 +230,7 @@ https://c32.radioboss.fm:8139/stream
 #EXTINF:-1,Tereré Mix Paraguay 
 https://stream-286.surfernetwork.com/a0z8gjrlucluv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhMHo4Z2pybHVjbHV2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjBDR0d6OV8yUjZPX1l1OTVaMUtEVnciLCJpYXQiOjE3OTY5OTE3OTcsImV4cCI6MTc5Njk5MTg1N30.Iv_qiEaxm9efZqmxVqas4YoxANtIyh4aoxyxCCeKfvs
 #EXTINF:-1,Tereré Mix Radio Online
-https://stream-286.surfernetwork.com/dvmzwjv13azvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkdm16d2p2MTNhenZ2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImdPVl9OYmxyUm9la3RyVldLRmZnbkEiLCJpYXQiOjE3OTYyMTg0ODUsImV4cCI6MTc5NjIxODU0NX0.nEXI-n5Mfnnb5M8V4mBfFBWmn0VTUFRT-mXaQdDYYx8
+https://stream-286.surfernetwork.com/dvmzwjv13azvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkdm16d2p2MTNhenZ2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik1yQUZ3bUVzUm15SmFROU9INDNwNnciLCJpYXQiOjE3OTcwMjEzNTUsImV4cCI6MTc5NzAyMTQxNX0.55RxDbnjdK6mDuMHKsRworesPrTLJf0u5b94EhulU3g
 #EXTINF:-1,Today's Hits Top 40 Music
 https://stream.zeno.fm/tonckcb5bfruv
 #EXTINF:-1,TOP 100 Reggaeton Exitos del Momento Radio
