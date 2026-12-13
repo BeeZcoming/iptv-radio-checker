@@ -10,11 +10,11 @@ https://albert.antfarm.co.za/vcr/vcr.stream/playlist.m3u8
 #EXTINF:-1,919
 https://edge.iono.fm/xice/112_low.aac
 #EXTINF:-1,94.7
-http://29043.live.streamtheworld.com:3690/FM947AAC_SC
+http://27823.live.streamtheworld.com:3690/FM947AAC_SC
 #EXTINF:-1,94.7 Highveld Stereo
 https://playerservices.streamtheworld.com/api/livestream-redirect/FM947_SC
 #EXTINF:-1,947
-http://25553.live.streamtheworld.com/FM947_SC
+http://25683.live.streamtheworld.com:3690/FM947_SC
 #EXTINF:-1,African Praise Radio
 https://usa3.fastcast4u.com/proxy/africanpraiserad?mp=/1
 #EXTINF:-1,Afrobeat N1 FM
@@ -62,7 +62,7 @@ https://zas4.ndx.co.za:9100/stream
 #EXTINF:-1,By The Grace
 http://s7.voscast.com:9580/
 #EXTINF:-1,Cape Talk
-http://29083.live.streamtheworld.com:3690/CAPE_TALK_SC
+http://22733.live.streamtheworld.com/CAPE_TALK_SC
 #EXTINF:-1,Cape Talk 567
 https://27863.live.streamtheworld.com/CAPE_TALKAAC_SC?dist=CapeTalkWeb&pname=TDSdk
 #EXTINF:-1,Cape Town Classic
@@ -229,6 +229,8 @@ http://46.4.40.213:10120/stream
 https://vm65162.streamerr.co/listen/megazone_bollywood_/radio.mp3
 #EXTINF:-1,Megazone South
 https://vm65162.streamerr.co/listen/megazone_south/radio.mp3
+#EXTINF:-1,MERAFONG 360 ONLINE RADIO
+https://sv2.famcast.co.za/stream/merafong?t=1769529345666
 #EXTINF:-1,Metro FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/METROFMAAC.aac
 #EXTINF:-1,MFM
@@ -255,6 +257,8 @@ https://stream-154.zeno.fm/grjnbwcxbneuv
 https://edge.iono.fm/xice/ofm_live_high.aac
 #EXTINF:-1,OFM 94 & 97 FM Bloemfontein
 http://edge.iono.fm/xice/ofm_live_medium.aac
+#EXTINF:-1,osmarks internet radio
+https://radio-ic.osmarks.net/128k.ogg
 #EXTINF:-1,Pan African Space Station
 https://pass.out.airtime.pro/pass_a
 #EXTINF:-1,Pep Feel good fm
@@ -381,8 +385,6 @@ https://listen.radioking.com/radio/326599/stream/374668?fbclid=IwAR3lWR7ZdVVmZBS
 https://radio.eclipse-streaming.co.za/listen/thegrindradio/radio.mp3
 #EXTINF:-1,The Grind Radio
 https://radio.eclipse-streaming.co.za/listen/thegrindradio/radio.mp3
-#EXTINF:-1,The Maestro Radio – Africa
-https://radio.themaestroradio.com/listen/maestro_africa/radio.mp3
 #EXTINF:-1,theradio.fm
 https://servidor36-2.brlogic.com:7064/live
 #EXTINF:-1,ThobelaFM
@@ -415,7 +417,3 @@ http://stream.zeno.fm/wcy3kh4pqv8uv?ver=896973
 https://radio.baronvonvault.com/listen/vault_radio_404/radio.mp3
 #EXTINF:-1,VCR - 90.6 FM Stereo
 https://radio2.eclipse-streaming.co.za/listen/vaal_community_radio/radio.mp3
-#EXTINF:-1,Vibe FM
-https://zas3.ndx.co.za:8016/stream
-#EXTINF:-1,Victors Radio
-https://a13.asurahosting.com/listen/victors_radio_/radio.mp3

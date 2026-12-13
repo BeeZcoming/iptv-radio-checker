@@ -155,8 +155,6 @@ http://stream.ueteknik.se:8000/poporock
 http://master.shoutcast.com:8000/popradio-stockholm
 #EXTINF:-1,Popradio Stockholm
 https://popradiostream.se/streamIn
-#EXTINF:-1,Psy Radio - Alternative
-http://streamer.psyradio.org:8040/listen.mp3
 #EXTINF:-1,Puls FM Borås
 http://stream.pulsfm.se:8908/stream
 #EXTINF:-1,RaaFM Sinhala Radio
@@ -259,6 +257,8 @@ https://stream.rcs.revma.com/qp6w2wzrruhvv
 https://n25-eu.rcs.revma.com/qp6w2wzrruhvv?rj-ttl=5&amp
 #EXTINF:-1,Radio Wix
 https://s2.radio.co/s74d4d7992/listen
+#EXTINF:-1,Radio-Schweden
+https://radio-schweden.stream.laut.fm/radio-schweden
 #EXTINF:-1,Radio45 (Dalsland Sweden)
 https://streaming.943.se/radio45
 #EXTINF:-1,Radioapans knattekanal (aac-320)
@@ -313,8 +313,6 @@ https://live1.sr.se/p4sth-aac-32
 http://live.narradio.se:8020/;stream.mp3
 #EXTINF:-1,Stockholm FM 101,1 Sweden
 http://radiostreamone.mine.nu/18020
-#EXTINF:-1,Stockholm FM 88,0 Sweden
-http://radiostreamtwo.mine.nu/18000
 #EXTINF:-1,Stockholm Närradio FM 101.1
 http://live.narradio.se:8030/;stream.mp3
 #EXTINF:-1,Stockholm Närradio FM 88.0
@@ -329,8 +327,6 @@ http://mediaserv38.live-streams.nl:8107/stream
 https://live1.sr.se/ekotdirekt-aac-320
 #EXTINF:-1,Sveriges Radio - P1
 https://live1.sr.se/p1-aac-320
-#EXTINF:-1,Sveriges Radio - P1
-http://sverigesradio.se/topsy/direkt/srapi/132-hi-aac-http
 #EXTINF:-1,Sveriges Radio - P2 Språk och musik
 https://live1.sr.se/p2sm-aac-320
 #EXTINF:-1,Sveriges Radio - P3
@@ -341,8 +337,6 @@ https://live1.sr.se/dingata-aac-320
 https://live1.sr.se/p4blek-mp3-96
 #EXTINF:-1,Sveriges Radio - P4 Plus
 https://live1.sr.se/p4plus-aac-320
-#EXTINF:-1,Sveriges Radio - P4 Sjuhärad
-https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3
 #EXTINF:-1,Sveriges Radio - P4 Väst
 https://live1.sr.se/p4vast-mp3-96
 #EXTINF:-1,Sveriges Radio P1
@@ -371,6 +365,8 @@ https://live1.sr.se/p4gbg-aac-320
 https://live1.sr.se/p4hall-aac-128
 #EXTINF:-1,Sveriges Radio P4 Jönköping
 https://live1.sr.se/p4jkpg-mp3-96
+#EXTINF:-1,Sveriges Radio P4 Kronoberg
+https://live1.sr.se/p4kron-mp3-96
 #EXTINF:-1,Sveriges Radio P4 Malmöhus
 https://live1.sr.se/p4malm-mp3-96
 #EXTINF:-1,Sveriges Radio P4 Malmöhus
@@ -401,5 +397,3 @@ http://stream.ueteknik.se:8000/trucknetradio/
 https://stream.tligradio.org/listen/swedish/radio.mp3
 #EXTINF:-1,Tyresöradion
 https://s5.radio.co/s8ace52d32/listen
-#EXTINF:-1,VIBE Radio
-https://streamer.radio.co/s0c62f7351/listen

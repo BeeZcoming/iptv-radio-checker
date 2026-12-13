@@ -1155,8 +1155,6 @@ https://legendfm.in/player/relaying.php
 http://radio-server.imfurry.ru:8000/iceleo192
 #EXTINF:-1,LFM
 https://s05.volnorez.com/live-app/900927
-#EXTINF:-1,LightRadio
-https://lightradio.radiostream.pro/mp3
 #EXTINF:-1,Like ФМ Воронеж 88.8 FM
 http://s0.radioheart.ru:8000/like36tuner
 #EXTINF:-1,Liquid DnB Station
@@ -1399,6 +1397,8 @@ http://79.120.77.11:8000/pop
 http://79.111.14.76:8000/poppunk
 #EXTINF:-1,Pop Soul - Caprice Radio
 http://213.141.131.10:8000/popsoul
+#EXTINF:-1,POPFM ??????????
+https://stream.popfm-bir.ru:1045/stream
 #EXTINF:-1,POPFM DANCE
 https://stream.popfm-bir.ru:1135/stream
 #EXTINF:-1,POPFM Ретро
@@ -1417,16 +1417,14 @@ http://79.111.14.76:8000/postblack
 http://79.111.14.76:8000/postrock
 #EXTINF:-1,Power Electronics
 http://79.111.14.76:8000/powerelectronics
-#EXTINF:-1,Power Hit (Мурманск)
-https://radio.dline-media.com/powerhit128
-#EXTINF:-1,Power Hit Radio
-http://radio.dline-media.com/powerhit128
 #EXTINF:-1,Premium
 https://listen2.rpfm.ru/premium128
 #EXTINF:-1,Premium FM
 http://listen.rpfm.ru:9000/premium128
 #EXTINF:-1,Primorskaya Volna (Ussuriysk 90.0 FM)
 http://45.143.94.106:8000/primvolna-ussuriysk
+#EXTINF:-1,PriMuzFM
+https://myradio24.org/8118?1719239365701
 #EXTINF:-1,princessluna.fun - Night DJ
 http://princessluna.fun:8000/64.mp3
 #EXTINF:-1,Prog Related
@@ -1613,6 +1611,8 @@ http://live.radio7.su:9000/radio7_128
 https://myradio24.org/98107
 #EXTINF:-1,Radio AI FM
 https://radio.aifm.su/listen/aifm/radio.mp3
+#EXTINF:-1,Radio AnimKLATU
+https://animklatu.stream.laut.fm/animklatu?t302=2026-12-12_03-40-40&uuid=999fda30-045e-e648-c364-33cc99f37367
 #EXTINF:-1,Radio Anonymous
 http://anon.fm:8000/radio
 #EXTINF:-1,Radio Blago
@@ -2307,12 +2307,10 @@ http://87.244.47.90:8000/MV
 https://mc-mcbossa.hostingradio.ru/mcbossa96.aacp?listening-from-radio-garden=1645969315
 #EXTINF:-1,Radio Monte Carlo Golf Club
 http://montecarlo.hostingradio.ru/golfcup96.aacp
+#EXTINF:-1,Radio Muzkom
+https://geshou.s02.radio-tochka.com:5005/stream?x=1797117528873
 #EXTINF:-1,Radio Muzyka Moyego Goroda
 https://webradio.mcm.fm:10443/hit128
-#EXTINF:-1,Radio Myata - Gold Hits
-https://radio.dline-media.com/gold
-#EXTINF:-1,Radio Myata XTRA
-http://radio.dline-media.com/myata_hits
 #EXTINF:-1,Radio Nami
 http://5.9.2.139:8000/any-anime.ru
 #EXTINF:-1,Radio Nami
@@ -2633,6 +2631,8 @@ http://79.111.14.76:8000/rpi
 https://radio.rsound.cyou/stream.mp3
 #EXTINF:-1,RT Español
 https://rt-esp.rttv.com/dvr/rtesp/playlist_64Kb.m3u8
+#EXTINF:-1,rtf
+http://flashliveradio.stream.laut.fm/flashliveradio
 #EXTINF:-1,RTFM.fm
 http://stream.rtfm.fm/aac256
 #EXTINF:-1,RTFM.fm
@@ -2669,8 +2669,6 @@ https://icecast-saha.cdnvideo.ru/saha
 https://stream.pcradio.ru/Sandra-hi
 #EXTINF:-1,secmdssec
 http://mds-station.com:8000/mds
-#EXTINF:-1,Second Shadow of The Yellow Submarine I
-http://radio.rikt.ru:8000/ys-radio
 #EXTINF:-1,Secto Progressive
 http://89.223.45.5:8000/progressive-flac
 #EXTINF:-1,SECTOR  |  Progressive channel
@@ -2791,8 +2789,6 @@ http://213.141.131.10:8000/techtrance
 http://79.111.14.76:8000/texasblues
 #EXTINF:-1,The first railway radio - RocK channel
 http://1zd.su:8030/radio
-#EXTINF:-1,The Maestro Radio – Russia
-https://radio.themaestroradio.com/listen/maestro_russia/radio.mp3
 #EXTINF:-1,THE RAVE ZONE
 http://stream.radio-zone.ru:8000/rz_de_low_mp3_64
 #EXTINF:-1,Thrash Heavy Metal - Caprice Radio

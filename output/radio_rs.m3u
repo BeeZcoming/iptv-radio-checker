@@ -139,6 +139,8 @@ http://magnum.web-srbija.net:8121/;
 https://radio.inthemansion.com/listen/mansionnet/radio.mp3
 #EXTINF:-1,Mária Rádió Szerbia
 http://dreamsiteradiocp.com:8014/;
+#EXTINF:-1,MAX FM
+https://stream.radiodak.rs/maxfm
 #EXTINF:-1,MIX radio Beograd
 https://folkbgd.radioca.st/streams/128kbps
 #EXTINF:-1,Moj Radio
@@ -147,6 +149,8 @@ https://eu4.fastcast4u.com/proxy/svidakov?mp=/1
 https://e20.yesstreaming.net:6217/stream
 #EXTINF:-1,Mugadavanje
 https://radio.mugadavanje.rs/listen/mugadavanje/mugadavanje
+#EXTINF:-1,Muzicki Radio 101
+https://as1.radioserveri.com:8090/radio.mp3
 #EXTINF:-1,Muzički Radio Fan
 http://stream.fanradio.info:9000/;
 #EXTINF:-1,NAŠ MM Radio 97.8
@@ -301,8 +305,6 @@ https://stream.playradio.rs:8443/soft.mp3
 https://stream.playradio.rs:8443/urban.mp3
 #EXTINF:-1,Polymia Radio
 https://radio.ndnlmusic.com/stream
-#EXTINF:-1,Potok Radio
-http://51.195.100.203:15895/;
 #EXTINF:-1,ProRadio Srbija
 https://stream.iradio.pro/proxy/proradio?mp=/stream
 #EXTINF:-1,Prvi radio Subotica
@@ -317,8 +319,6 @@ http://stream.iradio.pro:8074/;*.mp3
 https://stream.pumpaj.info/listen/pumpaj_radio/radio.mp3
 #EXTINF:-1,Pyramid Radio
 https://a5.asurahosting.com:7540/radio.mp3
-#EXTINF:-1,Radio 012
-http://144.76.219.22:8762/;
 #EXTINF:-1,Radio 021
 https://radio.dukahosting.com/8006/stream
 #EXTINF:-1,Radio 021 100% domaće
@@ -377,6 +377,8 @@ http://radio.eparhijabacka.info:8000/RadioBlagovesnik
 http://82.114.72.2:8098/;stream.nsv
 #EXTINF:-1,Radio Bubonja
 http://213.239.205.210:8094/stream
+#EXTINF:-1,Radio Caribrod
+https://as1.radioserveri.com:8220/radio.mp3
 #EXTINF:-1,Radio Cer
 http://stream1.contrateam.com:8040/;
 #EXTINF:-1,Radio D
@@ -477,6 +479,8 @@ http://nostalgie48.streaming.rs:9270/
 http://novosti.radiostreaming.rs/novosti2
 #EXTINF:-1,Radio NSU
 https://stream.nsuzivo.rs/listen/nsuzivo/radio.mp3
+#EXTINF:-1,Radio Osmica
+https://as1.radioserveri.com/radio/8010/radio.mp3
 #EXTINF:-1,Radio Pančevo
 http://s29.myradiostream.com:16654/;
 #EXTINF:-1,Radio Patrola 021
@@ -489,12 +493,8 @@ https://s1.skeletor.rs/podrinje
 http://s1.skeletor.rs:8000/podrinje
 #EXTINF:-1,Radio Požega 94.7
 https://radio.dukahosting.com:7033/
-#EXTINF:-1,Radio Prijepolje
-https://cmr-hosting.com/9530/stream
 #EXTINF:-1,Radio Razbibriga
 http://213.239.205.210:8001/stream
-#EXTINF:-1,Radio Ritam Srca
-https://s4.radio.co/s0f65dad2d/listen
 #EXTINF:-1,Radio Ruf
 http://77.46.153.156:8000/;
 #EXTINF:-1,Radio S
@@ -645,8 +645,6 @@ https://media.srb-streaming.com/stream/radio-sumadinac-juzni
 https://media.srb-streaming.com/stream/radio-sumadinac-krajiska
 #EXTINF:-1,Radio Šumadinac Narodna
 https://media.srb-streaming.com/stream/radio-sumadinac-narodna
-#EXTINF:-1,Radio Sunset
-http://cmr-hosting.com:8425/stream
 #EXTINF:-1,Radio Tavor
 http://radio.eparhijabacka.info:8000/RadioTavor
 #EXTINF:-1,Radio TRI

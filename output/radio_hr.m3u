@@ -176,7 +176,7 @@ http://27863.live.streamtheworld.com/VOICEOFCROATIAAAC_SC
 #EXTINF:-1,HRT HR 1 - Prvi program
 http://14153.live.streamtheworld.com/PROGRAM1AAC_SC
 #EXTINF:-1,HRT HR 1 - Prvi program
-http://14203.live.streamtheworld.com/PROGRAM1_SC
+http://25453.live.streamtheworld.com/PROGRAM1_SC
 #EXTINF:-1,HRT HR 2
 https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM2.mp3
 #EXTINF:-1,HRT HR 2 - Drugi program
@@ -190,7 +190,7 @@ http://28033.live.streamtheworld.com/KNINAAC_SC
 #EXTINF:-1,HRT Radio Osijek
 http://25643.live.streamtheworld.com:3690/OSIJEKAAC_SC
 #EXTINF:-1,HRT Radio Pula
-http://29347.live.streamtheworld.com:3690/PULAAAC_SC
+http://25453.live.streamtheworld.com/PULAAAC_SC
 #EXTINF:-1,HRT Radio Rijeka
 http://25553.live.streamtheworld.com:3690/RIJEKAAAC_SC
 #EXTINF:-1,HRT Radio Sljeme
@@ -223,6 +223,8 @@ http://s8.iqstreaming.com:8068/stream
 http://live.hrv.hr:8000/hrv
 #EXTINF:-1,https://clubmusic-1.com/
 http://cmr-hosting.com:8050/stream?type=http&nocache=5796
+#EXTINF:-1,ICV Radio
+https://streaming.icv.hr/8002/stream
 #EXTINF:-1,JR Radio
 http://stream.zeno.fm/pdkt234k698uv.mp3
 #EXTINF:-1,Karlovac Grill Mix radio
@@ -447,6 +449,8 @@ http://live.mediaservis.hr:8084/stream?type=http&nocache=557757
 https://chopin.bizmusic.net/radio/8030/radio.mp3
 #EXTINF:-1,Radio Mreznica
 https://stream3.dns69it.com/*.mp3
+#EXTINF:-1,Radio Nasice
+https://s8.iqstreaming.com:8038/stream
 #EXTINF:-1,Radio Nova Gradiška
 http://comet.shoutca.st:8050/
 #EXTINF:-1,Radio NU
@@ -523,8 +527,6 @@ https://a1.asurahosting.com/listen/radio_slatina/radio.mp3
 https://replaynewshr.ice.infomaniak.ch/replaynewshr-128.mp3
 #EXTINF:-1,Room FM
 http://65.108.198.245:8856/;
-#EXTINF:-1,Rovinj FM
-https://rovinj.fm:9000/
 #EXTINF:-1,Slavonski Radio
 https://ec2s.crolive.com.hr:8035/stream
 #EXTINF:-1,Soundset Ragusa
