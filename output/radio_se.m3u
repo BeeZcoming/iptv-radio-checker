@@ -155,6 +155,8 @@ http://stream.ueteknik.se:8000/poporock
 http://master.shoutcast.com:8000/popradio-stockholm
 #EXTINF:-1,Popradio Stockholm
 https://popradiostream.se/streamIn
+#EXTINF:-1,Psy Radio - Alternative
+http://streamer.psyradio.org:8040/listen.mp3
 #EXTINF:-1,Puls FM Borås
 http://stream.pulsfm.se:8908/stream
 #EXTINF:-1,RaaFM Sinhala Radio
@@ -283,8 +285,6 @@ https://live-bauerse-fm.sharp-stream.com/rockklassiker_instream_se_aacp
 https://live-bauerse-fm.sharp-stream.com/rockklassiker_instream_se_mp3
 #EXTINF:-1,Roslagen Live
 https://radio.mediarosenqvist.com/listen/roslagen-live/radio.mp3
-#EXTINF:-1,Roxette
-https://stream.pcradio.ru/Roxette-hi
 #EXTINF:-1,Sauna Radio
 https://stream.saunaradio.com/live
 #EXTINF:-1,SceneSat Radio (AAC+ mobile)
@@ -311,8 +311,6 @@ https://ljud1-cdn.sr.se/lc/p4malm.m3u8
 https://live1.sr.se/p4sth-aac-32
 #EXTINF:-1,Stocholm Närradio FM 95.3
 http://live.narradio.se:8020/;stream.mp3
-#EXTINF:-1,Stockholm FM 101,1 Sweden
-http://radiostreamone.mine.nu/18020
 #EXTINF:-1,Stockholm Närradio FM 101.1
 http://live.narradio.se:8030/;stream.mp3
 #EXTINF:-1,Stockholm Närradio FM 88.0
@@ -327,6 +325,8 @@ http://mediaserv38.live-streams.nl:8107/stream
 https://live1.sr.se/ekotdirekt-aac-320
 #EXTINF:-1,Sveriges Radio - P1
 https://live1.sr.se/p1-aac-320
+#EXTINF:-1,Sveriges Radio - P1
+http://sverigesradio.se/topsy/direkt/srapi/132-hi-aac-http
 #EXTINF:-1,Sveriges Radio - P2 Språk och musik
 https://live1.sr.se/p2sm-aac-320
 #EXTINF:-1,Sveriges Radio - P3
@@ -337,6 +337,8 @@ https://live1.sr.se/dingata-aac-320
 https://live1.sr.se/p4blek-mp3-96
 #EXTINF:-1,Sveriges Radio - P4 Plus
 https://live1.sr.se/p4plus-aac-320
+#EXTINF:-1,Sveriges Radio - P4 Sjuhärad
+https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3
 #EXTINF:-1,Sveriges Radio - P4 Väst
 https://live1.sr.se/p4vast-mp3-96
 #EXTINF:-1,Sveriges Radio P1

@@ -172,45 +172,45 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM3.mp3
 #EXTINF:-1,HRT Drugi program
 https://25453.live.streamtheworld.com/PROGRAM2AAC.aac
 #EXTINF:-1,HRT Glas Hrvatske
-http://27863.live.streamtheworld.com/VOICEOFCROATIAAAC_SC
+http://29053.live.streamtheworld.com/VOICEOFCROATIAAAC_SC
 #EXTINF:-1,HRT HR 1 - Prvi program
-http://14153.live.streamtheworld.com/PROGRAM1AAC_SC
+http://23613.live.streamtheworld.com/PROGRAM1AAC_SC
 #EXTINF:-1,HRT HR 1 - Prvi program
 http://25453.live.streamtheworld.com/PROGRAM1_SC
 #EXTINF:-1,HRT HR 2
 https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM2.mp3
 #EXTINF:-1,HRT HR 2 - Drugi program
-http://14203.live.streamtheworld.com/PROGRAM2AAC_SC
+http://27863.live.streamtheworld.com:3690/PROGRAM2AAC_SC
 #EXTINF:-1,HRT HR 3 - Treći program
-http://20103.live.streamtheworld.com:3690/PROGRAM3AAC_SC
+http://27753.live.streamtheworld.com/PROGRAM3AAC_SC
 #EXTINF:-1,HRT Radio Dubrovnik
-http://20103.live.streamtheworld.com:3690/DUBROVNIKAAC_SC
+http://25533.live.streamtheworld.com/DUBROVNIKAAC_SC
 #EXTINF:-1,HRT Radio Knin
-http://28033.live.streamtheworld.com/KNINAAC_SC
+http://25643.live.streamtheworld.com/KNINAAC_SC
 #EXTINF:-1,HRT Radio Osijek
-http://25643.live.streamtheworld.com:3690/OSIJEKAAC_SC
+http://20133.live.streamtheworld.com/OSIJEKAAC_SC
 #EXTINF:-1,HRT Radio Pula
 http://25453.live.streamtheworld.com/PULAAAC_SC
 #EXTINF:-1,HRT Radio Rijeka
-http://25553.live.streamtheworld.com:3690/RIJEKAAAC_SC
+http://25683.live.streamtheworld.com/RIJEKAAAC_SC
 #EXTINF:-1,HRT Radio Sljeme
-http://25703.live.streamtheworld.com/SLJEMEAAC_SC
+http://25533.live.streamtheworld.com/SLJEMEAAC_SC
 #EXTINF:-1,HRT Radio Sljeme (mp3)
 https://playerservices.streamtheworld.com/api/livestream-redirect/SLJEME.mp3
 #EXTINF:-1,HRT Radio Split
-http://23543.live.streamtheworld.com/SPLITAAC_SC
+http://25553.live.streamtheworld.com/SPLITAAC_SC
 #EXTINF:-1,HRT Radio Zadar
-http://25553.live.streamtheworld.com:3690/ZADARAAC_SC
+http://27823.live.streamtheworld.com/ZADARAAC_SC
 #EXTINF:-1,Hrvatski katolicki radio
 https://stream.hkr.hr/hkr.mp3
 #EXTINF:-1,Hrvatski radio - Klasik
-http://23543.live.streamtheworld.com:3690/HR_CLASSICS_SC
+http://29053.live.streamtheworld.com/HR_CLASSICS_SC
 #EXTINF:-1,Hrvatski radio - Klasik (HRT)
-http://25633.live.streamtheworld.com:3690/HR_CLASSICSAAC_SC
+http://23543.live.streamtheworld.com/HR_CLASSICSAAC_SC
 #EXTINF:-1,Hrvatski radio - Pop glazba
-http://29339.live.streamtheworld.com:3690/HR_POP_SC
+http://20103.live.streamtheworld.com/HR_POP_SC
 #EXTINF:-1,Hrvatski radio - Rock
-http://25643.live.streamtheworld.com:3690/HR_ROCK_SC
+http://25603.live.streamtheworld.com/HR_ROCK_SC
 #EXTINF:-1,Hrvatski radio Čakovec d.o.o. Stream
 http://live.radio-cakovec.hr:7020/stream
 #EXTINF:-1,Hrvatski radio Karlovac
@@ -440,7 +440,7 @@ https://dreamsiteradiocp2.com/proxy/rmcroatia?mp=/stream
 #EXTINF:-1,Radio Max
 https://azuracast.novi-net.net/radio/8010/radiomax.aac
 #EXTINF:-1,Radio Max
-https://azuracast.novi-net.net/listen/radiomax/radiomax.aac
+https://azuracast.novi-net.net/listen/radiomax/radiomax.mp3
 #EXTINF:-1,Radio Max 99.3 (Cerje Nebojse, Maruševec)
 https://azuracast.novi-net.net/listen/radiomax/radiomax.aac?refresh=1676766574706
 #EXTINF:-1,Radio Media Servis
@@ -469,6 +469,8 @@ http://s8.iqstreaming.com:8064/stream
 https://ec2s.crolive.com.hr:8455/stream
 #EXTINF:-1,Radio Rojc
 https://cf.widecastcdn.live/Z07ww1NUNl/live.m3u8
+#EXTINF:-1,Radio Roža
+https://radio.radio-roza.org/listen/radioroza/live.mp3
 #EXTINF:-1,Radio Samobor
 http://185.150.235.162/
 #EXTINF:-1,Radio Šibenik
@@ -527,6 +529,8 @@ https://a1.asurahosting.com/listen/radio_slatina/radio.mp3
 https://replaynewshr.ice.infomaniak.ch/replaynewshr-128.mp3
 #EXTINF:-1,Room FM
 http://65.108.198.245:8856/;
+#EXTINF:-1,Rovinj FM
+https://rovinj.fm:9000/
 #EXTINF:-1,Slavonski Radio
 https://ec2s.crolive.com.hr:8035/stream
 #EXTINF:-1,Soundset Ragusa

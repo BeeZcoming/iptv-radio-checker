@@ -9,8 +9,6 @@ https://radio.adventnet.hu:8443/stream
 http://aktivradio.hu:8000/aktiv.mp3
 #EXTINF:-1,All-Star Radio 70's
 https://a2.asurahosting.com:7620/radio.mp3
-#EXTINF:-1,All-Star Radio 80's
-https://a3.asurahosting.com/listen/all-star_radio_80s_disco/radio.mp3
 #EXTINF:-1,AnikoFmClub
 https://radio.bekescomputer.hu/anikoradioja
 #EXTINF:-1,Argentine Tango Radio
@@ -61,6 +59,8 @@ https://admin.biasradio.com/listen/bias_radio/live
 http://stream.diazol.hu:35160/live.mp3
 #EXTINF:-1,BORSEC 80s
 https://stream.zeno.fm/rka4usqnv4zuv
+#EXTINF:-1,Bridge Fm Hungary 
+http://eu4.fastcast4u.com:1546/mp3
 #EXTINF:-1,Buddha FM
 http://libretime.buddhafm.hu:4000/buddhafm
 #EXTINF:-1,Callisto
@@ -296,7 +296,7 @@ https://radio.musorok.org/listen/jazzysoul/jazzysoul.mp3
 #EXTINF:-1,Juventus
 http://s2.audiostream.hu:8080/juventus_192k
 #EXTINF:-1,Kalóz Rádió
-https://stream-177.surfernetwork.com/s9gg29m2g18uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzOWdnMjltMmcxOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im5OWWIzUmlKUWpHYTVDQXNLQ0FXdUEiLCJpYXQiOjE3OTcwMjA3NjgsImV4cCI6MTc5NzAyMDgyOH0.gtE4qxigsBzMhPQPmmu76PHziTriENo5gl1QLrGgIh0
+https://stream-177.surfernetwork.com/s9gg29m2g18uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzOWdnMjltMmcxOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik1ReHVDMkdnUVFlcEh2aHg4WUlXblEiLCJpYXQiOjE3OTcxOTM4NjQsImV4cCI6MTc5NzE5MzkyNH0.8JPHAikB8h_bu86K83ObfVVOkO1OvPW1KbaqhAntqV8
 #EXTINF:-1,Klasszik Rádió 92.1
 https://radio.musorok.org/listen/klasszik/radio.mp3
 #EXTINF:-1,Klubrádió
@@ -305,6 +305,8 @@ https://hu-stream03.klubradio.hu:8443/bpstream
 https://stream.zebradio.hu:8443/zebradio
 #EXTINF:-1,Klubrádió 95,3
 https://a7.asurahosting.com:8160/radio.mp3
+#EXTINF:-1,KoronaFM100
+https://www.koronafm100.hu/live.mp3
 #EXTINF:-1,Kossuth
 https://icast.connectmedia.hu/4736/mr1.mp3
 #EXTINF:-1,Kossuth Radio
@@ -398,7 +400,7 @@ https://mr-stream.connectmedia.hu/4746/mr5.mp3
 #EXTINF:-1,MR7 - Dankó Rádió
 https://mr-stream.connectmedia.hu/4748/mr7.mp3
 #EXTINF:-1,Mulassunk
-https://stream-177.surfernetwork.com/btekhvvwifuuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJidGVraHZ2d2lmdXV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlBWdEZvMjhzVEx5ZDF2WFZlRGNRZFEiLCJpYXQiOjE3OTcwMzg3MzIsImV4cCI6MTc5NzAzODc5Mn0.-F7LLQ7UE585pAtiM5avxxUt6MCqb5U8P77I4BZWs9g
+https://stream-177.surfernetwork.com/btekhvvwifuuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJidGVraHZ2d2lmdXV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikt6bUFtTFotUTJPR2RCTW1uV2JjMkEiLCJpYXQiOjE3OTcyMTM5NDMsImV4cCI6MTc5NzIxNDAwM30.kuk6cUeL3c6IDIJRUkzAs_I8y94BhJoKEEXBbWFLh9s
 #EXTINF:-1,Mustár Rádió
 http://193.138.125.14:8500/;
 #EXTINF:-1,Nemzetiségi adások
@@ -408,13 +410,13 @@ https://stream.zeno.fm/q52f6x75038uv
 #EXTINF:-1,Next FM
 https://stream.nextfm.hu/radio/8000/nextfmhu.mp3?1590416039
 #EXTINF:-1,Nonstop Radio
-https://stream-177.surfernetwork.com/d3yzcvuetuhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkM3l6Y3Z1ZXR1aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImxSU3ZQSTEzUnNtSFFVNGdxM1d2dkEiLCJpYXQiOjE3OTcwMTkyOTEsImV4cCI6MTc5NzAxOTM1MX0.rptnnx9-GNh-NTNy3FGTvSosj2HdSPBctDlLXah5b6Q
+https://stream-177.surfernetwork.com/d3yzcvuetuhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkM3l6Y3Z1ZXR1aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkQ0T25zM0J4UnhHcjBHMHpRNy1IZUEiLCJpYXQiOjE3OTcxOTMxMzIsImV4cCI6MTc5NzE5MzE5Mn0.VY-CSZR34_UxkNhtpIclsPcfb7BgYR9HIWNVzjtRPjE
 #EXTINF:-1,Nóta FM - 128k MP3
 http://live.notafm.hu:8000/notafm.mp3
 #EXTINF:-1,Nóta FM - 48k AAC+
 http://live.notafm.hu:8000/notafm
 #EXTINF:-1,Nóta Rádió
-https://stream-176.surfernetwork.com/vnn3ytjntvpvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2bm4zeXRqbnR2cHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikk1akhkX1Y5UVVhVkZyTWhOMUtRQXciLCJpYXQiOjE3OTcwMTcyMjQsImV4cCI6MTc5NzAxNzI4NH0.y-ZlOsvYa6xfdTZQaZh1LxXyTzHc_3U0wQZDki6WJfk
+https://stream-176.surfernetwork.com/vnn3ytjntvpvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2bm4zeXRqbnR2cHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InNPMk1LOVl2UzZDdkRDa3Z6dXprT2ciLCJpYXQiOjE3OTcxOTAxNzMsImV4cCI6MTc5NzE5MDIzM30.CkJXS_zpzAI8afQpyJBuRGBk8ybIOBtdqC9dbvmm68A
 #EXTINF:-1,NST Music FM
 https://free.rcast.net/70948
 #EXTINF:-1,ONLY1 - Electro
@@ -457,8 +459,6 @@ https://oxygenmusic.hu:8443/oxygenthe80shits
 https://oxygenmusic.hu:8443/oxygenthe90shits
 #EXTINF:-1,Oxygen Xmas
 http://oxygenmusic.hu:8000/xmas_320
-#EXTINF:-1,Oxygen Xmas (320)
-https://oxygenmusic.hu:8000/xmas_320
 #EXTINF:-1,OZONE FM
 https://oxygenmusic.hu:8000/ozonefm_128
 #EXTINF:-1,Ozonefm
@@ -505,6 +505,8 @@ http://icast.connectmedia.hu/5201/live.mp3
 https://icast.connectmedia.hu/5039/live.mp3
 #EXTINF:-1,Rádió 1 Debrecen
 http://91.82.85.44:8080/debrecenradiofm95
+#EXTINF:-1,Rádió 1 Eger
+https://www.radio1eger.hu/radio1eger.mp3
 #EXTINF:-1,Rádió 1 Gong
 https://icast.connectmedia.hu/5241/live.mp3
 #EXTINF:-1,Rádió 1 Miskolc
@@ -623,6 +625,10 @@ https://icast.connectmedia.hu/5001/live.mp3
 https://icast.connectmedia.hu/5301/live.mp3/
 #EXTINF:-1,Rock Paradicsom
 http://stream1.virtualisan.net:6590/live.mp3
+#EXTINF:-1,Rocker Rádió
+http://rockerradio.online/live.mp3
+#EXTINF:-1,Rocker Rádió
+https://rockerradio.online/live.mp3
 #EXTINF:-1,RockNet Rádió
 https://stream.zeno.fm/0ucrqn442rhvv
 #EXTINF:-1,RockRadio32
@@ -657,8 +663,6 @@ http://195.56.193.129:8100/;stream/1
 https://sunshine2.stream.composeit.hu/sunshine
 #EXTINF:-1,SunshineFM DANCE
 https://sunshine3.stream.composeit.hu/sunshine
-#EXTINF:-1,SunshineFM Debrecen
-https://sundeb.stream.composeit.hu/SunshineDebrecen
 #EXTINF:-1,SunshineFM Nyíregyháza
 https://sunshine1.stream.composeit.hu/sunshine
 #EXTINF:-1,Super DJ Radio

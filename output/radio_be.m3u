@@ -1,10 +1,12 @@
 #EXTM3U
+#EXTINF:-1, Bruce-Radio
+https://stream.bruce-radio.be/bruce-classic-rock
 #EXTINF:-1, Radio RGR Dance Rotselaar, Be
 https://stream2.rgrfm.be/
 #EXTINF:-1,’t Is Vloms
 https://c38.radioboss.fm/stream/246
 #EXTINF:-1,"name": "'undefined' -> 'AFN 360 Benelux'",
-http://27743.live.streamtheworld.com:3690/AFNE_BLX_SC
+http://27913.live.streamtheworld.com/AFNE_BLX_SC
 #EXTINF:-1,1 Belgian On Demand Radio
 http://bodr.ddns.net:9052/;
 #EXTINF:-1,10 FM
@@ -161,6 +163,8 @@ http://stream.vbro.be:9200/ElisaFM
 http://stream.radioemotion.be/;stream.mp3
 #EXTINF:-1,Enjoy
 https://flux.radioflow.fr/enjoyradio/stream?t=1793895586668
+#EXTINF:-1,Equinoxe, La Radio Découverte
+https://stream.equinoxenamur.be/Equinoxe.mp3
 #EXTINF:-1,Eventbe Radio
 https://eventbe.radioca.st/stream
 #EXTINF:-1,Extrafm
@@ -515,6 +519,8 @@ https://icecast.vrtcdn.be/radio1-mid.mp3
 http://live2.radiostudio.be:8000/pros
 #EXTINF:-1,RADIO 2
 https://quantumcast.vrtcdn.be/ra2ant/mp3-128/quantumcast.vrtcdn.be/
+#EXTINF:-1,Radio 2 Bene Bene
+http://icecast.vrtcdn.be/radio2_benebene-high.mp3
 #EXTINF:-1,Radio 4910
 https://radio7.pro-fhi.net:19073/stream.mp3
 #EXTINF:-1,Radio 700
@@ -523,12 +529,6 @@ https://stream.radio700.eu/radio700-live/mp3-192?ref=radiobrowser
 https://clubfmserver.be/accent.mp3
 #EXTINF:-1,Radio Accent
 https://www.clubfmserver.be/accent.mp3
-#EXTINF:-1,Radio Air Libre
-https://streaming.domainepublic.net/radioairlibre.ogg
-#EXTINF:-1,Radio Air Libre
-http://streaming.domainepublic.net:8000/radioairlibre.mp3
-#EXTINF:-1,Radio Air Libre
-http://streaming.domainepublic.net:8000/radioairlibre.ogg
 #EXTINF:-1,Radio AKTIEF!
 http://www.clubfmserver.be:8000/aktief.mp3
 #EXTINF:-1,Radio Alma Brux 101.9FM
@@ -555,6 +555,8 @@ https://remote.radiobenelux.be/mp3
 http://remote.radiobenelux.be/MP3
 #EXTINF:-1,Radio Beverland
 http://livestream.beverland.info:8009/Beverland
+#EXTINF:-1,Radio Bikamua
+https://listen.radioking.com/radio/13779/stream/26204
 #EXTINF:-1,Radio Bingo
 https://audiostreamen.nl/radiobingo256
 #EXTINF:-1,Radio Bingo - Roeselaere, Be
@@ -771,12 +773,12 @@ http://ks393340.kimsufi.com:8000/RadioStars-Ant
 http://stream.radiostars.be:9850/RadioStars.mka
 #EXTINF:-1,Radio Stars 98.5 FM & DAB+ (Belgium)
 http://stream.radiostars.be:8000/RadioStars.mka
+#EXTINF:-1,Radio Stars FM & DAB+
+https://proxy-ca.webradio.tools/stream.RadioStars.be:9850/RadioStars.mka
 #EXTINF:-1,Radio Sud
 https://streaming.domainepublic.net/radiosud.mp3
 #EXTINF:-1,Radio Sunshine 97,5 Ostbelgien
 http://streamlive.syndicationradio.fr:8158/stream
-#EXTINF:-1,Radio Sunshine 97,5 Ostbelgien
-https://stream.radio-sunshine.info/live
 #EXTINF:-1,Radio Superstar Belgium
 http://95.216.112.183:8000/stream
 #EXTINF:-1,Radio Tamara
@@ -878,7 +880,7 @@ https://7fm.ice.infomaniak.ch/radio7fm-192.aac
 #EXTINF:-1,Sinterklaasradio
 https://stream.laut.fm/zuidrandse-radio
 #EXTINF:-1,Slow Radio
-http://stream2.slowradio.com/
+http://stream1.slowradio.com/
 #EXTINF:-1,Smart Radio City
 https://live.smartradio.city/listen/city/radio.mp3
 #EXTINF:-1,Soundtrackfm
@@ -997,13 +999,3 @@ https://stream.rcs.revma.com/cmrzxrv3q98uv
 http://upradio.ovh:8054/up-low
 #EXTINF:-1,urgent.fm
 http://urgentstream.radiostudio.be:8000/live
-#EXTINF:-1,VBRO Evergreen
-http://stream.vbro.be:9400/evergreen
-#EXTINF:-1,VBRO Radio
-http://stream.vbro.be:9100/vbro
-#EXTINF:-1,VBRO2
-https://streams.radiohuis.com/vbro2
-#EXTINF:-1,Versuz
-https://playerservices.streamtheworld.com/api/livestream-redirect/TOPVERSUZ.mp3
-#EXTINF:-1,Versuz Radio
-https://playerservices.streamtheworld.com/api/livestream-redirect/TOPVERSUZ.mp3?dist=onlineradiobox

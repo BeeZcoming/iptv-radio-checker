@@ -360,6 +360,8 @@ https://icecast.rte.ie/2fm
 #EXTINF:-1,RTÉ 2FM
 https://liveaudio.rte.ie/hls-radio/2fm/chunklist.m3u8
 #EXTINF:-1,RTÉ Gold
+http://icecast.rte.ie/gold
+#EXTINF:-1,RTÉ Gold
 https://liveaudio.rte.ie/hls-radio/gold/chunklist.m3u8
 #EXTINF:-1,RTÉ lyric fm
 http://icecast.rte.ie/lyric
@@ -379,6 +381,8 @@ https://s4.radio.co/s87ac5cf5a/listen
 https://playerservices.streamtheworld.com/api/livestream-redirect/SHANNONSIDE_FM.mp3
 #EXTINF:-1,Shuffle Radio
 https://artemis.streamerr.co/listen/shuffleradio/radio.mp3
+#EXTINF:-1,SMOOTH GOLD RADIO IRELAND
+https://az10.yesstreaming.net:8000/radio.mp3
 #EXTINF:-1,Smooth Gold Radio Ireland
 https://az11.yesstreaming.net:8060/radio.mp3
 #EXTINF:-1,SOLID GOLD RADIO IRELAND
@@ -386,7 +390,7 @@ https://a1.asurahosting.com:10000/radio.mp3
 #EXTINF:-1,SOLID GOLD RADIO IRELAND 
 https://az11.yesstreaming.net:8020/radio.mp3
 #EXTINF:-1,SOLID GOLD RADIO IRELAND 1
-https://az10.yesstreaming.net:8580/radio.mp3
+https://az11.yesstreaming.net:8020/radio.mp3
 #EXTINF:-1,South East Radio
 https://playerservices.streamtheworld.com/api/livestream-redirect/SOUTH_EAST_RADIO.mp3
 #EXTINF:-1,Spin 103.8

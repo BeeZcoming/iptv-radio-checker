@@ -250,7 +250,7 @@ http://79.111.14.76:8000/ambientdub
 #EXTINF:-1,Ambient House
 http://79.120.12.130:8000/ambienthouse
 #EXTINF:-1,AMG Radio
-http://rusongs.amgradio.ru/rusongs
+http://ru1.amgradio.ru/RuWave48
 #EXTINF:-1,ANDEAN / SOUTH AMERICAN MUSIC - Radio Caprice
 http://213.141.131.10:8000/andean
 #EXTINF:-1,AngelsRadio
@@ -377,10 +377,6 @@ https://bot-radio.com/bot128
 https://aircast.breaking-bass.ru:8443/air
 #EXTINF:-1,Breezy Lounge & Soft Tempo 
 http://188.40.109.114:8000/ices4
-#EXTINF:-1,BRILL RADIO
-https://radio.brill.city/stream.mp3
-#EXTINF:-1,Brill Radio / 2381e4ba-0117-4693-b103-8347a62d7cc0
-https://radio.brill.city/stations/2381e4ba-0117-4693-b103-8347a62d7cc0/stream.mp3
 #EXTINF:-1,Brony Buckster
 https://listen2.myradio24.com/4156
 #EXTINF:-1,C-Pop (Chinese Popular Music)
@@ -449,8 +445,6 @@ http://79.111.14.76:8002/baroque
 http://213.141.131.10:8004/classguitar
 #EXTINF:-1,Clavecin/Cembalo/Harpsichord - Radio Caprice
 http://213.141.131.10:8004/clavecin
-#EXTINF:-1,Club Hits 2000s
-https://radio.retrolan.party:8000/radio.mp3
 #EXTINF:-1,Coffee FM
 https://stream.pcradio.ru/Vintazh_kafe-med
 #EXTINF:-1,Coffee Jazz
@@ -810,7 +804,7 @@ http://misato.ru-hoster.com:8038/live
 #EXTINF:-1,Everhoof
 http://everhoof.ru:8000/320
 #EXTINF:-1,Everhoof Radio
-http://everhoof.ru:8000/32
+http://everhoof.ru:8000/320
 #EXTINF:-1,Experimental/Avant Rock, Radio Caprice
 http://213.141.131.10:8004/avantrock
 #EXTINF:-1,Far Eastern Traditional Music - Radio Caprice
@@ -1341,10 +1335,14 @@ https://lofifm.ru/listen/north_lofi_fm/radio.mp3
 https://radio.zelixo.net/listen/nostalgia_ost/stream
 #EXTINF:-1,Nostalgie FM Makhachkala
 https://nostalgie.dagfm.ru/
+#EXTINF:-1,Novocherkassk Ambient Station
+https://novocherkassk-ambient.tail9fca8a.ts.net/stream.mp3
 #EXTINF:-1,NOVOE - Novosibirsk
 https://online2.gkvr.ru:8000/novoe_nsb_64.aac
 #EXTINF:-1,NRJ Russia
 https://srv02.gpmradio.ru:8443/stream/air/aac/64/99
+#EXTINF:-1,NRJ Туапсе 105.0 FM
+http://185.185.69.62:8000/energy
 #EXTINF:-1,NRJ Тула 101.4 FM
 http://87.244.47.90:8000/NRJ
 #EXTINF:-1,NStation
@@ -1417,6 +1415,8 @@ http://79.111.14.76:8000/postblack
 http://79.111.14.76:8000/postrock
 #EXTINF:-1,Power Electronics
 http://79.111.14.76:8000/powerelectronics
+#EXTINF:-1,Power Hit Radio
+http://radio.dline-media.com/powerhit128
 #EXTINF:-1,Premium
 https://listen2.rpfm.ru/premium128
 #EXTINF:-1,Premium FM
@@ -1612,7 +1612,7 @@ https://myradio24.org/98107
 #EXTINF:-1,Radio AI FM
 https://radio.aifm.su/listen/aifm/radio.mp3
 #EXTINF:-1,Radio AnimKLATU
-https://animklatu.stream.laut.fm/animklatu?t302=2026-12-12_03-40-40&uuid=999fda30-045e-e648-c364-33cc99f37367
+https://animklatu.stream.laut.fm/animklatu?uuid=dd784680-b421-5030-3ee5-de2359a6e92a&t302=2026-12-14_03-52-43
 #EXTINF:-1,Radio Anonymous
 http://anon.fm:8000/radio
 #EXTINF:-1,Radio Blago
@@ -2311,6 +2311,10 @@ http://montecarlo.hostingradio.ru/golfcup96.aacp
 https://geshou.s02.radio-tochka.com:5005/stream?x=1797117528873
 #EXTINF:-1,Radio Muzyka Moyego Goroda
 https://webradio.mcm.fm:10443/hit128
+#EXTINF:-1,Radio Myata
+http://radio.dline-media.com/myata
+#EXTINF:-1,Radio Myata XTRA
+http://radio.dline-media.com/myata_hits
 #EXTINF:-1,Radio Nami
 http://5.9.2.139:8000/any-anime.ru
 #EXTINF:-1,Radio Nami
@@ -2434,7 +2438,7 @@ https://myradio24.org/2666
 #EXTINF:-1,Radio Sputnik Mundo Latam
 https://icecast-rian.cdnvideo.ru/voicespa
 #EXTINF:-1,Radio Sputnik Volgograd 105.1FM
-https://stream2.sputnikfm.ru/sputnik_mp3
+https://stream1.sputnikfm.ru/sputnik_mp3
 #EXTINF:-1,Radio Svetigora
 http://159.69.117.253:8879/;
 #EXTINF:-1,Radio Tourist
@@ -2496,11 +2500,11 @@ http://213.141.131.10:8002/healing
 #EXTINF:-1,RCMdeep
 https://h.getradio.me/rcmdeep/hls.m3u8
 #EXTINF:-1,RCOK ARSENAL
-https://online.rockarsenal.ru/rockarsenal
+https://online.rockarsenal.ru/rockwotalk
 #EXTINF:-1,Rebyachya Respublika
 http://live.radio7.su:9000/deti256
 #EXTINF:-1,Record
-https://radio-srv1.11one.ru/rec64k
+https://radio-srv1.11one.ru/record192k.mp3
 #EXTINF:-1,Record 80-х
 https://radiorecord.hostingradio.ru/198096.aacp
 #EXTINF:-1,Record Chill House
@@ -2555,8 +2559,6 @@ https://res.lirz.ru/listen/rewind/radio.mp3
 https://retro.hostingradio.ru:8043/retro256.mp3
 #EXTINF:-1,Retrowave.One Radio
 http://77.108.192.88:8000/stream
-#EXTINF:-1,REVOLUTION Radio
-https://revolutionradio.ru:8443/live.mp3
 #EXTINF:-1,Riddim Dubstep
 http://79.111.119.111:8000/riddimdubstep
 #EXTINF:-1,Road Radio 91.2
@@ -2669,6 +2671,8 @@ https://icecast-saha.cdnvideo.ru/saha
 https://stream.pcradio.ru/Sandra-hi
 #EXTINF:-1,secmdssec
 http://mds-station.com:8000/mds
+#EXTINF:-1,Second Shadow of The Yellow Submarine I
+http://radio.rikt.ru:8000/ys-radio
 #EXTINF:-1,Secto Progressive
 http://89.223.45.5:8000/progressive-flac
 #EXTINF:-1,SECTOR  |  Progressive channel
@@ -2789,6 +2793,8 @@ http://213.141.131.10:8000/techtrance
 http://79.111.14.76:8000/texasblues
 #EXTINF:-1,The first railway radio - RocK channel
 http://1zd.su:8030/radio
+#EXTINF:-1,The Maestro Radio – Russia
+https://radio.themaestroradio.com/listen/maestro_russia/radio.mp3
 #EXTINF:-1,THE RAVE ZONE
 http://stream.radio-zone.ru:8000/rz_de_low_mp3_64
 #EXTINF:-1,Thrash Heavy Metal - Caprice Radio
@@ -2819,17 +2825,3 @@ http://213.141.131.10:8000/undergroundtechno
 http://62.16.40.250:8000/uralsoundfm
 #EXTINF:-1,Vasily's Weekend Radio
 https://listen7.myradio24.com/vwr
-#EXTINF:-1,Veda-radio
-http://listen.vedaradio.fm:8000/veryhigh
-#EXTINF:-1,Verdure Station
-http://air.verdure.net:8881/stream
-#EXTINF:-1,Verdure station
-http://air.verdure.net:8881/stream/192/
-#EXTINF:-1,VERSUM FM
-https://versum.one/listen/versum/radio.mp3
-#EXTINF:-1,Vesti fm 
-https://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_192kbps
-#EXTINF:-1,VFM
-http://player.vfmradio.ru/stream.ogg
-#EXTINF:-1,VIBE
-https://live.lofiradio.ru/vibe_mp3_320

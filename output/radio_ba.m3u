@@ -51,6 +51,8 @@ https://eliot.vestreams.com/8008/stream
 https://webtvstream.bhtelecom.ba/imperia_radio.m3u8
 #EXTINF:-1,Islamski Radio
 http://eu3.fastcast4u.com:5762/stream
+#EXTINF:-1,Jajce
+https://s8.iqstreaming.com:8034/stream
 #EXTINF:-1,Kalesijski Ba
 http://5.9.95.57:8102/stream
 #EXTINF:-1,Kalman Radio
@@ -137,10 +139,6 @@ https://webtvstream.bhtelecom.ba/radio_bosanski_petrovac.m3u8
 https://stream-162.zeno.fm/qggihjl4mgcvv
 #EXTINF:-1,Radio Bosna
 https://host2.streamafrica.net/listen/radio_bossna/radio.mp3
-#EXTINF:-1,Radio Brcko
-http://91.191.0.45:8000/*.mp3
-#EXTINF:-1,Radio Brcko District
-http://91.191.0.45:8000/
 #EXTINF:-1,Radio Breza
 https://sonicpanel.vmakerhost.com/8192/stream
 #EXTINF:-1,Radio Bugojno
@@ -275,6 +273,8 @@ https://webtvstream.bhtelecom.ba/radio_usora.m3u8
 https://webtvstream.bhtelecom.ba/radio_valentino.m3u8
 #EXTINF:-1,Radio Valentino ORV Life
 https://otv.ovh/live_radio/orv/icecast.audio
+#EXTINF:-1,Radio Veseli Bosanac
+http://opportunity.shoutca.st:8038/
 #EXTINF:-1,Radio Visoko
 http://188.40.62.20:8080/
 #EXTINF:-1,Radio Vogošća
@@ -311,7 +311,3 @@ http://31.47.0.130:88/broadwavehigh.mp3?src=1;
 http://79.120.77.11:8000/thrashmetal
 #EXTINF:-1,TNT Radio Tuzla
 https://server1.tnt.ba/proxy/tnttuzla?mp=/stream1
-#EXTINF:-1,veljo radio
-https://dn710300.ca.archive.org/0/items/veljo-radio/veljo-radio.mp3
-#EXTINF:-1,Velkaton
-http://188.40.62.20:8044/;stream.mp3?_=1

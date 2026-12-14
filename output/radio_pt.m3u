@@ -85,6 +85,8 @@ https://centova.radio.com.pt/proxy/464?mp=/stream
 http://radiocast.rtp.pt/antena2opera80a.mp3
 #EXTINF:-1,Antenna Web Aveiro
 https://tinyurl.com/AntennaWebAveiro
+#EXTINF:-1,Barca FM 99.6
+https://centova.radio.com.pt/proxy/483?mp=/stream
 #EXTINF:-1,Batida FM
 https://stream-icy.rayo.pt/batidafm.mp3?direct=true
 #EXTINF:-1,Batida FM
@@ -102,13 +104,23 @@ http://centova.radios.pt:9466/
 #EXTINF:-1,Cantinho dos Emigrantes
 https://cast.redewt.net:9825/stream
 #EXTINF:-1,Caria - Rádio Natal 
-https://stream-177.surfernetwork.com/zb5w8yybqxhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ6YjV3OHl5YnF4aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkZaUDJBN0FwUUJTMlpnQmhDRmhOa3ciLCJpYXQiOjE3OTcwMDcxOTQsImV4cCI6MTc5NzAwNzI1NH0.YNX7jrKfgTAk7gEHdaHMjZdl6hgFQQlc40nvC2op_Fg
+https://stream-177.surfernetwork.com/zb5w8yybqxhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ6YjV3OHl5YnF4aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InZLLVVYYU9VU0JtaW5tY0d1Z29ETGciLCJpYXQiOjE3OTcxODAyNDQsImV4cCI6MTc5NzE4MDMwNH0.UMJmrLgiV7ohNi8MrhRVxNukskp-LgU0ZktmUy9u72w
 #EXTINF:-1,Cascais FM 105.4
 https://play.radioregional.pt:8220/stream/2/;/stream.mp3
 #EXTINF:-1,Cidade FM
 https://stream-icy.bauermedia.pt/cidade.mp3
+#EXTINF:-1,Cidade FM
+https://stream-icy.rayo.pt/cidade.aac
+#EXTINF:-1,Cidade FM Funk
+https://stream-icy.rayo.pt/cidfunkbr.aac
+#EXTINF:-1,Cidade FM Latina
+https://stream-icy.rayo.pt/cidlatina.aac
 #EXTINF:-1,cidade hiphop
 https://stream-hls.bauermedia.pt/cidhiphop.aac/playlist.m3u8
+#EXTINF:-1,Classic Rock Portugal
+https://online.classicrock.pt/stream
+#EXTINF:-1,Clube Alt (Madeira)
+https://radio.casiv.pt/8028/stream.mp3
 #EXTINF:-1,CMR - Correio da Manhã Rádio
 https://emdireto.cmradio.pt/audio2/output-stream_1.m3u8
 #EXTINF:-1,Cool FM Albufeira
@@ -131,8 +143,6 @@ http://centova.radio.com.pt:9470/stream/
 https://stream.zeno.fm/0tc6vdd57p8uv
 #EXTINF:-1,DriftWave — Flow, Deep & Calm (Focus & Ambient)
 https://driftwave.org/stream.mp3
-#EXTINF:-1,ESR - East Side Radio
-https://ice.ether.esr.li/esr-ch1.aac
 #EXTINF:-1,Estação Diária
 http://centova.radio.com.pt:9430/;
 #EXTINF:-1,Estação Diária Rádio, Viseu – 96.8 FM
@@ -157,6 +167,8 @@ https://sp0.redeaudio.com/8154/stream
 https://a6.asurahosting.com:7930/radio.mp3
 #EXTINF:-1,HappyHardcore
 https://audio-edge-5bkfj.fra.h.radiomast.io/0cef93cd-5974-43b1-868e-c739e81f4f2b
+#EXTINF:-1,Hip Hop Rádio
+https://hiphopradio.pt/stream/index.php
 #EXTINF:-1,Hiper FM
 http://195.23.85.126:9500/;
 #EXTINF:-1,Iris Fm
@@ -179,18 +191,34 @@ https://sonicpanel.oficialserver.com/8058/stream
 https://stream.radiojar.com/dxkmh6hv1f8uv?1651072328
 #EXTINF:-1,M80 rádio
 http://stream-icy.bauermedia.pt/m80.mp3
+#EXTINF:-1,M80 Rádio – 2000
+https://stream-icy.rayo.pt/m802000.aac
 #EXTINF:-1,M80 Rádio – 70s
 https://stream-icy.bauermedia.pt/m8070.aac
+#EXTINF:-1,M80 Rádio – 80s
+https://stream-icy.rayo.pt/m8080.aac
+#EXTINF:-1,M80 Rádio – 90s
+https://stream-icy.rayo.pt/m8090.aac
+#EXTINF:-1,M80 Rádio – Brasil
+https://stream-icy.rayo.pt/m80brasil.aac
+#EXTINF:-1,M80 Rádio – Disco
+https://stream-icy.rayo.pt/m80disco.aac
 #EXTINF:-1,M80 Rádio – Indie
 https://stream-icy.bauermedia.pt/m80indie.aac
+#EXTINF:-1,M80 Rádio – Natal
+https://stream-icy.rayo.pt/m80natal.aac
 #EXTINF:-1,M80 Rádio – Portugal
 https://stream-icy.bauermedia.pt/m80nacional.aac
+#EXTINF:-1,M80 Rádio – Rock
+https://stream-icy.rayo.pt/m80rock.aac
 #EXTINF:-1,M80 Rádio – Soul
 https://stream-icy.bauermedia.pt/m80soul.aac
+#EXTINF:-1,M80 Rádio – Top One
+https://stream-icy.rayo.pt/m80topone.aac
 #EXTINF:-1,M80 Rádio (AAC)
 https://stream-icy.bauermedia.pt/m80.aac
 #EXTINF:-1,Mega Hits
-http://29093.live.streamtheworld.com/MEGA_HITS_SC
+http://27913.live.streamtheworld.com/MEGA_HITS_SC
 #EXTINF:-1,Mega Hits - Lisboa
 http://playerservices.streamtheworld.com/api/livestream-redirect/MEGA_HITS_SC
 #EXTINF:-1,MetalON - The Heavy
@@ -229,6 +257,8 @@ http://centova.radios.pt:8401/;
 http://proic1.evspt.com/oxigenio_aac
 #EXTINF:-1,Palavra Antiga Kids
 https://radio.palavraantiga.org/listen/kids/radio.mp3
+#EXTINF:-1,Popular FM 90.9
+http://185.11.164.106:32281/stream
 #EXTINF:-1,Porão da nau radio 
 https://stream.zeno.fm/rwmao7mxxt8vv
 #EXTINF:-1,Portugal Star
@@ -297,6 +327,8 @@ http://centova.radio.com.pt:9464/;
 http://centova.radio.com.pt:8565/stream/1/
 #EXTINF:-1,Rádio Atalaia
 https://mpc.my-control-panel.eu/stream/radioatalaia
+#EXTINF:-1,Rádio Atlântida
+https://cast1.lunabroadcasting.net/listen/atlantida/radio.mp3
 #EXTINF:-1,Rádio AVFM
 https://uk2.streamingpulse.com/ssl/radioavfm
 #EXTINF:-1,Rádio Azores High
@@ -315,10 +347,14 @@ https://centova.radio.com.pt/proxy/446?mp=%2Fstream
 https://servidor30-4.brlogic.com:7398/live?source=website
 #EXTINF:-1,Rádio Blog
 https://usa15.fastcast4u.com/proxy/radioblog?mp=%2F1
+#EXTINF:-1,Rádio Bonfim 104.9
+https://stream2.soundflux.eu/8438/stream
 #EXTINF:-1,Rádio Botaréu
 https://sp0.redeaudio.com:8272/stream
 #EXTINF:-1,Rádio Braga
-https://stream-176.surfernetwork.com/msb59desrp8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtc2I1OWRlc3JwOHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im5VVC11TzRZVDRlNzF5TU5GNmUwTUEiLCJpYXQiOjE3OTcwMTczNDAsImV4cCI6MTc5NzAxNzQwMH0.99h2_d0Y734_IxjGP2THmJdSno8uAZVR6PevO5USe_s
+https://stream-176.surfernetwork.com/msb59desrp8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtc2I1OWRlc3JwOHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik52MFI1dVA2Uy0tTVBBYXZjQjNac2ciLCJpYXQiOjE3OTcxOTA3MDgsImV4cCI6MTc5NzE5MDc2OH0.AD1Ego0ZRKQBgfn8e8yH0w07_H2ML4HgjoqOyibU_7g
+#EXTINF:-1,Rádio Brigantia
+https://centova.radio.com.pt/proxy/491?mp=/stream
 #EXTINF:-1,Rádio Caima FM
 https://stream.azfm.com/azfm
 #EXTINF:-1,Rádio Calheta
@@ -327,6 +363,8 @@ https://player.radiocalheta.pt/listen/radiocalheta/live
 https://rs2.ptservidor.com/proxy/campanario?mp=%2Fstream
 #EXTINF:-1,RADIO CAMPO MAIOR
 https://radios2.justweb.pt:8064/stream?type=http&nocache=32
+#EXTINF:-1,Rádio Cantinho da Madeira
+https://servidor16-3.brlogic.com:7150/live
 #EXTINF:-1,Radio cantinho da senhora da povoa
 http://185.32.188.17:8065/stream
 #EXTINF:-1,Radio Canto Da Musica Portuguesa
@@ -371,16 +409,26 @@ http://nl.digitalrm.pt:8216/stream
 https://audio.serv.pt/8020/stream.mp3
 #EXTINF:-1,Rádio Comercial
 https://stream-hls.bauermedia.pt/comercial.aac/playlist.m3u8
+#EXTINF:-1,Rádio Comercial 90
+https://stream-icy.rayo.pt/rcbest90.aac
+#EXTINF:-1,Rádio Comercial Brasil
+https://stream-icy.rayo.pt/rcbrasil.aac
+#EXTINF:-1,Rádio Comercial By Night
+https://stream-icy.rayo.pt/rcsoft.aac
 #EXTINF:-1,Rádio Comercial Dance
 https://stream-icy.bauermedia.pt/rcdance.aac
 #EXTINF:-1,Rádio Comercial Kids
 https://stream-icy.bauermedia.pt/rckids.aac
 #EXTINF:-1,Rádio Comercial Natal
 https://stream-icy.bauermedia.pt/rcxmas.aac
+#EXTINF:-1,Rádio Comercial One Hit Wonders
+https://stream-icy.rayo.pt/rchit.aac
 #EXTINF:-1,Radio Comercial Portugal
 https://stream-icy.bauermedia.pt/rctuga.aac
 #EXTINF:-1,Radio Comercial Rock
 https://stream-icy.bauermedia.pt/rcrock.aac
+#EXTINF:-1,Rádio Comercial Santos Populares
+https://stream-icy.rayo.pt/rcsantos.aac
 #EXTINF:-1,Radio Commercial
 https://stream-icy.bauermedia.pt/comercial.mp3
 #EXTINF:-1,Rádio Condestável
@@ -395,6 +443,8 @@ http://centova.radio.com.pt:8467/;
 https://centova.radio.com.pt/proxy/467?mp=%2Fstream
 #EXTINF:-1,Rádio Cova da Beira
 https://centova.radios.pt/proxy/467?mp=/stream/;
+#EXTINF:-1,Rádio de São Miguel 93.4
+https://nl.digitalrm.pt:8140/stream
 #EXTINF:-1,Radio Despertar
 https://stream.zeno.fm/fx5n4m0xkwzuv
 #EXTINF:-1,Rádio do Concelho de Mafra
@@ -451,6 +501,8 @@ https://radios2.justweb.pt/8074/stream
 https://radios2.justweb.pt:8092/stream/1/
 #EXTINF:-1,Radio Gilao
 https://centova.radio.com.pt/proxy/440?mp=/stream
+#EXTINF:-1,Rádio Gospel Seara Digital
+https://mc02.streammaximum.com:7002/stream
 #EXTINF:-1,Radio Granada
 https://centova.radio.com.pt/proxy/549?mp=%2Fstream
 #EXTINF:-1,Rádio Granada FM
@@ -613,6 +665,8 @@ https://radio.nitro-server.uk/listen/rdioperlpia/radio.mp3
 http://centova.radios.pt:9420/stream
 #EXTINF:-1,Radio Popular
 https://audio.serv.pt/8008/stream.mp3?_=5
+#EXTINF:-1,Rádio Popular 101.0 FM (Madeira)
+https://audio.serv.pt/8008/stream.mp3
 #EXTINF:-1,Radio Popular Afifense
 http://centova.radios.pt:8471/stream/
 #EXTINF:-1,Rádio Popular Afifense
@@ -630,7 +684,7 @@ https://player.stmxp.net/proxy/7066
 #EXTINF:-1,Radio Portugal Mais
 https://sv15.hdradios.net:7432/stream
 #EXTINF:-1,Rádio Portugal News FM
-https://stream-177.surfernetwork.com/7h57ce07ec9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3aDU3Y2UwN2VjOXV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImVWU2gxU1VRVGV5Njg2cFZtU0duZGciLCJpYXQiOjE3OTcwMjQyNDUsImV4cCI6MTc5NzAyNDMwNX0.Jt30O2jJRcOIO5yvfoq4M7RgN6MfYsnw3fKr0TcPGzs
+https://stream-177.surfernetwork.com/7h57ce07ec9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3aDU3Y2UwN2VjOXV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlF0ZWZLRm5HU0IyY1VLUmM4MHgzR2ciLCJpYXQiOjE3OTcyMDA2NDYsImV4cCI6MTc5NzIwMDcwNn0.ydAsAqA1oBJRKYai_gbcjMGpE5gBYguiKyrvyUnuevU
 #EXTINF:-1,Radio Portuguesa do Var
 https://sonic.servsonic.com:7003/;
 #EXTINF:-1,Radio Profissionais
@@ -668,7 +722,7 @@ https://nl.digitalrm.pt:8030/stream?1795975790529
 #EXTINF:-1,Radio Renascença
 https://22593.live.streamtheworld.com/RADIO_RENASCENCAAAC.aac
 #EXTINF:-1,Rádio Renascença
-http://22653.live.streamtheworld.com/RADIO_RENASCENCA_SC
+http://29053.live.streamtheworld.com/RADIO_RENASCENCA_SC
 #EXTINF:-1,Rádio Renascença
 http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_RENASCENCA.mp3
 #EXTINF:-1,Rádio Riba-Távora
@@ -705,6 +759,8 @@ https://azuracast.rhoster.pt/listen/radio_tagide/radio.mp3
 https://stm1.voxhd.com.br:9094/stream
 #EXTINF:-1,Rádio Terra Nova
 http://centova.radio.com.pt:9404/;
+#EXTINF:-1,Rádio Toca a Dançar
+https://sp0.redeaudio.com:7086/stream
 #EXTINF:-1,Radio Transforma
 https://cast1.redeaudio.com/proxy/radiotransforma/stream
 #EXTINF:-1,Radio TugaNet
@@ -781,6 +837,18 @@ https://radiocast.rtp.pt/rdpint80a.mp3
 https://streaming-live.rtp.pt/liveradio/rdpint80a/playlist.m3u8?DVR
 #EXTINF:-1,RDP Internacional (Portugal)
 https://streaming-live.rtp.pt/liveradio/rdpint80a/playlist.m3u8
+#EXTINF:-1,RDS Algarve 94.0
+https://s9.yesstreaming.net:9070/stream
+#EXTINF:-1,RDS Aveiro Coimbra 92.6
+https://s3.yesstreaming.net:7053/stream
+#EXTINF:-1,RDS Beira Baixa 98.7
+https://s9.yesstreaming.net:9029/stream
+#EXTINF:-1,RDS Fado
+https://s9.yesstreaming.net:9058/stream
+#EXTINF:-1,RDS Oeste 94.2
+https://s9.yesstreaming.net:9033/stream
+#EXTINF:-1,RDS Popular
+https://s9.yesstreaming.net:9062/stream
 #EXTINF:-1,RDS Romantica
 https://s9.yesstreaming.net:9066/stream
 #EXTINF:-1,Recanto Da Dama
@@ -855,6 +923,24 @@ http://hyades.shoutca.st:8270/stream/1/
 http://centova.radio.com.pt:8487/;
 #EXTINF:-1,Smooth FM
 https://stream-icy.bauermedia.pt/smooth.mp3
+#EXTINF:-1,Smooth FM
+https://stream-icy.rayo.pt/smooth.aac
+#EXTINF:-1,Smooth FM Blues
+https://stream-icy.rayo.pt/smoblues.aac
+#EXTINF:-1,Smooth FM Bossa Nova
+https://stream-icy.rayo.pt/smobossa.aac
+#EXTINF:-1,Smooth FM Classic Soul
+https://stream-icy.rayo.pt/smooth_classic_soul.aac
+#EXTINF:-1,Smooth FM Cool
+https://stream-icy.rayo.pt/smocool.aac
+#EXTINF:-1,Smooth FM Covers
+https://stream-icy.rayo.pt/smooth_covers.aac
+#EXTINF:-1,Smooth FM Fusion
+https://stream-icy.rayo.pt/smooth_fusion.aac
+#EXTINF:-1,Smooth FM New Soul
+https://stream-icy.rayo.pt/smooth_new_soul.aac
+#EXTINF:-1,Smooth FM Vocal Jazz
+https://stream-icy.rayo.pt/smovocaljazz.aac
 #EXTINF:-1,Smooth Jazz Portugal
 https://stream-hls.bauermedia.pt/smojazz.aac/playlist.m3u8
 #EXTINF:-1,SmoothFM Soul
@@ -875,6 +961,8 @@ http://centova.radio.com.pt:8545/;
 https://centova.radio.com.pt/proxy/545?mp=%2Fstream
 #EXTINF:-1,TOP 80 - Todos Os Exitos De 80 A 2000
 http://live.top80.fm:8086/
+#EXTINF:-1,Top FM 95.9
+https://radios3.justweb.pt:8012/stream
 #EXTINF:-1,Torres Novas FM
 http://centova.radio.com.pt:8475/;
 #EXTINF:-1,Total FM
@@ -893,5 +981,3 @@ https://stream.zeno.fm/sy89zzvs0rquv
 http://centova.radio.com.pt:9506/;
 #EXTINF:-1,Universidade FM
 http://centova.radio.com.pt:8405/;
-#EXTINF:-1,VFM 94.6
-http://cast.redewt.net:9141/live

@@ -4,7 +4,7 @@ https://stream.capecoastradio.co.za/listen/cape_coast_radio/radio.mp3?
 #EXTINF:-1,5FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/5FMAAC.aac
 #EXTINF:-1,702 Johannesburg
-http://29340.live.streamtheworld.com/FM702_SC
+http://25453.live.streamtheworld.com/FM702_SC
 #EXTINF:-1,90.6 FM
 https://albert.antfarm.co.za/vcr/vcr.stream/playlist.m3u8
 #EXTINF:-1,919
@@ -229,8 +229,6 @@ http://46.4.40.213:10120/stream
 https://vm65162.streamerr.co/listen/megazone_bollywood_/radio.mp3
 #EXTINF:-1,Megazone South
 https://vm65162.streamerr.co/listen/megazone_south/radio.mp3
-#EXTINF:-1,MERAFONG 360 ONLINE RADIO
-https://sv2.famcast.co.za/stream/merafong?t=1769529345666
 #EXTINF:-1,Metro FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/METROFMAAC.aac
 #EXTINF:-1,MFM
@@ -276,7 +274,11 @@ https://edge.iono.fm/xice/65_medium.aac
 #EXTINF:-1,Pretoria FM
 https://edge.iono.fm/xice/362_medium.aac?ref=https%3A%2F%2Fwww.pretoriafm.co.za%2F
 #EXTINF:-1,Radio 786
+http://stream.krypton.co.za:8040/stream/
+#EXTINF:-1,Radio 786
 https://stream.krypton.co.za:8052/index.html?sid=1
+#EXTINF:-1,Radio 786
+https://stream.krypton.co.za/proxy/radio786?mp=/stream
 #EXTINF:-1,Radio Atlantis 107.9FM
 https://edge.iono.fm/xice/127_medium.aac?ref=https%3A%2F%2Fwww.radioatlantis.org.za%2F&adToken=
 #EXTINF:-1,Radio Bloem
@@ -385,6 +387,8 @@ https://listen.radioking.com/radio/326599/stream/374668?fbclid=IwAR3lWR7ZdVVmZBS
 https://radio.eclipse-streaming.co.za/listen/thegrindradio/radio.mp3
 #EXTINF:-1,The Grind Radio
 https://radio.eclipse-streaming.co.za/listen/thegrindradio/radio.mp3
+#EXTINF:-1,The Maestro Radio – Africa
+https://radio.themaestroradio.com/listen/maestro_africa/radio.mp3
 #EXTINF:-1,theradio.fm
 https://servidor36-2.brlogic.com:7064/live
 #EXTINF:-1,ThobelaFM
@@ -415,5 +419,3 @@ https://stream.zeno.fm/sact73uquzzuv
 http://stream.zeno.fm/wcy3kh4pqv8uv?ver=896973
 #EXTINF:-1,Vault Radio 404
 https://radio.baronvonvault.com/listen/vault_radio_404/radio.mp3
-#EXTINF:-1,VCR - 90.6 FM Stereo
-https://radio2.eclipse-streaming.co.za/listen/vaal_community_radio/radio.mp3
