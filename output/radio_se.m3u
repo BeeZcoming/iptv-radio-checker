@@ -155,8 +155,6 @@ http://stream.ueteknik.se:8000/poporock
 http://master.shoutcast.com:8000/popradio-stockholm
 #EXTINF:-1,Popradio Stockholm
 https://popradiostream.se/streamIn
-#EXTINF:-1,Psy Radio - Alternative
-http://streamer.psyradio.org:8040/listen.mp3
 #EXTINF:-1,Puls FM Borås
 http://stream.pulsfm.se:8908/stream
 #EXTINF:-1,RaaFM Sinhala Radio
@@ -229,6 +227,8 @@ http://radio.tabyenskilda.se:8050/
 https://live-bauerse-fm.sharp-stream.com/nostalgi_aacp
 #EXTINF:-1,Radio Nostalgi SE
 https://live-bauerse-fm.sharp-stream.com/nostalgi_mp3
+#EXTINF:-1,radio öland
+https://gra16-eu-icy.clrd.net/5c040def?_ic2=1797027187016&fbclid=IwVERFWAWJVOhleHRuA2FlbQIxMQBwZG9mAWZkaWQWUT6ca7DVtQk5sjBNfJw7me7whwvg9HNydGMGYXBwX2lkDzE3Mzg0NzY0MjY3MDM3MAABH2FKkcyh1zPkSDjZ2bte2vJTKZYd0Zq-Q4VxlCSgO2nO3cyehilIFThQ8JoQ_aem_xSsvFkPO4yUa4-UKY66xxw
 #EXTINF:-1,Radio Orinoco
 https://icecast.radio-orinoco.com/orinoco
 #EXTINF:-1,Radio Osteraker
@@ -242,7 +242,7 @@ https://play.radiorivendell.com/radio/8000/radio.mp3
 #EXTINF:-1,Radio Sandviken
 https://shout.rs8990.com/;
 #EXTINF:-1,Radio Sotenäs
-http://sc3.radiosotenas.se:8500/
+http://sc1.radiosotenas.se/
 #EXTINF:-1,Radio Sydvast
 http://radiosydvast.duckdns.org:12932/stream
 #EXTINF:-1,Radio Sydväst Närradio Stockholm FM 88.9
@@ -285,6 +285,8 @@ https://live-bauerse-fm.sharp-stream.com/rockklassiker_instream_se_aacp
 https://live-bauerse-fm.sharp-stream.com/rockklassiker_instream_se_mp3
 #EXTINF:-1,Roslagen Live
 https://radio.mediarosenqvist.com/listen/roslagen-live/radio.mp3
+#EXTINF:-1,Roxette
+https://stream.pcradio.ru/Roxette-hi
 #EXTINF:-1,Sauna Radio
 https://stream.saunaradio.com/live
 #EXTINF:-1,SceneSat Radio (AAC+ mobile)
@@ -317,16 +319,12 @@ http://live.narradio.se:8030/;stream.mp3
 http://live.narradio.se:8010/;stream.mp3
 #EXTINF:-1,Sveiges Radio - P4 Kristianstad
 https://live1.sr.se/p4krist-mp3-96
-#EXTINF:-1,Sveiges Radio - P4 Malmöhus
-https://sverigesradio.se/topsy/direkt/207-hi.mp3
 #EXTINF:-1,Svensk Folkmusik - AkkA radio
 http://mediaserv38.live-streams.nl:8107/stream
 #EXTINF:-1,Sveriges Radio - Ekot sänder direkt
 https://live1.sr.se/ekotdirekt-aac-320
 #EXTINF:-1,Sveriges Radio - P1
 https://live1.sr.se/p1-aac-320
-#EXTINF:-1,Sveriges Radio - P1
-http://sverigesradio.se/topsy/direkt/srapi/132-hi-aac-http
 #EXTINF:-1,Sveriges Radio - P2 Språk och musik
 https://live1.sr.se/p2sm-aac-320
 #EXTINF:-1,Sveriges Radio - P3
@@ -337,8 +335,6 @@ https://live1.sr.se/dingata-aac-320
 https://live1.sr.se/p4blek-mp3-96
 #EXTINF:-1,Sveriges Radio - P4 Plus
 https://live1.sr.se/p4plus-aac-320
-#EXTINF:-1,Sveriges Radio - P4 Sjuhärad
-https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3
 #EXTINF:-1,Sveriges Radio - P4 Väst
 https://live1.sr.se/p4vast-mp3-96
 #EXTINF:-1,Sveriges Radio P1

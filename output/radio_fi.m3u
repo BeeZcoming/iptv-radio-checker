@@ -126,7 +126,7 @@ http://hear.fi:8000/hear.mp3
 #EXTINF:-1,Radio Helsinki
 https://stream.radiohelsinki.fi/stream
 #EXTINF:-1,Radio Helsinki 98,5 Mhz
-https://stream.radiohelsinki.fi/stream
+https://tunein-ondemand.cdnstream1.com/multi_bump_sonic_pre_pre.mp3?aw_0_1st.playerid=LogitechSqueeze&aw_0_1st.skey=1797330528&aw_0_1st.abtest=&partnerId=LogitechSqueeze&aw_0_1st.stationId=s97243&aw_0_1st.premium=false&source=TuneIn&aw_0_req.gdpr=true&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g22&aw_0_1st.class=music&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2cfi&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.bandId=2&delivery=1
 #EXTINF:-1,Radio Kaakko
 https://wr2.downtime.fi/kaakko.mp3
 #EXTINF:-1,Radio KAAKKO
@@ -203,6 +203,8 @@ https://a10.asurahosting.com:7700/radio.mp3
 https://replaynewsfi.ice.infomaniak.ch/replaynewsfi-128.mp3
 #EXTINF:-1,Roll FM
 http://stream.rollfm.fi/
+#EXTINF:-1,RollFM
+https://rollfm.online/
 #EXTINF:-1,Rondo Classic Klasu
 https://iradio.fi/klasu.flac
 #EXTINF:-1,Rondo Classic Klasu
@@ -231,5 +233,3 @@ https://st.downtime.fi/kiakko-tappara.aac
 https://streaming.radioplay.fi/fi_tekoalyradio_128.mp3
 #EXTINF:-1,TOP51
 https://stream-redirect.bauermedia.fi/top51/top51_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
-#EXTINF:-1,Utajärven seurakunnan Kirkkoradio
-https://listen.radioking.com/radio/486611/stream/543311

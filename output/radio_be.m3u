@@ -59,8 +59,6 @@ https://s4.radio.co/sf5a880a25/listen
 https://custom-azura1.asurahosting.com/listen/best_oldies_radio_2/radio.mp3
 #EXTINF:-1,Best Radio 1
 https://radio12.pro-fhi.net/live/Hits1radio?ver=138967
-#EXTINF:-1,Blackmetal.live
-https://stream.blackmetal.live:8443/stream.ogg
 #EXTINF:-1,BNL
 https://stream.bnlradio.be/stream.mp3
 #EXTINF:-1,Boo 105.1 FM - Bilzen, be
@@ -434,7 +432,7 @@ https://stream.rcs.revma.com/5gd04cwptg0uv
 #EXTINF:-1,Nostalgie Belgique Live
 https://stream.rcs.revma.com/gk3466c9rv3vv
 #EXTINF:-1,Nostalgie Camping
-https://n02-eu3.rcs.revma.com/8cshgmq4ehuvv?rj-ttl=5&rj-tok=AAABom9HEWAAJmZlBQv9T9u54g
+https://stream.rcs.revma.com/8cshgmq4ehuvv
 #EXTINF:-1,Nostalgie Cinema
 https://stream.rcs.revma.com/urds0v43ehuvv
 #EXTINF:-1,Nostalgie Extra (What a Feeling)
@@ -505,8 +503,6 @@ https://audio-streaming.qmusic.be/q-maximum-hits.aac
 https://icecast-qmusicbe-cdp.triple-it.nl/q-allstars.aac
 #EXTINF:-1,Quindo
 https://stream.quindo.be/high.mp3
-#EXTINF:-1,quran 
-http://serverkw.quran-uni.com:8238/;*.mp3
 #EXTINF:-1,R-TeamRadio
 https://r-team.stream.laut.fm/r-team
 #EXTINF:-1,R.O.L Oldies Jukebox Radio - Lanaken, be
@@ -529,6 +525,12 @@ https://stream.radio700.eu/radio700-live/mp3-192?ref=radiobrowser
 https://clubfmserver.be/accent.mp3
 #EXTINF:-1,Radio Accent
 https://www.clubfmserver.be/accent.mp3
+#EXTINF:-1,Radio Air Libre
+https://streaming.domainepublic.net/radioairlibre.ogg
+#EXTINF:-1,Radio Air Libre
+http://streaming.domainepublic.net:8000/radioairlibre.mp3
+#EXTINF:-1,Radio Air Libre
+http://streaming.domainepublic.net:8000/radioairlibre.ogg
 #EXTINF:-1,Radio AKTIEF!
 http://www.clubfmserver.be:8000/aktief.mp3
 #EXTINF:-1,Radio Alma Brux 101.9FM
@@ -725,8 +727,6 @@ http://streams.movemedia.eu:8054/
 https://stream.radioparkies.com/listen/parkies/stream.mp3
 #EXTINF:-1,Radio Parkies - Meise, be
 https://stream.radioparkies.com/listen/parkies/stream.mp3
-#EXTINF:-1,Radio Passion FM
-https://radiopassionfm.ice.infomaniak.ch/radiopassionfm-32.mp3
 #EXTINF:-1,Radio Phébus
 https://listen.radioking.com/radio/763067/stream/830111
 #EXTINF:-1,Radio Plus
@@ -773,12 +773,12 @@ http://ks393340.kimsufi.com:8000/RadioStars-Ant
 http://stream.radiostars.be:9850/RadioStars.mka
 #EXTINF:-1,Radio Stars 98.5 FM & DAB+ (Belgium)
 http://stream.radiostars.be:8000/RadioStars.mka
-#EXTINF:-1,Radio Stars FM & DAB+
-https://proxy-ca.webradio.tools/stream.RadioStars.be:9850/RadioStars.mka
 #EXTINF:-1,Radio Sud
 https://streaming.domainepublic.net/radiosud.mp3
 #EXTINF:-1,Radio Sunshine 97,5 Ostbelgien
 http://streamlive.syndicationradio.fr:8158/stream
+#EXTINF:-1,Radio Sunshine 97,5 Ostbelgien
+https://stream.radio-sunshine.info/live
 #EXTINF:-1,Radio Superstar Belgium
 http://95.216.112.183:8000/stream
 #EXTINF:-1,Radio Tamara
@@ -871,6 +871,10 @@ http://streams.movemedia.eu:8440/
 http://server7.radio-streams.net:8157/stream
 #EXTINF:-1,Rowyna Music (nw.strm)
 https://server7.radio-streams.net/proxy/rowynamu/stream
+#EXTINF:-1,RTBF Classic 21
+http://radio.rtbf.be/c21/aac-128/fl
+#EXTINF:-1,RTBF Mix
+http://radio.rtbf.be/mix/aac-128/fl
 #EXTINF:-1,scorpio
 https://stream.radioscorpio.be/stream
 #EXTINF:-1,Sea Fun
@@ -928,7 +932,7 @@ https://caster05.streampakket.com/proxy/8692/stream
 #EXTINF:-1,Studio Neau
 https://studioneau.out.airtime.pro/studioneau_a
 #EXTINF:-1,SUDRADIO WEB BEL
-http://stream.ceit.be/sudradio-belgique
+https://stream1.sudradio.be/sudradio-web-bel
 #EXTINF:-1,Sunset Radio
 https://whsh4u-clients.com/proxy/cuntwjvs?mp=%2Fstream
 #EXTINF:-1,The Funky Channel
@@ -997,5 +1001,3 @@ http://broadcast.infomaniak.ch/ultrason-high.mp3
 https://stream.rcs.revma.com/cmrzxrv3q98uv
 #EXTINF:-1,Up Radio
 http://upradio.ovh:8054/up-low
-#EXTINF:-1,urgent.fm
-http://urgentstream.radiostudio.be:8000/live

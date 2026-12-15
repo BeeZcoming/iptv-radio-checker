@@ -51,8 +51,6 @@ https://eliot.vestreams.com/8008/stream
 https://webtvstream.bhtelecom.ba/imperia_radio.m3u8
 #EXTINF:-1,Islamski Radio
 http://eu3.fastcast4u.com:5762/stream
-#EXTINF:-1,Jajce
-https://s8.iqstreaming.com:8034/stream
 #EXTINF:-1,Kalesijski Ba
 http://5.9.95.57:8102/stream
 #EXTINF:-1,Kalman Radio
@@ -61,6 +59,8 @@ http://188.40.62.20:8004/stream
 https://ssl.surfmusic.de/s.php?s=http://188.40.62.20:8004/stream?1707015516
 #EXTINF:-1,Kontakt Radio
 http://mojstream.eu:8114/kontaktradio
+#EXTINF:-1,Krajiški Radio Dubica
+https://stream1.srvnetplus.com:18039/radio/8020/radio.mp3?type=.mp3/*.mp3
 #EXTINF:-1,Krajiški Radio Knežpolje
 http://stream1.srvnetplus.com:8051/stream.nsv
 #EXTINF:-1,KUPRESKIRADIO
@@ -253,6 +253,8 @@ http://31.47.0.130:88/broadwavehigh.mp3
 https://r.name.ba:7312/
 #EXTINF:-1,Radio Studio M
 https://stream.leftor.com/proxy/studiom2/stream
+#EXTINF:-1,Radio Tešanj
+http://radio.daj.ba:18404/;
 #EXTINF:-1,Radio TK
 https://webtvstream.bhtelecom.ba/radio_tk.m3u8
 #EXTINF:-1,Radio TNT Travnik
