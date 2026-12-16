@@ -12,6 +12,8 @@ https://stream.24dubstep.pl/radio/8000/mp3_normal
 #EXTINF:-1,24Dubstep.pl || DropZone Radio - MP3 320
 https://stream.24dubstep.pl/listen/dubstep/mp3_best
 #EXTINF:-1,357
+http://live.r357.eu/
+#EXTINF:-1,357
 https://n-11-26.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0
 #EXTINF:-1,4fun tv
 https://stream.4fun.tv:8888/hls/4f.m3u8
@@ -159,8 +161,8 @@ https://radio.distractedflow.pl/live
 https://stream.24dubstep.pl/listen/dubstep24h/live
 #EXTINF:-1,DzikieRadio
 https://ssl-1.radiohost.pl:11250/stream
-#EXTINF:-1,Egida
-https://s3.slotex.pl:7536/;?type=http&nocache=57713
+#EXTINF:-1,El Radio
+http://kazpar.pl:8888/elradio_raw
 #EXTINF:-1,EL-Stacja
 http://radio.el-stacja.pl:8000/elstacja320.ogg
 #EXTINF:-1,EL-Stacja
@@ -216,7 +218,7 @@ http://ic1.smcdn.pl/2250-1.mp3
 #EXTINF:-1,ESKA POZNAŃ 
 https://ic2.smcdn.pl/2140-1.aac
 #EXTINF:-1,ESKA ROCK
-http://n05-eu1.rcs.revma.com/1nnezw8qz7zuv
+http://n08-eu1.rcs.revma.com/1nnezw8qz7zuv
 #EXTINF:-1,ESKA ROCK
 https://ic2.smcdn.pl/5380-1.mp3#ESKA_ROCK
 #EXTINF:-1,ESKA ROCK
@@ -611,8 +613,6 @@ https://ssl-1.radiohost.pl:6050/mp3
 http://s3.slotex.pl:7228/stream
 #EXTINF:-1,Radio Brylant
 https://s1.slotex.pl:7212/stream
-#EXTINF:-1,Radio Bunt
-https://cast6.asurahosting.com/proxy/radiobun/status-json.xsl
 #EXTINF:-1,Radio Calisia 89,9 FM
 https://stream.radiocalisia.fm:5654/stream
 #EXTINF:-1,Radio Centrum
@@ -895,12 +895,16 @@ https://stream.radiolodz.pl/RadioLodz-2-HQ.aac
 https://stream.radiolodz.pl/RadioLodz-NW-HQ.aac
 #EXTINF:-1,RADIO ŁÓDŹ SPORT
 https://stream.radiolodz.pl/RadioLodz-3-HQ.aac
+#EXTINF:-1,Radio Macabrismix
+https://panel.macabrismix.com.pl/listen/macabris_mix_radio_station_1-2c6_ghz/autodj.mp3
 #EXTINF:-1,Radio Magic Dance
 http://s1.slotex.pl:7686/stream
 #EXTINF:-1,Radio MagMa
 https://s3.slotex.pl:7180/stream
 #EXTINF:-1,Radio Malbork
 http://stream3.nadaje.com:9022/
+#EXTINF:-1,Radio Mango AI
+https://stream.radiomango.ai/listen/radio_mango_ai/radio.mp3
 #EXTINF:-1,Radio Manhattan
 http://s1.slotex.pl:7780/
 #EXTINF:-1,Radio Manhattan
@@ -939,6 +943,8 @@ http://s0.radiohost.pl:9569/;
 https://ssl-1.radiohost.pl:9569/stream
 #EXTINF:-1,Radio Mirage - ItaloDance Channel
 http://91.232.4.33:9569/Stream1
+#EXTINF:-1,Radio Mirage - kanał główny
+https://azura.radiomirage.net/listen/radiomirage/radio.mp3
 #EXTINF:-1,Radio Mirage - Prywatka
 https://ssl-1.radiohost.pl:7214/stream?ver=661798
 #EXTINF:-1,Radio Mirage - Prywatka Channel
@@ -1066,7 +1072,7 @@ https://pl02.cdn.eurozet.pl/plu-waw.mp3?redirected=02
 #EXTINF:-1,Radio Plus 106.1 Kraków
 https://waw.ic.smcdn.pl/4070-1.mp3
 #EXTINF:-1,Radio Plus Bydgoszcz
-https://pl05.cdn.eurozet.pl/plu-bdg.mp3?redirected=05
+https://pl.cdn.eurozet.pl/plu-bdg.mp3
 #EXTINF:-1,Radio Plus Gdansk
 https://pl05.cdn.eurozet.pl/plu-gdn.mp3
 #EXTINF:-1,Radio Plus Koszalin
@@ -1194,7 +1200,7 @@ https://stream.radiosochaczew.pl//stream.mp3
 #EXTINF:-1,Radio Sochaczew 94,9 FM
 https://stream.radiosochaczew.pl/;stream.mp3
 #EXTINF:-1,Radio SOK Sulecin
-https://s3.slotex.pl:7230/stream/1/?sid=1
+https://s3.slotex.pl/shoutcast/7230/stream?sid=1
 #EXTINF:-1,RADIO SOLER
 http://ec1.yesstreaming.net:2380/stream
 #EXTINF:-1,Radio Spin
@@ -1217,8 +1223,6 @@ http://s3.slotex.pl:7278/stream
 https://radiosm.pl:8000/radio.mp3
 #EXTINF:-1,Radio Strefa Zero
 https://a7.asurahosting.com/listen/radio_strefa_0_/radio.mp3
-#EXTINF:-1,Radio Studenckie Egida
-https://s3.slotex.pl/shoutcast/7536/stream?sid=1
 #EXTINF:-1,Radio Styl FM
 https://s3.slotex.pl:7196/stream
 #EXTINF:-1,Radio SUD
@@ -1460,7 +1464,7 @@ https://rs103-krk.rmfstream.pl/rmf_20s
 #EXTINF:-1,RMF 24
 https://rs102-krk-cyfronet.rmfstream.pl/RMF24
 #EXTINF:-1,RMF 4 Dance & RNB
-http://195.150.20.246/rmf_4
+http://195.150.20.4/rmf_4
 #EXTINF:-1,RMF 4 DANCE & RNB
 https://rs6-krk2.rmfstream.pl/rmf_4
 #EXTINF:-1,RMF 5 Lagodne Przeboje
@@ -1480,7 +1484,7 @@ http://195.150.20.9/80S
 #EXTINF:-1,RMF 80s + FAKTY
 http://195.150.20.9/80SF
 #EXTINF:-1,RMF 80s disco
-http://217.74.72.12/rmf_80s_disco
+http://31.192.216.5/rmf_80s_disco
 #EXTINF:-1,RMF 80s Disco
 http://195.150.20.9/80SDISCO
 #EXTINF:-1,RMF 80s Disco + FAKTY
@@ -1490,7 +1494,7 @@ http://31.192.216.7/90S
 #EXTINF:-1,RMF 90s + FAKTY
 http://31.192.216.7/90SF
 #EXTINF:-1,RMF 90s dance
-http://217.74.72.10/rmf_90s_dance
+http://31.192.216.5/rmf_90s_dance
 #EXTINF:-1,RMF 90s Dance
 http://195.150.20.7/90SDANCE
 #EXTINF:-1,RMF 90s Dance + FAKTY
@@ -1502,7 +1506,7 @@ http://195.150.20.7/ALTERNATYWAF
 #EXTINF:-1,RMF Ballady
 http://195.150.20.7/NOSTALGIA
 #EXTINF:-1,Rmf Ballady
-http://31.192.216.4/rmf_nostalgia
+http://217.74.72.10/rmf_nostalgia
 #EXTINF:-1,RMF Ballady + FAKTY
 http://195.150.20.7/NOSTALGIAF
 #EXTINF:-1,RMF Blues
@@ -1516,7 +1520,7 @@ http://31.192.216.8/BRAVOF
 #EXTINF:-1,RMF Chillout
 http://31.192.216.8/CHILLOUT
 #EXTINF:-1,RMF Chillout
-http://195.150.20.4/rmf_chillout
+http://217.74.72.12/rmf_chillout
 #EXTINF:-1,RMF Chillout + FAKTY
 http://31.192.216.8/CHILLOUTF
 #EXTINF:-1,RMF Chopin + FAKTY
@@ -1564,13 +1568,13 @@ http://rmfstream1.interia.pl:8000/rmf_dance
 #EXTINF:-1,RMF Dance
 http://31.192.216.10/DANCE
 #EXTINF:-1,RMF Dance
-http://31.192.216.5/rmf_dance
+http://195.150.20.3/rmf_dance
 #EXTINF:-1,RMF Dance + FAKTY
 http://31.192.216.10/DANCEF
 #EXTINF:-1,RMF DANCE FAKTY
 http://195.150.20.7/rmf_dance_f
 #EXTINF:-1,RMF Disco polo
-http://217.74.72.6/rmf_disco_polo
+http://195.150.20.3/rmf_disco_polo
 #EXTINF:-1,RMF Dla dzieci
 http://195.150.20.8/BABY
 #EXTINF:-1,RMF Dla dzieci + FAKTY
@@ -1598,7 +1602,7 @@ https://rs101-krk-cyfronet.rmfstream.pl/rmf_funk
 #EXTINF:-1,RMF Gamemusic
 http://195.150.20.243:8000/rmf_gamemusic
 #EXTINF:-1,RMF Gold
-http://217.74.72.12/rmf_gold
+http://195.150.20.246/rmf_gold
 #EXTINF:-1,RMF Gold
 http://195.150.20.9/GOLD
 #EXTINF:-1,RMF Gold + FAKTY
@@ -1662,9 +1666,9 @@ http://217.74.72.6/rmf_maxxx_cie
 #EXTINF:-1,RMF MAXXX Szczecin
 http://217.74.72.10/rmf_maxxx_szc
 #EXTINF:-1,RMF Muzyka Klasyczna
-http://217.74.72.6/rmf_muzyka_klasyczna
+http://195.150.20.4/rmf_muzyka_klasyczna
 #EXTINF:-1,RMF Muzyka_Filmowa
-http://195.150.20.3/rmf_muzyka_filmowa
+http://195.150.20.5/rmf_muzyka_filmowa
 #EXTINF:-1,RMF Na wiosnę
 https://rs103-krk.rmfstream.pl/rmf_top14
 #EXTINF:-1,RMF Najwieksze Polskie Przeboje
@@ -1684,13 +1688,13 @@ http://31.192.216.4/rmf_piosenka_filmowa
 #EXTINF:-1,RMF PIOSENKA FILMOWA
 http://217.74.72.10/rmf_piosenka_filmowa
 #EXTINF:-1,RMF Piosenka literacka
-http://217.74.72.10/rmf_piosenka_literacka
+http://195.150.20.3/rmf_piosenka_literacka
 #EXTINF:-1,RMF Piosenka literacka
 http://31.192.216.7/PIOSENKALITERACKA
 #EXTINF:-1,RMF Piosenka literacka + FAKTY
 http://31.192.216.7/PIOSENKALITERACKAF
 #EXTINF:-1,RMF Pobudka
-http://195.150.20.5/rmf_pobudka
+http://195.150.20.244/rmf_pobudka
 #EXTINF:-1,RMF Polska Alternatywa
 http://195.150.20.7/POLSKAALTERNATYWA
 #EXTINF:-1,RMF Polska prywatka
@@ -1714,7 +1718,7 @@ http://31.192.216.10/PRZEBOJROKU
 #EXTINF:-1,RMF Przeboj roku + FAKTY
 http://31.192.216.10/PRZEBOJROKUF
 #EXTINF:-1,RMF Relaks
-http://31.192.216.4/rmf_relaks
+http://195.150.20.246/rmf_relaks
 #EXTINF:-1,RMF Relaks
 http://31.192.216.8/RELAKS
 #EXTINF:-1,RMF Relaks + FAKTY
@@ -1734,7 +1738,7 @@ http://195.150.20.8/SPRZEBOJE
 #EXTINF:-1,RMF Sloneczne Przeboje + FAKTY
 http://195.150.20.8/SPRZEBOJEF
 #EXTINF:-1,RMF Smooth jazz
-http://217.74.72.12/rmf_smooth_jazz
+http://195.150.20.245/rmf_smooth_jazz
 #EXTINF:-1,RMF Smooth Jazz
 http://31.192.216.8/SJAZZ
 #EXTINF:-1,RMF Smooth Jazz + FAKTY
@@ -1742,7 +1746,7 @@ http://31.192.216.8/SJAZZF
 #EXTINF:-1,RMF Styl
 http://31.192.216.7/STYL
 #EXTINF:-1,RMF Styl
-http://217.74.72.6/rmf_styl
+http://195.150.20.4/rmf_styl
 #EXTINF:-1,RMF Styl + FAKTY
 http://31.192.216.7/STYLF
 #EXTINF:-1,RMF Swieta
@@ -1786,7 +1790,7 @@ http://195.150.20.8/RMF3
 #EXTINF:-1,rmfa classic
 http://195.150.20.242:8000/rmf_classic
 #EXTINF:-1,RMFmaxx
-https://rs103-krk-cyfronet.rmfstream.pl/rmf_maxxx
+http://31.192.216.5/rmf_maxxx
 #EXTINF:-1,Rock Radio
 https://radiostream.pl/tuba8-1.mp3?cache=1650763965
 #EXTINF:-1,Rock Radio
@@ -1796,7 +1800,7 @@ http://radiostream.pl/tuba9000-1.mp3
 #EXTINF:-1,RockSerwis
 http://stream9.nadaje.com:8002/live
 #EXTINF:-1,Rockserwis.fm
-http://stream9.nadaje.com:8002/live
+http://radio.rockserwis.fm/live
 #EXTINF:-1,rockserwis.fm (ACC+)
 http://stream9.nadaje.com:8002/live.aac
 #EXTINF:-1,rp

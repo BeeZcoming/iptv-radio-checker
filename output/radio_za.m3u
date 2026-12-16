@@ -4,7 +4,7 @@ https://stream.capecoastradio.co.za/listen/cape_coast_radio/radio.mp3?
 #EXTINF:-1,5FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/5FMAAC.aac
 #EXTINF:-1,702 Johannesburg
-http://25453.live.streamtheworld.com/FM702_SC
+http://28563.live.streamtheworld.com/FM702_SC
 #EXTINF:-1,90.6 FM
 https://albert.antfarm.co.za/vcr/vcr.stream/playlist.m3u8
 #EXTINF:-1,919
@@ -69,6 +69,8 @@ https://27863.live.streamtheworld.com/CAPE_TALKAAC_SC?dist=CapeTalkWeb&pname=TDS
 https://edge.iono.fm/xhls/fmr_live_high.m3u8
 #EXTINF:-1,Cape Winelands FM
 https://stream.zeno.fm/x265y658k0quv
+#EXTINF:-1,Capital Radio 604
+https://streaming.galaxywebsolutions.com/proxy/capitalradio604?mp=/stream
 #EXTINF:-1,Capricorn FM
 http://edge.iono.fm/xice/67_medium.aac
 #EXTINF:-1,Cassette Radio
@@ -253,8 +255,6 @@ https://stream-154.zeno.fm/grjnbwcxbneuv
 https://edge.iono.fm/xice/ofm_live_high.aac
 #EXTINF:-1,OFM 94 & 97 FM Bloemfontein
 http://edge.iono.fm/xice/ofm_live_medium.aac
-#EXTINF:-1,osmarks internet radio
-https://radio-ic.osmarks.net/128k.ogg
 #EXTINF:-1,Pan African Space Station
 https://pass.out.airtime.pro/pass_a
 #EXTINF:-1,Pep Feel good fm
@@ -313,8 +313,6 @@ https://edge.iono.fm/xice/189_medium.aac?ref=https%3A%2F%2Fwww.radiopulpit.co.za
 https://edge.iono.fm/xice/122_medium.aac
 #EXTINF:-1,Radio Saranghae
 https://vm65162.streamerr.co/listen/radiosaranghae/radio.mp3
-#EXTINF:-1,Radio Sonder Grense
-http://25583.live.streamtheworld.com/RSGAAC.aac?dist=triton-widget&tdsdk=js-2.9&swm=false&pname=tdwidgets&pversion=2.9&banners=none&burst-time=15&sbmid=9395327b-94a6-4c64-fe05-7f9179443574
 #EXTINF:-1,Radio Teemaneng
 http://zas2.ndx.co.za:8006/stream?1743646346531
 #EXTINF:-1,Radio Today
@@ -339,8 +337,6 @@ http://102.130.114.184:8000/Stream/1
 https://uslradio.net:8008/stream
 #EXTINF:-1,RISE FM
 https://edge.iono.fm/xice/73_medium.aac?ref=https%3A%2F%2Frisefm.co.za%2F&adToken=
-#EXTINF:-1,RMR
-https://edge.iono.fm/xice/70_medium.aac
 #EXTINF:-1,Rockbox! Radio
 https://radio.9300.co.za/listen/rockbox-radio/radio.mp3
 #EXTINF:-1,RSG - Radio Sonder Grense
@@ -387,6 +383,8 @@ https://listen.radioking.com/radio/326599/stream/374668?fbclid=IwAR3lWR7ZdVVmZBS
 https://radio.eclipse-streaming.co.za/listen/thegrindradio/radio.mp3
 #EXTINF:-1,The Grind Radio
 https://radio.eclipse-streaming.co.za/listen/thegrindradio/radio.mp3
+#EXTINF:-1,The Maestro Radio – Africa
+https://radio.themaestroradio.com/listen/maestro_africa/radio.mp3
 #EXTINF:-1,theradio.fm
 https://servidor36-2.brlogic.com:7064/live
 #EXTINF:-1,ThobelaFM

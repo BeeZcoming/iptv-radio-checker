@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1, R.VALE VERDE FM 96,66
-https://f100.fabricahost.com.br/valeverdefm?f=1797347971N01M9X4K4NE87PYFDTCXMDZ2XSZ&tid=01M9X4K4NERQ7X6HS7GA2BM8F2
 #EXTINF:-1, Rádio Cidade Maracaju 104.3 FM
 https://servidor33-5.brlogic.com:7078/live
 #EXTINF:-1, Rádio Universidade 105.1 FM
@@ -9,6 +7,8 @@ https://stm20.srvstm.com:7264/;?type=https&nocache=1
 https://5a57bda70564a.streamlock.net/terragaucha/terragaucha.stream/playlist.m3u8
 #EXTINF:-1,012 Rock News
 http://9881.brasilstream.com.br/stream
+#EXTINF:-1,100.7 FM Comercial
+https://stream.jmhost.com.br/radio/8370/stream/1
 #EXTINF:-1,102 FM Itaperuna
 https://radio.saopaulo01.com.br:10948/stream
 #EXTINF:-1,102 FM Todo Mundo Ouve
@@ -17,6 +17,10 @@ https://str1.streamhostpg.com.br:8014/stream
 http://cast4.audiostream.com.br:8651/mp3
 #EXTINF:-1,104 FM
 https://cast4.audiostream.com.br:2651/mp3
+#EXTINF:-1,104 FM Natal
+http://radios.braviahost.com.br:8000/radio.mp3
+#EXTINF:-1,104.7 FM Natal RN Brazil
+https://radios.braviahost.com.br:8000/radio.mp3
 #EXTINF:-1,104.7 Universitária - UFES
 https://everest.radionanet.com:8990/stream
 #EXTINF:-1,105 FM
@@ -25,8 +29,6 @@ https://rrdns-rcr.webnow.com.br/radio105.aac
 https://ice.fabricahost.com.br/1057anapolis?1744807879795
 #EXTINF:-1,107 FM Agreste
 https://stream3.svrdedicado.org/8016/stream
-#EXTINF:-1,107 FM Tatuí
-https://f108.fabricahost.com.br/107fm?f=1797343486N01M9X0A8W08QV2YTZT9STH55MQ&tid=01M9X0A8W0A4DGGQJ30G4WA004
 #EXTINF:-1,107.5 simplesmente diferente
 https://cast2.youngtech.radio.br/radio/8290/radio
 #EXTINF:-1,1155doET
@@ -73,6 +75,12 @@ https://cidadedosolaac.jmvstream.com/stream
 https://94fm64aac.jmvstream.com/stream
 #EXTINF:-1,94fm
 https://8567.brasilstream.com.br/stream
+#EXTINF:-1,95 FM Sumé
+https://8101.brasilstream.com.br/stream
+#EXTINF:-1,96 FM Bauru
+https://str.iaradio.com.br/listen/96fmbauru/mp3
+#EXTINF:-1,96 FM Bauru
+https://streaming.ei3.com.br/radio/8000/mp3?cb=1708358237473
 #EXTINF:-1,96 FM Maceió
 https://streaming.livespanel.com:20096/radio96fm
 #EXTINF:-1,97 FM Natal
@@ -117,6 +125,8 @@ https://stream-159.zeno.fm/zanz4xbdtg8uv
 https://stream-177.surfernetwork.com/tsbc32ympchvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0c2JjMzJ5bXBjaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik1uTXBLcHJtVDFXTjVIekFUYndMemciLCJpYXQiOjE3OTczMjgzMTUsImV4cCI6MTc5NzMyODM3NX0.8KXzz0z7Bi7XOPiGAeK_NbZttVQluk59iSjxAgrrJ1A
 #EXTINF:-1,Alagoas FM 102,5 Penedo
 https://stm26.xcast.com.br:11260/stream
+#EXTINF:-1,ALECE FM
+https://streaming.viralmidia.com/hls/audio/stream.m3u8
 #EXTINF:-1,Alerta Penedo
 http://stm28.srvaudio.com.br:11706/stream
 #EXTINF:-1,Alfa e Ômega
@@ -151,8 +161,6 @@ https://ice.fabricahost.com.br/alvoradalondrina
 http://directradios.net:8197/;
 #EXTINF:-1,Åmbiguous Sounds
 https://stream-176.surfernetwork.com/s4tnytz5k0hvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzNHRueXR6NWswaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Impvc0UwanlvUndLU2RiN0hGR2ZJT2ciLCJpYXQiOjE3OTczNjE0MTgsImV4cCI6MTc5NzM2MTQ3OH0.QpM3b6sa_0ew4uP0zuU89Mq17hE4uSr4juPMmo-BSbQ
-#EXTINF:-1,Amiga FM 101.3
-https://cast.youngtech.radio.br/radio/8055/radio
 #EXTINF:-1,Amigos de Cristo Web Rádio 
 https://server06.srvsh.com.br:6856/stream
 #EXTINF:-1,Amor Butiá FM
@@ -163,6 +171,8 @@ https://stm1.xcast.com.br:7882/stream
 https://antenaone.crossradio.com.br/stream/1
 #EXTINF:-1,Antena 1 100.1 FM Salvador Bahia
 https://www.antena1.com.br/stream/stream/1
+#EXTINF:-1,Antena 1 Brasil
+https://audio-edge-es6pf.mia.g.radiomast.io/40c44345-d17d-4256-a221-3af1b3e452f7
 #EXTINF:-1,Antena 1 FM 91.3 MHz / Juiz de Fora - MG
 https://stream02.ouveai.com.br:7017/stream
 #EXTINF:-1,Antena 1 FM 94.7 São Paulo
@@ -201,12 +211,18 @@ https://radio.saopaulo01.com.br/9944/stream
 https://azura.servercast.com.br/listen/radio_leandro/radio.mp3?refresh=1744219941974
 #EXTINF:-1,Arapuan FM
 https://streaming.engelhosting.com.br:10026/stream
+#EXTINF:-1,Arara azul FM
+https://azura.ez1fm.com/listen/arara_azul/radio.mp3?ver=642094
+#EXTINF:-1,Arara Azul FM
+https://azura.ez1fm.com/listen/arara_azul/radio.mp3
 #EXTINF:-1,As bb Radio
 https://derlei-bots.vanderlei-higinno2.chatgpt.site/api/listen/724303f3f3f54142886c1e5838214f7b/radio.mp3
 #EXTINF:-1,Aspecto Gospel
 https://radiosnet.site/stream/radioaspectogospel
 #EXTINF:-1,Ativa Gospel
 https://radiosnet.site/stream/radioativagospel
+#EXTINF:-1,Atividade Espírita
+https://www.voxsent.com/listen/aesp/8030
 #EXTINF:-1,Atividade FM
 https://streaming.livespanel.com:21071/radioatividade
 #EXTINF:-1,Atlántida
@@ -235,6 +251,8 @@ https://ice.fabricahost.com.br/avenida91fm
 https://stream.zenolive.com/6w9t0g80g3quv
 #EXTINF:-1,Bahia FM 88.7
 https://ice.fabricahost.com.br/radiobahiafm
+#EXTINF:-1,Bahia FM Sul 102.1
+https://ice.fabricahost.com.br/bahiafmsul
 #EXTINF:-1,baiana fm 89.3
 https://cast.radiu.live:8903/stream
 #EXTINF:-1,BAILÃO RADIO
@@ -287,8 +305,6 @@ https://sonicpanel.oficialserver.com/8116/stream
 https://stm3.voxhd.com.br:8062/stream
 #EXTINF:-1,BigBot Radio
 https://derlei-bots.vanderlei-higinno2.chatgpt.site/api/listen/c1c3174d14754553b94a404ba11b3edd/radio.mp3
-#EXTINF:-1,BissFm Maringá WebRádio
-https://f108.fabricahost.com.br/maiafm?f=1797351269N01M9X7QRP0QBGE9QXN7S1A7PF8&tid=01M9X7QRP0Y80CW3BQ0BPRR6D1
 #EXTINF:-1,Biz WebRadio
 https://icecast.bizwebradio.com/listen/biz/radio.aac
 #EXTINF:-1,Black Radio Mistura Certa
@@ -319,6 +335,8 @@ https://stream.zeno.fm/nbq1aq62gd0uv
 https://servidor17-5.brlogic.com:8300/live
 #EXTINF:-1,Brahma FM
 https://casthttps1.suaradionanet.net/13385/stream
+#EXTINF:-1,Brasil 2000
+https://app.micast.com.br/radio/brasil-2000-fm
 #EXTINF:-1,Brasil de Fato
 https://s09.hstbr.net:8238/live?1514038524061
 #EXTINF:-1,Brega Hitas
@@ -419,6 +437,8 @@ https://radiosnet.site/stream/centrosulfm
 https://5a2b083e9f360.streamlock.net/chamamento/chamamento.stream/playlist.m3u8
 #EXTINF:-1,Cia FM
 https://ice.fabricahost.com.br/ciafm
+#EXTINF:-1,CIDADE 87,9 FM
+https://live.virtualcast.com.br/cidadecamposgerais
 #EXTINF:-1,Cidade 97 - Campo Grande
 https://radio.megadj.com.br/listen/cidade97/radio.mp3
 #EXTINF:-1,Cidade 99.1
@@ -706,7 +726,7 @@ https://audio.gtaradio.net/vc/fever
 #EXTINF:-1,Fita Cassete
 https://server01.ouvir.radio.br:8018/stream
 #EXTINF:-1,Fla Rádio
-https://stream-177.surfernetwork.com/dqdkp24n97zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkcWRrcDI0bjk3enV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InFPczRmYWlqUU9PTU9zZWh6T1FyQUEiLCJpYXQiOjE3OTcxOTkxMzgsImV4cCI6MTc5NzE5OTE5OH0.XM7p5Q6H87qUAkXn_LijwgL0g9Idw89pXhXr_wNjkmQ
+https://stream.zeno.fm/dqdkp24n97zuv
 #EXTINF:-1,Flash Dance 90
 https://stream.zeno.fm/kf6z0d2t5tzuv
 #EXTINF:-1,Flash Disco 80
@@ -735,8 +755,6 @@ http://streaming.livespanel.com:20000/live
 http://cast4.audiostream.com.br:8663/mp3
 #EXTINF:-1,FM Rio Jaguaribe 104.5
 https://sws.onradio.biz:9972/stream
-#EXTINF:-1,FM Vale Verde
-https://f100.fabricahost.com.br/fmvaleverde?f=1797359238N01M9XFAYWGJ189RCE7QR9E2H6H&tid=01M9XFAYWGCD857V88C7HK93QN
 #EXTINF:-1,FM Verdade 98,7
 https://stm23.xcast.com.br:11038/stream
 #EXTINF:-1,FM Verde Vale
@@ -801,10 +819,6 @@ https://27403.live.streamtheworld.com:443/GAZETA_LINHARESAAC.aac?dist=web
 https://static.gazetafm.com.br/uploads/2025/06/01.-ME-AMA-OU-ME-LARGA.mp3
 #EXTINF:-1,Geografia Rock 2
 https://stream.zeno.fm/63kdg03m2uhvv
-#EXTINF:-1,Geração Samba e Pagode
-https://stream.geracaoradios.com.br/listen/samba/radio
-#EXTINF:-1,Geração Sertanejo Universitário | Sertanejona
-https://stream.geracaoradios.com.br/listen/sertanejouniversitario/radio
 #EXTINF:-1,GFM 90.1
 http://ice.fabricahost.com.br/radiogfm
 #EXTINF:-1,GK MUSIC Brasil
@@ -829,18 +843,16 @@ https://stream3.svrdedicado.org/8070/stream
 https://shoutcast2.s12.com.br:16002/;stream.nsv&type=mp3
 #EXTINF:-1,GOSPEL TEN
 https://stream.zeno.fm/mp6haue1zf9uv
-#EXTINF:-1,Grande Rio FM
-https://streaming.livespanel.com:21007/granderiofm
 #EXTINF:-1,Grande Rio FM 99,1 Penedo
 https://hts07.brascast.com:10708/live
+#EXTINF:-1,Grauna FM 95,5
+https://ice.fabricahost.com.br/graunafm
 #EXTINF:-1,Guajará Gospel
 https://radiosnet.site/stream/guajaragospel
 #EXTINF:-1,Guararema 103.5 FM
 https://srv1.braudio.com.br:7020/;
 #EXTINF:-1,Guaruja FM
 https://01.megadinamica.com:7166/stream
-#EXTINF:-1,GVC
-https://cast.youngtech.radio.br/radio/8065/radio
 #EXTINF:-1,HBC RADIO
 https://stream2.svrdedicado.org/8584/stream
 #EXTINF:-1,Hitmix Brasil
@@ -901,6 +913,8 @@ http://indie.dyndns.tv:34100/indie98
 https://stm28.xcast.com.br:8334/stream
 #EXTINF:-1,instrumentales 
 https://protvradiostream.com:8350/live
+#EXTINF:-1,Interativa
+https://stream.jmhost.com.br/radio/8200/radio
 #EXTINF:-1,Interativa FM
 https://radio.saopaulo01.com.br:10766/stream
 #EXTINF:-1,Invicta FM HD
@@ -938,7 +952,7 @@ http://server01.ouvir.radio.br:8006/stream
 #EXTINF:-1,JB FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC1.aac
 #EXTINF:-1,JB.FM
-http://27583.live.streamtheworld.com/JBFMAAC_SC
+http://24503.live.streamtheworld.com/JBFMAAC_SC
 #EXTINF:-1,Jean Majolo Player
 http://jeanmajolo.com.br:8000/radio
 #EXTINF:-1,Joli Bossa & Jazz
@@ -985,8 +999,6 @@ http://wz5.dnip.com.br/jfloripa/jfloripa.stream/chunklist_w2047482307.m3u8
 https://stream-280.surfernetwork.com/c45wbq2us3buv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjNDV3YnEydXMzYnV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ilo4Qzl3MFYxUm1tX3l2b2p6elE5R3ciLCJpYXQiOjE3OTI2NDQyNDUsImV4cCI6MTc5MjY0NDMwNX0.vimk_dUGx3HfUkCbO08d4S43xox0Iqnw52t5Ymw2XzU
 #EXTINF:-1,Jovem Pan FM - Belo Horizonte - MG - 99.1 Mhz
 https://8062.brasilstream.com.br/stream?origem=task_site
-#EXTINF:-1,Jovem Pan FM - Blumenau - SC
-https://f100.fabricahost.com.br/jpblumenau?f=1797350682N01M9X75VEPMVF61H0XBTN1DXYE&tid=01M9X75VEPKA5VK3TE9ZX06JS6
 #EXTINF:-1,Jovem Pan FM - Florianópolis - SC
 https://live.paineldj.com.br/proxy/jfloripa?mp=/stream
 #EXTINF:-1,Jovem Pan FM - Osório
@@ -997,8 +1009,6 @@ https://radio.saopaulo01.com.br:10937/aac
 https://shout25.crossradio.com.br:18022/1
 #EXTINF:-1,Jovem Pan FM Campinas - 89.9
 https://paineldj5.com.br:20028/stream
-#EXTINF:-1,Jovem pan FM Curitiba 103,9
-https://f100.fabricahost.com.br/jpcuritiba?f=1797356644N01M9XCVTAQTR9TNCQFEKZWCXS8&tid=01M9XCVTAQV5YD255MKTV6TJPX
 #EXTINF:-1,Jovem Pan FM Fortaleza
 https://streaming.livespanel.com:8060/stream
 #EXTINF:-1,Jovem Pan Natal
@@ -1025,6 +1035,8 @@ https://cast5.asurahosting.com/proxy/imran/stream
 https://stm.kazafm.com.br/Live
 #EXTINF:-1,Kero Rock
 https://stm1.painelwshost.com.br:7012/
+#EXTINF:-1,Kiel FM
+https://radio.radiokiel.com.br/listen/kielfm/radio.mp3
 #EXTINF:-1,Kiss FM - 92.5 - São Paulo 
 https://26593.live.streamtheworld.com/RADIO_KISSFM_ADP.aac
 #EXTINF:-1,Kiss FM 92.5
@@ -1069,12 +1081,16 @@ https://stream.zeno.fm/n0dt87vrnd0uv
 https://centova.svdns.com.br:20050/stream
 #EXTINF:-1,Limpar Web Rádio
 https://s02.taaqui.org:8032/live
+#EXTINF:-1,Litoral FM
+https://stm37.stmsrv.com:30976/stream?type=http&nocache=83470439
 #EXTINF:-1,Litoral Sul Fm
 https://str1.streamhostpg.com.br:8020/stream
 #EXTINF:-1,Livre FM 87.9
 https://player.srvsh.com.br/proxy/6876
 #EXTINF:-1,Lobo web rádio Penedo
 http://stm21.srvaudio.com.br:9358/stream
+#EXTINF:-1,Logos FM 91.3
+https://streaming-prod.brandaodeveloper.com.br:8000/stream
 #EXTINF:-1,Louvor Fm
 https://stream.zeno.fm/35rk7gcpn3quv
 #EXTINF:-1,Love Music
@@ -1093,6 +1109,8 @@ https://stream.lunafm.net/listen/lunabrasil/radio.aac
 https://stream.zeno.fm/z6w4zbvs4a0uv
 #EXTINF:-1,MAGIC BOXX RADIO
 https://radio.mboxxradio.com/listen/magic-boxx-radio/radio.mp3
+#EXTINF:-1,Maior Amor
+https://tgaurl.com.br/maioramor
 #EXTINF:-1,MAIS EXTRA HD
 https://ec5.yesstreaming.net:1740/stream
 #EXTINF:-1,Mais FM
@@ -1121,6 +1139,8 @@ http://stm25.xcast.com.br:7666/stream
 https://maracutaiafm.radiocult.fm/stream
 #EXTINF:-1,Maragogi Fm 97.3
 https://04.painelstreaming.com.br:27124/;
+#EXTINF:-1,Maranata FM
+https://player.srvsh.com.br/proxy/8304
 #EXTINF:-1,Marcas do Sul
 https://stm3.xcast.com.br:6920/
 #EXTINF:-1,maresol web radio - Manaus
@@ -1131,6 +1151,8 @@ https://stm04.virtualcast.com.br:8004/massablumenau
 https://stm01.virtualcast.com.br:8160/massapontagrossa
 #EXTINF:-1,Massa FM Capinzal
 https://paineldj.com.br:20004/live
+#EXTINF:-1,Massa FM Curitiba 97.7
+https://live.virtualcast.com.br/massacuritiba
 #EXTINF:-1,Massa FM Maringá
 https://stm01.virtualcast.com.br:8116/massamaringa
 #EXTINF:-1,Massa FM Maringá 92.3
@@ -1243,6 +1265,10 @@ https://radio.mntl.top/listen/montiel_rock/radio.mp3
 https://radio.saopaulo01.com.br/9946/stream
 #EXTINF:-1,Morada FM 98.1 Araraquara
 https://stm22.xcast.com.br:7144/stream?type=http
+#EXTINF:-1,Morcegão FM
+https://radio.morcegaofm.com.br/auto
+#EXTINF:-1,morcegaoBr
+https://radio.morcegaofm.com.br/morcegao128
 #EXTINF:-1,Morena FM
 https://8068.brasilstream.com.br/stream
 #EXTINF:-1,Morena FM /Rio
@@ -1283,6 +1309,8 @@ https://cast4.audiostream.com.br:2006/live?1778102684498
 https://ice.fabricahost.com.br/musicalfm
 #EXTINF:-1,musical fm 2
 https://9176.brasilstream.com.br/stream
+#EXTINF:-1,Musirama FM 92.1 MHz ZYC709 (Sete Lagoas - MG)
+https://ice.fabricahost.com.br/musirama
 #EXTINF:-1,Na Paz
 https://superaudio.radio.br/radio/8050/stream
 #EXTINF:-1,Nacional Brasil FM
@@ -1348,15 +1376,15 @@ http://26663.live.streamtheworld.com/NOVABRASIL_RECAAC_SC
 #EXTINF:-1,Nova Brasil FM Salvador
 https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SSAAAC.aac?dist=cadena-app
 #EXTINF:-1,Nova Brasil FM Salvador
-https://stream-177.surfernetwork.com/gkbgs81xvfztv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJna2JnczgxeHZmenR2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik5jb0cxOC1jU3l1VXAxYXhZUmlMYUEiLCJpYXQiOjE3OTcyMDk1NjksImV4cCI6MTc5NzIwOTYyOX0.LNe9Ka47Pi3GjtFYeFtukwosPU0oEt5hOPnX4wdnqWg
+https://stream.zeno.fm/gkbgs81xvfztv
 #EXTINF:-1,Nova Brasil Fm São Paulo
 https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SPAAC.aac
 #EXTINF:-1,Nova Brasil SP
 https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SpAAC.aac?dist=cadena-app
 #EXTINF:-1,Nova Celestial Gospel
 https://radio.stmsrv.com:8650/stream
-#EXTINF:-1,Nova Difusora - Osasco/SP - 79.9MHz
-https://cast.hoost.com.br:8314/stream
+#EXTINF:-1,Nova Cerro Azul FM 87,9
+https://servidor28-2.brlogic.com:8646/live?source=website
 #EXTINF:-1,Nova Era FM 104.5
 https://sonicpanel.oficialserver.com/8022/stream?type=http&nocache=1
 #EXTINF:-1,Nova FM
@@ -1419,6 +1447,8 @@ https://webradio.amsolution.com.br/radio/8000/omega
 https://radiosnet.site/stream/webradioongospel
 #EXTINF:-1,ONBL RÁDIO
 https://cp-1.owh.radio.br/listen/owh_s33915/radio-mp3
+#EXTINF:-1,Online FM
+https://onlinefm.com.br/aovivo
 #EXTINF:-1,Opara News web rádio Penedo
 https://sv12.hdradios.net:7514/stream
 #EXTINF:-1,Osasco Rádio Web
@@ -1525,6 +1555,8 @@ https://29327.live.streamtheworld.com:443/SAM08AAC122_SC
 https://stream.zeno.fm/3rdwqmk9y5quv
 #EXTINF:-1,POP ROCK BRASIL (A Rádio Pop Rock Brasil em Rondonópolis, Mato Grosso)
 https://stm2.sradios.com.br:7048/stream
+#EXTINF:-1,Popular FM Litoral
+https://srv2.soundstream.com.br/listen/radiopopularfm/live
 #EXTINF:-1,PorDeus.fm
 https://stream.zenolive.com/92ptm8uua2zuv.aac
 #EXTINF:-1,Portal Clube do Rei
@@ -1583,6 +1615,8 @@ https://stream.zeno.fm/z5xk54t0q0quv
 https://stream.barcelosnanet.com.br/listen/barcelos/radio.mp3
 #EXTINF:-1,R�dio Jesus � o Caminho
 https://radio.assembleiabelem.com/radio
+#EXTINF:-1,R�dio Luciano Kik�o
+https://lucianokikao.com.br/radio/kikao.mp3
 #EXTINF:-1,R�dio RCP
 https://paineldj5.com.br:2199/proxy/rcpfm?mp=/stream
 #EXTINF:-1,Radi Ouro Negro FM 100,7
@@ -1592,13 +1626,19 @@ https://stm11.painelcast.com:7530/stream
 #EXTINF:-1,Radio 021
 https://sv14.hdradios.net:8868/stream
 #EXTINF:-1,Rádio 100 FM
-https://stream-282.surfernetwork.com/3x2dtz84qzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzeDJkdHo4NHF6enV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikh5YVJ1bk9hUkdXbEhfSE9iWTlKbkEiLCJpYXQiOjE3OTcyMDY1MDcsImV4cCI6MTc5NzIwNjU2N30.dMxLskDqDunizF3U5_8lEc3wcPYjV4G_8-6a47FGq9s&803368.5984383549
+https://stream-012.zeno.fm/3x2dtz84qzzuv?zs=3I6xOdjNTymq-ntfNuxrdg?dist=mix-web-player-radio-ao-vivo&803368.5984383549
 #EXTINF:-1,Rádio 102 FM
 http://rrdns-rcr.webnow.com.br/radio102.aac?1513441337663=
+#EXTINF:-1,Radio 103 FM
+https://ice.fabricahost.com.br/wh3103fm
 #EXTINF:-1,Rádio 104 FM
 https://ice.fabricahost.com.br/104fmgoioerepr
 #EXTINF:-1,Rádio 104 FM Iguaçu
 https://stream-281.surfernetwork.com/xaullu1qjpktv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4YXVsbHUxcWpwa3R2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjV6ck0tamFyUm9XSTlCdWZsWG1DdVEiLCJpYXQiOjE3OTczMzM3NzQsImV4cCI6MTc5NzMzMzgzNH0.sTcAyUjQK0kR7GYWBsdy6jy9MaGpDzgRAsIe_86rbPc
+#EXTINF:-1,Radio 104 FM Natal
+https://radios.braviahost.com.br:8000/radio.mp3
+#EXTINF:-1,Rádio 104 FM Natal RN
+https://radios.braviahost.com.br:8000/radio.mp3?1732983388728
 #EXTINF:-1,Radio 104 Uruguaiana
 https://stm15.xcast.com.br:13102/stream
 #EXTINF:-1,Rádio 105 FM
@@ -1636,7 +1676,7 @@ https://icecast.loopert.com/139
 #EXTINF:-1,Radio 93 FM
 https://cast.radiu.live:9346/stream
 #EXTINF:-1,Rádio 93 FM
-https://stream-282.surfernetwork.com/3x2dtz84qzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzeDJkdHo4NHF6enV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InlOWXlPaDNIUkE2OHA3MHJFbmllR1EiLCJpYXQiOjE3OTcwMTk3NzcsImV4cCI6MTc5NzAxOTgzN30.L5Qs7TgKg9c8lKBjk1SwV0p7P3uqK1lvFGn__N6xpmY
+https://stream.zenolive.com/3x2dtz84qzzuv.aac
 #EXTINF:-1,Rádio 93 FM
 http://zoeweb.net:8176/stream
 #EXTINF:-1,Rádio 93.3 FM
@@ -1653,6 +1693,8 @@ https://stream.zenolive.com/t799cry0yv8uv
 https://stream01.ouveai.com.br:1040/stream?1716398413708=
 #EXTINF:-1,Rádio 96 FM
 https://cast4.hoost.com.br:20079/stream
+#EXTINF:-1,Rádio 96 FM Bauru
+https://streaming.ei3.com.br/radio/8000/mp3
 #EXTINF:-1,Radio 97 Nova FM
 https://player.streamproarte.com.br/proxy/7270/stream
 #EXTINF:-1,Rádio 97.7 FM Foz
@@ -1677,8 +1719,6 @@ https://cast1.midiazdx.com.br:6678/stream
 https://stream1.svrdedicado.org/8362/stream
 #EXTINF:-1,Rádio Ação FM
 https://stream-175.surfernetwork.com/zul695dedzauv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ6dWw2OTVkZWR6YXV2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik9TZWI2UDltUU9XU3VVMTIybnpFZFEiLCJpYXQiOjE3OTczMjkzNDUsImV4cCI6MTc5NzMyOTQwNX0.PSb7zRubIZTWRxQERzEacCv-nGfGXv0H2CClMKJJpUQ
-#EXTINF:-1,Rádio Acorde
-https://player.streaminghd.net.br/proxy.php?p=28456%3Astm1
 #EXTINF:-1,Rádio AD DEL
 https://radiosnet.site/stream/radioaddel
 #EXTINF:-1,Rádio AD Perus Capivari
@@ -1703,8 +1743,6 @@ https://servidor40-5.brlogic.com:8086/live?source=website
 https://player.srvsh.com.br/proxy/8282
 #EXTINF:-1,Rádio Agir de Deus
 https://player.voxhd.com.br/proxy/7266
-#EXTINF:-1,Rádio Agita Planeta
-https://5cf4a2c2512a2.streamlock.net/agitaplaneta/agitaplaneta/playlist.m3u8
 #EXTINF:-1,Rádio Agito Gospel
 https://radiosnet.site/stream/radioagitogospel
 #EXTINF:-1,Rádio Agnus Dei FM
@@ -1722,7 +1760,7 @@ https://centova4.transmissaodigital.com:20075/
 #EXTINF:-1,RÁDIO ÁGUAS DE CONTENDAS NO ESTADO DE MINAS GERAIS
 http://cp-1.owh.radio.br:8430/radio-mp3
 #EXTINF:-1,Rádio Águia FM
-https://stream-178.surfernetwork.com/zg2qr00vrzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ6ZzJxcjAwdnJ6enV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkMwQUNZS0hIUWc2aWdHVzRPSTRFSXciLCJpYXQiOjE3OTcyMDE1NzksImV4cCI6MTc5NzIwMTYzOX0.J_Ef7d0xGhqbGtbg4JcQREIzZYvpE-57tGz_8DY5B4U
+https://stream.zeno.fm/zg2qr00vrzzuv
 #EXTINF:-1,Rádio Agulha
 https://titton.dvr.ovh:6702/stream
 #EXTINF:-1,Rádio Akiba
@@ -1767,10 +1805,12 @@ https://radiosnet.site/stream/radioaltoslouvores
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALVORADAAAC.aac
 #EXTINF:-1,Rádio Alvorada (MP3)
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALVORADA.mp3
+#EXTINF:-1,Rádio Alvorada do Sertão
+https://stm25.xcast.com.br:9524/stream
 #EXTINF:-1,Rádio AM News
 https://stm17.painelcast.com:7442/stream
 #EXTINF:-1,Rádio Amado Batista
-https://stream-282.surfernetwork.com/aeab6tt0yqruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhZWFiNnR0MHlxcnV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik5pYllON1h6VEUyTFN5OXdaNWxEZUEiLCJpYXQiOjE3OTcxOTkxNTMsImV4cCI6MTc5NzE5OTIxM30.PJzBgSa7Dn91g90IXviLDQ5kf9BGGYLZMlIM9QiZ6iY
+https://stream-282.surfernetwork.com/aeab6tt0yqruv
 #EXTINF:-1,Rádio Amazonas Amapa
 https://playerservices.streamtheworld.com/api/livestream-redirect/AM_RADIOONLINEAAC_SC
 #EXTINF:-1,Rádio Amazônia Gospel
@@ -1812,7 +1852,7 @@ https://stream.animu.moe/320
 #EXTINF:-1,Rádio Anos 80
 http://live2.livemus.com.br:27400/live
 #EXTINF:-1,Rádio Anos 80 e 90
-https://stream-177.surfernetwork.com/pvhbhk6dyzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwdmhiaGs2ZHl6enV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkFxalhSeGd0U1hxelU4a05FcnN1RWciLCJpYXQiOjE3OTcyMDUzMTIsImV4cCI6MTc5NzIwNTM3Mn0.w4iVOKuRuWQZutctu6-0hvue4DH6LEGPP9JBRFigvg4
+https://stream.zeno.fm/pvhbhk6dyzzuv
 #EXTINF:-1,Rádio Anos de Ouro FM
 https://stm18.xcast.com.br:8266/stream
 #EXTINF:-1,Rádio Anos Dourados
@@ -1840,7 +1880,7 @@ https://streaming.engelhosting.com.br:10036/stream
 #EXTINF:-1,Rádio Arapuan 98.9 FM
 https://streaming.engelhosting.com.br:10036/stream
 #EXTINF:-1,Rádio Araranguá FM 95.5
-http://stm01.virtualcast.com.br:8332/ararangua
+https://stream.loopert.com/stream/183
 #EXTINF:-1,Rádio Arauto 95.7 FM
 https://stm10.virtualcast.com.br:8282/arautoveracruz
 #EXTINF:-1,Rádio Asa Branca
@@ -1867,6 +1907,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RBS_RADIOSAAC.
 https://26573.live.streamtheworld.com/ATL_CRI_FM.mp3
 #EXTINF:-1,Rádio Atlântida FM Florianópolis
 https://24383.live.streamtheworld.com:443/ATL_FLO.mp3
+#EXTINF:-1,Rádio Atual
+https://ice.fabricahost.com.br/radioatual941
 #EXTINF:-1,Rádio Autêntica Favela FM
 https://s30.maxcast.com.br:8114/live
 #EXTINF:-1,Rádio Autoestima JD33 
@@ -1950,7 +1992,7 @@ https://stream.zeno.fm/7gak9mnhdl1uv
 #EXTINF:-1,Rádio Boa 94.1 Fm Alagoinhas
 https://cast.radiu.live:9304/stream
 #EXTINF:-1,Rádio boa fm
-http://stream-177.surfernetwork.com/svapy9sa7f8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzdmFweTlzYTdmOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlF1aFRTTDk5VFZHeEd6RWNDamNzX0EiLCJpYXQiOjE3OTcyMDE5MjMsImV4cCI6MTc5NzIwMTk4M30.rfH-c8Qo0Cuuj4Az_Wfuky8ZG43AS5eZIdy8OzRWC-k
+http://stream.zeno.fm/svapy9sa7f8uv
 #EXTINF:-1,Rádio Boa fm
 https://webradio.amsolution.com.br/radio/8290/boa
 #EXTINF:-1,Rádio Boa PB
@@ -1986,15 +2028,15 @@ https://hts09.brascast.com:7994/live
 #EXTINF:-1,Rádio Brazil Imperial
 https://hts03.brascast.com:8430/live
 #EXTINF:-1,Rádio Brega
-https://stream-283.surfernetwork.com/r8b4me5z3tzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyOGI0bWU1ejN0enV2IiwiaG9zdCI6InN0cmVhbS0yODMuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik9nMW5nbDRZVHZpbGk1RDJ0OXEzUHciLCJpYXQiOjE3OTcyMTYxMTAsImV4cCI6MTc5NzIxNjE3MH0.qoHzbG9yYsRxx-hN5YDa4BiIOC3dxtdF1U7_bLTsexk
+https://stream.zeno.fm/r8b4me5z3tzuv
 #EXTINF:-1,Rádio Brega Fm
-https://stream-283.surfernetwork.com/dxe2we5z3tzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkeGUyd2U1ejN0enV2IiwiaG9zdCI6InN0cmVhbS0yODMuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IldrUncxM1V5UnNlNDZqdVFndi1iSFEiLCJpYXQiOjE3OTcyMDExMTAsImV4cCI6MTc5NzIwMTE3MH0.K1_MmuybIx6OIvTAVWhxkaAmImgq56NVG7Xo4FJ7e0w
+https://stream.zeno.fm/dxe2we5z3tzuv
 #EXTINF:-1,Radio Brega Paraense
 https://stream-178.surfernetwork.com/6a4genq4by8uv
 #EXTINF:-1,Rádio Brega Show
 https://stm1.voxpainel.com.br:9000/stream
 #EXTINF:-1,Rádio Brilhante FM
-https://stream-282.surfernetwork.com/3x2dtz84qzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzeDJkdHo4NHF6enV2IiwiaG9zdCI6InN0cmVhbS0yODIuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImtDNUN4MzE3VG1Pb0s5LVlsSVlDX1EiLCJpYXQiOjE3OTcxOTgyMzcsImV4cCI6MTc5NzE5ODI5N30.SS1Td5AfN7wEXCgiVMFWeGbXB-GpaQZT6ljMq2gTY7E
+https://stream.zeno.fm/3x2dtz84qzzuv
 #EXTINF:-1,Rádio Buteco Sertanejo
 https://stream.zeno.fm/6kumndewqbruv
 #EXTINF:-1,Rádio C Brasil 
@@ -2131,8 +2173,10 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOCIDADEAAC
 http://playerservices.streamtheworld.com/api/livestream-redirect/STEREOZERO_S01AAC.aac
 #EXTINF:-1,RADIO CIDADE 100.1
 http://sl.dnip.com.br:10376/stream
-#EXTINF:-1,Rádio Cidade 670 AM
-http://cast.youngtech.radio.br:8550/radio
+#EXTINF:-1,Rádio Cidade 100.1 FM Foz
+https://ice.fabricahost.com.br/cidadefmfoz
+#EXTINF:-1,Rádio Cidade 101
+https://stream.jmhost.com.br/listen/rc101/radio/;?1708355082012
 #EXTINF:-1,Radio Cidade 87.5 FM
 https://srv2.braudio.com.br/sc/7344/;?1708352992585
 #EXTINF:-1,Rádio Cidade 94.3 FM Natal RN
@@ -2153,8 +2197,6 @@ https://stm26.srvaudio.com.br:10484/stream
 https://servidor25-2.brlogic.com:8268/live?source=website
 #EXTINF:-1,Radio Cidade JF
 http://wz1.dnip.com.br/cidadefmjf/cidadefmjf.stream/playlist.m3u8
-#EXTINF:-1,Rádio Cidade Litoral FM
-https://cast.youngtech.radio.br/radio/8020/radio
 #EXTINF:-1,RADIO CIDADE MALUCA SAMP
 https://stream-178.surfernetwork.com/casz1sl1ufivv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjYXN6MXNsMXVmaXZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik1EUC0yQWV0UmhTQmY4SUxlRFFrR2ciLCJpYXQiOjE3OTczNDcwOTMsImV4cCI6MTc5NzM0NzE1M30.Xka1OVpzGnoj0TTTgEX_yenqjhqvKnhz5xQZGVOHE5c
 #EXTINF:-1,Radio Cidade Mix
@@ -2207,10 +2249,10 @@ https://live.paineldj.com.br/proxy/transclube?mp=%2Fstream
 https://s18.maxcast.com.br:8702/live
 #EXTINF:-1,Rádio Coisas Bacanas
 https://s18.maxcast.com.br:8256/live
-#EXTINF:-1,Rádio Colméia
-https://f108.fabricahost.com.br/radiocolmeia?f=1797351489N01M9X7YFHPDHF5H1QT5WB67VY1&tid=01M9X7YFHPHQVDB9AP6JH2XB0M
 #EXTINF:-1,Rádio Colméia 98.7 FM
 https://stm04.virtualcast.com.br:8024/colmeiamaringa?1771884660703
+#EXTINF:-1,Rádio Colméia AM
+https://ice.fabricahost.com.br/colmeiaam
 #EXTINF:-1,Radio Comunidade FM
 https://04.painelstreaming.com.br:27086/
 #EXTINF:-1,Radio comunidade web
@@ -2269,6 +2311,8 @@ https://s41.maxcast.com.br:8176/live?1740250777185
 https://cast2.hoost.com.br:20117/stream
 #EXTINF:-1,Rádio Costa Verde
 https://stm21.xcast.com.br:7440/live
+#EXTINF:-1,Rádio Coutinho
+https://srv24.ipstm.net:1886/;stream
 #EXTINF:-1,Radio Criativa
 https://stm21.xcast.com.br:9650/
 #EXTINF:-1,Rádio Criatividade FM
@@ -2353,8 +2397,6 @@ https://shout35.crossradio.com.br:18112/1
 https://stm2.voxhd.com.br:8204/stream
 #EXTINF:-1,Rádio Difusora do Xisto
 https://radio.saopaulo01.com.br:10984/stream
-#EXTINF:-1,Rádio Difusora Mais
-https://cast.youngtech.radio.br/radio/8190/radio
 #EXTINF:-1,Rádio Difusora Pantanal 101.9 FM - Campo Grande
 https://aovivo.difusorapantanal.com.br/listen/difusora_pantanal/radio.mp3
 #EXTINF:-1,Rádio Difusora Sul da Bahia
@@ -2380,7 +2422,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/SP_STUDIOC_ALT
 #EXTINF:-1,Rádio DJ Rock
 https://trocoradios.shop/listen/web_r%C3%A1dio_virgem_dos_pobres/radio.mp3
 #EXTINF:-1,Rádio dj vano mix
-https://stream-179.surfernetwork.com/rcc78asn7s8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyY2M3OGFzbjdzOHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkowU3lmUDk4UlBlazVNdjhHSVBibkEiLCJpYXQiOjE3OTcyMjIxOTMsImV4cCI6MTc5NzIyMjI1M30.-MTM3-LyYRt1HiDXt4n8mlKyCkG8_lvIn_TzPsnGI1w
+https://stream.zeno.fm/rcc78asn7s8uv
 #EXTINF:-1,Radio do Jhoninho
 https://radio.joao.tec.br:8443/radio
 #EXTINF:-1,Radio do pastor online
@@ -2409,6 +2451,8 @@ https://stream.zeno.fm/9hkkr2y4b0quv
 https://server06.srvsh.com.br:7440/stream
 #EXTINF:-1,Rádio EDM
 https://stm16.xcast.com.br:7454/
+#EXTINF:-1,Rádio Educacao Rural
+https://stream.jmhost.com.br/radio/8340/stream/1
 #EXTINF:-1,Radio Educadora 88.5 FM - Conceicao do Jacuipe
 http://45.179.90.65:9100/stream
 #EXTINF:-1,Rádio Educadora 91.7 FM
@@ -2441,10 +2485,10 @@ https://sonicpanel.oficialserver.com/8328/stream
 https://paineldj6.com.br:20144/stream
 #EXTINF:-1,Rádio Emoção
 https://stm.voxhd.com.br:9242/
+#EXTINF:-1,Rádio Encontro de Adoradores
+https://radio.encontrodeadoradores.com/listen/encontro_de_adoradores/radio.mp3
 #EXTINF:-1,Radio Energia Dance
 https://s05.w3bserver.com:20025/;
-#EXTINF:-1,Rádio Entre Rios
-https://cast.youngtech.radio.br/radio/8710/radio
 #EXTINF:-1,Rádio Escola de Rádio
 https://radio.escoladeradio.com.br/listen/radio_er/radio.mp3
 #EXTINF:-1,Rádio Esmeralda FM
@@ -2477,6 +2521,8 @@ http://13.stmip.in:27472/
 https://stm5.painelcast.com:7556/stream
 #EXTINF:-1,Rádio Estância FM São Lourenço MG
 https://r13.ciclano.io/proxy/radioes1/stream?1784414437274
+#EXTINF:-1,Rádio Estereosom FM
+https://ice.fabricahost.com.br/estereosom
 #EXTINF:-1,Radio Estilo Leblon
 http://198.58.98.83:8193/stream
 #EXTINF:-1,Rádio Estoica 
@@ -2517,6 +2563,8 @@ https://radiosnet.site/stream/radiofielgospel
 https://play.flashfm.com.br/
 #EXTINF:-1,Radio Flash Back Mix
 https://mc01.streammaximum.com:7005/stream
+#EXTINF:-1,Rádio Flashback Fc
+https://player.srvsh.com.br/proxy/7974
 #EXTINF:-1,Rádio Flashback Fm
 http://hd.matutos.com.br:8008/;stream.mp3
 #EXTINF:-1,Rádio Flashback Teresina
@@ -2555,8 +2603,6 @@ https://radio.forroceara.com.br/listen/forroceara/radio.mp3
 https://stream-177.surfernetwork.com/fkb31xggntzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJma2IzMXhnZ250enV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImdFTzNob0lEUzNheTBnTE5VcnMtV0EiLCJpYXQiOjE3OTczNDQwNTcsImV4cCI6MTc5NzM0NDExN30.S50J8v0s_0p8v4RnQkKyvvYE0Gx8wYGZfIlLjie-IIY
 #EXTINF:-1,Rádio Forró Gospel
 https://radiosnet.site/stream/radioforrogospel
-#EXTINF:-1,Rádio Forró Tradicional
-https://forrotradicional.com.br/hls/radioforrotradicional/baixo.m3u8
 #EXTINF:-1,Rádio Forró Web
 https://paineldj.com.br:20120/
 #EXTINF:-1,Rádio Fortaleza Gospel
@@ -2582,7 +2628,7 @@ https://radiosnet.site/stream/radiofronteirasgospel
 #EXTINF:-1,Rádio Frutal FM
 https://8549.brasilstream.com.br/stream
 #EXTINF:-1,RADIO FUNK DIGITAL SP
-https://stream-176.surfernetwork.com/0o2cavmaejnvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwbzJjYXZtYWVqbnZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IklJNzZPS2cyUmNPZE0zWkMwQ0dac0EiLCJpYXQiOjE3OTcyMjQ1MDksImV4cCI6MTc5NzIyNDU2OX0.IxbhfvHsq6owiSA2p0i0WwI1xsv9295oJwewWq8h6Rg
+https://stream.zeno.fm/0o2cavmaejnvv
 #EXTINF:-1,Rádio Furacão 2000
 https://servidor24-1.brlogic.com:7516/live?source=website
 #EXTINF:-1,Radio Fut Music
@@ -2638,7 +2684,7 @@ https://stm28.xcast.com.br:6800/stream
 #EXTINF:-1,Rádio Girassol FM
 https://srv3.soundstream.com.br/listen/fmgirassol/live
 #EXTINF:-1,Rádio Globo - Rio de Janeiro
-https://24423.live.streamtheworld.com:443/RADIO_GLOBO_RJAAC.aac?dist=site
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_GLOBO_RJAAC.aac?dist=site
 #EXTINF:-1,Rádio Gloriel
 https://player.voxhd.com.br/proxy/7150
 #EXTINF:-1,Radio Goioere FM 97,5
@@ -2655,8 +2701,6 @@ https://radiosnet.site/stream/radiogospelbrasil
 https://radiosnet.site/stream/radiogospelbrasilfm
 #EXTINF:-1,Rádio Gospel Campinas
 http://centova.nardele.com.br:4343/stream.mp3
-#EXTINF:-1,Rádio Gospel Hits
-https://webradio.bsoundradio.com.br/listen/gospelhits/live
 #EXTINF:-1,Rádio Gospel Hits
 https://stream.radiogospelhits.com.br/listen/gospelhits/live
 #EXTINF:-1,Radio Gospel Hitz Jf
@@ -2721,6 +2765,8 @@ https://51-222-26-208.webnow.com.br/guaruja.mp3
 https://radiosnet.site/stream/radioguarujagospel
 #EXTINF:-1,Rádio Gurupá Gospel
 https://radiosnet.site/stream/radiogurupagospel
+#EXTINF:-1,Rádio GV Gospel
+https://stm.megagv.com.br/listen/gv_gospel/stream
 #EXTINF:-1,Rádio Happiness - Pop music
 https://s01.transmissaodigital.com:7488/
 #EXTINF:-1,Radio Haragano
@@ -2769,8 +2815,6 @@ https://stm2.matutos.com.br:10980/;
 https://radiosnet.site/stream/radioimpactogospel
 #EXTINF:-1,Radio Impacto Web
 https://s19.maxcast.com.br:8746/live?id=981443262354
-#EXTINF:-1,Rádio Imperatriz
-http://euroticast5.euroti.com.br:8200/
 #EXTINF:-1,Rádio Imprensa
 https://cloud1.cdnseguro.com:20024/stream
 #EXTINF:-1,Rádio Imprensa FM 101,5
@@ -2863,8 +2907,6 @@ https://radiosnet.site/stream/radiojerumenhagospel
 https://stream.zeno.fm/ybu31tfc8ehvv
 #EXTINF:-1,Radio João Sá Samba
 https://cast.radiu.live:9966/stream
-#EXTINF:-1,Rádio Joinville Cultural FM
-https://cast.youngtech.radio.br/listen/fundacaoculturaljlle/radio
 #EXTINF:-1,Rádio Joli Beatles
 https://stream.zeno.fm/3hgez706e3quv?zs
 #EXTINF:-1,Rádio Joli MPB
@@ -2879,6 +2921,8 @@ https://str1.streamhostpg.com.br:8124/stream?1771879202034
 https://str1.streamhostpg.com.br:8124/stream
 #EXTINF:-1,Rádio Jornal de Recife 90.3 FM
 https://player-ne10-radiojornal-app.stream.uol.com.br/live/radiojornalrecifeapp_lsd.m3u8?vhost=player-ne10-radiojornal-app.stream.uol.com.br
+#EXTINF:-1,Rádio Jornal Ponto
+https://stream.hospedandosites.com.br/8072/stream
 #EXTINF:-1,Rádio Jovem 98
 https://player.painelcast.com/proxy/7382
 #EXTINF:-1,Rádio Jovem Capital
@@ -2922,9 +2966,7 @@ https://stm1.glaudiotecnology.uk:7008/stream
 #EXTINF:-1,Rádio Kerigma
 https://radiosnet.site/stream/radiokerigma
 #EXTINF:-1,Rádio Klc Original FM
-https://stream-176.surfernetwork.com/775uvsss6s8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3NzV1dnNzczZzOHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikt1ZUZqNHNyUm1peEdNcHc5SFFUdlEiLCJpYXQiOjE3OTcyMTkwNDcsImV4cCI6MTc5NzIxOTEwN30.Twf6nSq2fOy4nI-1x5J-XndPJIp3aG6C5PTF8jB9uGo
-#EXTINF:-1,Radio KS
-https://radio.webfrequencia.com.br/listen/radioks/radioks
+https://stream.zeno.fm/775uvsss6s8uv
 #EXTINF:-1,Radio Lado B do Lado B
 https://ladobdoladob.stream.laut.fm/lado_b_do_lado_b
 #EXTINF:-1,Rádio Lagoa nova fm
@@ -3016,7 +3058,7 @@ https://stm2.radioipbr.com.br:7096/stream
 #EXTINF:-1,Rádio Louvor e Adoração
 https://stream-179.surfernetwork.com/s8e9hmqy3rhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzOGU5aG1xeTNyaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Imt2cXAzNzdXUVk2dEpoRi1CemFHMkEiLCJpYXQiOjE3OTczNjE5ODQsImV4cCI6MTc5NzM2MjA0NH0.5WoBBWCLf2JZZzXmWUkpHHU4FkQ84OPzcNkKc5bCoK8
 #EXTINF:-1,Rádio Louvor Gospel
-https://stream-179.surfernetwork.com/u4vayqxx9vzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1NHZheXF4eDl2enV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkFKTy1Gc01OU0tDc2NuZWJLczVxZUEiLCJpYXQiOjE3OTcyMDc1MDIsImV4cCI6MTc5NzIwNzU2Mn0.jZiQMVRdbM0AlGDHnFBoQha0zWr977DJ7t0rPvB_zrI
+https://stream.zeno.fm/u4vayqxx9vzuv
 #EXTINF:-1,Radio Louvor Perfeito
 https://sonicpanel.oficialserver.com/8256/stream
 #EXTINF:-1,Rádio Louvores a Deus
@@ -3073,6 +3115,8 @@ https://radiosnet.site/stream/radiomangabeirasgospel
 https://webradio.amsolution.com.br/radio/8050/mania
 #EXTINF:-1,Rádio Mão Amiga
 https://radiosnet.site/stream/radiomaoamiga
+#EXTINF:-1,Rádio Máquina Instrumental
+https://servidor29-2.brlogic.com:8578/live
 #EXTINF:-1,Rádio Marabá FM 93,9
 https://rvn01.painelstream.net:9274/
 #EXTINF:-1,Rádio Maracai Fm
@@ -3090,7 +3134,7 @@ https://stm19.srvstm.com:7080/stream?1771884971836
 #EXTINF:-1,radio maravilha fm
 https://stm39.srvstm.com:8758/stream
 #EXTINF:-1,Rádio Maravilha fm
-https://stream-176.surfernetwork.com/hytq6dpw4yzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJoeXRxNmRwdzR5enV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkcwSXkxTEMwU0RHcFdXN01wYnhDalEiLCJpYXQiOjE3OTcxOTcwMzksImV4cCI6MTc5NzE5NzA5OX0.LLoPNdHfYRj_7Q0FTCJZaezfjvraesx1lv-m7mMVp_w
+https://stream.zenolive.com/hytq6dpw4yzuv.aac
 #EXTINF:-1,Rádio Maresia
 https://stream3.svrdedicado.org:8132/stream
 #EXTINF:-1,Radio Maria Brazil
@@ -3134,6 +3178,8 @@ https://s1.dvr.ovh:7006/stream
 #EXTINF:-1,Rádio Mega 94
 https://play.audiopromax.com/listen/mega94cg/live
 #EXTINF:-1,Rádio Mega FM Sananduva
+https://live.virtualcast.com.br/megasananduva
+#EXTINF:-1,Rádio Mega FM Sananduva
 https://stm01.virtualcast.com.br:8312/megasananduva
 #EXTINF:-1,Rádio Mega Gospel
 https://player.painelmegahost.com.br/proxy/7004
@@ -3154,7 +3200,7 @@ http://wz3.dnip.com.br:1935/radiomensagemhd/radiomensagemhd.stream/playlist.m3u8
 #EXTINF:-1,Rádio Metal Heads
 https://hts01.brascast.com:9194/live
 #EXTINF:-1,Rádio Metropole
-https://listen.radioking.com/radio/268642/stream/313975
+https://www.radioking.com/play/radio-metropole
 #EXTINF:-1,Rádio Metrópole FM 101.3 Salvador
 https://listen.radioking.com/radio/268642/stream/313975
 #EXTINF:-1,Rádio Metropolitana 101.9
@@ -3245,8 +3291,6 @@ https://ice.fabricahost.com.br/mulekafmpr
 https://radiosnet.site/stream/radiomultigospel
 #EXTINF:-1,Rádio Mundi 99,3 FM
 https://ice.fabricahost.com.br/mundifm
-#EXTINF:-1,Radio Mundial
-https://f100.fabricahost.com.br/radiomundial?f=1797361670N01M9XHN61AEX3CJG645KZM1XRZ&tid=01M9XHN61ABDBED3R53RY3HN7P
 #EXTINF:-1,Rádio Mundial FM
 https://sv12.hdradios.net:7760/
 #EXTINF:-1,Rádio Mundial Web
@@ -3262,7 +3306,7 @@ http://server02.ouvir.radio.br:8050/stream
 #EXTINF:-1,Rádio Music Play Itaquera
 https://stm2.streaminghd.net.br/7356
 #EXTINF:-1,Rádio Música Jah
-https://stream-176.surfernetwork.com/qr4macgeg6quv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxcjRtYWNnZWc2cXV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImRkdXRGMUhIUnRtM21aRENieUJyS1EiLCJpYXQiOjE3OTcyMDY3NjUsImV4cCI6MTc5NzIwNjgyNX0.a-H_Tf7OaGKydmv3PNV5krx2zhHg6gNnhk2tAC3vjhw
+https://stream.zeno.fm/qr4macgeg6quv
 #EXTINF:-1,Rádio Musical
 http://stm21.conectastm.com:6892/stream
 #EXTINF:-1,Rádio Nação 95.7 FM
@@ -3270,7 +3314,7 @@ https://stm01.virtualcast.com.br:8014/nacaojoinville?1776797312625
 #EXTINF:-1,Rádio Nação Sandy e Junior
 https://servidor34-1.brlogic.com:8194/live
 #EXTINF:-1,Rádio Nação Vitoriosa
-http://stream-179.surfernetwork.com/2rsloyfvsy9tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIycnNsb3lmdnN5OXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkRfMG9DMUNWVDkyMUp4emJvLUxXcEEiLCJpYXQiOjE3OTcxOTYwNTksImV4cCI6MTc5NzE5NjExOX0.XObOujKB4Db_MRz4PICCfzQh1PBg375DfD6EEqPH8m8
+http://stream.zeno.fm/2rsloyfvsy9tv
 #EXTINF:-1,Rádio Nação Zulu
 https://servidor32-1.brlogic.com:8188/live
 #EXTINF:-1,Rádio Nacional Alto Solimões
@@ -3323,14 +3367,14 @@ https://centova3.transmissaodigital.com:20018/stream?1771934399261
 https://radiosnet.site/stream/radionordestinagospel
 #EXTINF:-1,Rádio Noroeste Fm Santa Rosa RS
 http://paineldj5.com.br:12222//listen.pls?sid=1
-#EXTINF:-1,Rádio Norte FM
-https://f100.fabricahost.com.br/103fmjoaopessoa?f=1797359238N01M9XFAZQKXZV2Z08FSJSR40DQ&tid=01M9XFAZQK4KRHAJH8E1DR8AYT
 #EXTINF:-1,Radio Nossa fm
 https://sv1.audiostream.com.br/radio/8120/stream
 #EXTINF:-1,Rádio Notícia 88,9 FM Americana SP
 https://stm24.xcast.com.br:11928/stream
 #EXTINF:-1,Rádio Notícias Já
-https://stream-179.surfernetwork.com/5e3h0ww6wqruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1ZTNoMHd3NndxcnV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IndfZTVXLXJRUXpDZnBHU1NIczdrTHciLCJpYXQiOjE3OTcxOTg1MTcsImV4cCI6MTc5NzE5ODU3N30.TkMcP71SGIkmoOW71hpoTziRV714ZuO0RQpsUn6kidw
+https://stream.zeno.fm/5e3h0ww6wqruv
+#EXTINF:-1,Rádio Notícias Tatuí - 98,3 FM
+https://ice.fabricahost.com.br/radionoticias
 #EXTINF:-1,Radio Nova Bq
 https://azura3.servercast.com.br/listen/radio_nova_bq/radio.mp3
 #EXTINF:-1,Rádio Nova Dimensão
@@ -3425,6 +3469,8 @@ http://radio02.logicahost.com.br:8082/stream
 https://stm27.xcast.com.br:7690/stream
 #EXTINF:-1,Rádio Osório
 https://stm19.voxhd.com.br:9324/stream
+#EXTINF:-1,Rádio Ótima 89.1 FM
+https://ice.fabricahost.com.br/otimafm891
 #EXTINF:-1,Rádio Ótima 90.3 FM
 https://ice.fabricahost.com.br/otimafm903
 #EXTINF:-1,Rádio Ótima 95.5 FM
@@ -3459,6 +3505,8 @@ https://radio02.kingcast.com.br:7210/stream
 https://aovivo.paranaeducativa.pr.gov.br/stream/educativafm.mp3
 #EXTINF:-1,Rádio Paranaíba 92.3 FM
 https://5a2b083e9f360.streamlock.net/paranaibahd/paranaibahd.stream/playlist.m3u8
+#EXTINF:-1,Rádio Paranaiba FM
+https://ice.fabricahost.com.br/paranaibafm
 #EXTINF:-1,Rádio Paranapanema
 https://sonicpanel.oficialserver.com/8210/stream
 #EXTINF:-1,Rádio Paranóia
@@ -3472,7 +3520,7 @@ https://radiosnet.site/stream/radioparnaibagospel
 #EXTINF:-1,Rádio Parque Regina
 https://stm12.voxhd.com.br:9936/
 #EXTINF:-1,Rádio Paulo FM
-https://stream-177.surfernetwork.com/wmy36wru1uhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ3bXkzNndydTF1aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IldnTWsxOXFlUnJlbm5TX2wtMi1veFEiLCJpYXQiOjE3OTcyMTg5NDQsImV4cCI6MTc5NzIxOTAwNH0.V1_3ApRRMjS3JhwFeL0n0LrPem9kdpba0bbS8QTUgUU
+https://stream.zeno.fm/wmy36wru1uhvv
 #EXTINF:-1,Radio paz FM
 https://sonicpanel.oficialserver.com/8260/stream
 #EXTINF:-1,Rádio Peão Gospel
@@ -3481,6 +3529,8 @@ https://radiosnet.site/stream/radiopeaogospel
 https://radiosnet.site/stream/radioperfeitaadoracao
 #EXTINF:-1,Rádio Perfeito Louvor
 https://stream-176.surfernetwork.com/n06x4tsmtuhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJuMDZ4NHRzbXR1aHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkkycWVGTU9tUjUyaEVWTHo1alpJOGciLCJpYXQiOjE3OTczNDI2ODgsImV4cCI6MTc5NzM0Mjc0OH0.IUnOwe39hp2BpdDAtyw4wCJSQk1fX5aMA1UKmvi_asc
+#EXTINF:-1,Rádio Pérola
+https://stream.gamestec.com.br/8004/stream
 #EXTINF:-1,Rádio Pérola do Salgado
 https://9603.brasilstream.com.br/stream
 #EXTINF:-1,Rádio Pérola Gospel
@@ -3511,10 +3561,14 @@ https://stream.zeno.fm/yq0gsx8f9x8uv
 http://r11.ciclano.io:9038/stream
 #EXTINF:-1,Rádio Planta Mídia Fm
 https://srv.soundstream.com.br/listen/plantamidia/live
+#EXTINF:-1,Rádio Play Mix FM
+https://tgaurl.com.br/playmixfm
 #EXTINF:-1,Rádio Play Regional
 https://player.colossocast.com.br/proxy/7738
 #EXTINF:-1,Rádio Play Rock
 https://stm1.stmsrv.com:8276/stream
+#EXTINF:-1,Rádio Play Sertão
+https://stm1.voxpainel.com.br:7322/stream
 #EXTINF:-1,Rádio Plenitude Cantares
 https://stm2.radioipbr.com.br:7046/live
 #EXTINF:-1,Rádio Plenitude Rede do Bem
@@ -3525,6 +3579,8 @@ https://player.alphanetdigital.com.br/proxy/9834/stream/1
 https://stm22.painelcast.com:6814/stream
 #EXTINF:-1,Rádio Plus Rock
 https://stm22.painelcast.com:6898/stream
+#EXTINF:-1,Rádio Poema
+https://ice.fabricahost.com.br/radiopoema
 #EXTINF:-1,Rádio Pombal FM
 https://5a2b083e9f360.streamlock.net/pombalfmhd/pombalfmhd.stream/playlist.m3u8
 #EXTINF:-1,Rádio Pombal FM
@@ -3557,8 +3613,6 @@ https://stm5.voxhd.com.br:9726/
 https://srv.andradedeveloper.net/listen/potenciatotal/radio.mp3
 #EXTINF:-1,Rádio Povo
 https://player.transmissaodigital.com/proxy/7316
-#EXTINF:-1,Radio Power Strike
-https://cast1.my-control-panel.com/proxy/fernando/stream
 #EXTINF:-1,Rádio Pracuúba Gospel
 https://radiosnet.site/stream/radiopracuubagospel
 #EXTINF:-1,Radio Prata FM
@@ -3583,8 +3637,8 @@ https://stm14.xcast.com.br:10110/;?1771935594982
 https://srv3.soundstream.com.br/listen/promessa/radio.mp3
 #EXTINF:-1,Radio Prosa
 https://player.voxhd.com.br/proxy/7678
-#EXTINF:-1,Rádio PT
-https://s39.maxcast.com.br:8072/live
+#EXTINF:-1,Radio Putzgrila
+https://stream.ouveai.com.br/proxy/putzgrila?mp=/stream
 #EXTINF:-1,Rádio Q FM 97.9 MHz 9 (Viçosa - MG)
 http://wz6.dnip.com.br/lfm979/lfm979.stream/playlist.m3u8
 #EXTINF:-1,RÁDIO QUARTA ROCK / SIAPOPMUSIC
@@ -3595,8 +3649,6 @@ https://s30.maxcast.com.br:8046/live
 https://stm2.srvif.com:8328/stream
 #EXTINF:-1,Rádio Rainha FM
 http://143.208.11.100:8874/l/stream/1/Title1
-#EXTINF:-1,Radio Raio de Luz
-https://f100.fabricahost.com.br/raiodeluzfm?f=1797358296N01M9XEE7SF98HRKF6A0MKYHYPP&tid=01M9XEE7SFEPS335NXC1MQ4SJ6
 #EXTINF:-1,Rádio Raiz
 https://stm3.srvif.com:7478/
 #EXTINF:-1,Rádio Raízes
@@ -3629,6 +3681,8 @@ https://ssl.zoeweb.net/proxy/recifefm?mp=%2Fstream
 https://sonicpanel.oficialserver.com/8252/stream
 #EXTINF:-1,Rádio Recôncavo FM
 https://sc4s.cdn.upx.com:8210/stream
+#EXTINF:-1,Rádio Record 77,1 FM
+https://station.azrmcsoftbroadcast.com.br/hls/radiorecordfm/live.m3u8
 #EXTINF:-1,Rádio Record 77,1 FM
 https://stm10.voxhd.com.br:9702/stream
 #EXTINF:-1,Rádio Rede 3.16
@@ -3709,14 +3763,12 @@ https://player.srvsh.com.br/proxy/6774
 http://stm5.voxtreaming.com.br:6766/
 #EXTINF:-1,Rádio Rondonopolis FM
 https://sonicpanel.oficialserver.com/8094/stream
-#EXTINF:-1,Rádio Roquette Pinto
-https://radio.saopaulo01.com.br/8300/stream/
 #EXTINF:-1,Radio roraima
 https://sonicpanel.oficialserver.com/8326/stream
 #EXTINF:-1,Rádio Roraima
 https://stm1.srvif.com:7704/
 #EXTINF:-1,Rádio Roscka
-https://stream-177.surfernetwork.com/5q2y4036mfhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1cTJ5NDAzNm1maHZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjJqb0xmVE03U05PcElSUW5BQUtXR1EiLCJpYXQiOjE3OTcyMDQ0MTYsImV4cCI6MTc5NzIwNDQ3Nn0.DrvSymYTX-GV8q291tMGSrV4BLWFaoDk2l-S30A1ijM
+https://stream.zeno.fm/5q2y4036mfhvv
 #EXTINF:-1,Rádio RS HITS
 https://streaming.fox.srv.br/stream/8186
 #EXTINF:-1,Rádio Rural
@@ -3726,9 +3778,7 @@ https://live9.livemus.com.br:27802/stream?1732977845423
 #EXTINF:-1,Rádio Rural FM Web
 https://stream-179.surfernetwork.com/1hhbxykzxjuvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIxaGhieHlrenhqdXZ2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikt3RTJCYUtPVDBtRjlBclhKejhLdVEiLCJpYXQiOjE3OTczNTUxOTUsImV4cCI6MTc5NzM1NTI1NX0.U-zPIUijDtukObEv5Hq1J6N_ZmmS3468-Hg1S5mfJls
 #EXTINF:-1,Rádio Rv Pra Jesus
-https://stream-177.surfernetwork.com/8vefy681pbruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI4dmVmeTY4MXBicnV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InViT2lxRDRuU1EtUzc3V3FZZzZtRlEiLCJpYXQiOjE3OTcyMjE0ODMsImV4cCI6MTc5NzIyMTU0M30.Feg3Dcr3IN7sjKD0YXvrM8yhcUYd18dv_p5oK91upA0
-#EXTINF:-1,Radio S D S
-https://radio.serradosul.com.br/listen/serra_do_sul_/live
+https://stream.zeno.fm/8vefy681pbruv
 #EXTINF:-1,RÁDIO S.H.O
 https://sv11.hdradios.net:8092/steam
 #EXTINF:-1,Rádio Sabiá FM 92.1 Coité
@@ -3741,8 +3791,6 @@ https://sc4s.cdn.upx.com:10369/stream
 https://radio01.kingcast.com.br:7160/stream
 #EXTINF:-1,Rádio Santa Cruz
 https://8096.brasilstream.com.br/stream
-#EXTINF:-1,Rádio Santa Cruz 550 AM
-https://cast.youngtech.radio.br/listen/santa_cruz/radio
 #EXTINF:-1,Rádio Santa Fé do Sul
 http://stm12.painelcast.com:7480/
 #EXTINF:-1,Rádio Santo Amaro FM
@@ -3799,6 +3847,8 @@ http://08.stmip.net:8012/stream
 https://stream1.svrdedicado.org:7090/stream
 #EXTINF:-1,Rádio Serra da Mesa FM 105.1
 https://cast-control.com.br/8002/stream
+#EXTINF:-1,Radio Serra do Ramalho
+https://on.sucesso.fm/live
 #EXTINF:-1,Rádio Serra Gospel
 https://radiosnet.site/stream/radioserragospel
 #EXTINF:-1,Rádio Sertaneja 
@@ -3985,8 +4035,6 @@ https://usa3.fastcast4u.com/proxy/atos420engl?mp=/1
 https://usa3.fastcast4u.com/proxy/teomidiainstr?mp=/1
 #EXTINF:-1,Rádio Teresópolis Rio de Janeiro
 http://cast3.hoost.com.br:8096/stream
-#EXTINF:-1,Radio Terra 105.1
-https://cast.youngtech.radio.br/radio/8680/radio
 #EXTINF:-1,Radio Terra 1330
 https://cloud1.cdnseguro.com:16020/stream
 #EXTINF:-1,Rádio Terra 98.5 FM
@@ -4053,8 +4101,6 @@ https://shout25.crossradio.com.br:18014/stream
 https://servidor22.brlogic.com:7076/live
 #EXTINF:-1,Rádio Trombetas
 https://live10.livemus.com.br:27548/stream
-#EXTINF:-1,Radio Tropical 103.7 FM
-https://f108.fabricahost.com.br/radiotropicalvix?f=1797330079N01M9WKH3M20A1R6XV8AA6TN24S&tid=01M9WKH3M2V2FP2S0DP3EN4854
 #EXTINF:-1,Rádio Tropical FM 94.7 MHz (Barbacena - MG)
 https://servidor37-5.brlogic.com:8044/live?source=website
 #EXTINF:-1,Radio Tropical Fm 98,7
@@ -4080,7 +4126,7 @@ https://stream2.svrdedicado.org:7186/stream
 #EXTINF:-1,Rádio Ubatuba Surf 
 https://servidor18-2.brlogic.com:7544/live?source=website
 #EXTINF:-1,Radio UENF
-https://stream-177.surfernetwork.com/pfsm8zen0lguv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwZnNtOHplbjBsZ3V2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InhXb2tPSHI1U3p5cDhfUThyXzR0akEiLCJpYXQiOjE3OTcyMDI0OTEsImV4cCI6MTc5NzIwMjU1MX0.F8zq0c08x9thBJfm3TD88xF-tK4iecTuh31PboCzgqU&1740248741087
+https://stream-172.zeno.fm/pfsm8zen0lguv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwZnNtOHplbjBsZ3V2IiwiaG9zdCI6InN0cmVhbS0xNzIuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlM1R0dLaktPVFh5cHdkSzRTd1NtSnciLCJpYXQiOjE3NDAyNDg3NDEsImV4cCI6MTc0MDI0ODgwMX0.zRlAJC0hMSi3Kk3NDNBt-XgwR29XnagIU6WYqFLfJi0&1740248741087
 #EXTINF:-1,Rádio UERJ
 https://servidor22-3.brlogic.com:7404/live
 #EXTINF:-1,Radio UFAL
@@ -4145,18 +4191,14 @@ https://live.paineldj.com.br/proxy/venturafm?mp=%2Fstream
 https://radioverbodivino.com.br/radio.mp3
 #EXTINF:-1,Rádio Verbo Divino (sinal leve)
 https://radioverbodivino.com.br/leve.mp3
+#EXTINF:-1,Rádio Verdade Brasil
+https://radio.radioverdadebrasil.com/listen/radio_verdade_brasil_/radio.mp3
 #EXTINF:-1,Rádio Verdade Gospel
 https://radiosnet.site/stream/radioverdadegospel
-#EXTINF:-1,Rádio Verde Oliva - Brasília
-https://f108.fabricahost.com.br/verdeolivabsb?f=1797344050N01M9X0VFG84XBMANS3425HRC6V&tid=01M9X0VFG8QWRMHTPJ823T76PC
-#EXTINF:-1,Rádio Verde Oliva - Brasília (98.7 FM)
-https://f108.fabricahost.com.br/verdeolivabsb?f=1797332047N01M9WND5T1XBPACG29C6XXHW1Q&tid=01M9WND5T15ZKSF32TP6FC0HSJ
 #EXTINF:-1,Rádio Verde Oliva - Manaus (98.3 FM)
 https://ice.fabricahost.com.br/verdeolivama
 #EXTINF:-1,Rádio Verde Oliva - Resende
 https://ice.fabricahost.com.br/verdeolivaresende
-#EXTINF:-1,Rádio Verde Oliva - Três Corações
-https://f108.fabricahost.com.br/verdeoliva3cor?f=1797328906N01M9WJDADB2327DX92GAY19N1V&tid=01M9WJDADBA7HB8YKJYA53QR8A
 #EXTINF:-1,Radio Verde Vida
 https://srv.radioverdevida.com.br/listen/rvv/normal
 #EXTINF:-1,Rádio Verdes Campos FM
@@ -4191,8 +4233,6 @@ https://stream.zeno.fm/qk6xzutve48uv
 https://servidor37.brlogic.com:8124/live?type=.mp3
 #EXTINF:-1,Rádio Vinha FM 91,9
 http://streaming.vinhafm.com.br/stream
-#EXTINF:-1,Rádio Viola FM 98.1
-https://f108.fabricahost.com.br/violafm?f=1797365615N01M9XNDK9ERMPJ4R7975P57Y5Q&tid=01M9XNDK9EKBEH4Y54PVF3BANH
 #EXTINF:-1,Rádio Virgo Net
 https://cast.mgtradio.net/radio/8020/radio.aac
 #EXTINF:-1,Rádio Visão Gospel
@@ -4242,7 +4282,7 @@ https://stream1.svrdedicado.org/8068/stream
 #EXTINF:-1,Rádio Web Infinito 8
 https://s37.maxcast.com.br:8042/live?1771880828083
 #EXTINF:-1,RÁDIO WEB LUNA 
-https://stream-178.surfernetwork.com/1qxe7gsah0hvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIxcXhlN2dzYWgwaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImNad2l6ZU1SUVl1a21VbTE0MXJSTXciLCJpYXQiOjE3OTcxOTgxNzcsImV4cCI6MTc5NzE5ODIzN30.CuFjtsKUzI_SDiN5Ftl_TXM4dpvkrqaRTflb4M9ipls
+https://stream.zeno.fm/1qxe7gsah0hvv
 #EXTINF:-1,RÀDIO WEB MATA LIMPA FM
 https://stream3.svrdedicado.org/8202/stream
 #EXTINF:-1,Rádio Web Meio dia com Cristo
@@ -4252,7 +4292,7 @@ https://paineldj.com.br:20081/stream
 #EXTINF:-1,Rádio Web Mimev
 https://r6.ciclano.io/proxy/mimevfel/stream/?type=http&nocache=%2Fproxy%2Fmimevfel%2Fstream
 #EXTINF:-1,Rádio Web MiX
-https://stream-178.surfernetwork.com/96s2sckgewzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5NnMyc2NrZ2V3enV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkdaMUNiQzBHUlAtVmpXUW1xYTV3U3ciLCJpYXQiOjE3OTcyMTA0MDksImV4cCI6MTc5NzIxMDQ2OX0.rrvBXC6pnje-fSm9L28R6KfQGeg8_A-U2vspxfwYZMg
+https://stream.zeno.fm/96s2sckgewzuv
 #EXTINF:-1,Rádio Web Moda e Viola
 https://live9.livemus.com.br:27068/stream
 #EXTINF:-1,Radio web Nas Ondas do Saber
@@ -4323,12 +4363,16 @@ https://player.transmissaodigital.com/proxy/7434/
 https://hts03.brascast.com:9000/live
 #EXTINF:-1,RDR FM
 https://ice.fabricahost.com.br/rdrparanavai
+#EXTINF:-1,RDW Rádio Web
+https://radiowebzonasulpoa.duckdns.org/listen/webradiozonasulpoa/radio.mp3
 #EXTINF:-1,RECIFE FM
 http://zoeweb.net:8046/;
 #EXTINF:-1,Rede 3.16
 https://servidor21.brlogic.com:7976/live?1661877997950
+#EXTINF:-1,Rede aleluia 100,3 FM Maceió
+https://station.azrmcsoftbroadcast.com.br/listen/radio_alagoas/Alagoas
 #EXTINF:-1,rede Aleluia fm 10
-https://stream-175.surfernetwork.com/yo8kfovttoatv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5bzhrZm92dHRvYXR2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InMycTVzbEtoUUFLYWdDd184Sy1PaEEiLCJpYXQiOjE3OTcyMTQ4MTgsImV4cCI6MTc5NzIxNDg3OH0.rhQL9cBxyTPWsBKWitem7Qk3-gG_aQZE8zDGO7HABS4
+https://stream.zeno.fm/yo8kfovttoatv
 #EXTINF:-1,Rede Alfa Abc
 https://player.voxhd.com.br/proxy/7208
 #EXTINF:-1,Rede Blast
@@ -4377,6 +4421,8 @@ https://rfibrasil64k.ice.infomaniak.ch/rfibrasil-64k.mp3
 https://playerservices.streamtheworld.com/api/livestream-redirect/RIOFM_S01AAC_SC
 #EXTINF:-1,Rio Pontal FM 99.1
 https://9876.brasilstream.com.br/stream
+#EXTINF:-1,Rio Sul Radio
+https://stream.riosulradio.com/
 #EXTINF:-1,Ritmo Gospel
 https://radiosnet.site/stream/radioritmogospel
 #EXTINF:-1,RJ FM
@@ -4431,8 +4477,6 @@ https://srv3.braudio.com.br/7354
 https://serrabrancafm.jmvstream.com/stream](https://serrabrancafm.jmvstream.com/stream)
 #EXTINF:-1,Serra FM 106,5 Rio Verde de MT
 https://rvn01.painelstream.net:9276/stream
-#EXTINF:-1,Serra Verde FM
-http://40.160.24.87:10650/stream
 #EXTINF:-1,Serrana FM 91,3 Nioaque
 https://rvn01.painelstream.net:9278/stream
 #EXTINF:-1,Sertaneja 106.7
@@ -4458,7 +4502,7 @@ https://stream.zeno.fm/hwgnx4m4b48uv
 #EXTINF:-1,Sintoniza Rock
 https://s04.maxcast.com.br:8930/autodj
 #EXTINF:-1,SM Brasil
-http://stream-179.surfernetwork.com/xt4tf9zsxeruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4dDR0Zjl6c3hlcnV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjNGd3N4cnF6UXpHVXVUdWhxYzFRM3ciLCJpYXQiOjE3OTcyMDQ1ODksImV4cCI6MTc5NzIwNDY0OX0.Sj-6V_Dd1FT0GK9qamBNc1yj0LxXcBKLvSYnWr-4Jps
+http://stream.zeno.fm/xt4tf9zsxeruv
 #EXTINF:-1,Smooth Jazz Brasil
 https://sc4s.cdn.upx.com:8176/stream
 #EXTINF:-1,Smooth Jazz Lounge
@@ -4495,8 +4539,6 @@ https://stream.zeno.fm/fc7w1wgg0xquv
 https://casthttps1.suaradionanet.net/10318/stream
 #EXTINF:-1,Sonora webradio
 https://stream.zeno.fm/023qsahrr0hvv
-#EXTINF:-1,Sound Radio
-https://server13.srvsh.com.br:7056/stream
 #EXTINF:-1,Souto Pagode
 https://centova5.transmissaodigital.com:20027/;
 #EXTINF:-1,SP RIO+
@@ -4547,8 +4589,6 @@ https://s03.svrdedicado.org:6858/stream
 https://ice.fabricahost.com.br/superjovemfm
 #EXTINF:-1,Super Mix Gospel
 https://stream.zenolive.com/3xge6g7hhbruv
-#EXTINF:-1,Super Najuá
-https://f108.fabricahost.com.br/supernajua?f=1797343097N01M9WZYCDYGQG58ETJHDPCG2FG&tid=01M9WZYCDYKJV60EH9QWY4M35Z
 #EXTINF:-1,Super Pop Gospel
 https://radiosnet.site/stream/radiosuperpopgospel
 #EXTINF:-1,Super Rádio Colombo
@@ -4573,14 +4613,12 @@ https://stm2.xcast.com.br:7524/stream
 https://s16.maxcast.com.br:8918/live?id=234457934046
 #EXTINF:-1,Techno Vibe Fm
 https://stream.zeno.fm/mnptc3djbrzuv
-#EXTINF:-1,Tempo FM 103.9
-https://radio.webfrequencia.com.br:8110/tempofm
 #EXTINF:-1,Teodoro sampaio SP
 https://streaming.ebamix.com.br/listen/ebamix/radio.mp3?1770041585088
-#EXTINF:-1,Ternura FM
-https://f100.fabricahost.com.br/ternurafm?f=1797337899N01M9WTZR9N8DTJJW05SH8Z4S6T&tid=01M9WTZR9N3CX0052VP3PBHVEW
 #EXTINF:-1,Terra FM
 https://streaming.fox.srv.br:8066/;type=mp3
+#EXTINF:-1,Terra FM - 947
+https://ice.fabricahost.com.br/terrafm94
 #EXTINF:-1,The Blue Radio
 https://servidor29-5.brlogic.com:8270/live?source=app_pwa
 #EXTINF:-1,The Brother´s FM
@@ -4672,7 +4710,7 @@ https://stream.zeno.fm/g4kkfwcegcptv
 #EXTINF:-1,ÚNICA - Gospel Music
 https://stm8.painelcast.com:7024/stream
 #EXTINF:-1,ÚNICA - Gospel Music
-https://stream-177.surfernetwork.com/dw99giyhtnauv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkdzk5Z2l5aHRuYXV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im93U1ZJS09hU1FxbFMwM2o3RkNZenciLCJpYXQiOjE3OTcyMTQ5NjUsImV4cCI6MTc5NzIxNTAyNX0.Hs7tv_aKfft-MeuLmoOIkEbbpdrKSbg-w0w_kA0gN7U
+https://stream.zeno.fm/dw99giyhtnauv
 #EXTINF:-1,Unica FM - Paracatu MG  92.5 FM
 https://live-audio.unicanoar.com/live
 #EXTINF:-1,Uniderp FM
@@ -4695,5 +4733,3 @@ http://s26.maxcast.com.br:8280/live
 https://stm3.srvif.com:7726/stream
 #EXTINF:-1,Unlimited80s Brasil
 https://live.streamthe.world/unlimited80s-br
-#EXTINF:-1,Unoesc FM
-https://cast.youngtech.radio.br/listen/unoesc1067fm/radio

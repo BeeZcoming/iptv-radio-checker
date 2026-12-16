@@ -1,8 +1,6 @@
 #EXTM3U
 #EXTINF:-1,102
 http://media.login.in.th:1100/
-#EXTINF:-1,104 Green Fm
-https://radio14.plathong.net/7072/stream.mp3
 #EXTINF:-1,106 Family News Radio
 https://radio11.plathong.net/7138/;stream.mp3
 #EXTINF:-1,106 Yes radio
@@ -11,10 +9,14 @@ https://4096.radio2.thzhost.com/;stream
 http://112.121.151.133:8147/live
 #EXTINF:-1,8090 Music
 https://8090music.duckdns.org/listen/8090_music/radio.mp3
+#EXTINF:-1,88 nice peak
+http://rcp2.plathong.net:9924/
 #EXTINF:-1,88.5 MHz. Voice of Navy 
 http://rcp.plathong.net:7346/;?type=http&nocache=283
 #EXTINF:-1,89.75 Radio Trip
 http://media.login.in.th:1150/
+#EXTINF:-1,90.5 Delight
+https://cdn-th2.livestreaming.in.th/shoutcast/8895
 #EXTINF:-1,90.5 Smart News มิติข่าว
 http://live3.smartbomb.co.th:8624/;stream.mp3
 #EXTINF:-1,91.5 FM Panzer Radio Station
@@ -118,7 +120,7 @@ https://pakeefm.org/stream/300006/
 #EXTINF:-1,Looktung Eingdoi
 https://inter.lannaradio.com/radio/8000/radio.mp3
 #EXTINF:-1,Looktung Eingdoi
-https://inter.lannaradio.com/radio/8000/radio.mp3
+https://radio.garden/api/ara/content/listen/8n_MZrpC/channel.mp3
 #EXTINF:-1,Looktung Eingdoi Station เพลงลูกทุ่ง เพื่อชีวิต
 https://inter.lannaradio.com/radio/8000/radio.aac
 #EXTINF:-1,Love Radio 93 FM
@@ -127,6 +129,8 @@ https://media.onair.one:8090/onair
 http://radio1.comgig.com:4096/stream.m4a
 #EXTINF:-1,MCOT Chumphon (Amphoe Lang Suan) FM 104.75
 https://lb-media.mcot.net/RegionRadio/ChumphonLangsuan.stream_aac/playlist.m3u8
+#EXTINF:-1,MCOT Loei FM 100.00
+https://lb-media.mcot.net/RegionRadio/Loei.stream_aac/playlist.m3u8
 #EXTINF:-1,MET 107
 https://play-fm107.mcot.net/fm107/fm107.m3u8
 #EXTINF:-1,MjuRadio FM 95.50 MHz
@@ -134,7 +138,7 @@ https://hp2.hostpleng.cloud/9000/stream
 #EXTINF:-1,Mommaemradio
 http://112.121.150.133:9386/autodj
 #EXTINF:-1,Mommaemradio
-http://112.121.150.133:9386/autodj
+https://radio.garden/api/ara/content/listen/JQQSk8M9/channel.mp3?r=1&1722272627481
 #EXTINF:-1,MUN Forward 103
 https://cdn-th2.livestreaming.in.th/shoutcast/8730
 #EXTINF:-1,MUN Forward Xtra 88
@@ -165,6 +169,8 @@ https://4118.radio4.thzhost.com/
 http://radio1.serverradio.net:8592/;?type=http
 #EXTINF:-1,Radio BTR
 https://cp11.serverse.com/proxy/radiohappyplus?mp=%2Fstream&1697437438930=
+#EXTINF:-1,Radio Red Phuket
+https://stream.chiliradio.app/radiored
 #EXTINF:-1,Radio Samui Online
 https://stream.mixadance.fm/radiosamui
 #EXTINF:-1,Radio Trip Phuket 89.75

@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1,*KISS FM RS*
 https://stream.zeno.fm/v148h04dztzuv
+#EXTINF:-1,021 caffe
+https://centova.dukahosting.com/proxy/021kafe/stream
 #EXTINF:-1,Active Radio Bečej
 http://active96-naxinacional.streaming.rs:8555/
 #EXTINF:-1,Ami Naxi Radio Kikinda
@@ -52,7 +54,7 @@ https://stream.iradio.pro/proxy/densomaniak?mp=/stream
 #EXTINF:-1,Dharmar Goa
 https://radio.mugadavanje.rs/listen/dharmar_goa/dharmar
 #EXTINF:-1,Diktátor Rocker Rádió
-https://stream-178.surfernetwork.com/m22tsf1oehtuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtMjJ0c2Yxb2VodHV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImV3TjZvTUJwUW5tNGxsTWRBSTRzUUEiLCJpYXQiOjE3OTcyMTgzNTAsImV4cCI6MTc5NzIxODQxMH0.gspKz6IafClVw3s2KXMxjN3BfdTl1hV96iivAv2aBoI
+https://stream.zeno.fm/m22tsf1oehtuv
 #EXTINF:-1,dj canic radio
 https://stream.zeno.fm/5xbihv8cky7tv
 #EXTINF:-1,Domus Radio
@@ -125,6 +127,8 @@ https://streaming.tdiradio.com/lollipop.mp3
 https://s1.skeletor.rs/lotel
 #EXTINF:-1,LovaLova radio
 https://stream.iradio.pro/proxy/lovalovaradio?mp=%2Fstream
+#EXTINF:-1,Luna Radio
+https://eu10.fastcast4u.com:6110/stream/7/
 #EXTINF:-1,Lux Naxi Radio
 http://lux-naxinacional.streaming.rs:8605/
 #EXTINF:-1,Lux Radio
@@ -311,10 +315,20 @@ https://prvionairuzice-masterasfm.radioca.st/stream
 https://e20.yesstreaming.net:6148/stream
 #EXTINF:-1,Puls
 http://stream.iradio.pro:8074/;*.mp3
+#EXTINF:-1,Pumpaj Radio
+https://stream.pumpaj.info/listen/pumpaj_radio/radio.mp3
 #EXTINF:-1,Pyramid Radio
 https://a5.asurahosting.com:7540/radio.mp3
+#EXTINF:-1,Radio 012
+http://144.76.219.22:8762/;
 #EXTINF:-1,Radio 021
 https://radio.dukahosting.com/8006/stream
+#EXTINF:-1,Radio 021 100% domaće
+https://centova.dukahosting.com/proxy/021domaca/stream
+#EXTINF:-1,Radio 021 Disco & Funk
+https://centova.dukahosting.com/proxy/021disco/stream
+#EXTINF:-1,Radio 021 Rock
+https://centova.dukahosting.com/proxy/rock/stream
 #EXTINF:-1,Radio 3
 http://radio3-128.streaming.rs:9200/
 #EXTINF:-1,Radio 3 LIVE
@@ -481,8 +495,12 @@ https://s1.skeletor.rs/podrinje
 http://s1.skeletor.rs:8000/podrinje
 #EXTINF:-1,Radio Požega 94.7
 https://radio.dukahosting.com:7033/
+#EXTINF:-1,Radio Prijepolje
+https://cmr-hosting.com/9530/stream
 #EXTINF:-1,Radio Razbibriga
 http://213.239.205.210:8001/stream
+#EXTINF:-1,Radio Ritam Srca
+https://s4.radio.co/s0f65dad2d/listen
 #EXTINF:-1,Radio Ruf
 http://77.46.153.156:8000/;
 #EXTINF:-1,Radio S
@@ -633,6 +651,8 @@ https://media.srb-streaming.com/stream/radio-sumadinac-juzni
 https://media.srb-streaming.com/stream/radio-sumadinac-krajiska
 #EXTINF:-1,Radio Šumadinac Narodna
 https://media.srb-streaming.com/stream/radio-sumadinac-narodna
+#EXTINF:-1,Radio Sunset
+http://cmr-hosting.com:8425/stream
 #EXTINF:-1,Radio Tavor
 http://radio.eparhijabacka.info:8000/RadioTavor
 #EXTINF:-1,Radio TRI
@@ -654,7 +674,7 @@ https://live.rtvvrnjackabanja.com/rvb.mp3
 #EXTINF:-1,Radio Zelengrad - Milwaukee - USA
 http://usa5.fastcast4u.com:16276/;stream.nsv
 #EXTINF:-1,RADIO.D59B
-http://n11.radiojar.com/gn6dqzhf9mzuv
+http://n09.radiojar.com/gn6dqzhf9mzuv
 #EXTINF:-1,Red radio Beograd
 https://stream.redradio.rs/sid=1
 #EXTINF:-1,Resavski radio

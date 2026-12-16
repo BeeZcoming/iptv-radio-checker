@@ -8,7 +8,7 @@ http://1000-electronic-dance-music.stream.laut.fm/1000-electronic-dance-music
 #EXTINF:-1,111
 https://oe1dd.mdn.ors.at/out/u/oe1dd/manifest.m3u8
 #EXTINF:-1,4400 Ironcity
-https://4400-ironcity.stream.laut.fm/4400-ironcity?uuid=4328fcb7-6e28-6d21-4b62-b08658ec5b8b&t302=2026-12-14_00-08-12
+https://stream.laut.fm/4400-ironcity
 #EXTINF:-1,60er70er MEGAMIX
 https://web.radio.antennevorarlberg.at/mm-60er70ermegamix
 #EXTINF:-1,80er-Zone
@@ -42,7 +42,7 @@ http://live.antenne.at/ost
 #EXTINF:-1,Antenne Kärnten Sunrise
 http://live.antenne.at/sun
 #EXTINF:-1,Antenne Klagenfurt
-https://antenne-klagenfurt.stream.laut.fm/antenne-klagenfurt?uuid=53aa4be1-bfa6-6dd6-de18-e232445626a2&t302=2026-12-13_22-33-08
+https://stream.laut.fm/antenne-klagenfurt
 #EXTINF:-1,Antenne Niederösterreich
 https://antenne-niederoesterreich.stream.laut.fm/antenne-niederoesterreich?t302=2026-12-15_17-20-35&uuid=430e60ed-47e7-2240-1e85-2996590791ea
 #EXTINF:-1,Antenne Passau Austria
@@ -208,7 +208,7 @@ https://radio.digitalhandwerk.rocks/hls/live.m3u8
 #EXTINF:-1,Diks Дикс
 http://strm112.1.fm/acpl_mobile_mp3
 #EXTINF:-1,DJ Ronny Be GooD
-https://djronnybegood.stream.laut.fm/djronnybegood?t302=2026-12-13_20-19-06&uuid=9317c255-ef9e-e1e1-f75e-800fdbc57035
+https://stream.laut.fm/djronnybegood
 #EXTINF:-1,DJTOMY
 https://djtomy.stream.laut.fm/djtomy
 #EXTINF:-1,DMusic Radio
@@ -507,8 +507,6 @@ http://orf-live.ors-shoutcast.at/tir-q1a
 http://orf-live.ors-shoutcast.at/tir-q2a
 #EXTINF:-1,Österreich Radio
 https://oesterreichradio.stream.laut.fm/oesterreichradio
-#EXTINF:-1,ÖsterreichRadio
-http://oesterreichradio.stream.laut.fm/oesterreichradio?t302=2026-12-14_05-23-21&uuid=d8d84879-76a9-32a3-6719-99c2a9da03dc
 #EXTINF:-1,Penny FM
 https://listen.radiomax.technology/penny-italy
 #EXTINF:-1,Peters Plattenthek
@@ -547,6 +545,8 @@ https://frontend.streams.arabella.at/arabella-wien
 https://frontend.streams.arabella.at/arabella-oberoesterreich?aggregator=tunein
 #EXTINF:-1,Radio Austria
 https://frontend.streamonkey.net/radioaustria-live
+#EXTINF:-1,Radio B138
+https://webstream.radiob138.at/
 #EXTINF:-1,Radio B138
 https://73713.streamerr.co:8443/main?.mp3
 #EXTINF:-1,Radio Balkan EU
@@ -739,6 +739,8 @@ https://s1.bcmsol.ro/8002/stream
 https://s3.free-shoutcast.com/stream/18202/stream.mp3
 #EXTINF:-1,Schlager Antenne Österreich
 https://edge68.streamonkey.net/antschlager-live
+#EXTINF:-1,Schwendermarkt
+https://laut.fm/schwendermarkt
 #EXTINF:-1,Servus Radio
 https://streams.radio.co/sd1bcd1376/listen
 #EXTINF:-1,Servus Radio
@@ -803,6 +805,8 @@ https://hearthis.at/technolivesets/live/stream.mp3?referer=https%3A%2F%2Fwww.tec
 https://thebestofhiphop.stream.laut.fm/thebestofhiphop
 #EXTINF:-1,the inner circle radio
 https://radio.theinnercircle.at/circle
+#EXTINF:-1,The Maestro Radio – Classical
+https://radio.themaestroradio.com/listen/maestro_classical/radio.mp3
 #EXTINF:-1,Theos Radio Lab Chillout
 https://stream.laut.fm/chillout
 #EXTINF:-1,TimeDance.FM
