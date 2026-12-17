@@ -53,6 +53,8 @@ http://stream.funradio.se:81/live192
 http://lyssna.fnf.nu:8080/gnf102.mp3
 #EXTINF:-1,Göteborgs Närradio 103.1 MHz
 http://lyssna.fnf.nu:8080/gnf103.mp3
+#EXTINF:-1,Göteborgs Närradio 94.9 Mhz
+http://lyssna.fnf.nu:8080/gnf094.mp3
 #EXTINF:-1,Guldkanalen
 https://stream.dbmedia.se/gkMP3
 #EXTINF:-1,Guldkanalen (80-tal)
@@ -323,6 +325,8 @@ http://mediaserv38.live-streams.nl:8107/stream
 https://live1.sr.se/ekotdirekt-aac-320
 #EXTINF:-1,Sveriges Radio - P1
 https://live1.sr.se/p1-aac-320
+#EXTINF:-1,Sveriges Radio - P1
+http://sverigesradio.se/topsy/direkt/srapi/132-hi-aac-http
 #EXTINF:-1,Sveriges Radio - P2 Språk och musik
 https://live1.sr.se/p2sm-aac-320
 #EXTINF:-1,Sveriges Radio - P3
@@ -333,6 +337,8 @@ https://live1.sr.se/dingata-aac-320
 https://live1.sr.se/p4blek-mp3-96
 #EXTINF:-1,Sveriges Radio - P4 Plus
 https://live1.sr.se/p4plus-aac-320
+#EXTINF:-1,Sveriges Radio - P4 Sjuhärad
+https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3
 #EXTINF:-1,Sveriges Radio - P4 Väst
 https://live1.sr.se/p4vast-mp3-96
 #EXTINF:-1,Sveriges Radio P1
@@ -389,5 +395,3 @@ https://radio.tjenamors.se/listen/tjenamors_radio/radio.mp3
 http://stream.ueteknik.se:8000/trucknetradio/
 #EXTINF:-1,True Life in God Radio Swedish
 https://stream.tligradio.org/listen/swedish/radio.mp3
-#EXTINF:-1,Tyresöradion
-https://s5.radio.co/s8ace52d32/listen

@@ -29,8 +29,6 @@ http://stream.anr.dk/anr
 https://live-bauerdk.sharp-stream.com/RP10_premium_96.aac
 #EXTINF:-1,Charlie Classical
 https://ec6.yesstreaming.net:4365/stream
-#EXTINF:-1,Charlie Hit Radio
-https://stream.ocea.dk/radio/b1b81725-203f-4847-88c3-29ad711e8151/95661600-b4b9-438f-a3d3-09e246f5be67/320.mp3
 #EXTINF:-1,Charlie Tourist (Sydvest)
 https://ec6.yesstreaming.net:4385/stream
 #EXTINF:-1,Classic 80s Rock
@@ -251,6 +249,8 @@ https://live-bauerdk.sharp-stream.com/thevoice_dk_mp3
 https://radioserver.dk/gofm
 #EXTINF:-1,GO'NOVA i døgndrift
 https://live-bauerdk.sharp-stream.com/RP21_premium_96.aac
+#EXTINF:-1,Historyradio.org low bandwidth
+https://cast1.asurahosting.com/proxy/historyr/stream.mp3
 #EXTINF:-1,Hits 1 Danmark
 https://hits1-audiomediaradio.radioca.st/hits1?dk=
 #EXTINF:-1,Jazzkanalen
@@ -369,8 +369,6 @@ https://live-bauerdk.sharp-stream.com/radio100-premium_96.aac
 https://stream.radio10fm.dk/stream
 #EXTINF:-1,Radio 40plus
 http://stream.radiosolutions.dk/radio40plus
-#EXTINF:-1,Radio 7 Ravensburg
-https://streams.radio7.de/rv/mp3-192/web/
 #EXTINF:-1,Radio ABC
 http://netradio.radioabc.dk/
 #EXTINF:-1,Radio ABC
@@ -455,6 +453,8 @@ http://87.104.40.139:88/broadwave.mp3
 http://stream.wlmm.dk/oestfmmp3
 #EXTINF:-1,Radio Øst FM
 https://stream.probroadcast.dk/oestfmmp3
+#EXTINF:-1,Radio Østsjælland Rollo
+http://stream.radiosolutions.dk/rollo
 #EXTINF:-1,Radio Panini
 https://radi-panini.radiocult.fm/stream
 #EXTINF:-1,Radio Playback
@@ -553,7 +553,3 @@ http://live-bauerdk.sharp-stream.com/voice128.mp3
 https://live-bauerdk.sharp-stream.com/RP36_premium_96.aac
 #EXTINF:-1,TNT Radio
 https://usa18.fastcast4u.com/proxy/tanderse2?mp=%2F1
-#EXTINF:-1,UCB
-https://s2.radio.co/s6f04f551c/listen
-#EXTINF:-1,UMLANDO Radio
-https://a2.asurahosting.com:6520/radio.mp3

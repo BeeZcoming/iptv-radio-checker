@@ -169,20 +169,30 @@ http://stream.hkr.hr:8000/hkr.mp3
 https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM1.mp3
 #EXTINF:-1,HRT - HR3
 https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM3.mp3
+#EXTINF:-1,HRT Drugi program
+https://25453.live.streamtheworld.com/PROGRAM2AAC.aac
+#EXTINF:-1,HRT Glas Hrvatske
+http://25693.live.streamtheworld.com/VOICEOFCROATIAAAC_SC
 #EXTINF:-1,HRT HR 1 - Prvi program
 http://27913.live.streamtheworld.com/PROGRAM1AAC_SC
 #EXTINF:-1,HRT HR 1 - Prvi program
 http://20043.live.streamtheworld.com/PROGRAM1_SC
 #EXTINF:-1,HRT HR 2
 https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM2.mp3
+#EXTINF:-1,HRT HR 2 - Drugi program
+http://25703.live.streamtheworld.com/PROGRAM2AAC_SC
 #EXTINF:-1,HRT HR 3 - Treći program
 http://27783.live.streamtheworld.com/PROGRAM3AAC_SC
+#EXTINF:-1,HRT Radio Dubrovnik
+http://25683.live.streamtheworld.com/DUBROVNIKAAC_SC
 #EXTINF:-1,HRT Radio Knin
 http://28033.live.streamtheworld.com/KNINAAC_SC
 #EXTINF:-1,HRT Radio Osijek
 http://23623.live.streamtheworld.com/OSIJEKAAC_SC
 #EXTINF:-1,HRT Radio Pula
 http://27783.live.streamtheworld.com/PULAAAC_SC
+#EXTINF:-1,HRT Radio Rijeka
+http://25633.live.streamtheworld.com/RIJEKAAAC_SC
 #EXTINF:-1,HRT Radio Sljeme
 http://27913.live.streamtheworld.com/SLJEMEAAC_SC
 #EXTINF:-1,HRT Radio Sljeme (mp3)
@@ -195,6 +205,8 @@ http://27913.live.streamtheworld.com/ZADARAAC_SC
 https://stream.hkr.hr/hkr.mp3
 #EXTINF:-1,Hrvatski radio - Klasik
 http://20103.live.streamtheworld.com/HR_CLASSICS_SC
+#EXTINF:-1,Hrvatski radio - Klasik (HRT)
+http://25633.live.streamtheworld.com/HR_CLASSICSAAC_SC
 #EXTINF:-1,Hrvatski radio - Pop glazba
 http://20103.live.streamtheworld.com/HR_POP_SC
 #EXTINF:-1,Hrvatski radio - Rock
@@ -559,11 +571,3 @@ http://116.202.235.114:8402/
 https://ec2s.crolive.com.hr/tranzistor
 #EXTINF:-1,Trend
 https://stream1.dns69it.com/stream.mp3
-#EXTINF:-1,Tvoj Feel Good radio ! Otvoreni
-https://stream2.otvoreni.hr/otvoreni
-#EXTINF:-1,Ultra Split
-http://c5.hostingcentar.com:8061/;stream/1
-#EXTINF:-1,ULTRA Split
-http://c5.hostingcentar.com:8061/stream
-#EXTINF:-1,ULTRA Split
-http://c5.hostingcentar.com:8061/stream

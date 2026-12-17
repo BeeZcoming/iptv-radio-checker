@@ -95,6 +95,8 @@ http://centauri.shoutca.st:8965/stream.nsv
 https://uksoutha.streaming.broadcast.radio/dancenationradio?1786022890575=
 #EXTINF:-1,Deep House Radio
 https://deephouse-radio.com/api/stream/free
+#EXTINF:-1,Deephouse radio
+http://ec1.everestcast.host:1490/stream?xi1amefeqvksbquhue3jidp6boikushz
 #EXTINF:-1,Downda Road
 https://downdaroad.out.airtime.pro/downdaroad_b
 #EXTINF:-1,Dublin Digital Radio
@@ -369,6 +371,8 @@ http://icecast.rte.ie/radio1
 https://liveaudio.rte.ie/hls-radio/radio1/chunklist.m3u8
 #EXTINF:-1,RTE Radio 1> 
 http://icecast.rte.ie/ieradio1
+#EXTINF:-1,RTÉ Raidio na Gaeltachta
+https://25553.live.streamtheworld.com/RTE_RAIDIO_NA_GAELTACHTA.mp3?tdsdk=rte
 #EXTINF:-1,Scariff Bay Community Radio
 https://s4.radio.co/s87ac5cf5a/listen
 #EXTINF:-1,Shannon Side FM
@@ -415,6 +419,8 @@ http://uk1.streamingpulse.com:7020/stream
 https://streams.radiomast.io/7b61283b-ea0b-49d1-8045-1680591e8558
 #EXTINF:-1,The Zone - Dublin
 https://uk1.internet-radio.com/proxy/thezone/stream
+#EXTINF:-1,Timewarp Ireland
+https://broadcast.shoutstream.co.uk:8052/stream
 #EXTINF:-1,Tipp FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/TIPP_FM.mp3
 #EXTINF:-1,Tipperary Hospital Radio Clonmel
@@ -443,7 +449,3 @@ https://totalcountry.radioca.st/stream
 http://stream.trance.ie:8000/tpmixes
 #EXTINF:-1,TrancePulse Dublin
 https://stream.trance.ie:8443/stream
-#EXTINF:-1,UCBI WORSHIP
-https://stream.btsstream.com/stream/iworship
-#EXTINF:-1,University College Cork
-https://stream.btsstream.com:8060/ucc.mp3

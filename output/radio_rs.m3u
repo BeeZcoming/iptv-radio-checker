@@ -223,8 +223,6 @@ https://naxidigital-latino128ssl.streaming.rs:8232/;stream.nsv
 https://naxidigital-lounge128ssl.streaming.rs:8252/;stream.nsv
 #EXTINF:-1,Naxi Love Radio
 https://naxidigital-love128ssl.streaming.rs:8102/;
-#EXTINF:-1,Naxi M Radio
-http://mradio96-naxinacional.streaming.rs:8550/
 #EXTINF:-1,Naxi MAX
 http://max96-naxinacional.streaming.rs:8530/;stream.nsv
 #EXTINF:-1,Naxi Millennium Radio
@@ -305,6 +303,8 @@ https://stream.playradio.rs:8443/soft.mp3
 https://stream.playradio.rs:8443/urban.mp3
 #EXTINF:-1,Polymia Radio
 https://radio.ndnlmusic.com/stream
+#EXTINF:-1,Potok Radio
+http://51.195.100.203:15895/;
 #EXTINF:-1,ProRadio Srbija
 https://stream.iradio.pro/proxy/proradio?mp=/stream
 #EXTINF:-1,Prvi radio Subotica
@@ -725,7 +725,3 @@ https://tempo.ipradio.rs:9034/
 https://topfm64ssl.streaming.rs:9287/;stream.mp3
 #EXTINF:-1,Torrentech radio
 https://radio.torrentech.org/stream/main
-#EXTINF:-1,UnderGRAND RADIO
-http://stream.zeno.fm/rp1swb5pgzzuv
-#EXTINF:-1,UnderGRAND radio
-https://stream.zeno.fm/rp1swb5pgzzuv

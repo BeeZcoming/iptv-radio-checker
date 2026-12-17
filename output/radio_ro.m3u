@@ -347,6 +347,8 @@ https://stream.zeno.fm/mpmilx1n4yuuv
 https://rocafmadrid.radioca.st/
 #EXTINF:-1,Free FM Rock București
 https://freefmrock.radioca.st/stream
+#EXTINF:-1,Frequency Therapy Radio
+https://radio.sonicpanel.ro:8182/stream
 #EXTINF:-1,FUN Radio Romania
 http://online.webcastradio.ro/fun
 #EXTINF:-1,FunFM
@@ -745,6 +747,8 @@ https://stream.radioboom.ro:8520/radio.mp3
 https://live.radiobrasov.ro/stream.mp3
 #EXTINF:-1,Radio Brașov
 https://live.radiobrasov.ro/stream.mp3?nocache=${Math.random()}
+#EXTINF:-1,Radio Bucovina
+http://live.radiobucovina.ro:8000/
 #EXTINF:-1,Radio Bucuresti FM
 http://89.238.227.6:8032/;stream/1
 #EXTINF:-1,Radio Cafe RO
@@ -1193,6 +1197,8 @@ http://live.radioprob.ro:8888/stream
 https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R3639920_SC
 #EXTINF:-1,Radio Pur & Simplu Crestin
 https://listen.radioking.com/radio/257134/stream/301759
+#EXTINF:-1,Radio Renașterea -Cluj Napoca 91,0 FM
+https://cast1.asurahosting.com/proxy/arhiepis/stream
 #EXTINF:-1,Radio Resita
 https://stream4.srr.ro:8443/radio-resita
 #EXTINF:-1,Radio Resita
@@ -1283,6 +1289,8 @@ https://stream.radiotargujiu.ro/stream
 https://curly-meadow-6f32.cloud-able539.workers.dev/stream
 #EXTINF:-1,radio teatru romînia -Brăila
 https://stream-179.surfernetwork.com/cb4dyqnat4itv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjYjRkeXFuYXQ0aXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikp4VGFnWnh3VGlPYWxMbVhncFVmUUEiLCJpYXQiOjE3OTczNjc1NzksImV4cCI6MTc5NzM2NzYzOX0.5Cuv_cGkaJc3YLIlugjxpL4mjgt0sRA-B4ppaj5zbv8
+#EXTINF:-1,Radio Tequila Dance Romania
+http://dance.radiotequila.ro:7000/;stream.nsv
 #EXTINF:-1,Radio Tequila Manele
 http://live.radiotequila.ro:7000/;
 #EXTINF:-1,Radio Tequila Manele (București)
@@ -1343,6 +1351,8 @@ https://securestreams6.autopo.st:2250/stream
 http://asculta.radioveseliafolclor.com:8232/;
 #EXTINF:-1,Radio Vestea Buna
 http://c34.radioboss.fm:8175/autodj
+#EXTINF:-1,Radio VIP
+http://live1.radiovip.ro:8969/;
 #EXTINF:-1,Radio Viva FM
 https://cloud.radiosonicpanel.ro:10997/
 #EXTINF:-1,Radio Vocea Creștinilor
@@ -1459,8 +1469,6 @@ https://stream4.srr.ro:8443/romania-cultural
 http://stream2.srr.ro:8370/;stream.mp3
 #EXTINF:-1,Romanii Transmit Romanilor
 http://157.90.35.96:8211/stream
-#EXTINF:-1,Romantic Radio
-https://radio-romantic.ro/stream
 #EXTINF:-1,RVE Brașov -94,6 FM (Radio Vocea Evangheliei)
 https://stream.rve-brasov.ro/rvebv.mp3
 #EXTINF:-1,RVE Cluj (Radio Vocea Evangheliei) -Cluj Napoca 88,3 FM
@@ -1579,6 +1587,8 @@ https://stream.zeno.fm/87sktrysmuqtv
 https://stream.zeno.fm/zt84vax7ptzuv
 #EXTINF:-1,Stil România -Radio Stil Dance
 https://dance.radiostill.ro/8166/stream
+#EXTINF:-1,Stil România -Radio Stil Manele
+https://mp3.radiostill.ro:8888/stream
 #EXTINF:-1,Stil România -Radio Stil Popular
 https://popular.radiostill.ro/8176/stream
 #EXTINF:-1,Stres Radio
@@ -1635,10 +1645,14 @@ https://radio.sonicpanel.ro/8212/stream
 http://5.2.208.222:8000/stream
 #EXTINF:-1,Tequila România -Radio 100% RO Romania
 http://romaneasca.radiotequila.ro:8989/
+#EXTINF:-1,Tequila România -Radio Dance
+https://dance.radiotequila.ro/7000/stream
 #EXTINF:-1,Tequila România -Radio Hip-Hop
 http://necenzurat.radiotequila.ro:7000/;
 #EXTINF:-1,Tequila România -Radio Manele
 http://asculta.radiotequila.ro:7000/
+#EXTINF:-1,Tequila România -Radio Manele Romania
+https://colinde.radiotequila.ro/8989/stream
 #EXTINF:-1,Tequila România -Radio Petrecere
 https://petrecere.radiotequila.ro/7000/stream
 #EXTINF:-1,Terra FM
@@ -1695,7 +1709,3 @@ http://live.radiotrapanele.ro:8132/stream
 https://stream.trecator.ro/mp3128kbps
 #EXTINF:-1,Trinitas Radio (București 88.5 FM)
 http://81.196.25.70:8000/;
-#EXTINF:-1,UBB Radio (Universitatea Babeș Bolyai) -Cluj Napoca
-http://stream.radio.ubbcluj.ro:8000/ubb.mp3
-#EXTINF:-1,UMF Craiova - Universitatea de Medicină și Farmacie
-https://sonic2-rbx.cloud-center.ro/8072/stream

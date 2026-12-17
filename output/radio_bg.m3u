@@ -431,8 +431,6 @@ https://s8.yesstreaming.net:17051/autodj
 http://stream.radiok2.bg:8000/rk2
 #EXTINF:-1,Radio K2
 http://stream.radiok2.bg:8000/rk2
-#EXTINF:-1,radio kesarevo 
-https://ssl22.radyotelekom.com/8136/stream
 #EXTINF:-1,Radio Lagoshevtsi
 https://radio.vidinlan.com/mp3
 #EXTINF:-1,Radio Lele Male
@@ -463,6 +461,10 @@ https://web.static.btv.bg/radio/njoy-radio-proxy/index.php
 https://icecast.haskovo.net:9443/
 #EXTINF:-1,Radio Nostalgia
 https://sc.mpbnl.nl/radionostalgia.mp3
+#EXTINF:-1,Radio Nova
+https://25453.live.streamtheworld.com/RADIO_NOVAAAC_H.aac
+#EXTINF:-1,Radio Nova
+https://25453.live.streamtheworld.com/RADIO_NOVAAAC_L.aac
 #EXTINF:-1,Radio Nova 101.7
 https://29053.live.streamtheworld.com/RADIO_NOVAAAC_L_SC?dist=DESKTOP
 #EXTINF:-1,Radio Nova Bulgaria
@@ -479,12 +481,10 @@ https://mpc.my-control-panel.eu:8002/stream;
 https://mpc.my-control-panel.eu:8002/stream
 #EXTINF:-1,Radio Party Mix
 https://cast6.asurahosting.com/proxy/iliyan12/stream.mp3
+#EXTINF:-1,Radio Powerplay
+http://player.radio-powerplay.com:1300/stream
 #EXTINF:-1,Radio Rashi online
 https://s2.free-shoutcast.com/stream/18214
-#EXTINF:-1,Radio Retro Folk
-http://79.98.108.170:8053/
-#EXTINF:-1,Radio Retro Samokov
-https://radio.jump.bg/proxy/stanimi1/radioRETRO
 #EXTINF:-1,Radio Rezonans
 http://88.87.10.53:8000/*.ogg
 #EXTINF:-1,Radio Romantic
@@ -579,9 +579,3 @@ https://stream.thevibe.tv/hls/the_vibe_balkan/aac_hifi.m3u8
 https://nova-radio.neterra.tv/thevoice
 #EXTINF:-1,The Voice of Bulgaria
 https://nova-radio.neterra.tv/voiceofbg
-#EXTINF:-1,Turbo Lounge 
-http://79.98.108.170:8115/autodj
-#EXTINF:-1,Ultra Blagoevgrad
-http://88.80.96.25:3060/
-#EXTINF:-1,Ultra Pernik
-http://88.80.96.25:8000/

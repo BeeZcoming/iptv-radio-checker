@@ -71,6 +71,8 @@ https://an.cdn.eurozet.pl/ant-web.mp3?t=1703697029993
 https://radio-arche.stream.laut.fm/radio-arche
 #EXTINF:-1,AWANGARDA.FM
 https://stream.zeno.fm/mf9ewmbuaq8uv
+#EXTINF:-1,AwiroFM
+https://s4.awiro.xyz/stream
 #EXTINF:-1,BayerFM
 https://streaming.radio5.com.pl:8888/bayerfm
 #EXTINF:-1,Beat City Gdańsk
@@ -161,6 +163,8 @@ https://radio.distractedflow.pl/live
 https://stream.24dubstep.pl/listen/dubstep24h/live
 #EXTINF:-1,DzikieRadio
 https://ssl-1.radiohost.pl:11250/stream
+#EXTINF:-1,Egida
+https://s3.slotex.pl:7536/;?type=http&nocache=57713
 #EXTINF:-1,El Radio
 http://kazpar.pl:8888/elradio_raw
 #EXTINF:-1,EL-Stacja
@@ -313,8 +317,6 @@ http://zt01.cdn.eurozet.pl/zet-old.mp3?redirected=01
 https://s3.slotex.pl:7150/stream
 #EXTINF:-1,Idź Pod Prąd FM
 http://idzpodprad.out.airtime.pro:8000/idzpodprad_a
-#EXTINF:-1,Informatics Productions Radio
-http://radio.lttstore.pl:8000/radio
 #EXTINF:-1,Internetowe Radio Skoczow
 https://azuracast.radio.skoczow.pl/listen/radior1/radio.mp3
 #EXTINF:-1,Italo4you
@@ -327,8 +329,6 @@ http://stream.radio.co/s1136b59f3/listen
 http://radioo.eu:9900/
 #EXTINF:-1,Katolickie Radio Diecezji Plockiej
 http://s1.slotex.pl:7760/
-#EXTINF:-1,Katolickie Radio Fiat
-https://s3.slotex.pl/shoutcast/7284/stream
 #EXTINF:-1,Katolickie Radio Podlasie
 http://s1.slotex.pl:7038/
 #EXTINF:-1,Katolickie Radio Via
@@ -613,6 +613,8 @@ https://ssl-1.radiohost.pl:6050/mp3
 http://s3.slotex.pl:7228/stream
 #EXTINF:-1,Radio Brylant
 https://s1.slotex.pl:7212/stream
+#EXTINF:-1,Radio Bunt
+https://cast6.asurahosting.com/proxy/radiobun/status-json.xsl
 #EXTINF:-1,Radio Calisia 89,9 FM
 https://stream.radiocalisia.fm:5654/stream
 #EXTINF:-1,Radio Centrum
@@ -745,8 +747,6 @@ http://stream4.nadaje.com:10118/famka
 http://62.133.128.22:8000/relay
 #EXTINF:-1,Radio Fara
 http://62.133.128.22:8000/
-#EXTINF:-1,Radio Fiat
-https://s3.slotex.pl:7284/stream/1/
 #EXTINF:-1,Radio Fiorda
 https://radiofiorda.pl/stream/
 #EXTINF:-1,Radio Forever
@@ -943,8 +943,6 @@ http://s0.radiohost.pl:9569/;
 https://ssl-1.radiohost.pl:9569/stream
 #EXTINF:-1,Radio Mirage - ItaloDance Channel
 http://91.232.4.33:9569/Stream1
-#EXTINF:-1,Radio Mirage - kanał główny
-https://azura.radiomirage.net/listen/radiomirage/radio.mp3
 #EXTINF:-1,Radio Mirage - Prywatka
 https://ssl-1.radiohost.pl:7214/stream?ver=661798
 #EXTINF:-1,Radio Mirage - Prywatka Channel
@@ -1116,8 +1114,6 @@ http://79.188.161.82:8020/;stream.mp3
 #EXTINF:-1,Radio Racja
 http://air.racyja.com:8000/aacp128
 #EXTINF:-1,Radio RAM
-https://stream2.prw.pl:8001/radioram
-#EXTINF:-1,Radio RAM
 http://stream4.nadaje.com:9220/ram
 #EXTINF:-1,Radio RAM (AAC)
 http://stream2.nadaje.com:9228/ram.aac
@@ -1223,6 +1219,8 @@ http://s3.slotex.pl:7278/stream
 https://radiosm.pl:8000/radio.mp3
 #EXTINF:-1,Radio Strefa Zero
 https://a7.asurahosting.com/listen/radio_strefa_0_/radio.mp3
+#EXTINF:-1,Radio Studenckie Egida
+https://s3.slotex.pl/shoutcast/7536/stream?sid=1
 #EXTINF:-1,Radio Styl FM
 https://s3.slotex.pl:7196/stream
 #EXTINF:-1,Radio SUD
@@ -1423,8 +1421,6 @@ http://s01.toksyna.fm:8100/
 https://stream.radiumfm.com/warsaw
 #EXTINF:-1,Radyoga
 https://listen.radioking.com/radio/32726/stream/68873
-#EXTINF:-1,RaveFM
-http://ravefm.org:9850/ravefm
 #EXTINF:-1,RDN Małopolska Tarnów
 http://stream1.dabcom.pl:8000/rdnmpl_hq.mp3
 #EXTINF:-1,RDN Nowy Sącz
@@ -1895,17 +1891,3 @@ https://stream.trendyradio.pl/m
 http://stream.trendyradio.pl:8000/h
 #EXTINF:-1,trip radio
 https://a13.asurahosting.com/listen/trip-radio/radio.mp3
-#EXTINF:-1,TUROWSKY RADIO
-https://stream.turowsky.com/studio.mp3
-#EXTINF:-1,Twoja Polska Stacja
-https://sluchaj2.radiopark.biz.pl:8443/tpsapp
-#EXTINF:-1,Twoje Radio Szczecin
-http://51.77.59.65:8000/stream.ogg
-#EXTINF:-1,Tyflo radio
-http://radio.tyflopodcast.net/
-#EXTINF:-1,TyfloRadio
-https://radio.tyflopodcast.net/
-#EXTINF:-1,U-RADIO TRANCE
-http://stream.zeno.fm/n8yr1d9g9whvv
-#EXTINF:-1,UJOT FM
-https://stream.ujot.fm/

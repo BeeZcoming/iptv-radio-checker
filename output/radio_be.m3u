@@ -39,8 +39,6 @@ https://eu7.fastcast4u.com/proxy/asedarad?mp=%2F1.mp3
 https://fritske.be:8000/stream
 #EXTINF:-1,B+ la web radio de Beauvechain
 https://listen.radioking.com/radio/604702/stream/666112
-#EXTINF:-1,BE Nieuwsradio
-https://nieuwsradio.nexradio.nl/nieuwsbe/stream
 #EXTINF:-1,Be One - Xmas
 http://live.radiostudio.be/beonexmas
 #EXTINF:-1,BeatzFM
@@ -109,6 +107,8 @@ https://radio-pub.be/CKDJ/ckdjmix.mp3
 https://charlekingradio.ice.infomaniak.ch/charlekingradio.mp3
 #EXTINF:-1,CK RADIO Belgique
 https://charlekingradio.ice.infomaniak.ch/ckradio-192.mp3
+#EXTINF:-1,Class. 21
+https://radios.rtbf.be/classic21-128.mp3
 #EXTINF:-1,Classic 21 80's New Wave
 https://redbeemedia.streamabc.net/redbm-c2180snw-mp3-128-2391383?sABC=65084369%230%232qqpnss01895rqr0s8oq129o03s183o0%23zr&aw_0_1st.playerid=me&amsparams=playerid:me;skey:1695040361
 #EXTINF:-1,Classic 21 80's New Wave
@@ -511,12 +511,10 @@ https://r-team.stream.laut.fm/r-team
 http://listen.openstream.co/4628/audio
 #EXTINF:-1,radio - paradisio
 https://listen.radioking.com/radio/697661/stream/762602
-#EXTINF:-1,Radio 1
-https://icecast.vrtcdn.be/radio1-mid.mp3
 #EXTINF:-1,Radio 100%
 http://live2.radiostudio.be:8000/pros
-#EXTINF:-1,RADIO 2
-https://quantumcast.vrtcdn.be/ra2ant/mp3-128/quantumcast.vrtcdn.be/
+#EXTINF:-1,Radio 2 Bene Bene
+http://icecast.vrtcdn.be/radio2_benebene-high.mp3
 #EXTINF:-1,Radio 4910
 https://radio7.pro-fhi.net:19073/stream.mp3
 #EXTINF:-1,Radio 700
@@ -545,6 +543,8 @@ https://radioapollo.beheerstream.nl/8004/stream
 https://loa.beheerstream.nl:8004/stream
 #EXTINF:-1,Radio Atlantis BE
 https://webradiobe.be/listen/atlantis/Atlantis128.mp3
+#EXTINF:-1,Radio Atlantis Gent
+https://cast1.asurahosting.com/proxy/willy/stream
 #EXTINF:-1,Radio BaHeNa - Baarle-Hertog, Be
 http://stream.bahena.be:8000/bahena.mp3
 #EXTINF:-1,Radio Barbier
@@ -947,6 +947,8 @@ https://stream.laut.fm/todancestation
 http://playerservices.streamtheworld.com/api/livestream-redirect/OWR_DAYBREAK_ADP.aac
 #EXTINF:-1,Tomorrowland One World Radio - Anthems
 https://playerservices.streamtheworld.com/api/livestream-redirect/OWR_ANTHEMS_ADP.aac
+#EXTINF:-1,Tomorrowland OWL
+https://25503.live.streamtheworld.com/OWR_INTERNATIONAL.mp3
 #EXTINF:-1,Top (BAM)
 https://playerservices.streamtheworld.com/api/livestream-redirect/TOPBAM.mp3
 #EXTINF:-1,Top 2
@@ -987,11 +989,3 @@ https://mediaserv68.live-streams.nl:18073/stream
 http://45.85.191.114:8073/stream
 #EXTINF:-1,TSF Radio Allround
 http://ec5.yesstreaming.net:3430/stream
-#EXTINF:-1,Turkuaz FM 107.8 Seraing, be
-http://stream.lfmradio.be/turkuaz
-#EXTINF:-1,ULTRASON
-http://broadcast.infomaniak.ch/ultrason-high.mp3
-#EXTINF:-1,UNDR
-https://stream.rcs.revma.com/cmrzxrv3q98uv
-#EXTINF:-1,Up Radio
-http://upradio.ovh:8054/up-low
