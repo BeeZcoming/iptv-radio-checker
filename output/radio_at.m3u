@@ -30,7 +30,7 @@ https://fresh-hits.stream.laut.fm/fresh-hits
 #EXTINF:-1,AIR-Radio
 https://streamsrv-airradio.kechit.eu/128
 #EXTINF:-1,All in 1
-https://all-in-1.stream.laut.fm/all-in-1?uuid=8e684dae-0866-547a-8bb3-ecefe98f560b&t302=2026-12-15_16-03-24
+https://stream.laut.fm/all-in-1
 #EXTINF:-1,Antenna Web Vienna
 https://tinyurl.com/Antenna-Web-Vienna
 #EXTINF:-1,Antenne Austro Hits
@@ -44,9 +44,9 @@ http://live.antenne.at/sun
 #EXTINF:-1,Antenne Klagenfurt
 https://stream.laut.fm/antenne-klagenfurt
 #EXTINF:-1,Antenne Niederösterreich
-https://antenne-niederoesterreich.stream.laut.fm/antenne-niederoesterreich?t302=2026-12-15_17-20-35&uuid=430e60ed-47e7-2240-1e85-2996590791ea
+https://stream.laut.fm/antenne-niederoesterreich
 #EXTINF:-1,Antenne Passau Austria
-https://antenne-passau-at.stream.laut.fm/antenne-passau-at?t302=2026-12-15_12-19-25&uuid=d9e0c94d-297b-3c3a-8748-844e1eab8b4b
+https://stream.laut.fm/antenne-passau-at
 #EXTINF:-1,Antenne Salzburg
 https://edge69.streamonkey.net/antsalzburg-live
 #EXTINF:-1,Antenne Steiermark
@@ -144,7 +144,7 @@ https://frontend.streams.arabella.at/arabella-wien?aggregator=arabella-playlistf
 #EXTINF:-1,ARBÖ Verkehrsradio
 http://live.datamatix.at:8022/
 #EXTINF:-1,Atnnene sSterewich
-https://edge15.streamonkey.net/antoesterreich-live
+https://frontend.streamonkey.net/antoesterreich-live
 #EXTINF:-1,AUSTRIA FIRST – Österreichs Patriotenradio
 https://n01a-eu.rcs.revma.com/3zudpqfxh0cwv?rj-ttl=5&rj-tok=AAABm8uuzlsAWVPrc0mLiKWX-Q
 #EXTINF:-1,Austria-Kult-Radio
@@ -170,7 +170,7 @@ https://streamt.at:8020/website_tanzlmusi.mp3?ver=800211
 #EXTINF:-1,Bluffphonica 
 http://bluffphonica.stream.laut.fm/bluffphonica
 #EXTINF:-1,Böhmisch-Mährische Blasmusik
-https://boehmisch-maehrische-blasmusik.stream.laut.fm/boehmisch-maehrische-blasmusik?uuid=d9fbb707-c29a-9bab-a945-8293c5eed365&t302=2026-12-15_20-07-34
+https://stream.laut.fm/boehmisch-maehrische-blasmusik
 #EXTINF:-1,Brixentaler Radio
 https://brixentalerradio.stream.laut.fm/brixentalerradio
 #EXTINF:-1,Callshop Radio Wien
@@ -186,7 +186,7 @@ https://stream.radiotechnikum.at/CITYJAZZ
 #EXTINF:-1,CITY23
 http://live.radiomax.technology/city23
 #EXTINF:-1,CITY23 - Der neue Soundtrack für Wien
-https://edge07.stream.maxfive.com/max5-city23?aggregator=onlinetingfm
+https://live.stream.maxfive.com/max5-city23?aggregator=onlinetingfm
 #EXTINF:-1,ClassicaL Relaxation Radio Art
 http://air.radioart.online/hClassical_relaxation.mp3?dlid=db5ceb796b3f6b3b40cb449ed670f317
 #EXTINF:-1,CLUB F
@@ -294,7 +294,7 @@ http://live.radiomaria.at:8000/rma101
 #EXTINF:-1,Her.st Propaganda Broadcast
 https://radio.her.st/listen/listen/128.mp3
 #EXTINF:-1,HITMIX Österreich
-https://hitmixoesterreich.stream.laut.fm/hitmix_oesterreich?t302=2026-12-15_14-33-48&uuid=ac401a1b-c6ff-4a27-4be4-e2cf6d82c682
+https://stream.laut.fm/hitmix_oesterreich
 #EXTINF:-1,Hitradio Ö3
 https://orf-live.ors-shoutcast.at/oe3-q1a
 #EXTINF:-1,Hot 100 - Top 40ty
@@ -304,7 +304,7 @@ https://houseindustry.stream.laut.fm/houseindustry
 #EXTINF:-1,Hungerturm Radio
 https://hungerturm-radio.volticast.net/primary
 #EXTINF:-1,I-love-Radio-104
-https://ilm.stream27.radiohost.de/ilm_ilovedeutschrapfirst_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzk3MzI5ODUzJmQ9M2RlZjVlYTIwNjkxOWUxNjFkOWU
+https://streams.ilovemusic.de/iloveradio104.mp3
 #EXTINF:-1,Infora Austria
 https://s35.derstream.net/inforadio.mp3
 #EXTINF:-1,Insane Rock Station
@@ -316,9 +316,9 @@ https://air.jazz.w3.at/jazzw3.ogg
 #EXTINF:-1,JazzW3
 http://jazz.w3.at:8000/w3jazz.mp3
 #EXTINF:-1,Jö.Live
-https://edge61.stream.maxfive.com/max5-joelive
+https://live.stream.maxfive.com/max5-joelive
 #EXTINF:-1,jö.live - Mein Tag. Meine Musik.
-https://edge18.stream.maxfive.com/max5-joelive?aggregator=maxfive-homepage
+https://live.stream.maxfive.com/max5-joelive?aggregator=maxfive-homepage
 #EXTINF:-1,JOYradio
 https://joyradio.stream.laut.fm/joyradio
 #EXTINF:-1,Kamakura
@@ -331,6 +331,8 @@ https://korna-rocks.stream.laut.fm/korna-rocks
 https://secureonair.krone.at/kronehit1058.mp3
 #EXTINF:-1,KroneHit Digital
 http://onair-ha1.krone.at/kronehit1058.mp3
+#EXTINF:-1,Kronehit Hardstyle
+https://kronehit.streamabc.net/50-fschannel2-aac-128-1016557
 #EXTINF:-1,KroneHit Radio
 http://onair-ha1.krone.at/kronehit64.aac
 #EXTINF:-1,KroneHit Radio
@@ -515,6 +517,8 @@ https://server7524.streamplus.de/stream.mp3
 http://server4.streamserver24.com:43615/stream
 #EXTINF:-1,Pirate Radio Austria
 https://secureonair.krone.at/pirate.aac
+#EXTINF:-1,Popol Vuh Radio
+https://radio.popol-vuh.com:8443/popolvuh.mp3
 #EXTINF:-1,Popwelle Wörthersee,AutoDJ
 https://popwellezwei.sp.radio.fm/stream
 #EXTINF:-1,Popwelle. Das Musikradio,AutoDJ
@@ -645,6 +649,8 @@ http://rs2.stream24.org:8120/stream
 https://secureonair.krone.at/rwr.aac
 #EXTINF:-1,Radio Rudina
 https://azuracast.datea.services:8000/radio.mp3
+#EXTINF:-1,Radio SOL international
+https://stream.radiosol.at/webstream
 #EXTINF:-1,Radio Steiermark
 https://orf-live.ors-shoutcast.at/stm-q2a
 #EXTINF:-1,Radio Steiermark 80er POP
@@ -707,6 +713,8 @@ http://mp3.radioypsilon.at:8000/mp3-160
 https://regionalradiosalzkammergut.stream.laut.fm/regionalradio_salzkammergut
 #EXTINF:-1,Regionalradio Salzburg
 https://stream.laut.fm/radio-salzburg
+#EXTINF:-1,ReplayScape
+https://radio.replayscape.com:8443/128k.mp3
 #EXTINF:-1,RES.RADIO
 https://edge.mixlr.com/channel/zwtuo
 #EXTINF:-1,Revisited
@@ -714,13 +722,13 @@ https://revisited.stream.laut.fm/revisited
 #EXTINF:-1,Rock Antenne (Austria)
 https://s6-webradio.webradio.de/rockantenne-oesterreich
 #EXTINF:-1,Rock Antenne Österreich
-http://s2-webradio.webradio.de/rockantenne-oesterreich
+http://mp3channels.webradio.de/rockantenne-oesterreich
 #EXTINF:-1,Rock Antenne Österreich
-https://s6-webradio.rockantenne.at/rockantenne-oesterreich/stream/mp3
+https://stream.rockantenne.at/rockantenne-oesterreich/stream/mp3
 #EXTINF:-1,Rock FM Österreich
 https://stream.rockfm.at:8443/
 #EXTINF:-1,Rockantenne Österreich live
-https://s7-webradio.rockantenne.at/rockantenne-oesterreich/stream/aacp
+https://stream.rockantenne.at/rockantenne-oesterreich/stream/aacp
 #EXTINF:-1,Rockantenne Vorarlberg
 https://web.radio.antennevorarlberg.at/av-rock/stream/mp3
 #EXTINF:-1,Rockhuhn
@@ -767,6 +775,10 @@ http://stream.soundstorm-radio.com/listen/soundstorm/radio.mp3
 https://sndwvr.site/love.mp3
 #EXTINF:-1,Spirit Live Radio
 http://server7606.streamplus.de/;
+#EXTINF:-1,Styrialounge
+http://styrialounge.out.airtime.pro:8000/styrialounge_a
+#EXTINF:-1,Styrialounge
+https://styrialounge.out.airtime.pro/styrialounge_a
 #EXTINF:-1,SUNBEATSRADIO
 https://sunbeatsradio.stream.laut.fm/sunbeatsradio
 #EXTINF:-1,Super80s

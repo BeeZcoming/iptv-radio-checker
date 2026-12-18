@@ -6,7 +6,7 @@ https://stream2.rgrfm.be/
 #EXTINF:-1,’t Is Vloms
 https://c38.radioboss.fm/stream/246
 #EXTINF:-1,"name": "'undefined' -> 'AFN 360 Benelux'",
-http://27913.live.streamtheworld.com/AFNE_BLX_SC
+http://28993.live.streamtheworld.com/AFNE_BLX_SC
 #EXTINF:-1,1 Belgian On Demand Radio
 http://bodr.ddns.net:9052/;
 #EXTINF:-1,10 FM
@@ -55,8 +55,6 @@ https://s4.radio.co/sf5a880a25/listen
 https://custom-azura1.asurahosting.com/listen/best_oldies_radio_2/radio.mp3
 #EXTINF:-1,Best Radio 1
 https://radio12.pro-fhi.net/live/Hits1radio?ver=138967
-#EXTINF:-1,Blackmetal.live
-https://stream.blackmetal.live:8443/stream.ogg
 #EXTINF:-1,BNL
 https://stream.bnlradio.be/stream.mp3
 #EXTINF:-1,Boo 105.1 FM - Bilzen, be
@@ -359,8 +357,6 @@ http://stream.rcs.revma.com/th89pet3pzzuv
 http://s2.ssl-stream.com:8070/1;
 #EXTINF:-1,LouïZ
 https://louizradio.ice.infomaniak.ch/louizradio-128.aac
-#EXTINF:-1,m789
-https://listen.radioking.com/radio/407248/stream/459655
 #EXTINF:-1,Magic Radio Herentals
 http://shoutcast.movemedia.eu/pdgfm
 #EXTINF:-1,Max FM
@@ -511,8 +507,12 @@ https://r-team.stream.laut.fm/r-team
 http://listen.openstream.co/4628/audio
 #EXTINF:-1,radio - paradisio
 https://listen.radioking.com/radio/697661/stream/762602
+#EXTINF:-1,Radio 1
+https://icecast.vrtcdn.be/radio1-mid.mp3
 #EXTINF:-1,Radio 100%
 http://live2.radiostudio.be:8000/pros
+#EXTINF:-1,RADIO 2
+https://quantumcast.vrtcdn.be/ra2ant/mp3-128/quantumcast.vrtcdn.be/
 #EXTINF:-1,Radio 2 Bene Bene
 http://icecast.vrtcdn.be/radio2_benebene-high.mp3
 #EXTINF:-1,Radio 4910
@@ -570,7 +570,7 @@ https://stream03.level27.be/;stream.mp3https://stream03.level27.be/;stream.mp3
 #EXTINF:-1,radio campus
 http://streamer.radiocampus.be/stream.mp3
 #EXTINF:-1,Radio Campus BXL 92.1 [AAC+]
-https://www.radiocampus.be/stream/stream.aacplus
+https://streamer.radiocampus.be/stream.aacplus
 #EXTINF:-1,Radio Campus BXL 92.1 [AAC+]
 https://www.radiocampus.be/stream/stream.aacplus
 #EXTINF:-1,Radio Campus BXL 92.1 [Ogg HQ]
@@ -871,6 +871,60 @@ http://streams.movemedia.eu:8440/
 http://server7.radio-streams.net:8157/stream
 #EXTINF:-1,Rowyna Music (nw.strm)
 https://server7.radio-streams.net/proxy/rowynamu/stream
+#EXTINF:-1,RTBF - Musiq3 Baroque
+https://radios.rtbf.be/wr-m3-baroque-128.mp3
+#EXTINF:-1,RTBF Classic 21
+https://radios.rtbf.be/classic21-64.aac
+#EXTINF:-1,RTBF Classic 21
+https://radios.rtbf.be/classic21-128.mp3
+#EXTINF:-1,RTBF Classic 21 - 60's
+https://radios.rtbf.be/wr-c21-60-128.mp3
+#EXTINF:-1,RTBF Classic 21 - 80's
+https://radios.rtbf.be/wr-c21-80-128.mp3
+#EXTINF:-1,RTBF Classic 21 - 90's
+https://radios.rtbf.be/wr-c21-90-128.mp3
+#EXTINF:-1,RTBF Classic 21 - Live
+https://radios.rtbf.be/wr-c21-live-128.mp3
+#EXTINF:-1,RTBF Classic 21 - Metal
+https://radios.rtbf.be/wr-c21-metal-128.mp3
+#EXTINF:-1,RTBF Classic 21 - Reggae
+https://radios.rtbf.be/wr-eventradio-128.mp3
+#EXTINF:-1,RTBF Classic 21 - Route 66
+https://radios.rtbf.be/wr-c21-route66-128.mp3
+#EXTINF:-1,RTBF Classic 21 - Soul Power
+https://radios.rtbf.be/wr-c21-soul-128.mp3
+#EXTINF:-1,RTBF Classic 21 - Underground
+https://radios.rtbf.be/wr-c21-underground-128.mp3
+#EXTINF:-1,RTBF Jam.
+https://radios.rtbf.be/jam-128.mp3
+#EXTINF:-1,RTBF La Première
+https://radios.rtbf.be/laprem1ere-64.aac
+#EXTINF:-1,RTBF Musiq 3
+https://radio.rtbf.be/musiq3/mp3-320/mt
+#EXTINF:-1,RTBF Musiq3
+https://radios.rtbf.be/musiq3-128.aac
+#EXTINF:-1,RTBF Pure FM
+https://radios.rtbf.be/pure-64.aac
+#EXTINF:-1,RTBF Tarmac
+https://radios.rtbf.be/tarmac-128.mp3
+#EXTINF:-1,RTBF Tipik
+https://radio.rtbf.be/tipik/mp3-160/me
+#EXTINF:-1,RTBF Viva+
+https://radios.rtbf.be/vivaplus-128.mp3
+#EXTINF:-1,RTBF VivaCité Bruxelles
+https://radios.rtbf.be/vivabxl-64.aac
+#EXTINF:-1,RTBF VivaCité Charleroi
+https://radios.rtbf.be/vivacharleroi-64.aac
+#EXTINF:-1,RTBF VivaCité Hainaut
+https://radios.rtbf.be/vivahainaut-64.aac
+#EXTINF:-1,RTBF Vivacité Liège
+https://redbeemedia.streamabc.net/redbm-vivaliege-aac-128-4751338
+#EXTINF:-1,RTBF VivaCité Liège
+https://radios.rtbf.be/vivaliege-64.aac
+#EXTINF:-1,RTBF VivaCité Luxembourg
+https://radios.rtbf.be/vivalux-64.aac
+#EXTINF:-1,RTBF VivaCité Namur & Brabant Wallon
+https://radios.rtbf.be/vivanamurbw-64.aac
 #EXTINF:-1,scorpio
 https://stream.radioscorpio.be/stream
 #EXTINF:-1,Sea Fun
@@ -989,3 +1043,5 @@ https://mediaserv68.live-streams.nl:18073/stream
 http://45.85.191.114:8073/stream
 #EXTINF:-1,TSF Radio Allround
 http://ec5.yesstreaming.net:3430/stream
+#EXTINF:-1,Turkuaz FM 107.8 Seraing, be
+http://stream.lfmradio.be/turkuaz

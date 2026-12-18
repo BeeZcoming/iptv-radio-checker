@@ -12,7 +12,7 @@ https://puma.streemlion.com:1830/stream
 #EXTINF:-1,Cool FM
 http://94.130.105.20/listen/coolfm/radio.mp3
 #EXTINF:-1,Duo Country
-http://le303.euddn.net/f81b34a516d39a38611ab6e1d900d434154d1448a5c09867801a076f5223f290859e38fb36049d36dc8be63ba435824941456c1952264e9226972a4d25797acad373d8d7785ce3ece14093237069c2d9253954e79716b3acbfebc4f2af98f91a25efa07357c52dc8620acbf9b11eef6bdf5b79bc99c150f8157b464c742368193a9a933c8be736376edab4835708994a4a3b05178ffffde29dac714c4082ef69120a3db8f44bbf9413861763183e72b445ceb24d8d49e90a91b84f6687ba5906/dc_duocountry.aac
+http://router.euddn.net/8103046e16b71d15d692b57c187875c7/dc_duocountry.aac
 #EXTINF:-1,Duo Gold (Estonia)
 https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kuld.aac
 #EXTINF:-1,Duo GreatestHits (Estonia)
@@ -26,7 +26,7 @@ https://router.euddn.net/8103046e16b71d15d692b57c187875c7/EB_elmariballaadid.aac
 #EXTINF:-1,Elmari Kuld
 https://le11.euddn.net/d15d071d4f73afad16807c29a8cfe7447ef9fb6dc8928de64be3300e8ca0f3ca5c5b547137da3e2640917468e13ac1d7701b052f6ec9a2a3e207246d31ad7e936db6e1331b35e581cf1c988b303c617e81caf69b44a4afdcaceb809a218d0a9dd4aec230d75e57587a911bdb0faaaaa126ba9f040b7014729c340e2ab241ccfc0af5a1112d14756b8f322bf7a153eace53f699eeebaffdff8ab7ca1c91e4b2505f8f7dee05e2d8150305addddea91bd3/elmarikuld.aac
 #EXTINF:-1,Elmari tantsuõhtu
-https://le305.euddn.net/54a339008616bd41c8f4c49ebb666b917130627a436833f5f05f3b2bfc03a96ec6276362529a924221638f9dcd10b9d25fa1ed6af82bc23a36a527ad6a43234afc53a7e8ad1b179c4cc16634bdff1e02671443f0aec72cea7528922157031078e76727d55918291f12e503e64c4b73c6d4d5272e969d98f87eefaf1464db56d7dcf61b03e727a1fe7f0e5ee4269abbeca2e4a867a43bfe2cb8b12008b67e1f1d84117fc7277a60b0b2e65d2828e2ace622f4594e35d97f715a48dd0fab613fe0/elmaritantsuohtu.aac
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/elmaritantsuohtu.aac
 #EXTINF:-1,Elmari tantsuõhtu 24/7
 http://le06.euddn.net/ae8821b28a7ca7c6ddaf673b4ee3c0458a952561d983bb63ec515fa5d7770f7309dc7883405cad14b4e6d606be0c2e88cf797f09212f2fac552f26ffe4c1ce6aec65ef71ad9508fefc3ec62528c09b3ec49f63d556f3f18b205a4443f6074e9675c7e31610197735b447dc2343bf9fe282cfc05c4272b471b2bd5b07b254d9cf4ddd6dba52319f62a590b206d5144be1c6a4fb61bfa69e3344f293ba1432ef47ef3ea702ad52b3c3d19db1cce7f44d8b04927aef2c3cc776aaf8fa295de1faea/elmaritantsuohtu.aac
 #EXTINF:-1,ERR Klassikaraadio
@@ -39,6 +39,8 @@ http://icecast.err.ee/raadio4.mp3?type=.mp3/;stream.mp3
 http://maggie.torontocast.com:8110/stream
 #EXTINF:-1,FinEst Radio
 https://shoutcast.finestfm.fi/stream/1/:80/;stream
+#EXTINF:-1,Global Export FM
+https://radio.globalexport.ee/stream.mp3
 #EXTINF:-1,Hardcore Predictor FM
 https://azura.hpsbassline.club/listen/hardcore_predictorfm/radio.mp3
 #EXTINF:-1,Hitmix Estonia
@@ -82,7 +84,7 @@ https://edge01.cdn.bitflip.ee:8888/Legendaarne?_i=52831a92
 #EXTINF:-1,Legendaarne Raadio
 https://stream.skymedia.ee/live/Legendaarne
 #EXTINF:-1,MyHits
-http://le303.euddn.net/b4b3e5a21ad9abbfbc5bed0da2db63ea5746e58dced0e9e739ebbef837e13c08432e9a7ceec2552601e7b8f8de15215b6450751d9bd97670297838ca9502597e91313a0199fcb744c667f3f42ef639b4ffa6ab7c55e3aed7111e32a56f576ecc721beeb2049f846e78bd0208556c6153c6d68072c8d533a97a4948c67fde5d0f7a538194be0659a4103c878d4993e860ddb43852b7b92d46db5e86d943d087ca264683388c64098168873d044dde4b0e/myhits.aac
+http://router.euddn.net/8103046e16b71d15d692b57c187875c7/myhits.aac
 #EXTINF:-1,MyHits Dance
 https://router.euddn.net/8103046e16b71d15d692b57c187875c7/md_mhdance.aac
 #EXTINF:-1,MyHits Rock
@@ -154,9 +156,9 @@ https://router.euddn.net/8103046e16b71d15d692b57c187875c7/elmar.aac
 #EXTINF:-1,Raadio Kadi
 https://edge06.cdn.bitflip.ee:8888/kadi
 #EXTINF:-1,Raadio Kidzone
-https://le301.euddn.net/612e02c1d52bbd581c2352854e905506915b2157c586f387e3404c61d5b5b5992f6661639647dd3ec0535e273b1753b2dd694c3a210afe738bd736552b7ae868e5a81de9c77adeaa5694570b0a3016aad457f01f01f6bddafae3bdc06fac18c94522792ce7245330657d8003eb6082aab271bdbbcd90372f7c9ff3a6c93a0b535da5ed81660369d18e43bec21d3bf690e6366913c97a0de0a7e145e21d759dbd56b59a5c1281d06b43c856f4896258c6/kidzone.aac
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kidzone.aac
 #EXTINF:-1,Raadio KUKU
-http://le306.euddn.net/ef619e9ae2d83e608bc8d4acb686932da81a760dcb501dce8eb4c84d9c508e6b5c51c291efbbb8963bb10686fbdea7d69bb45ceab88128cdf0d3158b88c074391269038aed6b15946d0afb14562327b5208be8d5ed3cafc1d58f25a5edfc082e5abb9a2291b3a365e07399ff00652fd302fb7f89818b8372096bcd71320243ebb53cde00eff14a68f012ce13b5e652c0804fd68325eb6a429e530db611542352ab4aef275a165e1fbd7d4dc1bae8fb33/kuku_low.mp3
+http://router.euddn.net/8103046e16b71d15d692b57c187875c7/kuku_low.mp3
 #EXTINF:-1,Raadio Kuku
 https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kuku_high.mp3
 #EXTINF:-1,Raadio Tallinn

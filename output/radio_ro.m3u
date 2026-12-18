@@ -23,6 +23,8 @@ https://stream.zeno.fm/rshamge8mgntv
 https://live.adjudfm.ro:8000/adjudfm.aac
 #EXTINF:-1,Adjud FM
 https://live.adjudfm.ro/hls/adjud_fm/live.m3u8
+#EXTINF:-1,ADN FM
+https://s5.citrus3.com:8828/stream
 #EXTINF:-1,Ady picyu
 https://stream.zeno.fm/s5pkvvbd9e9uv
 #EXTINF:-1,Agape Radio
@@ -159,8 +161,6 @@ https://live.radioclasic.com/listen/radio_clasic_country/live.mp3
 https://live.radioclasic.com/listen/radio_clasic_crossover/live.mp3
 #EXTINF:-1,Clasic Radio_Folk -București
 https://live.radioclasic.com/listen/radio_clasic_folk/live.mp3
-#EXTINF:-1,Clasic Radio_George Enescu -București
-https://live.radioclasic.com/listen/radio_clasic_george_enescu/live.mp3
 #EXTINF:-1,Clasic Radio_Greek Music -București
 https://live.radioclasic.com/listen/radio_clasic_greek/live.mp3
 #EXTINF:-1,Clasic Radio_Hits -București
@@ -405,8 +405,6 @@ http://107.161.126.115:8000/
 https://radio.sonicpanel.ro/8082/stream
 #EXTINF:-1,https://live.reintregirea.ro
 https://live.reintregirea.ro/
-#EXTINF:-1,HY Brăila
-https://asculta.ascultatare.ro/8034/stream
 #EXTINF:-1,IMPACT TV DANCE
 https://online.tvimpact.live/hls/dancetv.m3u8
 #EXTINF:-1,Interpretul Buzău FM -Buzău
@@ -615,8 +613,6 @@ http://live.playradio.org:9090/FMHD
 https://live.playradio.org:8443/FMHD
 #EXTINF:-1,Play Radio Cafe
 http://live.playradio.org:9090/CafeHD
-#EXTINF:-1,Play Radio Hit 90s
-https://stream.adradio.ro/8414
 #EXTINF:-1,Play Urban
 http://live.playradio.org:9090/UrbanHD
 #EXTINF:-1,PlayMusic FM
@@ -641,8 +637,6 @@ http://93.115.174.139:8000/stream
 https://edge126.rcs-rds.ro/profm/profm.mp3
 #EXTINF:-1,Protm
 http://edge126.rdsnet.ro:84/profm/profm.mp3
-#EXTINF:-1,RADAIO ROMANCE21.ROMANIA
-https://stream.rcast.net/200392
 #EXTINF:-1,Radio 1 Manele
 http://radio1manele.no-ip.org:8000/
 #EXTINF:-1,Radio 1 Manele
@@ -665,8 +659,6 @@ https://ssl.omegahost.ro/8066/stream
 http://86.122.157.14:8900/stream.nsv
 #EXTINF:-1,Radio AI Teleorman
 https://radio.s366.online/api/radio/stream.mp3
-#EXTINF:-1,Radio Alpin Romania
-https://asculta.ascultatare.ro/8042/stream
 #EXTINF:-1,Radio Amen
 https://radio.ascultatare.ro:8058/stream
 #EXTINF:-1,Radio Andreea Romania
@@ -935,10 +927,6 @@ https://stream-galati.radiogalati.ro/
 http://asculta.radiogangsta.ro:8800/stream
 #EXTINF:-1,Radio Giurgiu AI
 https://a6.asurahosting.com:7030/radio.mp3?rnd=1786626073077
-#EXTINF:-1,Radio Glasul Ortodoxiei
-https://sonic.xservere.net:10884/stream
-#EXTINF:-1,Radio Glasul Ortodoxiei
-https://sonic.xservere.net/glasulortodoxiei/
 #EXTINF:-1,Radio GMusic Dance
 https://s10.webradio-hosting.com/proxy/rgmdance/stream
 #EXTINF:-1,Radio GMusic Funky
@@ -1045,8 +1033,6 @@ https://s31.radiolize.com/radio/8020/radio.mp3
 https://s37.radiolize.com/radio/8100/radio.mp3
 #EXTINF:-1,Radio Marketescu Travel
 https://s103.radiolize.com:8020/radio.mp3
-#EXTINF:-1,Radio MehedintiAzi
-https://radio.mehedintiazi.ro/radio
 #EXTINF:-1,Radio Mellomania -Cluj Napoca 96,3 FM
 https://radio.sonicpanel.ro/8036/stream
 #EXTINF:-1,Radio Mioveni
@@ -1068,7 +1054,7 @@ http://asculta.radionebunya.ro:7575/
 #EXTINF:-1,Radio Nebunya Manele
 http://asculta.radionebunya.ro:7575/
 #EXTINF:-1,RADIO NEWS ROMÂNIA FM -Botoșani
-https://stream-175.surfernetwork.com/7aawq7feqrhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3YWF3cTdmZXFyaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik9uVC10UjhUVEY2Z0VxWEtGemFMWEEiLCJpYXQiOjE3OTczNjc1ODEsImV4cCI6MTc5NzM2NzY0MX0.qGf14GNz4wksgQOc6mtf9k6zWq7cw3EgJSTncAhX91E
+https://stream.zeno.fm/7aawq7feqrhvv
 #EXTINF:-1,Radio Noise 2000s
 https://2000slive.radionoise.ro:9122/stream
 #EXTINF:-1,Radio Noise 2010s
@@ -1187,8 +1173,6 @@ http://radiopromanele.zapto.org:8000/;
 http://live.radiopromanele.com:8000/
 #EXTINF:-1,Radio Pro Mix
 https://servidor14.brlogic.com:7092/live
-#EXTINF:-1,Radio Pro Music
-https://stream.adradio.ro/8412
 #EXTINF:-1,Radio Pro Popular
 http://live.radiopropopular.com:9998/
 #EXTINF:-1,Radio Pro-B
@@ -1285,10 +1269,8 @@ https://asculta.muzicaok.de:8046/stream
 http://asculta.radiotaraf.ro:7100/;
 #EXTINF:-1,Radio Târgu Jiu
 https://stream.radiotargujiu.ro/stream
-#EXTINF:-1,Radio Teatru Radiofonic România
-https://curly-meadow-6f32.cloud-able539.workers.dev/stream
 #EXTINF:-1,radio teatru romînia -Brăila
-https://stream-179.surfernetwork.com/cb4dyqnat4itv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjYjRkeXFuYXQ0aXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikp4VGFnWnh3VGlPYWxMbVhncFVmUUEiLCJpYXQiOjE3OTczNjc1NzksImV4cCI6MTc5NzM2NzYzOX0.5Cuv_cGkaJc3YLIlugjxpL4mjgt0sRA-B4ppaj5zbv8
+https://stream.zeno.fm/cb4dyqnat4itv
 #EXTINF:-1,Radio Tequila Dance Romania
 http://dance.radiotequila.ro:7000/;stream.nsv
 #EXTINF:-1,Radio Tequila Manele
@@ -1395,8 +1377,6 @@ https://panel.radiocontactfm.ro/8010/stream
 https://stream.zeno.fm/qu8nargeashvv
 #EXTINF:-1,RadioExclusiv
 https://ssl.radios.show/8026/stream
-#EXTINF:-1,RadioGoogleVirtual Manele Hit
-https://radio.sonicpanel.ro/8104/stream
 #EXTINF:-1,radiohit24
 https://stream.zeno.fm/udoudast0y8vv
 #EXTINF:-1,radiomix2024
@@ -1421,6 +1401,8 @@ https://play.wrhradios.com/8044/stream
 https://radio.sonicpanel.ro/8270/stream
 #EXTINF:-1,RadioWish Transylvania
 https://s101.radiolize.com/radio/8050/radio.mp3
+#EXTINF:-1,Ragnarok AI Music
+https://mpc.myradiostream.eu/stream/ragnarokaiinternationalradio
 #EXTINF:-1,Realitatea FM
 https://shout.realitatea.net:8001/rfmweb
 #EXTINF:-1,Régió Rádió
@@ -1469,6 +1451,8 @@ https://stream4.srr.ro:8443/romania-cultural
 http://stream2.srr.ro:8370/;stream.mp3
 #EXTINF:-1,Romanii Transmit Romanilor
 http://157.90.35.96:8211/stream
+#EXTINF:-1,Romantic Radio
+https://radio-romantic.ro/stream
 #EXTINF:-1,RVE Brașov -94,6 FM (Radio Vocea Evangheliei)
 https://stream.rve-brasov.ro/rvebv.mp3
 #EXTINF:-1,RVE Cluj (Radio Vocea Evangheliei) -Cluj Napoca 88,3 FM
@@ -1701,8 +1685,6 @@ https://stream2.radiotransilvania.ro/SatuMare
 https://stream2.radiotransilvania.ro/Zalau
 #EXTINF:-1,Transylvania Hits
 https://radio.ascultatare.ro:8036/stream
-#EXTINF:-1,Transylvania Hits -Turda
-https://asculta.ascultatare.ro/8036/stream
 #EXTINF:-1,Trapanele Radio
 http://live.radiotrapanele.ro:8132/stream
 #EXTINF:-1,Trecător România

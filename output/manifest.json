@@ -1,25 +1,19 @@
 {
-  "generated_at": "2026-12-17T08:30:03.474932+00:00",
+  "generated_at": "2026-12-18T08:02:33.940767+00:00",
   "tv": {
-    "total": 791,
+    "total": 776,
     "files": [
       {
         "name": "General",
-        "count": 196,
+        "count": 199,
         "file": "tv_general.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_general.m3u"
       },
       {
         "name": "Undefined",
-        "count": 73,
+        "count": 71,
         "file": "tv_undefined.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_undefined.m3u"
-      },
-      {
-        "name": "Music",
-        "count": 65,
-        "file": "tv_music.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_music.m3u"
       },
       {
         "name": "News",
@@ -28,16 +22,16 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_news.m3u"
       },
       {
+        "name": "Music",
+        "count": 60,
+        "file": "tv_music.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_music.m3u"
+      },
+      {
         "name": "Entertainment",
         "count": 51,
         "file": "tv_entertainment.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_entertainment.m3u"
-      },
-      {
-        "name": "Movies",
-        "count": 46,
-        "file": "tv_movies.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_movies.m3u"
       },
       {
         "name": "Sports",
@@ -46,8 +40,14 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_sports.m3u"
       },
       {
+        "name": "Movies",
+        "count": 39,
+        "file": "tv_movies.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_movies.m3u"
+      },
+      {
         "name": "Religious",
-        "count": 37,
+        "count": 38,
         "file": "tv_religious.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_religious.m3u"
       },
@@ -59,7 +59,7 @@
       },
       {
         "name": "Kids",
-        "count": 22,
+        "count": 21,
         "file": "tv_kids.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_kids.m3u"
       },
@@ -76,16 +76,16 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_animation_kids.m3u"
       },
       {
-        "name": "Lifestyle",
-        "count": 13,
-        "file": "tv_lifestyle.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_lifestyle.m3u"
-      },
-      {
         "name": "Animation",
-        "count": 12,
+        "count": 13,
         "file": "tv_animation.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_animation.m3u"
+      },
+      {
+        "name": "Lifestyle",
+        "count": 12,
+        "file": "tv_lifestyle.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_lifestyle.m3u"
       },
       {
         "name": "Business",
@@ -118,28 +118,28 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_general_public.m3u"
       },
       {
-        "name": "Cooking",
-        "count": 6,
-        "file": "tv_cooking.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_cooking.m3u"
-      },
-      {
         "name": "Shop",
         "count": 5,
         "file": "tv_shop.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_shop.m3u"
       },
       {
-        "name": "General;News",
+        "name": "Cooking",
         "count": 5,
+        "file": "tv_cooking.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_cooking.m3u"
+      },
+      {
+        "name": "General;News",
+        "count": 4,
         "file": "tv_general_news.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_general_news.m3u"
       },
       {
-        "name": "Auto",
+        "name": "Legislative",
         "count": 4,
-        "file": "tv_auto.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_auto.m3u"
+        "file": "tv_legislative.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_legislative.m3u"
       },
       {
         "name": "Movies;Series",
@@ -160,6 +160,12 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_comedy.m3u"
       },
       {
+        "name": "Auto",
+        "count": 3,
+        "file": "tv_auto.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_auto.m3u"
+      },
+      {
         "name": "Weather",
         "count": 3,
         "file": "tv_weather.m3u",
@@ -170,12 +176,6 @@
         "count": 3,
         "file": "tv_travel.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_travel.m3u"
-      },
-      {
-        "name": "Legislative",
-        "count": 3,
-        "file": "tv_legislative.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_legislative.m3u"
       },
       {
         "name": "News;Public",
@@ -190,22 +190,10 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_entertainment_news.m3u"
       },
       {
-        "name": "Family",
-        "count": 2,
-        "file": "tv_family.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_family.m3u"
-      },
-      {
         "name": "Entertainment;Movies",
         "count": 2,
         "file": "tv_entertainment_movies.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_entertainment_movies.m3u"
-      },
-      {
-        "name": "Entertainment;Family",
-        "count": 2,
-        "file": "tv_entertainment_family.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_entertainment_family.m3u"
       },
       {
         "name": "Movies;Religious",
@@ -238,10 +226,10 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_business_news.m3u"
       },
       {
-        "name": "Documentary;Series",
+        "name": "General;Religious",
         "count": 1,
-        "file": "tv_documentary_series.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_documentary_series.m3u"
+        "file": "tv_general_religious.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_general_religious.m3u"
       },
       {
         "name": "Music;Religious",
@@ -254,6 +242,12 @@
         "count": 1,
         "file": "tv_culture_kids.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_culture_kids.m3u"
+      },
+      {
+        "name": "Family",
+        "count": 1,
+        "file": "tv_family.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_family.m3u"
       },
       {
         "name": "Culture;Entertainment",
@@ -274,6 +268,12 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_culture_religious.m3u"
       },
       {
+        "name": "Documentary;Relax",
+        "count": 1,
+        "file": "tv_documentary_relax.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_documentary_relax.m3u"
+      },
+      {
         "name": "Comedy;Kids",
         "count": 1,
         "file": "tv_comedy_kids.m3u",
@@ -290,12 +290,6 @@
         "count": 1,
         "file": "tv_interactive_news.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_interactive_news.m3u"
-      },
-      {
-        "name": "Animation;Entertainment;Family;General;Series",
-        "count": 1,
-        "file": "tv_animation_entertainment_family_general_series.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_animation_entertainment_family_general_series.m3u"
       },
       {
         "name": "Auto;Entertainment",
@@ -320,39 +314,45 @@
         "count": 1,
         "file": "tv_documentary_outdoor.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_documentary_outdoor.m3u"
+      },
+      {
+        "name": "Entertainment;Family",
+        "count": 1,
+        "file": "tv_entertainment_family.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/tv_entertainment_family.m3u"
       }
     ]
   },
   "radio": {
-    "total": 57857,
+    "total": 58075,
     "files": [
       {
         "name": "US",
-        "count": 9650,
+        "count": 9645,
         "file": "radio_us.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_us.m3u"
       },
       {
         "name": "DE",
-        "count": 6285,
+        "count": 6309,
         "file": "radio_de.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_de.m3u"
       },
       {
         "name": "FR",
-        "count": 2951,
+        "count": 2950,
         "file": "radio_fr.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_fr.m3u"
       },
       {
         "name": "BR",
-        "count": 2355,
+        "count": 2391,
         "file": "radio_br.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_br.m3u"
       },
       {
         "name": "GB",
-        "count": 2065,
+        "count": 2250,
         "file": "radio_gb.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_gb.m3u"
       },
@@ -364,85 +364,85 @@
       },
       {
         "name": "IT",
-        "count": 1680,
+        "count": 1682,
         "file": "radio_it.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_it.m3u"
       },
       {
         "name": "ES",
-        "count": 1673,
+        "count": 1668,
         "file": "radio_es.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_es.m3u"
       },
       {
         "name": "AU",
-        "count": 1590,
+        "count": 1595,
         "file": "radio_au.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_au.m3u"
       },
       {
         "name": "CA",
-        "count": 1567,
+        "count": 1577,
         "file": "radio_ca.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ca.m3u"
       },
       {
         "name": "GR",
-        "count": 1535,
+        "count": 1532,
         "file": "radio_gr.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_gr.m3u"
       },
       {
         "name": "RU",
-        "count": 1404,
+        "count": 1402,
         "file": "radio_ru.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ru.m3u"
       },
       {
         "name": "CO",
-        "count": 1266,
+        "count": 1272,
         "file": "radio_co.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_co.m3u"
       },
       {
         "name": "NL",
-        "count": 1204,
+        "count": 1213,
         "file": "radio_nl.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_nl.m3u"
       },
       {
         "name": "AR",
-        "count": 1164,
+        "count": 1133,
         "file": "radio_ar.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ar.m3u"
       },
       {
         "name": "General",
-        "count": 1018,
+        "count": 1000,
         "file": "radio_general.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_general.m3u"
       },
       {
         "name": "PL",
-        "count": 946,
+        "count": 947,
         "file": "radio_pl.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_pl.m3u"
       },
       {
         "name": "RO",
-        "count": 855,
+        "count": 846,
         "file": "radio_ro.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ro.m3u"
       },
       {
         "name": "TR",
-        "count": 713,
+        "count": 731,
         "file": "radio_tr.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_tr.m3u"
       },
       {
         "name": "CL",
-        "count": 699,
+        "count": 695,
         "file": "radio_cl.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_cl.m3u"
       },
@@ -454,7 +454,7 @@
       },
       {
         "name": "CH",
-        "count": 670,
+        "count": 666,
         "file": "radio_ch.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ch.m3u"
       },
@@ -466,7 +466,7 @@
       },
       {
         "name": "PH",
-        "count": 604,
+        "count": 584,
         "file": "radio_ph.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ph.m3u"
       },
@@ -484,31 +484,31 @@
       },
       {
         "name": "BE",
-        "count": 495,
+        "count": 523,
         "file": "radio_be.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_be.m3u"
       },
       {
         "name": "PE",
-        "count": 477,
+        "count": 474,
         "file": "radio_pe.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_pe.m3u"
       },
       {
         "name": "VE",
-        "count": 439,
+        "count": 444,
         "file": "radio_ve.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ve.m3u"
       },
       {
         "name": "AT",
-        "count": 407,
+        "count": 413,
         "file": "radio_at.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_at.m3u"
       },
       {
         "name": "RS",
-        "count": 363,
+        "count": 362,
         "file": "radio_rs.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_rs.m3u"
       },
@@ -520,19 +520,19 @@
       },
       {
         "name": "EC",
-        "count": 303,
+        "count": 302,
         "file": "radio_ec.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ec.m3u"
       },
       {
         "name": "CZ",
-        "count": 299,
+        "count": 302,
         "file": "radio_cz.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_cz.m3u"
       },
       {
         "name": "BG",
-        "count": 290,
+        "count": 292,
         "file": "radio_bg.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_bg.m3u"
       },
@@ -544,49 +544,49 @@
       },
       {
         "name": "CN",
-        "count": 281,
+        "count": 282,
         "file": "radio_cn.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_cn.m3u"
       },
       {
         "name": "DK",
-        "count": 277,
+        "count": 278,
         "file": "radio_dk.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_dk.m3u"
       },
       {
         "name": "IE",
-        "count": 225,
+        "count": 223,
         "file": "radio_ie.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ie.m3u"
       },
       {
         "name": "NZ",
-        "count": 220,
+        "count": 219,
         "file": "radio_nz.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_nz.m3u"
       },
       {
         "name": "KW",
-        "count": 207,
+        "count": 206,
         "file": "radio_kw.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_kw.m3u"
       },
       {
         "name": "ZA",
-        "count": 198,
+        "count": 199,
         "file": "radio_za.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_za.m3u"
       },
       {
         "name": "SE",
-        "count": 198,
+        "count": 193,
         "file": "radio_se.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_se.m3u"
       },
       {
         "name": "NO",
-        "count": 193,
+        "count": 192,
         "file": "radio_no.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_no.m3u"
       },
@@ -598,31 +598,31 @@
       },
       {
         "name": "UA",
-        "count": 172,
+        "count": 171,
         "file": "radio_ua.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ua.m3u"
       },
       {
         "name": "UY",
-        "count": 166,
+        "count": 165,
         "file": "radio_uy.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_uy.m3u"
       },
       {
         "name": "GH",
-        "count": 165,
+        "count": 164,
         "file": "radio_gh.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_gh.m3u"
       },
       {
         "name": "BA",
-        "count": 154,
+        "count": 158,
         "file": "radio_ba.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ba.m3u"
       },
       {
         "name": "DO",
-        "count": 148,
+        "count": 151,
         "file": "radio_do.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_do.m3u"
       },
@@ -640,13 +640,13 @@
       },
       {
         "name": "IL",
-        "count": 139,
+        "count": 141,
         "file": "radio_il.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_il.m3u"
       },
       {
         "name": "BO",
-        "count": 136,
+        "count": 138,
         "file": "radio_bo.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_bo.m3u"
       },
@@ -658,13 +658,13 @@
       },
       {
         "name": "HN",
-        "count": 132,
+        "count": 131,
         "file": "radio_hn.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_hn.m3u"
       },
       {
         "name": "KE",
-        "count": 131,
+        "count": 130,
         "file": "radio_ke.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ke.m3u"
       },
@@ -675,16 +675,16 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_jp.m3u"
       },
       {
-        "name": "PY",
-        "count": 119,
-        "file": "radio_py.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_py.m3u"
-      },
-      {
         "name": "EE",
-        "count": 118,
+        "count": 119,
         "file": "radio_ee.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ee.m3u"
+      },
+      {
+        "name": "PY",
+        "count": 117,
+        "file": "radio_py.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_py.m3u"
       },
       {
         "name": "FI",
@@ -694,25 +694,25 @@
       },
       {
         "name": "TH",
-        "count": 108,
+        "count": 110,
         "file": "radio_th.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_th.m3u"
       },
       {
         "name": "AL",
-        "count": 106,
+        "count": 104,
         "file": "radio_al.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_al.m3u"
       },
       {
         "name": "LB",
-        "count": 100,
+        "count": 102,
         "file": "radio_lb.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_lb.m3u"
       },
       {
         "name": "LT",
-        "count": 98,
+        "count": 101,
         "file": "radio_lt.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_lt.m3u"
       },
@@ -724,7 +724,7 @@
       },
       {
         "name": "MD",
-        "count": 93,
+        "count": 94,
         "file": "radio_md.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_md.m3u"
       },
@@ -766,7 +766,7 @@
       },
       {
         "name": "PK",
-        "count": 68,
+        "count": 69,
         "file": "radio_pk.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_pk.m3u"
       },
@@ -790,31 +790,25 @@
       },
       {
         "name": "ZM",
-        "count": 63,
+        "count": 64,
         "file": "radio_zm.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_zm.m3u"
       },
       {
         "name": "TZ",
-        "count": 63,
+        "count": 62,
         "file": "radio_tz.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_tz.m3u"
       },
       {
         "name": "AO",
-        "count": 62,
+        "count": 61,
         "file": "radio_ao.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ao.m3u"
       },
       {
-        "name": "EG",
-        "count": 60,
-        "file": "radio_eg.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_eg.m3u"
-      },
-      {
         "name": "MA",
-        "count": 59,
+        "count": 58,
         "file": "radio_ma.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ma.m3u"
       },
@@ -825,10 +819,10 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_jm.m3u"
       },
       {
-        "name": "CI",
-        "count": 56,
-        "file": "radio_ci.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ci.m3u"
+        "name": "HT",
+        "count": 55,
+        "file": "radio_ht.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ht.m3u"
       },
       {
         "name": "MW",
@@ -843,22 +837,22 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_sn.m3u"
       },
       {
+        "name": "LK",
+        "count": 54,
+        "file": "radio_lk.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_lk.m3u"
+      },
+      {
         "name": "CR",
         "count": 53,
         "file": "radio_cr.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_cr.m3u"
       },
       {
-        "name": "HT",
+        "name": "CI",
         "count": 53,
-        "file": "radio_ht.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ht.m3u"
-      },
-      {
-        "name": "LK",
-        "count": 53,
-        "file": "radio_lk.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_lk.m3u"
+        "file": "radio_ci.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ci.m3u"
       },
       {
         "name": "SG",
@@ -868,7 +862,7 @@
       },
       {
         "name": "CM",
-        "count": 51,
+        "count": 50,
         "file": "radio_cm.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_cm.m3u"
       },
@@ -879,22 +873,22 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_me.m3u"
       },
       {
+        "name": "MK",
+        "count": 45,
+        "file": "radio_mk.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_mk.m3u"
+      },
+      {
         "name": "LU",
         "count": 45,
         "file": "radio_lu.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_lu.m3u"
       },
       {
-        "name": "AZ",
-        "count": 43,
-        "file": "radio_az.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_az.m3u"
-      },
-      {
-        "name": "MK",
-        "count": 42,
-        "file": "radio_mk.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_mk.m3u"
+        "name": "EG",
+        "count": 44,
+        "file": "radio_eg.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_eg.m3u"
       },
       {
         "name": "TN",
@@ -909,20 +903,20 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_re.m3u"
       },
       {
+        "name": "AZ",
+        "count": 41,
+        "file": "radio_az.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_az.m3u"
+      },
+      {
         "name": "SA",
         "count": 38,
         "file": "radio_sa.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_sa.m3u"
       },
       {
-        "name": "NP",
-        "count": 36,
-        "file": "radio_np.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_np.m3u"
-      },
-      {
         "name": "PR",
-        "count": 35,
+        "count": 36,
         "file": "radio_pr.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_pr.m3u"
       },
@@ -933,8 +927,20 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_is.m3u"
       },
       {
+        "name": "NP",
+        "count": 33,
+        "file": "radio_np.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_np.m3u"
+      },
+      {
+        "name": "KZ",
+        "count": 28,
+        "file": "radio_kz.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_kz.m3u"
+      },
+      {
         "name": "TW",
-        "count": 29,
+        "count": 28,
         "file": "radio_tw.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_tw.m3u"
       },
@@ -949,12 +955,6 @@
         "count": 27,
         "file": "radio_cu.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_cu.m3u"
-      },
-      {
-        "name": "KZ",
-        "count": 26,
-        "file": "radio_kz.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_kz.m3u"
       },
       {
         "name": "MT",
@@ -975,22 +975,10 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_sr.m3u"
       },
       {
-        "name": "BD",
-        "count": 25,
-        "file": "radio_bd.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_bd.m3u"
-      },
-      {
         "name": "GP",
         "count": 25,
         "file": "radio_gp.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_gp.m3u"
-      },
-      {
-        "name": "IR",
-        "count": 24,
-        "file": "radio_ir.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ir.m3u"
       },
       {
         "name": "BY",
@@ -999,10 +987,10 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_by.m3u"
       },
       {
-        "name": "JO",
+        "name": "BD",
         "count": 24,
-        "file": "radio_jo.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_jo.m3u"
+        "file": "radio_bd.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_bd.m3u"
       },
       {
         "name": "CW",
@@ -1017,12 +1005,6 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_zw.m3u"
       },
       {
-        "name": "VN",
-        "count": 23,
-        "file": "radio_vn.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_vn.m3u"
-      },
-      {
         "name": "MQ",
         "count": 23,
         "file": "radio_mq.m3u",
@@ -1035,10 +1017,28 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_iq.m3u"
       },
       {
+        "name": "JO",
+        "count": 23,
+        "file": "radio_jo.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_jo.m3u"
+      },
+      {
         "name": "HK",
         "count": 23,
         "file": "radio_hk.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_hk.m3u"
+      },
+      {
+        "name": "IR",
+        "count": 22,
+        "file": "radio_ir.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_ir.m3u"
+      },
+      {
+        "name": "VN",
+        "count": 22,
+        "file": "radio_vn.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_vn.m3u"
       },
       {
         "name": "ML",
@@ -1053,16 +1053,16 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_sy.m3u"
       },
       {
-        "name": "CV",
-        "count": 21,
-        "file": "radio_cv.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_cv.m3u"
-      },
-      {
         "name": "CD",
         "count": 21,
         "file": "radio_cd.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_cd.m3u"
+      },
+      {
+        "name": "CV",
+        "count": 20,
+        "file": "radio_cv.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_cv.m3u"
       },
       {
         "name": "NA",
@@ -1083,16 +1083,16 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_rw.m3u"
       },
       {
+        "name": "MO",
+        "count": 17,
+        "file": "radio_mo.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_mo.m3u"
+      },
+      {
         "name": "BJ",
         "count": 17,
         "file": "radio_bj.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_bj.m3u"
-      },
-      {
-        "name": "MO",
-        "count": 16,
-        "file": "radio_mo.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_mo.m3u"
       },
       {
         "name": "AW",
@@ -1137,16 +1137,16 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_sd.m3u"
       },
       {
+        "name": "GY",
+        "count": 14,
+        "file": "radio_gy.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_gy.m3u"
+      },
+      {
         "name": "FJ",
         "count": 14,
         "file": "radio_fj.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_fj.m3u"
-      },
-      {
-        "name": "MZ",
-        "count": 14,
-        "file": "radio_mz.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_mz.m3u"
       },
       {
         "name": "OM",
@@ -1159,6 +1159,12 @@
         "count": 13,
         "file": "radio_tg.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_tg.m3u"
+      },
+      {
+        "name": "MZ",
+        "count": 13,
+        "file": "radio_mz.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_mz.m3u"
       },
       {
         "name": "VA",
@@ -1177,12 +1183,6 @@
         "count": 12,
         "file": "radio_bb.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_bb.m3u"
-      },
-      {
-        "name": "GY",
-        "count": 11,
-        "file": "radio_gy.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_gy.m3u"
       },
       {
         "name": "GU",
@@ -1341,6 +1341,12 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_gi.m3u"
       },
       {
+        "name": "GN",
+        "count": 6,
+        "file": "radio_gn.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_gn.m3u"
+      },
+      {
         "name": "BW",
         "count": 6,
         "file": "radio_bw.m3u",
@@ -1389,12 +1395,6 @@
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_cg.m3u"
       },
       {
-        "name": "GN",
-        "count": 5,
-        "file": "radio_gn.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_gn.m3u"
-      },
-      {
         "name": "AG",
         "count": 5,
         "file": "radio_ag.m3u",
@@ -1429,6 +1429,12 @@
         "count": 4,
         "file": "radio_fk.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_fk.m3u"
+      },
+      {
+        "name": "GF",
+        "count": 4,
+        "file": "radio_gf.m3u",
+        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_gf.m3u"
       },
       {
         "name": "KG",
@@ -1507,12 +1513,6 @@
         "count": 3,
         "file": "radio_sl.m3u",
         "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_sl.m3u"
-      },
-      {
-        "name": "GF",
-        "count": 3,
-        "file": "radio_gf.m3u",
-        "url": "https://cdn.jsdelivr.net/gh/BeeZcoming/iptv-radio-checker@main/output/radio_gf.m3u"
       },
       {
         "name": "BF",

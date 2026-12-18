@@ -49,6 +49,8 @@ http://stream.nsp.se:8000/DFM_MP3_Hi
 https://radio.ericade.net/sc/stream/1/
 #EXTINF:-1,FUN RADIO 95,3 Sweden
 http://stream.funradio.se:81/live192
+#EXTINF:-1,Gamla Favoritter
+https://wr09-ice.stream.khz.se/wr09_mp3
 #EXTINF:-1,Göteborgs Närradio 102.6 MHz
 http://lyssna.fnf.nu:8080/gnf102.mp3
 #EXTINF:-1,Göteborgs Närradio 103.1 MHz
@@ -129,8 +131,6 @@ https://live1.sr.se/p4kalm-mp3-96
 https://live1.sr.se/p4plus-mp3-96
 #EXTINF:-1,P4 Värmland
 https://live1.sr.se/p4vrml-aac-320
-#EXTINF:-1,P4 Västerbotten
-https://live1.sr.se/p4vbtn-mp3-96
 #EXTINF:-1,P4 Västernorrland
 https://live1.sr.se/p4vnrl-mp3-96
 #EXTINF:-1,P4 Västmanland
@@ -172,11 +172,11 @@ https://abtvlive-lh.akamaized.net/hls/live/msl5/20001068/ab/radio/master.m3u8
 #EXTINF:-1,Radio Amerigano
 https://radio-amerigano.fablesh.com/radio.mp3
 #EXTINF:-1,Radio Båstad
-https://audio-edge-5r6yd.cdg.o.radiomast.io/0cf89221-143e-4e91-8c1a-3668a99404ac
+https://streams.radiomast.io/0cf89221-143e-4e91-8c1a-3668a99404ac
 #EXTINF:-1,Radio Bohuslan
 https://rb.enson.se/rb1
 #EXTINF:-1,Radio bubb.la
-https://live.radio.bubb.la/stream.mp3
+http://live.radio.bubb.la/stream.mp3
 #EXTINF:-1,Radio Euvropa
 https://radio-euvropa.fablesh.com/radio.mp3
 #EXTINF:-1,Radio Fablesh
@@ -267,8 +267,6 @@ https://streaming.943.se/radio45
 https://live1.sr.se/knattekanalen-aac-320
 #EXTINF:-1,RadioHits
 https://stream.rcast.net/71184
-#EXTINF:-1,Redback Radio
-https://redback.mywire.org/stream.mp3
 #EXTINF:-1,Relay Seven
 https://relayseven.se/relayseven
 #EXTINF:-1,REPLAY NEWS - Svenska
@@ -321,12 +319,8 @@ https://live1.sr.se/p4krist-mp3-96
 https://sverigesradio.se/topsy/direkt/207-hi.mp3
 #EXTINF:-1,Svensk Folkmusik - AkkA radio
 http://mediaserv38.live-streams.nl:8107/stream
-#EXTINF:-1,Sveriges Radio - Ekot sänder direkt
-https://live1.sr.se/ekotdirekt-aac-320
 #EXTINF:-1,Sveriges Radio - P1
 https://live1.sr.se/p1-aac-320
-#EXTINF:-1,Sveriges Radio - P1
-http://sverigesradio.se/topsy/direkt/srapi/132-hi-aac-http
 #EXTINF:-1,Sveriges Radio - P2 Språk och musik
 https://live1.sr.se/p2sm-aac-320
 #EXTINF:-1,Sveriges Radio - P3
@@ -335,10 +329,6 @@ https://live1.sr.se/p3-aac-320
 https://live1.sr.se/dingata-aac-320
 #EXTINF:-1,Sveriges Radio - P4 Blekinge
 https://live1.sr.se/p4blek-mp3-96
-#EXTINF:-1,Sveriges Radio - P4 Plus
-https://live1.sr.se/p4plus-aac-320
-#EXTINF:-1,Sveriges Radio - P4 Sjuhärad
-https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3
 #EXTINF:-1,Sveriges Radio - P4 Väst
 https://live1.sr.se/p4vast-mp3-96
 #EXTINF:-1,Sveriges Radio P1

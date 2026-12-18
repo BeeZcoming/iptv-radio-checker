@@ -197,6 +197,8 @@ http://streaming04.liveboxstream.uk:8051/;
 https://streaming.live365.com/b05055_128mp3
 #EXTINF:-1,Absolute Classic Rock
 https://stream-ar.hellorayo.co.uk/absoluteclassicrock.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
+#EXTINF:-1,Absolute Classic Rock
+https://stream-ar.hellorayo.co.uk/absoluteclassicrockhigh.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,Absolute Radio
 http://stream-ar.planetradio.co.uk/absoluteradiohigh.aac??direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992&aw_0_1st.bauer_loggedin=true%20#EXTINF:0,Absolute%2080s
 #EXTINF:-1,Absolute Radio
@@ -205,6 +207,10 @@ https://stream-ar.hellorayo.co.uk/absoluteradio.aac?aw_0_1st.skey=1602676850&dir
 https://stream-ar.hellorayo.co.uk/absolute00shigh.aac
 #EXTINF:-1,Absolute Radio 10s
 https://stream-ar.hellorayo.co.uk/absolute10s.aac?direct=true&aw_0_1st.skey=1602676850&aw_0_awz.listenerid=~LSID~&aw_0_1st.platform=~PLATFORM~&aw_0_1st.playerid=~PLAYER_ID~&aw_0_awz.appVers=~APPVERSION~&aw_0_1st.bauer_preroll=~REQUEST_PREROLL~&aw_0_1st.in_car=~IN_CAR~&lat=~LAT~&lon=~LONG~&aw_0_req.userConsentV2=~TCSTRING~&=&&___cb=850509090209086
+#EXTINF:-1,Absolute Radio 10s
+https://stream-ar.hellorayo.co.uk/absolute10shigh.aac?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Absolute Radio 70s
+https://stream-ar.hellorayo.co.uk/absolute70shigh.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,Absolute Radio 80s
 http://stream-ar.planetradio.co.uk/absolute80shigh.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992&aw_0_1st.bauer_loggedin=true
 #EXTINF:-1,Absolute Radio 80s
@@ -367,6 +373,8 @@ https://ssl-1.radiohost.pl:9454/stream192
 https://a6.asurahosting.com:7740/radio.mp3
 #EXTINF:-1,Bar Latina Radio
 https://s2.citrus3.com:2000/stream/barlatinaradio
+#EXTINF:-1,Bass Rock Radio
+http://solid2.streamupsolutions.com:10046/stream
 #EXTINF:-1,Bath Sound
 https://uksoutha.streaming.broadcast.radio/bathhr
 #EXTINF:-1,Bath Sound
@@ -397,12 +405,20 @@ https://stream.live.vc.bbcmedia.co.uk/bbc_arabic_radio
 http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_arabic_radio.m3u8
 #EXTINF:-1,BBC Asian Network (128k)
 http://as-hls-ww-live.akamaized.net/pool_22108647/live/ww/bbc_asian_network/bbc_asian_network.isml/bbc_asian_network-audio%3d128000.norewind.m3u8
+#EXTINF:-1,BBC Asian Network (320k)
+https://as-hls-ww-live.akamaized.net/pool_22108647/live/ww/bbc_asian_network/bbc_asian_network.isml/bbc_asian_network-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC CWR
 https://as-hls-ww-live.akamaized.net/pool_79805333/live/ww/bbc_radio_coventry_warwickshire/bbc_radio_coventry_warwickshire.isml/bbc_radio_coventry_warwickshire-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC CWR (320k)
+https://as-hls-ww-live.akamaized.net/pool_79805333/live/ww/bbc_radio_coventry_warwickshire/bbc_radio_coventry_warwickshire.isml/bbc_radio_coventry_warwickshire-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Essex
 https://as-hls-ww-live.akamaized.net/pool_23657270/live/ww/bbc_radio_essex/bbc_radio_essex.isml/bbc_radio_essex-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Essex (320k)
+https://as-hls-ww-live.akamaized.net/pool_23657270/live/ww/bbc_radio_essex/bbc_radio_essex.isml/bbc_radio_essex-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC for Australasia
 https://stream.live.vc.bbcmedia.co.uk/bbc_world_service_australasia
+#EXTINF:-1,BBC Hereford & Worcester (320k)
+https://as-hls-ww-live.akamaized.net/pool_80112859/live/ww/bbc_radio_hereford_worcester/bbc_radio_hereford_worcester.isml/bbc_radio_hereford_worcester-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Live News (128k)
 http://as-hls-ww-live.akamaized.net/pool_53367543/live/ww/bbc_sounds_news/bbc_sounds_news.isml/bbc_sounds_news-audio%3d128000.norewind.m3u8
 #EXTINF:-1,BBC Live News (48k)
@@ -419,6 +435,8 @@ http://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radi
 http://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio 1 Anthems (128k)
 http://as-hls-ww-live.akamaized.net/pool_11351741/live/ww/bbc_radio_one_anthems/bbc_radio_one_anthems.isml/bbc_radio_one_anthems-audio%3d128000.norewind.m3u8
+#EXTINF:-1,BBC Radio 1 Anthems (320k)
+https://as-hls-ww-live.akamaized.net/pool_11351741/live/ww/bbc_radio_one_anthems/bbc_radio_one_anthems.isml/bbc_radio_one_anthems-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio 1 Dance
 http://151.80.56.90:8090/bbc_radio_one_dance.aac
 #EXTINF:-1,BBC Radio 1 Dance (128k)
@@ -451,6 +469,8 @@ http://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_ra
 http://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio=96000.norewind.m3u8
 #EXTINF:-1,BBC Radio 3 Unwind (128k)
 http://as-hls-ww-live.akamaized.net/pool_30624046/live/ww/bbc_radio_three_unwind/bbc_radio_three_unwind.isml/bbc_radio_three_unwind-audio%3d128000.norewind.m3u8
+#EXTINF:-1,BBC Radio 3 Unwind (320k)
+https://as-hls-ww-live.akamaized.net/pool_30624046/live/ww/bbc_radio_three_unwind/bbc_radio_three_unwind.isml/bbc_radio_three_unwind-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio 4
 http://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=128000.norewind.m3u8
 #EXTINF:-1,BBC Radio 4
@@ -469,14 +489,22 @@ http://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/b
 http://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d96000.norewind.m3u8
 #EXTINF:-1,BBC Radio 5 Live (128k)
 http://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d128000.norewind.m3u8
+#EXTINF:-1,BBC Radio 5 Live (320k)
+https://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio 5 Live (UK-HLS-Akamai)
 http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_high_sbr_v1/ak/bbc_radio_five_live.m3u8
 #EXTINF:-1,BBC Radio 5 Live (UK)
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_live.m3u8
+#EXTINF:-1,BBC Radio 5 Sports Extra (UK only, 320k)
+https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/pc_hd_abr_v2/aks/bbc_radio_five_live_sports_extra.m3u8
 #EXTINF:-1,BBC Radio 5 Sports Extra (UK only)
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_live_sports_extra.m3u8
+#EXTINF:-1,BBC Radio 5 Sports Extra 2 (UK only, 320k)
+https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/pc_hd_abr_v2/aks/bbc_radio_five_sports_extra_2.m3u8
 #EXTINF:-1,BBC Radio 5 Sports Extra 2 (UK only)
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_sports_extra_2.m3u8
+#EXTINF:-1,BBC Radio 5 Sports Extra 3 (UK only, 320k)
+https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/pc_hd_abr_v2/aks/bbc_radio_five_sports_extra_3.m3u8
 #EXTINF:-1,BBC Radio 5 Sports Extra 3 (UK only)
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/uk/audio_syndication_med_sbr_v1/aks/bbc_radio_five_sports_extra_3.m3u8
 #EXTINF:-1,BBC Radio 6 Music
@@ -487,72 +515,120 @@ http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.
 http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d128000.norewind.m3u8
 #EXTINF:-1,BBC Radio Berkshire
 https://as-hls-ww-live.akamaized.net/pool_64162474/live/ww/bbc_radio_berkshire/bbc_radio_berkshire.isml/dash/bbc_radio_berkshire-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Berkshire (320k)
+https://as-hls-ww-live.akamaized.net/pool_64162474/live/ww/bbc_radio_berkshire/bbc_radio_berkshire.isml/bbc_radio_berkshire-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Bristol
 https://as-hls-ww-live.akamaized.net/pool_41858929/live/ww/bbc_radio_bristol/bbc_radio_bristol.isml/dash/bbc_radio_bristol-audio%3d96000.norewind.m3u8
 #EXTINF:-1,BBC Radio Bristol
 http://as-hls-ww-live.akamaized.net/pool_41858929/live/ww/bbc_radio_bristol/bbc_radio_bristol.isml/bbc_radio_bristol-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Bristol (320k)
+https://as-hls-ww-live.akamaized.net/pool_41858929/live/ww/bbc_radio_bristol/bbc_radio_bristol.isml/bbc_radio_bristol-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Cambridge
 https://as-hls-ww-live.akamaized.net/pool_21074581/live/ww/bbc_radio_cambridge/bbc_radio_cambridge.isml/dash/bbc_radio_cambridge-audio%3d96000.norewind.m3u8
 #EXTINF:-1,BBC Radio Cambridgeshire
 http://as-hls-ww-live.akamaized.net/pool_21074581/live/ww/bbc_radio_cambridge/bbc_radio_cambridge.isml/bbc_radio_cambridge-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Cambridgeshire (320k)
+https://as-hls-ww-live.akamaized.net/pool_21074581/live/ww/bbc_radio_cambridge/bbc_radio_cambridge.isml/bbc_radio_cambridge-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Cornwall
 http://as-hls-ww-live.akamaized.net/pool_72477894/live/ww/bbc_radio_cornwall/bbc_radio_cornwall.isml/bbc_radio_cornwall-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Cornwall (320k)
+https://as-hls-ww-live.akamaized.net/pool_72477894/live/ww/bbc_radio_cornwall/bbc_radio_cornwall.isml/bbc_radio_cornwall-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Coventry and Warwickshire
 http://as-hls-ww-live.akamaized.net/pool_79805333/live/ww/bbc_radio_coventry_warwickshire/bbc_radio_coventry_warwickshire.isml/bbc_radio_coventry_warwickshire-audio%3d96000.norewind.m3u8
 #EXTINF:-1,BBC Radio Cumbria
 http://as-hls-ww-live.akamaized.net/pool_85294020/live/ww/bbc_radio_cumbria/bbc_radio_cumbria.isml/bbc_radio_cumbria-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Cumbria (320k)
+https://as-hls-ww-live.akamaized.net/pool_85294020/live/ww/bbc_radio_cumbria/bbc_radio_cumbria.isml/bbc_radio_cumbria-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Cymru
 http://as-hls-ww-live.akamaized.net/pool_24792333/live/ww/bbc_radio_cymru/bbc_radio_cymru.isml/bbc_radio_cymru-audio%3d96000.norewind.m3u8
 #EXTINF:-1,BBC Radio Cymru (128k)
 http://as-hls-ww-live.akamaized.net/pool_24792333/live/ww/bbc_radio_cymru/bbc_radio_cymru.isml/bbc_radio_cymru-audio%3d128000.norewind.m3u8
+#EXTINF:-1,BBC Radio Cymru (320k)
+https://as-hls-ww-live.akamaized.net/pool_24792333/live/ww/bbc_radio_cymru/bbc_radio_cymru.isml/bbc_radio_cymru-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Cymru 2
 http://as-hls-ww-live.akamaized.net/pool_98610936/live/ww/bbc_radio_cymru_2/bbc_radio_cymru_2.isml/bbc_radio_cymru_2-audio%3d96000.norewind.m3u8
 #EXTINF:-1,BBC Radio Cymru 2 (128k)
 http://as-hls-ww-live.akamaized.net/pool_98610936/live/ww/bbc_radio_cymru_2/bbc_radio_cymru_2.isml/bbc_radio_cymru_2-audio%3d128000.norewind.m3u8
+#EXTINF:-1,BBC Radio Cymru 2 (320k)
+https://as-hls-ww-live.akamaized.net/pool_98610936/live/ww/bbc_radio_cymru_2/bbc_radio_cymru_2.isml/bbc_radio_cymru_2-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Derby
 http://as-hls-ww-live.akamaized.net/pool_63732303/live/ww/bbc_radio_derby/bbc_radio_derby.isml/bbc_radio_derby-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Derby (320k)
+https://as-hls-ww-live.akamaized.net/pool_63732303/live/ww/bbc_radio_derby/bbc_radio_derby.isml/bbc_radio_derby-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Devon
 http://as-hls-ww-live.akamaized.net/pool_08856933/live/ww/bbc_radio_devon/bbc_radio_devon.isml/bbc_radio_devon-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Devon (320k)
+https://as-hls-ww-live.akamaized.net/pool_08856933/live/ww/bbc_radio_devon/bbc_radio_devon.isml/bbc_radio_devon-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Foyle (128k)
 http://as-hls-ww-live.akamaized.net/pool_43178797/live/ww/bbc_radio_foyle/bbc_radio_foyle.isml/bbc_radio_foyle-audio%3d128000.norewind.m3u8
+#EXTINF:-1,BBC Radio Foyle (320k)
+https://as-hls-ww-live.akamaized.net/pool_43178797/live/ww/bbc_radio_foyle/bbc_radio_foyle.isml/bbc_radio_foyle-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Gloucestershire
 http://as-hls-ww-live.akamaized.net/pool_74607547/live/ww/bbc_radio_gloucestershire/bbc_radio_gloucestershire.isml/bbc_radio_gloucestershire-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Gloucestershire (320k)
+https://as-hls-ww-live.akamaized.net/pool_74607547/live/ww/bbc_radio_gloucestershire/bbc_radio_gloucestershire.isml/bbc_radio_gloucestershire-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Guernsey
 http://as-hls-ww-live.akamaized.net/pool_65313722/live/ww/bbc_radio_guernsey/bbc_radio_guernsey.isml/bbc_radio_guernsey-audio%3d96000.norewind.m3u8
 #EXTINF:-1,BBC Radio Hereford and Worcester
 https://as-hls-ww-live.akamaized.net/pool_80112859/live/ww/bbc_radio_hereford_worcester/bbc_radio_hereford_worcester.isml/bbc_radio_hereford_worcester-audio%3d96000.norewind.m3u8
 #EXTINF:-1,BBC Radio Humberside
 http://as-hls-ww-live.akamaized.net/pool_43379345/live/ww/bbc_radio_humberside/bbc_radio_humberside.isml/bbc_radio_humberside-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Humberside (320k)
+https://as-hls-ww-live.akamaized.net/pool_43379345/live/ww/bbc_radio_humberside/bbc_radio_humberside.isml/bbc_radio_humberside-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Jersey
 http://as-hls-ww-live.akamaized.net/pool_14000630/live/ww/bbc_radio_jersey/bbc_radio_jersey.isml/bbc_radio_jersey-audio%3d96000.norewind.m3u8
 #EXTINF:-1,BBC Radio Kent
 http://as-hls-ww-live.akamaized.net/pool_17754185/live/ww/bbc_radio_kent/bbc_radio_kent.isml/bbc_radio_kent-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Kent (320k)
+https://as-hls-ww-live.akamaized.net/pool_17754185/live/ww/bbc_radio_kent/bbc_radio_kent.isml/bbc_radio_kent-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Lancashire
 http://as-hls-ww-live.akamaized.net/pool_98146551/live/ww/bbc_radio_lancashire/bbc_radio_lancashire.isml/bbc_radio_lancashire-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Lancashire (320k)
+https://as-hls-ww-live.akamaized.net/pool_98146551/live/ww/bbc_radio_lancashire/bbc_radio_lancashire.isml/bbc_radio_lancashire-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Leeds
 https://as-hls-ww-live.akamaized.net/pool_50115440/live/ww/bbc_radio_leeds/bbc_radio_leeds.isml/bbc_radio_leeds-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Leeds (320k)
+https://as-hls-ww-live.akamaized.net/pool_50115440/live/ww/bbc_radio_leeds/bbc_radio_leeds.isml/bbc_radio_leeds-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Leicester
 http://as-hls-ww-live.akamaized.net/pool_04542919/live/ww/bbc_radio_leicester/bbc_radio_leicester.isml/bbc_radio_leicester-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Leicester (320k)
+https://as-hls-ww-live.akamaized.net/pool_04542919/live/ww/bbc_radio_leicester/bbc_radio_leicester.isml/bbc_radio_leicester-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Lincolnshire
 http://as-hls-ww-live.akamaized.net/pool_77667780/live/ww/bbc_radio_lincolnshire/bbc_radio_lincolnshire.isml/bbc_radio_lincolnshire-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Lincolnshire (320k)
+https://as-hls-ww-live.akamaized.net/pool_77667780/live/ww/bbc_radio_lincolnshire/bbc_radio_lincolnshire.isml/bbc_radio_lincolnshire-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio London
 http://as-hls-ww-live.akamaized.net/pool_98137350/live/ww/bbc_london/bbc_london.isml/bbc_london-audio%3d96000.norewind.m3u8
 #EXTINF:-1,BBC Radio London (128k)
 http://as-hls-ww-live.akamaized.net/pool_98137350/live/ww/bbc_london/bbc_london.isml/bbc_london-audio%3d128000.norewind.m3u8
+#EXTINF:-1,BBC Radio London (320k)
+https://as-hls-ww-live.akamaized.net/pool_98137350/live/ww/bbc_london/bbc_london.isml/bbc_london-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio London (96k nonuk)
 http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/ak/bbc_london.m3u8
 #EXTINF:-1,BBC Radio Manchester
 http://as-hls-ww-live.akamaized.net/pool_25317916/live/ww/bbc_radio_manchester/bbc_radio_manchester.isml/bbc_radio_manchester-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Manchester (320k)
+https://as-hls-ww-live.akamaized.net/pool_25317916/live/ww/bbc_radio_manchester/bbc_radio_manchester.isml/bbc_radio_manchester-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Merseyside
 http://as-hls-ww-live.akamaized.net/pool_46699767/live/ww/bbc_radio_merseyside/bbc_radio_merseyside.isml/bbc_radio_merseyside-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Merseyside (320k)
+https://as-hls-ww-live.akamaized.net/pool_46699767/live/ww/bbc_radio_merseyside/bbc_radio_merseyside.isml/bbc_radio_merseyside-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio nan Gàidheal (128k)
 http://as-hls-ww-live.akamaized.net/pool_01935182/live/ww/bbc_radio_nan_gaidheal/bbc_radio_nan_gaidheal.isml/bbc_radio_nan_gaidheal-audio%3d128000.norewind.m3u8
+#EXTINF:-1,BBC Radio nan Gàidheal (320k)
+https://as-hls-ww-live.akamaized.net/pool_01935182/live/ww/bbc_radio_nan_gaidheal/bbc_radio_nan_gaidheal.isml/bbc_radio_nan_gaidheal-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Newcastle
 http://as-hls-ww-live.akamaized.net/pool_46887953/live/ww/bbc_radio_newcastle/bbc_radio_newcastle.isml/bbc_radio_newcastle-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Newcastle (320k)
+https://as-hls-ww-live.akamaized.net/pool_46887953/live/ww/bbc_radio_newcastle/bbc_radio_newcastle.isml/bbc_radio_newcastle-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Norfolk
 http://as-hls-ww-live.akamaized.net/pool_61510571/live/ww/bbc_radio_norfolk/bbc_radio_norfolk.isml/bbc_radio_norfolk-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Norfolk (320k)
+https://as-hls-ww-live.akamaized.net/pool_61510571/live/ww/bbc_radio_norfolk/bbc_radio_norfolk.isml/bbc_radio_norfolk-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Northampton
 http://as-hls-ww-live.akamaized.net/pool_73827654/live/ww/bbc_radio_northampton/bbc_radio_northampton.isml/bbc_radio_northampton-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Northampton (320k)
+https://as-hls-ww-live.akamaized.net/pool_73827654/live/ww/bbc_radio_northampton/bbc_radio_northampton.isml/bbc_radio_northampton-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Northampton (Outside UK Only)
 http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cfs/bbc_radio_northampton.m3u8
 #EXTINF:-1,BBC Radio Northampton (UK Only)
@@ -561,32 +637,72 @@ http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/si
 http://as-hls-ww-live.akamaized.net/pool_96088503/live/ww/bbc_radio_nottingham/bbc_radio_nottingham.isml/bbc_radio_nottingham-audio%3d96000.norewind.m3u8
 #EXTINF:-1,BBC Radio Nottingham
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/aks/bbc_radio_nottingham.m3u8
+#EXTINF:-1,BBC Radio Nottingham (320k)
+https://as-hls-ww-live.akamaized.net/pool_96088503/live/ww/bbc_radio_nottingham/bbc_radio_nottingham.isml/bbc_radio_nottingham-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio One
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/aks/bbc_radio_one.m3u8
 #EXTINF:-1,BBC Radio One Dance
 http://as-hls-ww-live.akamaized.net/pool_62063831/live/ww/bbc_radio_one_dance/bbc_radio_one_dance.isml/bbc_radio_one_dance-audio%3d128000.norewind.m3u8
 #EXTINF:-1,BBC Radio Orkney (128k)
 http://as-hls-ww-live.akamaized.net/pool_50082558/live/ww/bbc_radio_orkney/bbc_radio_orkney.isml/bbc_radio_orkney-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Orkney (320k)
+https://as-hls-ww-live.akamaized.net/pool_50082558/live/ww/bbc_radio_orkney/bbc_radio_orkney.isml/bbc_radio_orkney-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Orkney (96k)
 http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_orkney.m3u8
 #EXTINF:-1,BBC Radio Oxford
 http://as-hls-ww-live.akamaized.net/pool_19212690/live/ww/bbc_radio_oxford/bbc_radio_oxford.isml/bbc_radio_oxford-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Oxford (320k)
+https://as-hls-ww-live.akamaized.net/pool_19212690/live/ww/bbc_radio_oxford/bbc_radio_oxford.isml/bbc_radio_oxford-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Scotland (128k)
 https://as-hls-ww-live.akamaized.net/pool_43322914/live/ww/bbc_radio_scotland_fm/bbc_radio_scotland_fm.isml/bbc_radio_scotland_fm-audio%3d128000.norewind.m3u8
+#EXTINF:-1,BBC Radio Scotland (320k)
+https://as-hls-ww-live.akamaized.net/pool_43322914/live/ww/bbc_radio_scotland_fm/bbc_radio_scotland_fm.isml/bbc_radio_scotland_fm-audio%3d320000.norewind.m3u8
+#EXTINF:-1,BBC Radio Scotland Extra (320k)
+https://as-hls-ww-live.akamaized.net/pool_59378121/live/ww/bbc_radio_scotland_mw/bbc_radio_scotland_mw.isml/bbc_radio_scotland_mw-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Scotland Extra (96k)
 http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_scotland_mw.m3u8
+#EXTINF:-1,BBC Radio Sheffield
+https://as-hls-ww-live.akamaized.net/pool_19967704/live/ww/bbc_radio_sheffield/bbc_radio_sheffield.isml/bbc_radio_sheffield-audio%3d320000.norewind.m3u8
+#EXTINF:-1,BBC Radio Shetland (320k)
+https://as-hls-ww-live.akamaized.net/pool_23386112/live/ww/bbc_radio_shetland/bbc_radio_shetland.isml/bbc_radio_shetland-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Shetland (96k)
 http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_radio_shetland.m3u8
+#EXTINF:-1,BBC Radio Shropshire
+https://as-hls-ww-live.akamaized.net/pool_83478576/live/ww/bbc_radio_shropshire/bbc_radio_shropshire.isml/bbc_radio_shropshire-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Solent
 http://as-hls-ww-live.akamaized.net/pool_11685351/live/ww/bbc_radio_solent/bbc_radio_solent.isml/bbc_radio_solent-audio%3D96000.norewind.m3u8
+#EXTINF:-1,BBC Radio Solent (320k)
+https://as-hls-ww-live.akamaized.net/pool_11685351/live/ww/bbc_radio_solent/bbc_radio_solent.isml/bbc_radio_solent-audio%3d320000.norewind.m3u8
+#EXTINF:-1,BBC Radio Solent Dorset
+https://as-hls-ww-live.akamaized.net/pool_48517520/live/ww/bbc_radio_solent_west_dorset/bbc_radio_solent_west_dorset.isml/bbc_radio_solent_west_dorset-audio%3d320000.norewind.m3u8
+#EXTINF:-1,BBC Radio Somerset
+https://as-hls-ww-live.akamaized.net/pool_00727706/live/ww/bbc_radio_somerset_sound/bbc_radio_somerset_sound.isml/bbc_radio_somerset_sound-audio%3d320000.norewind.m3u8
+#EXTINF:-1,BBC Radio Stoke
+https://as-hls-ww-live.akamaized.net/pool_34849862/live/ww/bbc_radio_stoke/bbc_radio_stoke.isml/bbc_radio_stoke-audio%3d320000.norewind.m3u8
+#EXTINF:-1,BBC Radio Suffolk
+https://as-hls-ww-live.akamaized.net/pool_18067288/live/ww/bbc_radio_suffolk/bbc_radio_suffolk.isml/bbc_radio_suffolk-audio%3d320000.norewind.m3u8
+#EXTINF:-1,BBC Radio Surrey
+https://as-hls-ww-live.akamaized.net/pool_27374427/live/ww/bbc_radio_surrey/bbc_radio_surrey.isml/bbc_radio_surrey-audio%3d320000.norewind.m3u8
+#EXTINF:-1,BBC Radio Sussex
+https://as-hls-ww-live.akamaized.net/pool_76643803/live/ww/bbc_radio_sussex/bbc_radio_sussex.isml/bbc_radio_sussex-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Tees
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/aks/bbc_tees.m3u8
+#EXTINF:-1,BBC Radio Tees (320k)
+https://as-hls-ww-live.akamaized.net/pool_08918172/live/ww/bbc_tees/bbc_tees.isml/bbc_tees-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Ulster
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/aks/bbc_radio_ulster.m3u8
 #EXTINF:-1,BBC Radio Ulster (128k)
 http://as-hls-ww-live.akamaized.net/pool_31244774/live/ww/bbc_radio_ulster/bbc_radio_ulster.isml/bbc_radio_ulster-audio%3d128000.norewind.m3u8
+#EXTINF:-1,BBC Radio Ulster (320k)
+https://as-hls-ww-live.akamaized.net/pool_31244774/live/ww/bbc_radio_ulster/bbc_radio_ulster.isml/bbc_radio_ulster-audio%3d320000.norewind.m3u8
 #EXTINF:-1,BBC Radio Wales (128k)
 https://as-hls-ww-live.akamaized.net/pool_97517794/live/ww/bbc_radio_wales_fm/bbc_radio_wales_fm.isml/bbc_radio_wales_fm-audio%3d128000.norewind.m3u8
+#EXTINF:-1,BBC Radio Wiltshire
+https://as-hls-ww-live.akamaized.net/pool_44240917/live/ww/bbc_radio_wiltshire/bbc_radio_wiltshire.isml/bbc_radio_wiltshire-audio%3d320000.norewind.m3u8
+#EXTINF:-1,BBC Radio WM (320k)
+https://as-hls-ww-live.akamaized.net/pool_05353924/live/ww/bbc_wm/bbc_wm.isml/bbc_wm-audio%3d320000.norewind.m3u8
+#EXTINF:-1,BBC Radio York
+https://as-hls-ww-live.akamaized.net/pool_90848428/live/ww/bbc_radio_york/bbc_radio_york.isml/bbc_radio_york-audio%3d320000.norewind.m3u8
 #EXTINF:-1,bbc Scotland
 http://as-hls-ww-live.akamaized.net/pool_43322914/live/ww/bbc_radio_scotland_fm/bbc_radio_scotland_fm.isml/bbc_radio_scotland_fm-audio%3d128000.norewind.m3u8
 #EXTINF:-1,BBC Somali Radio
@@ -595,6 +711,8 @@ http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low
 http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_sounds_news.m3u8
 #EXTINF:-1,BBC Three Counties Radio
 http://as-hls-ww-live.akamaized.net/pool_69997923/live/ww/bbc_three_counties_radio/bbc_three_counties_radio.isml/bbc_three_counties_radio-audio%3d96000.norewind.m3u8
+#EXTINF:-1,BBC Three Counties Radio (320k)
+https://as-hls-ww-live.akamaized.net/pool_69997923/live/ww/bbc_three_counties_radio/bbc_three_counties_radio.isml/bbc_three_counties_radio-audio%3d320000.norewind.m3u8
 #EXTINF:-1,Bbc tv
 http://stream.live.vc.bbcmedia.co.uk/bbc_world_service?s=1619733260&e=1619747660&h=f8bc47f18c4b24de16cf2efa7951f91d
 #EXTINF:-1,bbc Wales
@@ -666,7 +784,7 @@ https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs13.aac
 #EXTINF:-1,BFBS Beats
 https://edge-audio-01-cr.sharp-stream.com/ssvcbfbs20.aac?device=bfbs_beats
 #EXTINF:-1,BFBS Edge
-http://edge-audio-w1-02.sharp-stream.com/ssvcbfbs22.mp3
+http://edge-audio-w2-04.sharp-stream.com/ssvcbfbs22.mp3
 #EXTINF:-1,BFBS UK
 https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs1.aac
 #EXTINF:-1,BGfm
@@ -1017,6 +1135,8 @@ http://edg1-iad-gold.streamguys1.com/christmasradio
 https://fm.chunt.org/stream
 #EXTINF:-1,City Sound
 http://solid9.streamupsolutions.com:8130/stream
+#EXTINF:-1,Citylock Radio
+https://s24.myradiostream.com:10690/;
 #EXTINF:-1,CJ Carlos
 https://s3.radio.co/sf2bda8390/listen
 #EXTINF:-1,Classic FM
@@ -1065,6 +1185,8 @@ https://stream.zeno.fm/qozynl4jkmivv
 https://s2.radio.co/sf1cecf191/listen
 #EXTINF:-1,Clyde 1
 http://stream-al.hellorayo.co.uk/clyde1.mp3?direct=true&aw_0_1st.playerid=BMUK_TuneIn&aw_0_1st.skey=7374499933
+#EXTINF:-1,Clyde 1 (Ayrshire)
+https://stream-mz.hellorayo.co.uk/westfm.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,Clyde Built Radio
 https://clydebuiltradio.out.airtime.pro/clydebuiltradio_a
 #EXTINF:-1,Clyde Coast Radio
@@ -1094,7 +1216,7 @@ https://stream.cotswoldgrp.com:8018/corby-main
 #EXTINF:-1,Cornwall's Rewind Radio
 https://stream.rcs.revma.com/zknvxxetem3vv
 #EXTINF:-1,COSMIC FUZZ FM
-https://26343.live.streamtheworld.com/SAM04AAC335_SC
+https://24293.live.streamtheworld.com/SAM04AAC335_SC
 #EXTINF:-1,COSMIC FUZZ FM
 https://26343.live.streamtheworld.com/SAM04AAC335_SC
 #EXTINF:-1,Cosoro Afrobeats
@@ -1299,6 +1421,10 @@ https://stream1.themediasite.co.uk:8008/stream
 https://stream1.themediasite.co.uk:8008/stream?rp_source=1&=&&___cb=299841482450308
 #EXTINF:-1,Dork Radio
 https://s2.radio.co/s3e57f0675/listen
+#EXTINF:-1,Downtown Country
+https://stream-al.hellorayo.co.uk/downtowncountry.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Downtown Radio
+https://stream-al.hellorayo.co.uk/downtown.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,Dragon 470 Radio
 https://s4.radio.co/sf48c236db/listen
 #EXTINF:-1,Dragon Radio
@@ -1660,13 +1786,131 @@ https://stream1.superstreaming.co.uk/proxy/greatyorkshire/stream
 #EXTINF:-1,Greatest Hits Non-Stop
 https://s8.myradiostream.com/58238//listen.mp3
 #EXTINF:-1,Greatest Hits Radio
+https://stream-mz.hellorayo.co.uk/net2national.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio
 https://stream-mz.hellorayo.co.uk/net2westmidlands.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
+#EXTINF:-1,Greatest Hits Radio (Ayrshire)
+https://stream-mz.hellorayo.co.uk/westsound.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Berkshire & North Hampshire)
+https://stream-mz.hellorayo.co.uk/net2berkshire.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Birmingham & the West Midlands)
+https://stream-mz.hellorayo.co.uk/net2westmidlands.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Black Country & Shropshire)
+https://stream-mz.hellorayo.co.uk/net2wolverhampton.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Bristol & The South West)
+https://stream-mz.hellorayo.co.uk/net2bristol.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Bucks, Beds & Herts)
+https://stream-mz.hellorayo.co.uk/net2aylesbury.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Cambridge)
+https://stream-mz.hellorayo.co.uk/net2cambridge.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Cornwall)
+https://stream-mz.hellorayo.co.uk/net2cornwall.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Coventry & Warwickshire)
+https://stream-mz.hellorayo.co.uk/net2coventry.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Cumbria & South West Scotland)
+https://stream-al.hellorayo.co.uk/cfm.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,Greatest Hits Radio (Devon)
 https://stream-mz.hellorayo.co.uk/net2devon.mp3?aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Dumfries & Galloway)
+https://stream-mz.hellorayo.co.uk/westsoundfm.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (East Dorset)
+https://stream-mz.hellorayo.co.uk/net2bournemouth.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (East Midlands)
+https://stream-mz.hellorayo.co.uk/net2eastmidlands.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (East Yorkshire and Northern Lincolnshire)
+https://stream-mz.hellorayo.co.uk/net2hull.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Edinburgh, the Lothians, Fife & Falkirk)
+https://stream-al.hellorayo.co.uk/forth2.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Essex)
+https://stream-mz.hellorayo.co.uk/net2essex.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Glasgow & the West)
+https://stream-al.hellorayo.co.uk/clyde2.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Gloucestershire)
+https://stream-mz.hellorayo.co.uk/net2gloucester.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Harrogate & The Yorkshire Dales)
+https://stream-mz.hellorayo.co.uk/net2harrogate.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Hereford & Worcester)
+https://stream-mz.hellorayo.co.uk/net2worcester.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Ipswich & Suffolk)
+https://stream-mz.hellorayo.co.uk/net2suffolk.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Kent)
+https://stream-mz.hellorayo.co.uk/net2kent.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Lancashire)
+https://stream-mz.hellorayo.co.uk/magic999.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Lincolnshire)
+https://stream-mz.hellorayo.co.uk/net2lincoln.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Liverpool & the North West)
+https://stream-mz.hellorayo.co.uk/magic1548.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (London)
+https://stream-mz.hellorayo.co.uk/net2london.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Manchester and the North West)
+https://stream-mz.hellorayo.co.uk/magic1152m.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Norfolk and North Suffolk)
+https://stream-mz.hellorayo.co.uk/net2norfolk.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (North Derbyshire)
+https://stream-mz.hellorayo.co.uk/net2chesterfield.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (North East Scotland)
+https://stream-mz.hellorayo.co.uk/northsound2.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (North East)
+https://stream-mz.hellorayo.co.uk/magic1152n.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (North Wales)
+https://stream-mz.hellorayo.co.uk/net2northwestwales.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Northamptonshire)
+https://stream-mz.hellorayo.co.uk/net2northants.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Northern Ireland)
+https://stream-mz.hellorayo.co.uk/net2ni.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Oxfordshire)
+https://stream-mz.hellorayo.co.uk/net2oxford.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Peterborough, Stamford & Rutland)
+https://stream-mz.hellorayo.co.uk/net2rutland.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Plymouth)
+https://stream-mz.hellorayo.co.uk/net2plymouth.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Salisbury)
+https://stream-mz.hellorayo.co.uk/net2salisbury.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Somerset)
+https://stream-mz.hellorayo.co.uk/net2somerset.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (South Coast)
+https://stream-mz.hellorayo.co.uk/wave105.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (South Wales)
+https://stream-mz.hellorayo.co.uk/net2southwales.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (South Yorkshire)
+https://stream-mz.hellorayo.co.uk/magicam.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Staffordshire & Cheshire)
+https://stream-mz.hellorayo.co.uk/net2stoke.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Surrey & East Hampshire)
+https://stream-mz.hellorayo.co.uk/net2surrey.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Sussex)
+https://stream-mz.hellorayo.co.uk/net2sussex.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Swindon)
+https://stream-mz.hellorayo.co.uk/net2swindon.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Tayside & Fife)
+https://stream-mz.hellorayo.co.uk/tayam.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Teesside)
+https://stream-mz.hellorayo.co.uk/magic1170.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (The North of Scotland)
+https://stream-mz.hellorayo.co.uk/mfram.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (The Scottish Borders & North Northumberland)
+https://stream-al.hellorayo.co.uk/borders.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (West Norfolk)
+https://stream-mz.hellorayo.co.uk/net2westnorfolk.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (West Yorkshire)
+https://stream-mz.hellorayo.co.uk/magic828.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Wiltshire)
+https://stream-mz.hellorayo.co.uk/net2bath.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (York and North Yorkshire)
+https://stream-mz.hellorayo.co.uk/net2york.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio (Yorkshire Coast)
+https://stream-mz.hellorayo.co.uk/net2yorkshirecoast.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio 60s
+https://stream-al.hellorayo.co.uk/ghr60s.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,Greatest Hits Radio 60s
 https://stream-al.hellorayo.co.uk/ghr60s.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
 #EXTINF:-1,Greatest Hits Radio 70s
+https://stream-al.hellorayo.co.uk/ghr70s.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Greatest Hits Radio 70s
 https://stream-al.hellorayo.co.uk/ghr70s.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
+#EXTINF:-1,Greatest Hits Radio 80s
+https://stream-al.hellorayo.co.uk/ghr80s.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,Greatest Hits Radio 80s
 https://stream-al.hellorayo.co.uk/ghr80s.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
 #EXTINF:-1,GreekBeat Radio
@@ -1718,7 +1962,7 @@ https://solid24.streamupsolutions.com/proxy/zzjcamth?mp=/stream
 #EXTINF:-1,Healthcare Now Radio
 https://healthcarenowradio.out.airtime.pro/healthcarenowradio_a
 #EXTINF:-1,Hearme     Baroque
-https://radio.hearme.fm:9040/stream
+http://hearme.fm:10001/stream
 #EXTINF:-1,HearMe - 00s rock
 https://radio.hearme.fm:8130/stream
 #EXTINF:-1,HearMe - 1990s pop music
@@ -1746,7 +1990,7 @@ https://radio.hearme.fm:8030/stream
 #EXTINF:-1,Hearme Movie Soundtracks Radio 
 https://radio.hearme.fm:8074/stream
 #EXTINF:-1,HearMe-Beethoven
-https://radio.hearme.fm:9050/stream
+http://hearme.fm:10003/stream
 #EXTINF:-1,Hearme.fm Renaissance
 https://radio.hearme.fm:8244/stream
 #EXTINF:-1,Heart
@@ -1927,6 +2171,8 @@ http://media-sov.musicradio.com/HeartYorkshire
 https://media-ssl.musicradio.com/HeartYorkshireMP3
 #EXTINF:-1,HeartSong Live
 http://streamer.radio.co/sa0f1967d5/listen
+#EXTINF:-1,heat Radio
+https://stream-al.hellorayo.co.uk/heat.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,Heaven and Heaven radio
 https://eu10.fastcast4u.com:1500/
 #EXTINF:-1,Heckington Living Community Radio
@@ -1955,8 +2201,108 @@ https://stream3.themediasite.co.uk:8260/stream
 https://radio.canstream.co.uk:8156/live.mp3
 #EXTINF:-1,Hits hull & East York
 https://listen-nation.sharp-stream.com/hull.mp3?aw_0_1st.playerid=BMUK_html5
+#EXTINF:-1,Hits Radio (Ayrshire)
+https://stream-mz.hellorayo.co.uk/net1ayrshire.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Berkshire & North Hampshire)
+https://stream-mz.hellorayo.co.uk/net1berkshire.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Birmingham)
+https://stream-al.hellorayo.co.uk/freebirmingham.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Black Country & Shropshire)
+https://stream-al.hellorayo.co.uk/freeblackcountry.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Bucks, Beds & Herts)
+https://stream-mz.hellorayo.co.uk/net1bbh.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Cambridgeshire)
+https://stream-mz.hellorayo.co.uk/net1cambridgeshire.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Cornwall)
+https://stream-mz.hellorayo.co.uk/net1cornwall.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Coventry & Warwickshire)
+https://stream-al.hellorayo.co.uk/freecoventry.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Cumbria)
+https://stream-mz.hellorayo.co.uk/net1carlisle.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Devon)
+https://stream-mz.hellorayo.co.uk/net1devon.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Dorset)
+https://stream-mz.hellorayo.co.uk/net1bournemouth.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (East Midlands)
+https://stream-al.hellorayo.co.uk/gem106.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (East Yorkshire and Northern Lincolnshire)
+https://stream-mz.hellorayo.co.uk/viking.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Edinburgh)
+https://stream-mz.hellorayo.co.uk/net1edinburgh.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Essex)
+https://stream-mz.hellorayo.co.uk/net1essex.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Glasgow)
+https://stream-mz.hellorayo.co.uk/net1glasgow.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Gloucestershire)
+https://stream-mz.hellorayo.co.uk/net1gloucestershire.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Herefordshire and Worcestershire)
+https://stream-al.hellorayo.co.uk/freehereford.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Kent)
+https://stream-mz.hellorayo.co.uk/net1kent.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Lancashire)
+https://stream-mz.hellorayo.co.uk/rock.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Lincolnshire)
+https://stream-mz.hellorayo.co.uk/net1lincoln.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Liverpool)
+https://stream-al.hellorayo.co.uk/city.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (London)
+https://stream-mz.hellorayo.co.uk/net1london.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Manchester)
+https://stream-al.hellorayo.co.uk/key.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Norfolk)
+https://stream-mz.hellorayo.co.uk/net1norfolk.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (North East Scotland)
+https://stream-mz.hellorayo.co.uk/net1northeastscotland.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (North East)
+https://stream-mz.hellorayo.co.uk/metro.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (North Scotland)
+https://stream-mz.hellorayo.co.uk/net1northofscotland.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (North Wales)
+https://stream-mz.hellorayo.co.uk/net1northwestwales.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (North Yorkshire)
+https://stream-mz.hellorayo.co.uk/net1northyorkshire.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Northamptonshire)
+https://stream-mz.hellorayo.co.uk/net1northamptonshire.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Northern Ireland)
+https://stream-mz.hellorayo.co.uk/net1ni.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Oxfordshire)
+https://stream-mz.hellorayo.co.uk/net1oxford.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Peterborough, Stamford & Rutland)
+https://stream-mz.hellorayo.co.uk/net1peterborough.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (South Coast)
+https://stream-mz.hellorayo.co.uk/net1southcoast.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (South Wales)
+https://stream-mz.hellorayo.co.uk/net1swansea.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (South Yorkshire)
+https://stream-al.hellorayo.co.uk/hallam.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Staffordshire & Cheshire)
+https://stream-mz.hellorayo.co.uk/net1stoke.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Suffolk)
+https://stream-mz.hellorayo.co.uk/net1suffolk.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Surrey & East Hampshire)
+https://stream-mz.hellorayo.co.uk/net1surrey.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Sussex)
+https://stream-mz.hellorayo.co.uk/net1sussex.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Swindon)
+https://stream-mz.hellorayo.co.uk/net1swindon.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Tayside)
+https://stream-mz.hellorayo.co.uk/net1tayside.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (Teesside)
+https://stream-mz.hellorayo.co.uk/tfm.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (West of England)
+https://stream-mz.hellorayo.co.uk/net1bristol.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio (West Yorkshire)
+https://stream-mz.hellorayo.co.uk/net1bradford.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio 00s
+https://stream-al.hellorayo.co.uk/hitsradio00s.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio 90s
+https://stream-al.hellorayo.co.uk/hitsradio90s.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Hits Radio Chilled
+https://stream-mz.hellorayo.co.uk/magicchilled.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,Hits Radio London
 https://stream-mz.hellorayo.co.uk/net1london.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
+#EXTINF:-1,Hits Radio Pride
+https://stream-al.hellorayo.co.uk/hitsradiopride.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,Hits Radio UK
 https://stream-al.hellorayo.co.uk/key.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
 #EXTINF:-1,Hive FM
@@ -2020,7 +2366,7 @@ http://cloud.housepartyradio.net:8000/online.mp3
 #EXTINF:-1,https://drumandbassuk.com/
 https://radio.drumandbassuk.com/listen/drum_and_bass_uk_radio/radio.mp3
 #EXTINF:-1,https://lgrradio.com/
-https://gra17-eu-icy.clrd.net/78aaef67
+https://icy.cloudrad.io/78aaef67
 #EXTINF:-1,https://www.differentdrumz.co.uk/
 https://differentdrumz.radioca.st/stream%20;
 #EXTINF:-1,Huddle Radio
@@ -2133,6 +2479,8 @@ https://stream.jamradio.uk/live
 https://stream3.themediasite.co.uk:8130/stream
 #EXTINF:-1,JAZZ & CHILL
 http://salalondon.ddns.net:8002/;.m3u
+#EXTINF:-1,Jazz FM
+https://stream-al.hellorayo.co.uk/jazzhigh.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,Jazz London Radio
 http://radio.canstream.co.uk:8075/live.mp3
 #EXTINF:-1,Jazz London radio
@@ -2195,6 +2543,8 @@ https://hello.citrus3.com:8022/stream
 https://stream.kennetradio.com/64.aac
 #EXTINF:-1,Kerrang! Radio
 https://stream-al.hellorayo.co.uk/kerrang.aac?direct=true&aw_0_1st.skey=1602676850&aw_0_awz.listenerid=~LSID~&aw_0_1st.platform=~PLATFORM~&aw_0_1st.playerid=~PLAYER_ID~&aw_0_awz.appVers=~APPVERSION~&aw_0_1st.bauer_preroll=~REQUEST_PREROLL~&aw_0_1st.in_car=~IN_CAR~&lat=~LAT~&lon=~LONG~&aw_0_req.userConsentV2=~TCSTRING~
+#EXTINF:-1,Kerrang! Radio
+https://stream-al.hellorayo.co.uk/kerrang.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,KIC Radio
 https://stream.aiir.com/nbgvn4hgyrxuv
 #EXTINF:-1,KICK RADIO
@@ -2241,8 +2591,6 @@ https://mediacp.nkpa.co.uk:8008/main
 https://securestreams.autopo.st:2573/
 #EXTINF:-1,Kol Radio
 http://uksoutha.streaming.broadcast.radio:20691/kolradio
-#EXTINF:-1,Konflict Radio
-https://uk3.internet-radio.com/proxy/konflictradio?mp=/stream
 #EXTINF:-1,Kool FM
 https://admin.stream.rinse.fm/proxy/kool/stream
 #EXTINF:-1,Krystal Radio
@@ -2323,6 +2671,8 @@ http://s4.citrus3.com:8168/live
 https://likeradiostream.com/likeanthemsaac
 #EXTINF:-1,Like Country
 http://likeradiostream.com/likecountry
+#EXTINF:-1,Like Radio
+https://likeradiostream.com/likeoneuk
 #EXTINF:-1,Like Radio
 http://likeradiostream.com/likeoneuk?ref=RF
 #EXTINF:-1,Like Radio - ALT (AAC+)
@@ -2493,10 +2843,16 @@ http://media-ice.nkpa.co.uk:8018/high
 https://stream-mz.hellorayo.co.uk/magicchristmas.mp3?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992
 #EXTINF:-1,Magic Classical
 https://stream-mz.hellorayo.co.uk/scala.aac
+#EXTINF:-1,Magic Classical
+https://stream-mz.hellorayo.co.uk/scalahigh.aac?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,Magic Musicals
+https://stream-mz.hellorayo.co.uk/magicmusicalshigh.aac?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,Magic Musicals
 https://stream-mz.hellorayo.co.uk/magicmusicals.mp3?direct=true&aw_0_1st.playerid=BMUK_TuneIn&aw_0_1st.skey=7374499933&stationCode=mag
 #EXTINF:-1,Magic Radio UK
 https://stream-mz.hellorayo.co.uk/magicnational.mp3?direct=true&aw_0_1st.playerid=BMUK_TuneIn&aw_0_1st.skey=7374499933&stationCode=mag
+#EXTINF:-1,Magic Soul
+https://stream-mz.hellorayo.co.uk/magicsoul.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,Magic Soul
 https://stream-mz.hellorayo.co.uk/magicsoul.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1&aw_0_1st.bauer_listenerid=undefined
 #EXTINF:-1,Magna Mix
@@ -2541,6 +2897,8 @@ https://stream2.hippynet.co.uk/stream/8212
 https://stream2.hippynet.co.uk:8002/lowquality
 #EXTINF:-1,Mechanical Music Radio
 https://global.citrus3.com:2020/stream/mechanicalmusicradio
+#EXTINF:-1,Mellow Magic
+https://stream-mz.hellorayo.co.uk/magicmellow.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,Mellow Mountain Radio
 https://owncast.mellowmountainradio.com/hls/stream.m3u8
 #EXTINF:-1,Memory Lane - Infinite Mixtapes | NTS
@@ -2555,6 +2913,8 @@ https://stream.shoutcastservices.com/proxy/merseyradio/stream
 http://centova2.whsh4u.com:9209/stream
 #EXTINF:-1,Metal Radio UK
 https://metal-radio-uk-c12658c4.radiocult.fm/stream
+#EXTINF:-1,MFR
+https://stream-mz.hellorayo.co.uk/mfrfm.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,MFR - Moray Firth Radio
 http://stream-mz.hellorayo.co.uk/mfrfm.aac?aw_0_1st.skey=1602676850
 #EXTINF:-1,Mi-Soul Music
@@ -2691,6 +3051,8 @@ http://listen-nation.sharp-stream.com/lovenationdab.mp3?ref=RF
 http://listen-nation.sharp-stream.com/nationhulldab.mp3?ref=RF
 #EXTINF:-1,Nation Radio 80s
 http://listen-nation.sharp-stream.com/nationradio80s.mp3
+#EXTINF:-1,Nation Radio Cornwall
+https://listen-nation.sharp-stream.com/1201_nation_radio_cornwall_128_mp3
 #EXTINF:-1,Nation Radio Devon
 https://listen-nation.sharp-stream.com/1202_nation_radio_devon_128_mp3
 #EXTINF:-1,Nation Radio Hampshire
@@ -2699,6 +3061,8 @@ https://listen-nation.sharp-stream.com/nationhampshire.mp3
 https://listen-nation.sharp-stream.com/thamesradio.mp3
 #EXTINF:-1,Nation Radio North East
 https://listen-nation.sharp-stream.com/sunfm.mp3
+#EXTINF:-1,Nation Radio North Wales
+https://listen-nation.sharp-stream.com/tcceredigion.mp3
 #EXTINF:-1,Nation Radio Scotland
 https://listen-nation.sharp-stream.com/nationscotland.mp3
 #EXTINF:-1,Nation Radio Somerset
@@ -2769,8 +3133,8 @@ http://stream.nonstopplay.co.uk/nsp-128k-mp3
 https://noods-radio.radiocult.fm/stream
 #EXTINF:-1,North Derbyshire Radio
 http://s5.themediasite.co.uk:8064/stream%22
-#EXTINF:-1,Northants 1
-https://solid41.streamupsolutions.com/proxy/svdkgaiq/stream?icecast
+#EXTINF:-1,Northsound 1
+https://stream-mz.hellorayo.co.uk/northsound1.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,Nostalgia Central
 https://s5.radio.co/s6211fbeed/listen
 #EXTINF:-1,Nostalgia Lane
@@ -2935,6 +3299,8 @@ https://stream.pcradio.ru/Pink_Floyd-hi
 https://uk1.internet-radio.com/proxy/pinknoise?mp=/stream;?shoutcast
 #EXTINF:-1,Pink Noise Radio
 http://uk1.internet-radio.com:8004/
+#EXTINF:-1,Planet Rock
+https://stream-mz.hellorayo.co.uk/planetrock.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,Platform B
 https://listen-platformb.sharp-stream.com/platformb.mp3
 #EXTINF:-1,Platinum Gold Radio
@@ -2953,6 +3319,8 @@ http://pointblankradio.co.uk:9002/stream
 https://pointblankradio.co.uk/stream?latency=high
 #EXTINF:-1,Polish Radio London
 https://n19a-eu.rcs.revma.com/prfmwmwy768uv?rj-ttl=5&rj-tok=AAABnQg2ZmsA5RX2yPMR7AlE5w
+#EXTINF:-1,Polo Radio
+https://s2.radio.co/s55bc3aa25/listen
 #EXTINF:-1,POLYGLOT RADIO
 https://s3.radio.co/s431f811ec/listen
 #EXTINF:-1,POP DAB
@@ -3049,8 +3417,6 @@ https://uksoutha.streaming.broadcast.radio/quality_FM
 https://radio.erb.pw/listen/subspace/radio.mp3
 #EXTINF:-1,Queen
 https://stream.pcradio.ru/Queen-hi
-#EXTINF:-1,Raaj FM
-http://live.canstream.co.uk:8000/raajfm.mp3
 #EXTINF:-1,Radio Africana
 http://kepler.shoutca.st:8201/stream
 #EXTINF:-1,Radio Albion
@@ -3110,7 +3476,7 @@ https://casper.radioca.st/;
 #EXTINF:-1,Radio Cherwell
 https://uk6.internet-radio.com/proxy/cherwell?mp=/stream
 #EXTINF:-1,Radio Christmas
-https://live2.mystreaming.net/radiochristmas/radiochristmas/icecast.audio
+http://streaming.radiochristmas.co.uk/RadioChristmas
 #EXTINF:-1,Radio Christmas
 https://streaming.radiochristmas.co.uk/RadioChristmas
 #EXTINF:-1,Radio Damblagii
@@ -3136,7 +3502,7 @@ http://stream3.themediasite.co.uk:8032/stream
 #EXTINF:-1,Radio Essex
 https://stream.aiir.com/ujzy590c3stvv
 #EXTINF:-1,Radio Exe Devon
-http://n01-eu3.rcs.revma.com/rkefvzqakm3vv
+http://n05-eu2.rcs.revma.com/rkefvzqakm3vv
 #EXTINF:-1,Radio Eyesee
 https://icecast.bkwsu.eu/radio-eyesee.mp3
 #EXTINF:-1,Radio Frimley Park
@@ -3613,8 +3979,6 @@ https://stream.shmu.org.uk/shmufm_high.mp3
 http://stream.aiir.com/iahhslxolv3uv
 #EXTINF:-1,Shuffle 2
 http://radio.streemlion.com:1460/stream
-#EXTINF:-1,Sid Valley Radio
-http://live.sidvalleyradio.co.uk:8010/
 #EXTINF:-1,Signature Radio
 http://centova87.shoutcastservices.com:8282/stream
 #EXTINF:-1,Silk 106.9
@@ -3939,6 +4303,8 @@ https://talksport.live.stream.broadcasting.news/stream2
 https://stream.rcs.revma.com/ubxtfr0vqtuvv
 #EXTINF:-1,Tay Bridges Radio
 http://23.81.33.82:11142/stream
+#EXTINF:-1,Tay FM
+https://stream-mz.hellorayo.co.uk/tayfm.mp3?direct=true&aw_0_1st.skey=1602676850
 #EXTINF:-1,TCMR
 http://stream4.themediasite.co.uk:8236/stream
 #EXTINF:-1,TD1 Radio
@@ -4095,6 +4461,8 @@ https://ukstream.radiohost.co.uk/listen/totally_80s_radio/radio.mp3
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1,TotalRock Radio
 https://s3.citrus3.com:8056/stream
+#EXTINF:-1,Towerblock Radio
+https://a9.asurahosting.com/listen/towerblock_radio/radio.mp3
 #EXTINF:-1,Toxic Sickeness Radio
 https://s7.citrus3.com:8152/stream
 #EXTINF:-1,Track Radio
@@ -4127,5 +4495,7 @@ https://streaming.galaxywebsolutions.com:9034/stream
 https://radio.truth.fm:8000/uk
 #EXTINF:-1,TTNS
 https://listen.thethursdaynightshow.com/live
+#EXTINF:-1,Tuffbong Reggae Radio
+https://s6.citrus3.com:11108/stream
 #EXTINF:-1,Tuneskool Radio
 https://c18.radioboss.fm:8423/stream

@@ -123,6 +123,8 @@ https://home.radionrg.com/hls/deephouse/live.m3u8
 https://play.radiomaxxfm.com/deluxe-high
 #EXTINF:-1,DJ ZONE HOUSE RADIO 24/7
 https://stream.djzone.mobi/djzone
+#EXTINF:-1,E-volutionMedia
+https://cast4.my-control-panel.com/proxy/rosen/stream
 #EXTINF:-1,Easy Radio
 http://live.easyradio.bg/flac
 #EXTINF:-1,Easy Radio
@@ -369,8 +371,6 @@ http://play.global.audio/city_low.ogg
 https://listen.radioking.com/radio/490082/stream/546899
 #EXTINF:-1,Radio Dance With Me
 http://g5.turbohost.eu:8002/stream128
-#EXTINF:-1,Radio Dance With Me (MP3 320)
-http://g5.turbohost.eu:8002/stream320
 #EXTINF:-1,Radio Dobrudja
 http://5.104.174.128:8000/radiodobrudja
 #EXTINF:-1,Radio Dolce Vita
@@ -469,8 +469,6 @@ https://25453.live.streamtheworld.com/RADIO_NOVAAAC_L.aac
 https://29053.live.streamtheworld.com/RADIO_NOVAAAC_L_SC?dist=DESKTOP
 #EXTINF:-1,Radio Nova Bulgaria
 https://play.global.audio/nova.opus
-#EXTINF:-1,Radio NRG
-https://home.radionrg.com/hls/live/live.m3u8
 #EXTINF:-1,Radio Orgazam Folk
 https://ams-pioneer02.dedicateware.com:1185/stream
 #EXTINF:-1,Radio ORV
@@ -485,6 +483,10 @@ https://cast6.asurahosting.com/proxy/iliyan12/stream.mp3
 http://player.radio-powerplay.com:1300/stream
 #EXTINF:-1,Radio Rashi online
 https://s2.free-shoutcast.com/stream/18214
+#EXTINF:-1,Radio Retro Folk
+http://79.98.108.170:8053/
+#EXTINF:-1,Radio Retro Samokov
+https://radio.jump.bg/proxy/stanimi1/radioRETRO
 #EXTINF:-1,Radio Rezonans
 http://88.87.10.53:8000/*.ogg
 #EXTINF:-1,Radio Romantic
@@ -579,3 +581,5 @@ https://stream.thevibe.tv/hls/the_vibe_balkan/aac_hifi.m3u8
 https://nova-radio.neterra.tv/thevoice
 #EXTINF:-1,The Voice of Bulgaria
 https://nova-radio.neterra.tv/voiceofbg
+#EXTINF:-1,Turbo Lounge 
+http://79.98.108.170:8115/autodj
