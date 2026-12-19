@@ -587,6 +587,8 @@ https://us2.maindigitalstream.com/ssl/CFAR
 http://15053.live.streamtheworld.com/CFAXAMAAC_SC
 #EXTINF:-1,CFBC 930 Saint John, NB
 https://mbsradio-ais.leanstream.co/CFBCAM-MP3
+#EXTINF:-1,CFBG 99.5 "Moose FM" Bracebridge, ON 
+https://vistaradio.streamb.live/SB00115
 #EXTINF:-1,CFBK 105.5 "Moose FM" Huntsville,  ON 
 https://vistaradio.streamb.live/SB00116
 #EXTINF:-1,CFBO "Plus 90.7" Dieppe, NB
@@ -1391,6 +1393,8 @@ http://18493.live.streamtheworld.com/CJMRAMAAC_SC
 https://rogers-hls.leanstream.co/rogers/sud1053.stream/playlist.m3u8
 #EXTINF:-1,CJNB 1050 "Saskatchewan Country" North Battleford, SK 
 https://redirect.jpbgdigital.com/CJNB.m3u8
+#EXTINF:-1,CJNC 97.9 Norway House, MB
+https://ais-sa1.streamon.fm/7036_24k.aac/playlist.m3u8
 #EXTINF:-1,CJNI "News 95.7" Halifax, NS
 https://rogers-hls.leanstream.co/rogers/hal957.stream/playlist.m3u8
 #EXTINF:-1,CJNS-FM 102.3  Meadow Lake, SK
@@ -1579,6 +1583,8 @@ http://mbsradio.leanstream.co/CKCWFM-MP3
 http://mbsradio.leanstream.co/CKDHFM-MP3
 #EXTINF:-1,CKDJ "AIR-AM 1700" Algonquin College-Ottawa, ON 
 https://live.leanstream.co/AIR1700
+#EXTINF:-1,CKDJ-FM 107.9 Algonquin College, Ottawa, ON (MP3 Stream) 
+https://live.leanstream.co/CKDJFM-MP3
 #EXTINF:-1,CKDM 730 Dauphin, Manitoba
 https://ckdm.smartstreamingsolutions.ca/ssl/CKDM
 #EXTINF:-1,CKDO 1580 & 107.7 Oshawa, ON
@@ -1827,6 +1833,10 @@ https://centova.radioservers.biz/proxy/cktpradi/stream
 https://ais-sa1.streamon.fm/7000_64k.mp3
 #EXTINF:-1,CKUA Radio Network
 https://ais-sa1.streamon.fm/7000_48k.aac
+#EXTINF:-1,CKUE "Cool 95.1" Chatham, ON
+http://live.leanstream.co/CKUEFM
+#EXTINF:-1,CKUE-FM2 "Cool 100.7" Windsor, ON
+http://live.leanstream.co/CKUEF2
 #EXTINF:-1,CKUL "Mix 96.5" Halifax, NS
 http://newcap.leanstream.co/CKULFM
 #EXTINF:-1,CKUT 90.3 FM
@@ -2459,6 +2469,8 @@ https://stream.radiojar.com/a14xxkw7mbruv
 https://mybroadcasting.streamb.live/SB00315
 #EXTINF:-1,MyRadio 580am
 http://ais-sa1.streamon.fm/7681_64k.mp3
+#EXTINF:-1,MyRadio.Kicks-Ass.net
+http://myradio.kicks-ass.net:8000/radio.mp3
 #EXTINF:-1,N10.AS
 https://n10as.radiocult.fm/stream
 #EXTINF:-1,Nature Radio Rain
@@ -2501,6 +2513,8 @@ https://live.tambayan.app/ofw.mp3
 https://stream320.oldiesonlineradio.com/
 #EXTINF:-1,One Station
 https://icy.cloudrad.io/96f5617b
+#EXTINF:-1,OpenAir Free Radio
+https://streaming.live365.com/a57413
 #EXTINF:-1,Organon Radio
 https://organon320-arcadiagroup.radioca.st/stream
 #EXTINF:-1,Ottawa Hot 89.9 (CIHTFM)
@@ -3003,6 +3017,8 @@ https://lotus.stingray.com/manifest/ose-140ads-montreal/samsungtvplus/master.m3u
 https://streams.radiomast.io/fa7ff97e-4b53-4cc8-939c-43aadc971a4c?referer=onlinetingfm
 #EXTINF:-1,Stoke FM
 https://streams.radiomast.io/fa7ff97e-4b53-4cc8-939c-43aadc971a4c
+#EXTINF:-1,Studiorock Max Variety
+https://kathy.torontocast.com:2980/stream
 #EXTINF:-1,Suite Jazz Radio
 https://jenny.torontocast.com:2000/stream/suitejazzradio
 #EXTINF:-1,Summit 95.7 (Trail)
@@ -3017,8 +3033,6 @@ https://hel-ais-relay3.leanstream.co/goldenwest/CFXOFM.stream/playlist.m3u8
 https://ais-sa1.streamon.fm/7737_128k.aac
 #EXTINF:-1,Taal Radio
 http://radio.punjabrocks.com:9998/taal
-#EXTINF:-1,Tamil.radio
-https://stream.tamil.radio/live.mp3
 #EXTINF:-1,Techno.FM
 https://stream.techno.fm/radio1-320k.mp3
 #EXTINF:-1,Techno.FM (CA) 192k MP3
@@ -3149,7 +3163,3 @@ http://canada1.reliastream.com:8052/live
 https://ec2.yesstreaming.net:4450/stream
 #EXTINF:-1,TSN 690
 https://playerservices.streamtheworld.com/api/livestream-redirect/CKGMAMAAC_SC
-#EXTINF:-1,Tuff City Radio
-https://stream.aiir.com/zzrrqgywgaptv
-#EXTINF:-1,Tuneria
-https://tuneria.fm/flux/tuneria.mp3

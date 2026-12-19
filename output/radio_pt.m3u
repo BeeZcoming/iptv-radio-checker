@@ -475,6 +475,8 @@ http://centova.radio.com.pt:8551/;
 https://sonic.servsonic.com:8012/stream/;?triton-uid=cookie%3Adb9ae7fc-4ab6-4c5f-a649-648dff09bc5a&aw_0_req_lsid=716bfac02645cd424c44b607064f87be
 #EXTINF:-1,Rádio Dom Bosco FM
 https://stream.streamaudio.de:8000/radio-dom-bosco-fm
+#EXTINF:-1,Rádio Dom Fuas 100.1
+https://radiodomfuas.net/stream
 #EXTINF:-1,Rádio Douro Nacional
 https://sp0.redeaudio.com/9796/stream
 #EXTINF:-1,Radio Echo Portugal
@@ -977,8 +979,6 @@ https://radiocast.rtp.pt/antena3madeira80a.mp3
 https://streaming-live.rtp.pt/liveradio/rdpint80a/chunklist_DVR.m3u
 #EXTINF:-1,RTP- ZIG ZAG
 http://radiocast.rtp.pt/zigzag80a.mp3
-#EXTINF:-1,RUA FM - Rádio Universitária do Algarve
-https://centova.radio.com.pt/proxy/037?mp=/stream
 #EXTINF:-1,RUC Rádio Universidade de Coimbra
 http://stream.ruc.pt/high
 #EXTINF:-1,Rude Party Web
@@ -1047,5 +1047,3 @@ http://centova.radio.com.pt:8243/;
 http://centova.radio.com.pt:9470/;
 #EXTINF:-1,TSF Rádio Notícias
 https://directo.tsf.pt/tsfdirecto.mp3
-#EXTINF:-1,TugaFm
-https://stream.zeno.fm/sy89zzvs0rquv

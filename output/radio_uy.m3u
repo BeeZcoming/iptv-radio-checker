@@ -29,8 +29,6 @@ http://server-uk1.radioseninternet.net:8034/;
 https://azul-1.nty.uy/
 #EXTINF:-1,Azul FM 101.9
 https://azul-2.nty.uy/
-#EXTINF:-1,Azul Punta del Este 93.5
-https://icecasthd.net/proxy/azulp/live
 #EXTINF:-1,Babel FM 97.1
 https://radios.iwstreaming.uy/8030/stream
 #EXTINF:-1,Boliche Radio
@@ -67,6 +65,8 @@ https://icecast15.innovanexo.com:9000/radiocero.mp3
 https://streaming1.hostingmontevideo.com:7017/stream.mp3
 #EXTINF:-1,CW54 Emisora Del Este
 http://usa15.ciudaddigital.com.uy:8076/EmisoraDelEste
+#EXTINF:-1,Cx 118 La Voz de Artigas
+https://radio-r-7.relay.goword.su/c/RIu13Vx6yMHuLTHxvqL0kA
 #EXTINF:-1,CX 20 Radio Monte Carlo
 https://streamingcasazorrilla.innovanexo.com:8000/montecarlo.mp3
 #EXTINF:-1,CX 30 Radio Nacional (La Treinta)
@@ -195,6 +195,8 @@ https://one.cloudstreaming.eu:7002/stream
 https://radio.cimaspeed.com/8070/stream
 #EXTINF:-1,Metropolis 104.9
 https://metropolis-web-1.nty.uy/
+#EXTINF:-1,MIXIA FM Latinoamérica (MP3)
+https://www.mixiafm.com/_api/radio/mp3?ed=uy
 #EXTINF:-1,Multimedios Rincón AM 1510 - Fray Bentos
 https://rinconam-zikoxweb.radioca.st/stream
 #EXTINF:-1,Multimedios Rincón FM 107.7 - Fray Bentos
@@ -223,6 +225,8 @@ https://stream.zeno.fm/aam2ts855p8uv
 https://streaming1.hostingmontevideo.com:7014/;
 #EXTINF:-1,Radio Acuarela
 https://onlineradiobox.com/json/uy/acuarela/play?platform=web
+#EXTINF:-1,Radio Bella Union
+https://medios.ciudaddigital.com.uy:18092/BellaUnion?_=1797628052401
 #EXTINF:-1,Radio Carmelo
 https://server.laradio.online/proxy/martin_barragan05?mp=/stream
 #EXTINF:-1,Radio carve
@@ -241,6 +245,8 @@ https://radioclarin-zikoxweb.radioca.st/stream
 https://server-usa2.radioseninternet.net/9316/stream
 #EXTINF:-1,Radio Cristiana Uruguay
 https://stream.zeno.fm/2ymusw8xcfhvv
+#EXTINF:-1,Radio Cuareim 1270 AM
+http://usa15.ciudaddigital.com.uy:29028/Cuareim
 #EXTINF:-1,Radio Cultura AM 1280
 https://radios.iwstreaming.uy/8034/stream
 #EXTINF:-1,Radio CW 39
@@ -257,6 +263,8 @@ https://streaming.criterioonline.com.ar/proxy/rdolores/stream.mp3
 https://streaming.gostreaming.com.ar/8096/;
 #EXTINF:-1,Radio El Espectador
 https://espectador-1.nty.uy/
+#EXTINF:-1,Radio Este
+https://sonic.sistemahost.es/8022/stream
 #EXTINF:-1,Radio Extravagante FM
 https://stream.zeno.fm/61epffwku0quv
 #EXTINF:-1,RADIO FELICIDAD - URUGUAY

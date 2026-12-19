@@ -161,6 +161,8 @@ https://live.radioclasic.com/listen/radio_clasic_country/live.mp3
 https://live.radioclasic.com/listen/radio_clasic_crossover/live.mp3
 #EXTINF:-1,Clasic Radio_Folk -București
 https://live.radioclasic.com/listen/radio_clasic_folk/live.mp3
+#EXTINF:-1,Clasic Radio_George Enescu -București
+https://live.radioclasic.com/listen/radio_clasic_george_enescu/live.mp3
 #EXTINF:-1,Clasic Radio_Greek Music -București
 https://live.radioclasic.com/listen/radio_clasic_greek/live.mp3
 #EXTINF:-1,Clasic Radio_Hits -București
@@ -289,8 +291,6 @@ https://stream.zeno.fm/u9kyi9j8dhluv
 https://stream.zeno.fm/rc1aaftwtuavv
 #EXTINF:-1,EuroFlashFM
 https://ssl.radios.show/8004/stream
-#EXTINF:-1,Euronews Radio Romania 
-https://live.euronewsradio.ro/stream
 #EXTINF:-1,Europa FM
 https://astreaming.edi.ro:8443/EuropaFM_aac
 #EXTINF:-1,Europa FM
@@ -613,6 +613,8 @@ http://live.playradio.org:9090/FMHD
 https://live.playradio.org:8443/FMHD
 #EXTINF:-1,Play Radio Cafe
 http://live.playradio.org:9090/CafeHD
+#EXTINF:-1,Play Radio Hit 90s
+https://stream.adradio.ro/8414
 #EXTINF:-1,Play Urban
 http://live.playradio.org:9090/UrbanHD
 #EXTINF:-1,PlayMusic FM
@@ -751,8 +753,6 @@ https://live.radiocafe.ro/live.aac
 https://server1.intermediacolombia.com/romaniacalarasi/
 #EXTINF:-1,Radio Calarasi
 https://stream.zeno.fm/rhavl7oblunvv
-#EXTINF:-1,Radio Calea Spre Cer LIVE 24/7
-https://panel.radiocaleasprecer.com/radio/8000/radio.mp3
 #EXTINF:-1,Radio Camarad LIVE
 https://93.115.53.175/live
 #EXTINF:-1,Radio Campus Transilvania
@@ -859,10 +859,6 @@ http://91.213.11.102:8003/stream3
 https://cast6.my-control-panel.com/proxy/radio_emanuel_crestin/stream
 #EXTINF:-1,Radio Emanuel Galati
 https://whsh4u-panel.com/proxy/inthtbom?mp=%2Fstream
-#EXTINF:-1,Radio Energy Cugir
-https://sonicssl.namehost.ro/8790/stream/;
-#EXTINF:-1,Radio Energy Cugir - 87,9 FM
-https://sonicssl.namehost.ro/8790/stream
 #EXTINF:-1,Radio Etno Mania Romania
 https://live.radioetnomania.com:9300/stream
 #EXTINF:-1,Radio Etno Vest Timisoara
@@ -927,6 +923,8 @@ https://stream-galati.radiogalati.ro/
 http://asculta.radiogangsta.ro:8800/stream
 #EXTINF:-1,Radio Giurgiu AI
 https://a6.asurahosting.com:7030/radio.mp3?rnd=1786626073077
+#EXTINF:-1,Radio Glasul Ortodoxiei
+https://sonic.xservere.net:10884/stream
 #EXTINF:-1,Radio GMusic Dance
 https://s10.webradio-hosting.com/proxy/rgmdance/stream
 #EXTINF:-1,Radio GMusic Funky
@@ -1159,8 +1157,6 @@ https://ssl.radios.show/8050/stream
 https://stream.zeno.fm/7zb4u1eewf9uv
 #EXTINF:-1,Radio Poetic -Buzău
 https://asculta.muzicaok.de:8054/stream
-#EXTINF:-1,Radio Popular (Arhiva) (1)
-http://web.archive.org/web/20180110095018if_/http://mp3.radiopopular.ro:7777/;
 #EXTINF:-1,Radio Prahova
 https://r2.mediastreaming.ro/listen/rph/radio.mp3
 #EXTINF:-1,Radio Pro Intens -Buzău
@@ -1173,6 +1169,8 @@ http://radiopromanele.zapto.org:8000/;
 http://live.radiopromanele.com:8000/
 #EXTINF:-1,Radio Pro Mix
 https://servidor14.brlogic.com:7092/live
+#EXTINF:-1,Radio Pro Music
+https://stream.adradio.ro/8412
 #EXTINF:-1,Radio Pro Popular
 http://live.radiopropopular.com:9998/
 #EXTINF:-1,Radio Pro-B
@@ -1555,8 +1553,6 @@ https://online.webcastradio.ro/star
 https://stream.zeno.fm/lfemgmcxqfmuv
 #EXTINF:-1,Statie de radio crestin
 https://sp.totalstreaming.net:8125/
-#EXTINF:-1,Station Offline
-https://live.station-offline.com/listen/station-offline/live.aac
 #EXTINF:-1,Stil FM -Dej 106.1 FM
 http://92.180.18.201:8000/;
 #EXTINF:-1,Stil FM Radio - Călărași 105.5 FM

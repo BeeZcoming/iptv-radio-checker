@@ -203,8 +203,6 @@ https://listen.radiofolkmix.com/folkmixios
 http://listen.folkbg.net:8002/folkbg
 #EXTINF:-1,FolkBG Player 2
 http://folkbg.ombadmin.com:8001/folkbg
-#EXTINF:-1,Fred Film Radio(Български език)
-https://s10.webradio-hosting.com/proxy/fredradiobg/stream
 #EXTINF:-1,Fresh!
 http://193.108.24.21:8000/fresh
 #EXTINF:-1,Fusion7
@@ -213,10 +211,6 @@ https://radio.palamarka.com/listen/fusion7/radio.mp3
 https://radio.comnet.bg:12301/radio-glarus-retro.mp3
 #EXTINF:-1,Hit FM Bulgaria
 https://play.hitfmbg.com/hitfm-high
-#EXTINF:-1,Hot FM Vratsa
-http://77.76.184.254:8000/cch256
-#EXTINF:-1,Hot FM Vratsa
-http://77.76.184.254:8000/tx320
 #EXTINF:-1,Hot Hits FM
 https://live.hothitsfm.com/stream
 #EXTINF:-1,House Music Radio
@@ -371,6 +365,8 @@ http://play.global.audio/city_low.ogg
 https://listen.radioking.com/radio/490082/stream/546899
 #EXTINF:-1,Radio Dance With Me
 http://g5.turbohost.eu:8002/stream128
+#EXTINF:-1,Radio Dance With Me (MP3 320)
+http://g5.turbohost.eu:8002/stream320
 #EXTINF:-1,Radio Dobrudja
 http://5.104.174.128:8000/radiodobrudja
 #EXTINF:-1,Radio Dolce Vita
@@ -491,8 +487,6 @@ https://radio.jump.bg/proxy/stanimi1/radioRETRO
 http://88.87.10.53:8000/*.ogg
 #EXTINF:-1,Radio Romantic
 https://g5.turbohost.eu/proxy/romantic/stream
-#EXTINF:-1,Radio Ruse
-https://radio.ruse.bg:8010/radioruse
 #EXTINF:-1,Radio Sladko Izkushenie
 http://g5.turbohost.eu:8006/autodj
 #EXTINF:-1,Radio Slavianska Parodia
@@ -581,5 +575,3 @@ https://stream.thevibe.tv/hls/the_vibe_balkan/aac_hifi.m3u8
 https://nova-radio.neterra.tv/thevoice
 #EXTINF:-1,The Voice of Bulgaria
 https://nova-radio.neterra.tv/voiceofbg
-#EXTINF:-1,Turbo Lounge 
-http://79.98.108.170:8115/autodj

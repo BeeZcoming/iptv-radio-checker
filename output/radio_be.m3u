@@ -317,10 +317,6 @@ http://icecast.vrtcdn.be/klara.aac
 http://icecast.vrtcdn.be/klaracontinuo.aac
 #EXTINF:-1,Klara Continuo
 http://icecast.vrtcdn.be/klaracontinuo-high.mp3
-#EXTINF:-1,KOMILFOO FM
-http://komilfoo.radioca.st:8195/stream
-#EXTINF:-1,Komilfoo FM - 106.9 FM Aarschot
-http://komilfoo.radioca.st:8195/stream
 #EXTINF:-1,La Cible
 https://quincy.torontocast.com:3195/stream
 #EXTINF:-1,La Classica
@@ -357,6 +353,8 @@ http://stream.rcs.revma.com/th89pet3pzzuv
 http://s2.ssl-stream.com:8070/1;
 #EXTINF:-1,LouïZ
 https://louizradio.ice.infomaniak.ch/louizradio-128.aac
+#EXTINF:-1,m789
+https://listen.radioking.com/radio/407248/stream/459655
 #EXTINF:-1,Magic Radio Herentals
 http://shoutcast.movemedia.eu/pdgfm
 #EXTINF:-1,Max FM
@@ -513,8 +511,6 @@ https://icecast.vrtcdn.be/radio1-mid.mp3
 http://live2.radiostudio.be:8000/pros
 #EXTINF:-1,RADIO 2
 https://quantumcast.vrtcdn.be/ra2ant/mp3-128/quantumcast.vrtcdn.be/
-#EXTINF:-1,Radio 2 Bene Bene
-http://icecast.vrtcdn.be/radio2_benebene-high.mp3
 #EXTINF:-1,Radio 4910
 https://radio7.pro-fhi.net:19073/stream.mp3
 #EXTINF:-1,Radio 700
@@ -661,6 +657,8 @@ http://stream.radiomaria.be:8000/RadioMaria-96
 http://dreamsiteradiocp.com:8042/stream
 #EXTINF:-1,Radio Martel en Tete
 https://listen.radioking.com/radio/101989/stream/140782
+#EXTINF:-1,Radio Media 107 FM (new stream)
+https://as.fm1.be/media
 #EXTINF:-1,Radio Melinda - Middelkerke, be
 https://vps.melindafm.be:8443/1
 #EXTINF:-1,Radio Memory
@@ -799,6 +797,8 @@ https://listen.radioking.com/radio/407869/stream/460312
 http://radioutopia.beheerstream.nl:8030/stream
 #EXTINF:-1,Radio Valencia 105 FM - Meer, Be
 https://stream.radiovalencia.be/
+#EXTINF:-1,Radio Vibration
+https://vibrationbelgique.ice.infomaniak.ch/vibrationbelgique-high.mp3
 #EXTINF:-1,Radio Victoria
 https://streamer1.radiovictoria.be/
 #EXTINF:-1,Radio Vintage Plus
@@ -1007,6 +1007,8 @@ https://25503.live.streamtheworld.com/OWR_INTERNATIONAL.mp3
 https://playerservices.streamtheworld.com/api/livestream-redirect/TOPBAM.mp3
 #EXTINF:-1,Top 2
 https://playerservices.streamtheworld.com/api/livestream-redirect/TOP_ZILLION.mp3
+#EXTINF:-1,Top Radio
+https://playerservices.streamtheworld.com/api/livestream-redirect/TOP_RADIO.mp3
 #EXTINF:-1,Top Radio Dance
 http://str.topradio.be/topradio.mp3
 #EXTINF:-1,Top Retro
@@ -1043,5 +1045,3 @@ https://mediaserv68.live-streams.nl:18073/stream
 http://45.85.191.114:8073/stream
 #EXTINF:-1,TSF Radio Allround
 http://ec5.yesstreaming.net:3430/stream
-#EXTINF:-1,Turkuaz FM 107.8 Seraing, be
-http://stream.lfmradio.be/turkuaz

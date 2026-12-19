@@ -49,8 +49,6 @@ http://stream.nsp.se:8000/DFM_MP3_Hi
 https://radio.ericade.net/sc/stream/1/
 #EXTINF:-1,FUN RADIO 95,3 Sweden
 http://stream.funradio.se:81/live192
-#EXTINF:-1,Gamla Favoritter
-https://wr09-ice.stream.khz.se/wr09_mp3
 #EXTINF:-1,Göteborgs Närradio 102.6 MHz
 http://lyssna.fnf.nu:8080/gnf102.mp3
 #EXTINF:-1,Göteborgs Närradio 103.1 MHz
@@ -155,6 +153,8 @@ http://stream.ueteknik.se:8000/poporock
 http://master.shoutcast.com:8000/popradio-stockholm
 #EXTINF:-1,Popradio Stockholm
 https://popradiostream.se/streamIn
+#EXTINF:-1,Psy Radio - Alternative
+http://streamer.psyradio.org:8040/listen.mp3
 #EXTINF:-1,Puls FM Borås
 http://stream.pulsfm.se:8908/stream
 #EXTINF:-1,RaaFM Sinhala Radio
@@ -321,6 +321,8 @@ https://sverigesradio.se/topsy/direkt/207-hi.mp3
 http://mediaserv38.live-streams.nl:8107/stream
 #EXTINF:-1,Sveriges Radio - P1
 https://live1.sr.se/p1-aac-320
+#EXTINF:-1,Sveriges Radio - P1
+http://sverigesradio.se/topsy/direkt/srapi/132-hi-aac-http
 #EXTINF:-1,Sveriges Radio - P2 Språk och musik
 https://live1.sr.se/p2sm-aac-320
 #EXTINF:-1,Sveriges Radio - P3
@@ -329,6 +331,8 @@ https://live1.sr.se/p3-aac-320
 https://live1.sr.se/dingata-aac-320
 #EXTINF:-1,Sveriges Radio - P4 Blekinge
 https://live1.sr.se/p4blek-mp3-96
+#EXTINF:-1,Sveriges Radio - P4 Sjuhärad
+https://www.sverigesradio.se/topsy/direkt/srapi/206.mp3
 #EXTINF:-1,Sveriges Radio - P4 Väst
 https://live1.sr.se/p4vast-mp3-96
 #EXTINF:-1,Sveriges Radio P1

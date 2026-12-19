@@ -45,8 +45,6 @@ https://s4.myradiostream.com/:14374/;?type=http&nocache=1695638039?0.80407654766
 https://radiostreaming.ert.gr/ert-trito
 #EXTINF:-1,14.ΕΡΑ 2 Παραδοσιακά
 https://radiostreaming.ert.gr/ert-defteroparadosiaka
-#EXTINF:-1,1431AM
-https://www.1431am.org:8001/1431high
 #EXTINF:-1,17.ΕΡΤ3 102 FM
 https://radiostreaming.ert.gr/ert-102fm
 #EXTINF:-1,18.ΕΡΑ-Η φωνή της Ελλάδας
@@ -171,6 +169,8 @@ https://solid1.streamupsolutions.com/proxy/kanali5?mp=/stream
 http://cast4.my-control-panel.com:9003/stream
 #EXTINF:-1,99 Ράδιο 1
 http://n13.radiojar.com/t0x7dyqmsuhvv?rj-ttl=5&rj-tok=AAABhH0rD-QAgA2xJnC5B93PWQ
+#EXTINF:-1,99.7 Δίαυλος 1
+http://stream.kncdn.net:7512/1/?1671793270131
 #EXTINF:-1,99fm radio 1
 https://stream.radiojar.com/t0x7dyqmsuhvv
 #EXTINF:-1,A Patras 94.4
@@ -477,6 +477,8 @@ http://n05.radiojar.com/3h7ncy1y9vzuv?rj-ttl=5&rj-tok=AAABeKgazAUAdnYvDVxAK843MA
 http://live.boreioshxos.gr:9126/
 #EXTINF:-1,Bottle o'  Groove
 http://n06.radiojar.com/n8buhxbsk9duv?rj-ttl=5&rj-tok=AAABeD060SkAnhYCEHekyrYV6g
+#EXTINF:-1,Boxradio
+https://boxradiogr.radioca.st//stream.mp3
 #EXTINF:-1,Brake Κόρινθος
 http://proradio.gr:8004/brake
 #EXTINF:-1,Bravo FM 89.6
@@ -811,6 +813,8 @@ http://radiostreaming.ert.gr/ert-voiceofgreece
 http://radiostreaming.ert.gr/ert-proto
 #EXTINF:-1,ERA Trito Programma
 http://radiostreaming.ert.gr/ert-trito
+#EXTINF:-1,Ermis 91.8
+https://streams.upg.gr/ermis
 #EXTINF:-1,Eroticos FM
 https://eu9.fastcast4u.com/proxy/nmarog01?mp=/1
 #EXTINF:-1,EROTOKRITOS
@@ -849,8 +853,6 @@ https://radiostreaming.ert.gr/ert-proto
 http://radiostreaming.ert.gr/ert-rodos
 #EXTINF:-1,ERT Now Hits
 https://radiostreaming.ert.gr/hits-radio
-#EXTINF:-1,ERT Orestiada 108.0
-http://radiostreaming.ert.gr/ert-orestiada
 #EXTINF:-1,ERT Patra 92.5 93.9 89.9
 http://radiostreaming.ert.gr/ert-patra
 #EXTINF:-1,ERT Pirgos 102.4
@@ -993,8 +995,6 @@ https://n06.radiojar.com/garavelas-radio-gr.m4a
 https://galaxy.live24.gr/galaxy9292
 #EXTINF:-1,GALAXIAS FM 92.1 MHZ
 https://sonic.serverps.gr/8018/stream
-#EXTINF:-1,Galaxy 106.1
-https://sh.onweb.gr/8818/stream
 #EXTINF:-1,Galaxy 92
 http://netradio.live24.gr/galaxy9292
 #EXTINF:-1,Galaxy 92 FM
@@ -1753,6 +1753,8 @@ https://nt00.xyz/listen/escape_the_algorithm/radio.mp3
 https://cast1.asurahosting.com/proxy/ntertir1/stream
 #EXTINF:-1,Oasis FM GR
 https://sp3.streams.ovh/8114/stream
+#EXTINF:-1,Oasis GR
+https://ams-pioneer02.dedicateware.com:2315/stream?x=1694811989100
 #EXTINF:-1,Off Radio
 https://ec5.yesstreaming.net:2025/stream
 #EXTINF:-1,Off Radio - Athens
@@ -1799,8 +1801,6 @@ https://webinternetradio.eu:48793/
 http://mediacp.32bit.gr:8008/stream
 #EXTINF:-1,Over GR
 https://netradio.live24.gr/overfm-internet
-#EXTINF:-1,Oxygen Web Radio
-https://i8.streams.ovh:18039/stream
 #EXTINF:-1,P.R.S. Web Radio GR 
 https://aphrodite.freespirits.gr:8140/radio.mp3
 #EXTINF:-1,Paidaki 97.5
@@ -2585,8 +2585,6 @@ https://s12.ssl-stream.com/8036/radiolitestation
 https://eco.onestreaming.com/proxy/moreradio/stream
 #EXTINF:-1,RadioPoint
 https://i4.streams.ovh/sc/srizakhs/streammp3
-#EXTINF:-1,RadioPoll
-https://rdst.win:48110/stream
 #EXTINF:-1,radiotirnavos
 http://s3.onweb.gr:8528/stream
 #EXTINF:-1,Radiotsambouno
@@ -2861,6 +2859,8 @@ https://onairmediagroup.live24.gr/star888xanthi
 http://netradio.live24.gr/star929-nauplio
 #EXTINF:-1,Star 93.3
 http://proradio.gr:8004/star933
+#EXTINF:-1,Star 93.5
+https://casty.youmix.gr/listen/starfm935/radio
 #EXTINF:-1,Star 95.3
 https://solid2.streamupsolutions.com/proxy/starfm953?mp=/;type=mp3&1666625037762
 #EXTINF:-1,Star 95.5
@@ -2953,6 +2953,8 @@ https://srv01.suburbiaparties.com/listen/suburbia/radio.mp3
 https://onairmediagroup.live24.gr/virus1055xanthi
 #EXTINF:-1,Summer radio
 https://radiostreaming.ert.gr/ert-seasonal
+#EXTINF:-1,Super 104.1
+https://tls-chrome.live24.gr/3310?http://sp.19clouds.net:8068
 #EXTINF:-1,Super 90.4
 http://dione.shoutca.st:8530/;?1644228381005
 #EXTINF:-1,Super FM 101 Thessaloniki
@@ -3011,8 +3013,6 @@ https://i5.streams.ovh/sc/tiamo/stream
 https://everestcast.streams.ovh/2390
 #EXTINF:-1,Time 90.9
 https://solid67.streamupsolutions.com/proxy/rmjbkagy/stream
-#EXTINF:-1,Tivoli
-https://radio.streamings.gr/proxy/yellownewstream?mp=/stream
 #EXTINF:-1,To Pikap
 http://comet.shoutca.st:8430/live?1513679743968
 #EXTINF:-1,To Pikap Radio
@@ -3029,8 +3029,6 @@ https://netradio.live24.gr/topfm93patra
 https://netradio.live24.gr/topfm969xanthi
 #EXTINF:-1,Top Melody 104.9
 https://radio.streamings.gr/proxy/topmelody?mp=/stream
-#EXTINF:-1,Toxotis FM
-https://eco.onestreaming.com/proxy/toxotis/stream
 #EXTINF:-1,Tracksaudio - House Music
 https://radiospromo.com/listen/tracksaudio_house__music/radio.mp3
 #EXTINF:-1,Tracksaudio.com - 80s Music

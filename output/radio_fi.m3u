@@ -29,6 +29,8 @@ https://aud-stream-groove.nm-elemental.nelonenmedia.fi/playlist.m3u8
 https://aud-stream-groove.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
 #EXTINF:-1,Hamsi FM
 http://radyo.hamsi.fm:8050/stream.nsv
+#EXTINF:-1,Happy Holidays! (Jouluradio)
+https://aud-stream-jouluradio08.nm-elemental.nelonenmedia.fi/master.m3u8
 #EXTINF:-1,HitMix
 https://aud-stream-hitmix.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
 #EXTINF:-1,HYPR demoscene radio
@@ -81,6 +83,8 @@ https://stream-redirect.bauermedia.fi/nostalgia/nostalgia_64.aac?aw_0_1st.bauer_
 https://stream-redirect.bauermedia.fi/nrj/nrj_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
 #EXTINF:-1,POP fm
 http://stream.nsp.se:8000/pop
+#EXTINF:-1,PopJoulu (Jouluradio)
+https://aud-stream-jouluradio05.nm-elemental.nelonenmedia.fi/master.m3u8
 #EXTINF:-1,Pride Radio
 https://streaming.radioplay.fi/fi_pride_128.mp3
 #EXTINF:-1,Radio 316
@@ -171,8 +175,6 @@ https://ext-stream-pl03.nm-elemental.nelonenmedia.fi/a/v1/manifest/3d6abdb5591f0
 https://radiosandels.radiotaajuus.fi:9050/radio
 #EXTINF:-1,Radio Santa Claus
 https://streaming.radiostreamlive.com/radiosantaclaus_devices
-#EXTINF:-1,Radio Smeagol
-https://radio-smeagol.top/live.mp3
 #EXTINF:-1,Radio Sun
 https://st.downtime.fi/sun.mp3
 #EXTINF:-1,Radio SUN
