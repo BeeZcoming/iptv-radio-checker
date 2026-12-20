@@ -11,8 +11,6 @@ https://rblive.it:8020/radio.mp3
 https://nl1.streamingpulse.com/ssl/radiorougeitaly
 #EXTINF:-1, Rai Radio 1 Sport
 http://icestreaming.rai.it/13.mp3
-#EXTINF:-1,_Antenna Web Assisi
-https://italiavera.radioca.st/stream?type=http&nocache=296
 #EXTINF:-1,105 Miami
 https://icy.unitedradio.it/105Miami.mp3
 #EXTINF:-1,105 Story
@@ -60,17 +58,15 @@ https://stream.deegay.fm/deegay1.mp3?id=m7eirxqSZx&FLID=1&aw_0_req.gdpr=true&lis
 #EXTINF:-1,AdriaticFM
 https://www.myipcast.com/radio/adriatic
 #EXTINF:-1,AFN 360 Aviano
-http://25453.live.streamtheworld.com/AFNE_AVN_SC
+http://27823.live.streamtheworld.com/AFNE_AVN_SC
 #EXTINF:-1,AFN 360 Naples
 http://29103.live.streamtheworld.com/AFNE_NAP_SC
 #EXTINF:-1,AFN 360 Sigonella
 http://25633.live.streamtheworld.com/AFNE_SIG_SC
 #EXTINF:-1,AFN 360 Vicenza
-http://25633.live.streamtheworld.com/AFNE_VIC_SC
+http://27793.live.streamtheworld.com/AFNE_VIC_SC
 #EXTINF:-1,AFRO HOUSE NIGHT
 https://stream.zeno.fm/qyetbbtattvtv
-#EXTINF:-1,Aldobaraldo - WebRadio
-https://sr10.inmystream.it/proxy/asdaldob/stream
 #EXTINF:-1,All Gospel Radio
 http://mp3.nexus.org:8000/egr.mp3
 #EXTINF:-1,Ameria Web Radio
@@ -343,6 +339,10 @@ https://stream.laut.fm/foreverrock
 https://eu1.playnhost.com:8443/25948/stream
 #EXTINF:-1,Franco Califano
 https://stream-39.zeno.fm/tcfbbvcdvp8uv?zs=k4Ch0DfKQh2hoqKasxb-3g
+#EXTINF:-1,Fred Film Radio-29 Sardu
+https://s10.webradio-hosting.com/proxy/fredradiosar/stream
+#EXTINF:-1,Fred Film Radio(italiano)
+https://s10.webradio-hosting.com/proxy/fredradioit/stream
 #EXTINF:-1,Free Radio Conselve
 https://ice17.fluidstream.net/conselve.mp3
 #EXTINF:-1,Free Radio Conselve
@@ -769,10 +769,6 @@ https://radio.celodex.com/stream/ossido.mp3
 http://klasse1.fluidstream.eu/rete8fm.mp3?FLID=1&type=.mp3
 #EXTINF:-1,Otto FM
 https://klasse1.fluidstream.eu/rete8fm.aac
-#EXTINF:-1,Papoz56
-http://iw3qtf.sytes.net:8000/papofly
-#EXTINF:-1,Papoz56
-https://iw3qtf.sytes.net:8043/papofly
 #EXTINF:-1,Party Radio
 https://stream12.top-ix.org/partygroove2
 #EXTINF:-1,Pataradio
@@ -801,8 +797,6 @@ https://streaming.poliradio.it/hq
 https://radio.celodex.com/stream/pop_prisma.mp3
 #EXTINF:-1,Popera Radio
 https://listen.nobexradio.com/station_poperaradio?ref=radiobrowser
-#EXTINF:-1,PopWave Web Radio
-https://cast1.asurahosting.com/proxy/michelep/stream
 #EXTINF:-1,Power 927
 http://91.121.104.139:1602/
 #EXTINF:-1,POWER 927 AM Milano
@@ -979,6 +973,8 @@ https://stream.zenolive.com/ys2w2yy4ag0uv.aac
 http://sr9.inmystream.info:8068/stream
 #EXTINF:-1,Radio al Serv della Divina Misericordia
 https://nr9.newradio.it/proxy/mpalmisa?mp=/stream?ext=.mp3
+#EXTINF:-1,Radio Ala
+https://cast.radioala.it:8443/stream?type=.mp3
 #EXTINF:-1,RADIO ALABASTRO
 https://broadcast.shoutcheap.com/proxy/palabram/stream
 #EXTINF:-1,Radio Alba
@@ -1055,12 +1051,12 @@ http://wma03.fluidstream.net:9070/listen.pls
 http://nr8.newradio.it:9295/;
 #EXTINF:-1,Radio Antenna Adriatica
 http://onair18.xdevel.com:8236/;
+#EXTINF:-1,Radio Antenna Campania
+https://www.primastream.it/8520
 #EXTINF:-1,Radio Antenna Fondi
 http://sr7.inmystream.info:8079/stream
 #EXTINF:-1,Radio Antenna Musica
 https://sr11.inmystream.it/proxy/ramlatina?mp=%2Fstream
-#EXTINF:-1,Radio Antenna Petrignano
-https://italiavera.radioca.st/stream
 #EXTINF:-1,Radio Antenna Sud
 http://onair15.xdevel.com:8702/;
 #EXTINF:-1,Radio Antenna Uno
@@ -1189,6 +1185,8 @@ https://stream3.xdevel.com/audio6s975355-281/stream/icecast.audio
 https://stream12.xdevel.com/audio40s975552-3306/stream/icecast.audio
 #EXTINF:-1,Radio Bruno Top 40
 https://stream2.xdevel.com/audio0s975355-53/stream/icecast.audio
+#EXTINF:-1,Radio BTR90
+https://c9.radioboss.fm:8254/stream
 #EXTINF:-1,Radio Buon Consiglio
 http://streaming.radiobuonconsiglio.it:8000/;
 #EXTINF:-1,Radio Bussola 24 (RadioBussola, RadioBussola24)
@@ -1245,6 +1243,8 @@ https://stream.laut.fm/radiocarpi
 https://radiocassino.radioca.st/;
 #EXTINF:-1,Radio Castell'Umberto
 https://eu1.fastcast4u.com/proxy/discorin?mp=/
+#EXTINF:-1,Radio Catanzaro RTC
+http://s3.mediastreaming.it:7570/;stream.mp3
 #EXTINF:-1,Radio Cava New Generation
 http://s3.mediastreaming.it:9006/;
 #EXTINF:-1,Radio Cavolo
@@ -1481,6 +1481,8 @@ http://nr5.newradio.it:8825/stream
 http://nr8.newradio.it:9045/stream
 #EXTINF:-1,Radio Dolomiti
 https://streaming.radiodolomiti.com:10068/j
+#EXTINF:-1,Radio Domusnovas
+https://www.shoutcastitalia.com/proxy/domusnovas?mp=/stream?ext=.mp3
 #EXTINF:-1,Radio Dora
 http://195.201.29.94:9000/;
 #EXTINF:-1,Radio Dreamland
@@ -1571,8 +1573,6 @@ http://onair20.xdevel.com:8312/;
 http://onair20.xdevel.com:8312/1/
 #EXTINF:-1,Radio FinestrAperta
 http://94.23.67.172:9114/;stream.mp3
-#EXTINF:-1,Radio Fiorenza
-https://artemis.streamerr.co/listen/radiofiorenza/radio.mp3
 #EXTINF:-1,Radio Firenze 95.4
 https://sr14.inmystream.it/stream/radiofirenze/stream
 #EXTINF:-1,Radio Firenze Viola
@@ -1595,6 +1595,8 @@ https://nr6.newradio.it/proxy/radiofal?mp=/stream
 http://nr9.newradio.it:9362/stream
 #EXTINF:-1,Radio Forever 80
 https://stream.laut.fm/forever80
+#EXTINF:-1,Radio Forte Prenestino
+https://blimp.streampunk.cc/_stream/RadioForte.ogg
 #EXTINF:-1,Radio Francavilla
 https://stream.zeno.fm/dexgphisfw4uv
 #EXTINF:-1,Radio Frate Sole
@@ -1857,8 +1859,6 @@ http://streaminglattemiele.lemcloud.net:12200/lemsicilia2.mp3
 https://ice09.fluidstream.net/lm_cagliari.mp3?FLID=8
 #EXTINF:-1,Radio LatteMiele Rete Sud
 http://streaminglattemiele.lemcloud.net:12200/lembasilicata2.mp3
-#EXTINF:-1,Radio Laziale 
-https://router.xdevel.com/video5s975363-2398/stream/playlist.m3u8
 #EXTINF:-1,Radio Laziale 88.100 FM
 https://stream9.xdevel.com/audio3s975363-2397/stream/icecast.audio
 #EXTINF:-1,Radio Legends
@@ -1935,8 +1935,6 @@ https://mambo.newradio.it/stream
 https://bay1.streamfm.it:8040/aacp
 #EXTINF:-1,Radio Manà Manà Sport Roma
 https://stream10.xdevel.com/audio2s975363-2142/stream/icecast.audio
-#EXTINF:-1,Radio Manfredonia Centro
-http://nr1.newradio.it:9367/stream
 #EXTINF:-1,Radio Mania
 https://ice09.fluidstream.net/fluid0913.mp3?FLID=8&type=.mp3
 #EXTINF:-1,Radio Manila
@@ -2093,8 +2091,6 @@ http://ice06.fluidstream.net/RadioNapoli.mp3?FLID=6
 https://ice08.fluidstream.net/RadioNapoli.aac
 #EXTINF:-1,Radio Napoli Emme
 https://nrf1.newradio.it:10404/stream
-#EXTINF:-1,Radio Napulè
-https://onair7.xdevel.com/proxy/xautocloud_y8km_2355?mp=/
 #EXTINF:-1,Radio NBC Rete Regione
 http://audio1.meway.tv:8016/
 #EXTINF:-1,Radio NBC Rete Regione Bolzano
@@ -2149,6 +2145,8 @@ http://ice09.fluidstream.net/fluid0903.mp3?FLID=1&type=.mp3
 http://eu1.fastcast4u.com:10942/stream
 #EXTINF:-1,Radio Octopus
 http://nr5.newradio.it:8665/stream
+#EXTINF:-1,Radio OF
+https://listen.radioof.com/listen/radioof/radio.mp3?p=pkxltnbtdsinf4a3fjzjkqbnoudufkxc
 #EXTINF:-1,RADIO OLBIA WEB
 https://nrf1.newradio.it:10026/stream
 #EXTINF:-1,Radio Oltrepo Pavese
@@ -2457,8 +2455,6 @@ http://5.135.39.189:8094/;stream.mp3
 http://stream12.top-ix.org/fantasticap2
 #EXTINF:-1,Radio Sherwood
 http://radiosherwood.ice.infomaniak.ch/radiosherwood-96.mp3
-#EXTINF:-1,Radio Show Italia 103e5
-http://onair15.xdevel.com:8496/;stream.mp3
 #EXTINF:-1,Radio Sicilia
 https://sr14.inmystream.it/stream/radiosicilia
 #EXTINF:-1,Radio Sicilia Avola
@@ -2467,8 +2463,6 @@ http://cast4.asurahosting.com:7837/stream
 https://stream-289.surfernetwork.com/tsh4wpbh838uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0c2g0d3BiaDgzOHV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJvRlgyTlhpV1JDNm5aSlA5RzZnY09BIiwiaWF0IjoxNzgyMTQ5NjE0LCJleHAiOjE3ODIxNDk2NzR9.RCEw0WHhHWwL9EOTnZLo9lDXUnNVxePkW7UF2mERCIE
 #EXTINF:-1,Radio Sicilia City
 https://stream.zeno.fm/s6pa1g7bup8uv
-#EXTINF:-1,RADIO SICILIA EXPRESS
-https://ssl3.azotosolutions.com:1052/stream
 #EXTINF:-1,Radio Sicilia Siracusa
 http://dreamsiteradiocp3.com:8032/;
 #EXTINF:-1,Radio Sidewinswr
@@ -2481,10 +2475,10 @@ http://onair.radiosieve.it:8126/
 http://nr9.newradio.it:9304/stream
 #EXTINF:-1,Radio Sintony
 https://stream5.xdevel.com/audio0s976204-1069/stream/icecast.audio
-#EXTINF:-1,Radio Skylab
-https://usa1-vn.mixstream.net/:8012/listen.mp3
 #EXTINF:-1,Radio Skylab 2
 https://dreamsiteradiocpmyradio.com/proxy/radioskylab?mp=/stream
+#EXTINF:-1,Radio Skylab FM 98.6 - 99.2
+https://stream.radioskylab.it/skylab.mp3
 #EXTINF:-1,Radio Skyline
 https://rblive.it:8010/radio.mp3
 #EXTINF:-1,Radio Skyline Soul
@@ -2629,8 +2623,6 @@ https://stream.zeno.fm/xmwpdpyrks8uv
 http://178.32.139.184:8110/stream
 #EXTINF:-1,Radio Tandem
 https://nrf1.newradio.it:9512/stream.mp3
-#EXTINF:-1,Radio Taormina
-http://onair15.xdevel.com:8296/;
 #EXTINF:-1,Radio Taranto Uno
 http://s16.myradiostream.com:5626/;
 #EXTINF:-1,Radio Tele Trentino
@@ -2779,8 +2771,6 @@ http://eu1.fastcast4u.com:2014/stream
 https://betelgeuse.dribbcast.com/proxy/xassidaonline?mp=%2Fstream
 #EXTINF:-1,Radio Yacht Sunsation - Always Summer
 https://sr12.inmystream.it:2020/stream/radioyacht
-#EXTINF:-1,Radio YES
-https://stream1.aswifi.it/radioyes/live/index.m3u8
 #EXTINF:-1,Radio Zai.net
 http://stream.mandragola.com/radiozainet
 #EXTINF:-1,radio zammù
@@ -2811,6 +2801,8 @@ http://radio.wifi4all.it:8000/rwifi4all
 https://nr7.newradio.it/proxy/radiosol?mp=/stream
 #EXTINF:-1,RADIO59MUSE
 https://onair7.xdevel.com/proxy/xautocloud_hgil_2336?mp=/;1/
+#EXTINF:-1,RADIO59MUSE
+https://onair7.xdevel.com/proxy/xautocloud_hgil_2336?mp=/
 #EXTINF:-1,Radio7 Sette volte radio
 http://ice43.fluidstream.net/radio7.mp3
 #EXTINF:-1,Radioattiva Nontantola
@@ -2983,6 +2975,8 @@ https://stream12.xdevel.com/audio4s977583-3056/stream/icecast.audio
 http://shoutcast.streamingmedia.it:7167/stream
 #EXTINF:-1,RDM Radio Disco Milano DanceStation
 https://stream.laut.fm/radiodisco
+#EXTINF:-1,RDR Rainbow Diversamente Radio
+https://rdrtv.radioca.st/stream
 #EXTINF:-1,RDS
 https://stream.rcs.revma.com/x3ab37sgn7uvv
 #EXTINF:-1,RDS
@@ -3029,8 +3023,6 @@ https://icecast.ithost.it/retesport.ogg
 https://dreamsiteradiocp3.com/proxy/reteunonetwork?mp=/stream
 #EXTINF:-1,Retro Fm Milano
 https://stream.laut.fm/retrofm
-#EXTINF:-1,Retro Hitz
-https://app.aloncast.com/api/stream/retro-hitz-cb6975
 #EXTINF:-1,RFT Movida Club
 https://streaming.smartradio.ch:8505/stream
 #EXTINF:-1,RGS Radio Giornale di Sicilia
@@ -3211,8 +3203,6 @@ https://streaming.saurosoftradio.it/listen/saurosoft_radio/radio.mp3
 https://stream.zeno.fm/bihrwdvaioquv
 #EXTINF:-1,Sikaena Radio
 https://stream.zeno.fm/wk6bxscqrv8uv
-#EXTINF:-1,SILMAVO RADIO
-https://radio.silmavo.it/listen/silmavo-radio/radio.mp3
 #EXTINF:-1,Simply Radio
 http://onair15.xdevel.com:8490/stream
 #EXTINF:-1,Simx & Ly Radio
@@ -3373,7 +3363,3 @@ http://icecast.unitedradio.it/um033.mp3
 https://radio.trance-energy.org:8443/trance
 #EXTINF:-1,Trasmissioni Radio Malvaglio
 http://sr3.inmystream.info:8095/stream
-#EXTINF:-1,True Life in God Radio Italian
-https://stream.tligradio.org/listen/italian/radio.mp3
-#EXTINF:-1,TRV TeleRadioVeneta
-http://onair18.xdevel.com:8428/;

@@ -211,8 +211,6 @@ https://stream.laut.fm/amacup
 https://nature-rex.radioca.st/stream
 #EXTINF:-1,Antenna Web Basilea
 https://tinyurl.com/Antenna-Web-Basilea
-#EXTINF:-1,Antenna Web Zurigo
-https://tinyurl.com/Antenna-Web-Zurigo
 #EXTINF:-1,Anticr3w
 https://anticr3w.stream.laut.fm/anticr3w
 #EXTINF:-1,Arc Musique
@@ -221,6 +219,8 @@ https://arcmusique.ice.infomaniak.ch/arcmusique-128.mp3
 http://stream.audioasyl.net:8000/audioasyl
 #EXTINF:-1,Auraton
 https://auraton.stream.laut.fm/_a_u_r_a_t_o_n_
+#EXTINF:-1,AutoDJ
+https://bayern.streampanel.cloud:11145/stream
 #EXTINF:-1,Bachata Nation Radio
 https://stream.zeno.fm/vwcq5n2rruhvv
 #EXTINF:-1,Back2Noize Radio
@@ -345,6 +345,8 @@ https://fluxfm.streamabc.net/flx-metalfm-mp3-320-9154971?sABC=61s83r32%230%2389n
 https://20min.dmd2streaming.com/20minuten_radio_64.aac
 #EXTINF:-1,Gorilla.fm
 https://strm112.1.fm/gorillafm_mobile_mp3
+#EXTINF:-1,GVFM 100% Chorales
+https://100chorales.ice.infomaniak.ch/100chorales-128.aac
 #EXTINF:-1,Happy Radio
 https://uksoutha.streaming.broadcast.radio/stream/11340/gtradio?1672903939995
 #EXTINF:-1,hifreaksradio
@@ -552,17 +554,17 @@ http://stream.openbroadcast.ch/256.mp3
 #EXTINF:-1,Option Musique
 http://stream.srg-ssr.ch/m/option-musique/mp3_128
 #EXTINF:-1,Photeo Chill, Lo-Fi & Classical FM
-https://photeo.fm/api/shares/uZ98Bwa8KBi9nhAPzRAxgA/audio.mp3
+https://photeo.fm/api/broadcast/photeo-chill/playlist.m3u8
 #EXTINF:-1,Photeo Christmas FM
-https://photeo.fm/api/shares/4sRvp4UdyaknUjgkxfiHHw/audio.mp3
+https://photeo.fm/api/broadcast/photeo-christmas/playlist.m3u8
 #EXTINF:-1,Photeo Club & Deep House FM
-https://photeo.fm/api/shares/i7C3kb9YkLT-ZLj9gRyQ7Q/audio.mp3
+https://photeo.fm/api/broadcast/photeo-club/playlist.m3u8
 #EXTINF:-1,Photeo FM - Main
-https://photeo.fm/api/shares/4sRvp4UdyaknUjgkxfiHHw/audio.mp3
+https://photeo.fm/api/broadcast/photeo-main/playlist.m3u8
 #EXTINF:-1,Photeo Global Beats FM
-https://photeo.fm/api/shares/ygg3sggWZ_WC_o15Kphx9w/audio.mp3
+https://photeo.fm/api/broadcast/photeo-global/playlist.m3u8
 #EXTINF:-1,Photeo Swiss & Alpine FM
-https://photeo.fm/api/shares/1kZ5FSsF9gDCippL_6jGQw/audio.mp3
+https://photeo.fm/api/broadcast/photeo-swiss/playlist.m3u8
 #EXTINF:-1,Pineapple Juice
 https://pineapplejuice.stream.laut.fm/pineapplejuice
 #EXTINF:-1,Pineapplejuice
@@ -613,10 +615,32 @@ http://stream.radio1.ch/128k.m3u
 https://stream.radio1.ch/128k
 #EXTINF:-1,Radio 1 Zürich
 https://stream.radio1.ch/128k?utm_source=chatgpt.com
+#EXTINF:-1,Radio 24 Ed Sheeran
+https://stream.streambase.ch/edsheer/mp3-192/
+#EXTINF:-1,Radio 24 Hot
+https://stream.streambase.ch/fm1hot/mp3-192/
+#EXTINF:-1,Radio 24 Michael Jackson
+https://stream.streambase.ch/jackson/mp3-192/
+#EXTINF:-1,Radio 24 Pink
+https://stream.streambase.ch/pink/mp3-192/
+#EXTINF:-1,Radio 24 Queen
+https://stream.streambase.ch/queen/mp3-192/
+#EXTINF:-1,Radio 24 Shape
+https://stream.streambase.ch/r24shape/mp3-192/
+#EXTINF:-1,Radio 24 Sommer-Hits
+https://stream.streambase.ch/sommer/mp3-192/
+#EXTINF:-1,Radio 24 Taylor Swift
+https://stream.streambase.ch/rollings/mp3-192/
+#EXTINF:-1,Radio 24 Tina Turner
+https://stream.streambase.ch/TinaT/mp3-192/
 #EXTINF:-1,Radio 2Go
 https://uksoutha.streaming.broadcast.radio/radio2go
 #EXTINF:-1,Radio 2Go
 https://uksoutha.streaming.broadcast.radio:15830/radio2go
+#EXTINF:-1,Radio 32
+https://stream.streambase.ch/radio32/mp3-192/chmedia-today-web
+#EXTINF:-1,Radio 32 Goldies
+https://stream.streambase.ch/r32goldies/mp3-192/direct/
 #EXTINF:-1,Radio 3D
 https://stream.laut.fm/radio3d
 #EXTINF:-1,Radio 3FACH
@@ -1023,14 +1047,14 @@ http://icecast.radiotop.ch/radiotop_128
 https://radiotop.ice.infomaniak.ch/radiotop96.aac
 #EXTINF:-1,Radio Vaanam
 https://sathees.radioca.st/
+#EXTINF:-1,RADIO VINTAGE
+https://radiovintage.ice.infomaniak.ch/radiovintage-128.mp3?ua=RADIO%20VINTAGE%20-%20audio%20player%201
 #EXTINF:-1,Radio Vostok
 http://radiovostok.ice.infomaniak.ch/radiovostok.aac
 #EXTINF:-1,Radio X Basel (MP3 Stream)
 http://mp3.radiox.ch:8000/standard.mp3
 #EXTINF:-1,Radio X Basel (OGG Stream)
 http://mp3.radiox.ch:8000/standard.ogg
-#EXTINF:-1,Radio Zuerich Nord: Musikbox
-https://bayern.streampanel.cloud:11145/stream
 #EXTINF:-1,Radio Zuerisee
 http://mp3.radio.ch/radiozuerisee256k
 #EXTINF:-1,Radio ZüriLeu
@@ -1228,7 +1252,9 @@ https://stream.srg-ssr.ch/srgssr/srf4news/mp3/128
 #EXTINF:-1,Suisse Podcast
 https://audiokanzlei.ice.infomaniak.ch/audiokanzlei-128.mp3
 #EXTINF:-1,Sunradio - Best international Music
-http://87.237.169.24:8000/live
+https://stream.sunradio.ch/live
+#EXTINF:-1,Sunshine Radio (Switzerland)
+https://stream.streambase.ch/rsunshine/mp3-192/chmedia-radio-web/1699795900047_8633080
 #EXTINF:-1,Superyachtradio
 https://stream.radio.co/s43a403d3a/listen
 #EXTINF:-1,Swiss Biker Week
@@ -1321,9 +1347,3 @@ http://traxx019.ice.infomaniak.ch/traxx019-low.mp3
 http://traxx006.ice.infomaniak.ch/traxx006-low.mp3
 #EXTINF:-1,Traxx FM - Tech Minimal
 http://traxx020.ice.infomaniak.ch/traxx020-low.mp3
-#EXTINF:-1,True House - The Chill
-http://stream.truehouse.net:8000/chill
-#EXTINF:-1,True House Chill
-https://stream.truehouse.net:8443/chill
-#EXTINF:-1,True House Radio
-https://stream.truehouse.net:8443/house

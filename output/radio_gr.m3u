@@ -291,8 +291,6 @@ http://i3.streams.ovh:12043/autodj
 https://ant1grevena.live24.gr/ant1grevena
 #EXTINF:-1,Antenna Star 103.5
 https://cast5.asurahosting.com/proxy/antenna/stream
-#EXTINF:-1,Antenna Web Atene
-https://tinyurl.com/Antenna-Web-Atene
 #EXTINF:-1,Antennes Καστοριά
 http://cast.streams.ovh:9177/live?1494329758071
 #EXTINF:-1,Apollon
@@ -761,8 +759,6 @@ https://stream.ellada943.gr:10198/radio.mp3
 http://stream.ellada943.gr:10308/live.ogg
 #EXTINF:-1,Ellada Sports 94.3 FM
 https://stream.ellada943.gr:10308/live.ogg
-#EXTINF:-1,Ellinadiko FM
-http://ellinadikofm.gr:8020/stream
 #EXTINF:-1,ELLINIKOS - radioportal.gr
 https://stream.radioportal.gr/radioportal
 #EXTINF:-1,Ellinikos 93.2 FM
@@ -853,6 +849,8 @@ https://radiostreaming.ert.gr/ert-proto
 http://radiostreaming.ert.gr/ert-rodos
 #EXTINF:-1,ERT Now Hits
 https://radiostreaming.ert.gr/hits-radio
+#EXTINF:-1,ERT Orestiada 108.0
+http://radiostreaming.ert.gr/ert-orestiada
 #EXTINF:-1,ERT Patra 92.5 93.9 89.9
 http://radiostreaming.ert.gr/ert-patra
 #EXTINF:-1,ERT Pirgos 102.4
@@ -941,16 +939,16 @@ https://shoutcast.k-planet.eu/9400/stream;
 http://s6.onweb.gr:8044/;
 #EXTINF:-1,FM Αγκάθι/Agathi
 http://node-21.zeno.fm/x7zhhtrmcd0uv
-#EXTINF:-1,Focus 88.8
-http://s3.onweb.gr:8014/stream?type=http&nocache=120452
-#EXTINF:-1,Focus 88.9
-https://sh.onweb.gr/8014/stream
+#EXTINF:-1,FM8 Χανιά
+https://ams-pioneer02.dedicateware.com:1755/stream
 #EXTINF:-1,Focus 99.6
 https://cast.magicstreams.gr:9056/stream
 #EXTINF:-1,Focus FM
 http://ice.greekstream.net/focusfm
 #EXTINF:-1,focus fm 103.6  .gr
 https://ice.greekstream.net/focusfm
+#EXTINF:-1,Fokida FM
+https://streams.radio.co/sd1bcd1376/listen#.mp3
 #EXTINF:-1,Folegandros Radio
 https://ais-edge89-dal02.cdnstream.com/b05055_128mp3?nocache=1782635203259
 #EXTINF:-1,Forever 96.3
@@ -995,6 +993,8 @@ https://n06.radiojar.com/garavelas-radio-gr.m4a
 https://galaxy.live24.gr/galaxy9292
 #EXTINF:-1,GALAXIAS FM 92.1 MHZ
 https://sonic.serverps.gr/8018/stream
+#EXTINF:-1,Galaxy 106.1
+https://sh.onweb.gr/8818/stream
 #EXTINF:-1,Galaxy 92
 http://netradio.live24.gr/galaxy9292
 #EXTINF:-1,Galaxy 92 FM
@@ -1205,10 +1205,10 @@ https://premium.streams.gr/sc/zetem/stream?1793304060506
 https://anadolu.liderhost.com.tr/7888/stream/
 #EXTINF:-1,Joy FM Live
 https://stream.zeno.fm/uk5z0th1gm0uv
+#EXTINF:-1,Jukebox GR
+https://cast.radiohost.ovh/radiojukebox1?mp=/stream
 #EXTINF:-1,Just 93
 http://sp3.streams.ovh:8110/stream
-#EXTINF:-1,Just 96.4
-https://live.just964.gr:8000/main
 #EXTINF:-1,Just Chill Radio
 https://stream.zeno.fm/0stxvqk0uchvv
 #EXTINF:-1,Kalamaria FM 101.7
@@ -1331,8 +1331,6 @@ http://144.76.19.82:8443/stream
 https://azuracast.streams.ovh/radio/8120/radio.mp3?
 #EXTINF:-1,Kymata.online
 https://stream.radiojar.com/y6s9qfvmk72vv
-#EXTINF:-1,Kyparissia 93.6
-https://live.radio936.gr/
 #EXTINF:-1,La Famiglia
 https://cast.magicstreams.gr:9010/stream?type=http&nocache=1/;
 #EXTINF:-1,La Vita Radio
@@ -1783,6 +1781,8 @@ http://eco.onestreaming.com:8146/;
 https://streamer.stordia.net/listen/olympos/radio.mp3
 #EXTINF:-1,Olytsikas
 https://webinternetradio.eu:48790/
+#EXTINF:-1,oM.iG Music
+https://eu8.fastcast4u.com/proxy/omigmusic/stream
 #EXTINF:-1,Omega Radio Greek Music
 https://rdst.win:59962/stream
 #EXTINF:-1,Onar
@@ -1795,12 +1795,16 @@ https://netradio.live24.gr/orama1017
 https://netradio.live24.gr/orange883kavala
 #EXTINF:-1,Original 94.4
 http://eco.onestreaming.com:8105/stream?type=http&nocache=117604
+#EXTINF:-1,Orthodoxia kai Paradosi
+http://radio.lts-group.eu:52390/ANS
 #EXTINF:-1,Orthodoxia Radio 684
 https://webinternetradio.eu:48793/
 #EXTINF:-1,Oscar 90.9
 http://mediacp.32bit.gr:8008/stream
 #EXTINF:-1,Over GR
 https://netradio.live24.gr/overfm-internet
+#EXTINF:-1,Oxygen Web Radio
+https://i8.streams.ovh:18039/stream
 #EXTINF:-1,P.R.S. Web Radio GR 
 https://aphrodite.freespirits.gr:8140/radio.mp3
 #EXTINF:-1,Paidaki 97.5
@@ -1959,8 +1963,6 @@ http://s3.onweb.gr:8436/;
 https://radio.prepper.gr/listen/prepper_web_radio/radio.mp3?refresh=1794164330981
 #EXTINF:-1,Pressing 90.1
 https://sh.onweb.gr/8840/stream
-#EXTINF:-1,Preveza 93
-https://stream3.proradio.gr/listen/radiopreveza/radiopreveza
 #EXTINF:-1,Preveza Dee Jay 93.4
 http://i3.streams.ovh:12218/stream?type=http&nocache=328
 #EXTINF:-1,PRIDE 986
@@ -3013,6 +3015,8 @@ https://i5.streams.ovh/sc/tiamo/stream
 https://everestcast.streams.ovh/2390
 #EXTINF:-1,Time 90.9
 https://solid67.streamupsolutions.com/proxy/rmjbkagy/stream
+#EXTINF:-1,Tivoli
+https://radio.streamings.gr/proxy/yellownewstream?mp=/stream
 #EXTINF:-1,To Pikap
 http://comet.shoutca.st:8430/live?1513679743968
 #EXTINF:-1,To Pikap Radio
@@ -3029,6 +3033,8 @@ https://netradio.live24.gr/topfm93patra
 https://netradio.live24.gr/topfm969xanthi
 #EXTINF:-1,Top Melody 104.9
 https://radio.streamings.gr/proxy/topmelody?mp=/stream
+#EXTINF:-1,Toxotis FM
+https://eco.onestreaming.com/proxy/toxotis/stream
 #EXTINF:-1,Tracksaudio - House Music
 https://radiospromo.com/listen/tracksaudio_house__music/radio.mp3
 #EXTINF:-1,Tracksaudio.com - 80s Music
@@ -3047,17 +3053,3 @@ https://stream-42.zeno.fm/n4yfk24tm2zuv?zs=2h2zfJYNTW2XWW7r8ZkYqQ&acu-uid=727435
 https://webinternetradio.eu:48004/
 #EXTINF:-1,Tritonus
 https://noc.ezhellas.com:35003/live
-#EXTINF:-1,TRT 95.1 Larisa
-https://stream.iplayradio.net/proxy/radiotrt/stream
-#EXTINF:-1,True Life in God Radio Greek
-https://stream.tligradio.org/listen/greek/radio.mp3
-#EXTINF:-1,True Story 102.8
-https://sp1.19cloudsnetwork.gr/8040/stream
-#EXTINF:-1,TrustFm Radio 1 - Creative Commons Broadcast - Genre: Ambient
-https://radio1.trustfm.net/
-#EXTINF:-1,TrustFm Radio 2 - Creative Commons Broadcast - Genre: Electronic
-https://radio2.trustfm.net/
-#EXTINF:-1,TrustFm Radio 3 - Creative Commons Broadcast - Genre: Happy
-https://radio3.trustfm.net/
-#EXTINF:-1,TrustFm Radio 4 - Creative Commons Broadcast - Genre: Dance
-https://radio4.trustfm.net/

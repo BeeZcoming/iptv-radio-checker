@@ -23,8 +23,6 @@ https://s3.radio.co/s3e33745fb/listen
 http://148.72.153.65:9232/stream
 #EXTINF:-1,104.7 ofw heart fm
 https://stream.hornhost.com/8036/stream
-#EXTINF:-1,105.5 RADIO ONE
-https://video.gv99-9.live/gv991video/stream.m3u8
 #EXTINF:-1,105.5 RADIO ONE LITE
 https://stream-178.zeno.fm/r8pmp16khf9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyOHBtcDE2a2hmOXV2IiwiaG9zdCI6InN0cmVhbS0xNzguemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IktRRHREM1ZjVElxN3hfWFRra3A4X1EiLCJpYXQiOjE3ODAzMDk0NDQsImV4cCI6MTc4MDMwOTUwNH0.jF2jnAwv16igOcpKToSdZhBMic7GscoiRoJcNl5dmXk
 #EXTINF:-1,105.5 Radyo Gwapito
@@ -39,6 +37,8 @@ https://a8.asurahosting.com:6820/radio.mp3
 https://cast5.servcast.net/proxy/truefmph/stream
 #EXTINF:-1,106 Dream FM
 http://s7.viastreaming.net:8390/
+#EXTINF:-1,106.3 KFive FM Bacolod
+http://209.126.124.126:8721/stream
 #EXTINF:-1,106.7 Hot FM Agoo
 http://88.99.195.180:8027/stream
 #EXTINF:-1,106.7 LITE FM MEGA MANILA
@@ -198,9 +198,9 @@ http://stream11.awr.live/listen/awrmanila/broadcast
 #EXTINF:-1,AWR HOPE RADIO 106.3 FM TOLEDO
 http://stream.zeno.fm/etwbrrdrf6cuv?1721286162242
 #EXTINF:-1,AXR Manila
-http://27223.live.streamtheworld.com/AXR_SC
+http://28093.live.streamtheworld.com/AXR_SC
 #EXTINF:-1,AXR Manila
-http://28103.live.streamtheworld.com/AXR_MANILA_SC
+http://22243.live.streamtheworld.com/AXR_MANILA_SC
 #EXTINF:-1,B 107.9 FM Tacloban
 http://streamnavs.net:8147/stream
 #EXTINF:-1,B 107.9 FM Tacloban
@@ -234,6 +234,8 @@ https://amg19223-amg19223c11-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-
 https://stream.blissradio.net/radio/8000//radio.mp3
 #EXTINF:-1,BMC Radio
 https://m2gph.online/listen/bmc_radio/radio.mp3
+#EXTINF:-1,Bombo Radyo Bacolod
+https://stream.zenolive.com/g2ak4fu78heuv
 #EXTINF:-1,Bombo Radyo Baguio
 https://stream.zenolive.com/zmb6xdf29heuv
 #EXTINF:-1,Bombo Radyo Butuan
@@ -274,6 +276,8 @@ https://cast1.typicalmedia.net/listen/boundfm/mp3
 https://ca.azura.linkodev.ch/listen/bound_fm/radio.mp3
 #EXTINF:-1,Bread Radio Cebu
 http://209.126.124.126:8894/stream
+#EXTINF:-1,Brigada News FM Antique
+https://antiquestream.brigadanews.ph/
 #EXTINF:-1,Brigada News FM Bacolod
 https://bacolodstream.brigadanews.ph/
 #EXTINF:-1,Brigada News FM Bacolod
@@ -284,6 +288,10 @@ http://18.141.67.248:8040/stream/1/
 https://batangasstream.brigadanews.ph/
 #EXTINF:-1,Brigada News FM Butuan
 https://butuanstream.brigadanews.ph/
+#EXTINF:-1,Brigada News FM Cagayan de Oro
+https://cagayanstream.brigadanews.ph/
+#EXTINF:-1,Brigada News FM Cauayan
+https://cauayanstream.brigadanews.ph/
 #EXTINF:-1,Brigada News FM Cauayan
 http://18.141.67.248:8044/stream/1/
 #EXTINF:-1,Brigada News FM Cebu
@@ -348,8 +356,6 @@ https://tagumstream.brigadanews.ph/
 http://18.141.67.248:8036/stream/1/
 #EXTINF:-1,Brigada News FM Toledo
 https://toledostream.brigadanews.ph/
-#EXTINF:-1,Brigada News FM Trento
-https://trentostream.brigadanews.ph/
 #EXTINF:-1,Brigada News FM Valencia
 https://valenciastream.brigadanews.ph/
 #EXTINF:-1,Brigada News FM Zamboanga
@@ -357,9 +363,9 @@ http://18.141.67.248:8018/stream/1/
 #EXTINF:-1,Brigada News FM Zamboanga
 https://zamboangastream.brigadanews.ph/
 #EXTINF:-1,BUDOTS BOX
-https://az11.yesstreaming.net/listen/budots_box/stream.mp3
-#EXTINF:-1,BUDOTS BOX (data saver)
-https://az11.yesstreaming.net/listen/budots_box/stream.aac
+https://live.budava.stream/listen/budots_box/stream.mp3
+#EXTINF:-1,BUDOTS BOX
+https://live.budava.stream/listen/budots_box/stream.aac
 #EXTINF:-1,Budots FM 98.9
 https://stream-171.zeno.fm/2uhuu5hvzqzuv?zs=oGfN_quRRSyJUGCfzxagdw
 #EXTINF:-1,Budots FM 98.9
@@ -408,8 +414,12 @@ http://dwizmanila.radioca.st:9079/stream
 http://142.44.212.114:9079/stream
 #EXTINF:-1,DWIZ News FM Central Visayas (Cebu)
 http://142.44.212.114:9353/stream
+#EXTINF:-1,DWIZ News FM Northern Luzon (Dagupan)
+http://142.44.212.114:9377/stream
 #EXTINF:-1,DWIZ News FM Northern Mindanao (Cagayan De Oro)
 http://142.44.212.114:9337/stream
+#EXTINF:-1,DWIZ News FM Western Visayas (Iloilo)
+http://142.44.212.114:9345/stream
 #EXTINF:-1,DWJW 96.7 FM Power FM
 https://stream.zenolive.com/n4q1s7r4qzzuv.aac
 #EXTINF:-1,DWLA 105.9 Hot FM
@@ -488,6 +498,8 @@ https://stream.zeno.fm/03v7z8edgphvv.mp3
 https://dj.amfm.link:8010/dyhc64
 #EXTINF:-1,Energy FM Cebu
 http://stream.zeno.fm/zihnvajzhtatv
+#EXTINF:-1,Energy FM Dagupan
+http://stream.zeno.fm/39kpfy2hplzvv
 #EXTINF:-1,Energy FM Manila
 http://stream.zeno.fm/dnddzf0osc1uv
 #EXTINF:-1,Energy FM Naga
@@ -576,6 +588,8 @@ http://209.126.124.126:8530/stream
 https://dharkgfx.com/radio/8050/radio.mp3
 #EXTINF:-1,Hebigat Radio
 https://radio.didaskitchen.com/stream.flac
+#EXTINF:-1,Home Radio Cagayan de Oro
+http://142.44.212.114:9337/stream
 #EXTINF:-1,Home Radio Davao
 http://142.44.212.114:9357/stream
 #EXTINF:-1,Home Radio Naga
@@ -622,12 +636,20 @@ http://122.53.61.251:8000/webilekidapawan.ogg
 http://122.53.61.251:8000/tangub.ogg
 #EXTINF:-1,Jungle Radio
 https://dj.radyoph.com:8020/jungleradio
+#EXTINF:-1,K5 News FM Antique
+http://209.126.124.126:8021/stream
 #EXTINF:-1,K5 News FM Bacolod
 http://209.126.124.126:8572/stream
-#EXTINF:-1,K5 News FM Dumaguete
-http://209.126.124.126:8581/stream
+#EXTINF:-1,K5 News FM Capiz
+http://209.126.124.126:8584/stream
+#EXTINF:-1,K5 News FM Guihulngan
+http://209.126.124.126:8846/stream
+#EXTINF:-1,K5 News FM San Carlos
+http://209.126.124.126:8590/stream
 #EXTINF:-1,Kaboses Teleradyo
 http://streamnavs.net:8147/live
+#EXTINF:-1,Kaibigan Radio
+https://stream.rcast.net/66925
 #EXTINF:-1,Kakampi Partido 99.3 FM
 https://stream.zeno.fm/ctyttfz5p06tv
 #EXTINF:-1,Kasangga At Kalusugan
@@ -640,6 +662,8 @@ http://live.kiss102fmbohol.com:8000/kiss
 https://stream.amfm.link:8010/kjm
 #EXTINF:-1,KKBN INTERNET HEALTH RADIO
 https://stream.zeno.fm/8qt5kzmh144vv
+#EXTINF:-1,Klick FM 106.3 Bacolod
+http://209.126.124.126:8721/stream
 #EXTINF:-1,koolFMPH
 https://listen.smilemediaph.com/listen/koolfm/radio.mp3
 #EXTINF:-1,KUYA HENRY PANCHO ILIGAN
@@ -668,8 +692,6 @@ http://46.4.40.213:8227/stream
 http://148.251.43.231:8101/stream
 #EXTINF:-1,Love Radio Koronadal
 http://138.201.198.218:8241/stream
-#EXTINF:-1,Love Radio La Union
-http://46.4.40.213:10196/stream
 #EXTINF:-1,Love Radio Laoag
 http://88.99.195.180:8027/stream
 #EXTINF:-1,Love Radio Laoag
@@ -712,6 +734,8 @@ http://5.9.13.49:8209/stream
 http://proxima.shoutca.st:8157/stream
 #EXTINF:-1,LTM
 https://cast4.my-control-panel.com/proxy/ltmradio/stream
+#EXTINF:-1,MAGIC 89.9
+https://stream.zeno.fm/hcbrvvfd938uv
 #EXTINF:-1,Magic 89.9 (aac)
 https://playerservices.streamtheworld.com/api/livestream-redirect/LIN_MAGIC899AAC_SC
 #EXTINF:-1,Magik FM Butuan
@@ -749,9 +773,9 @@ http://198.27.74.142:6004/stream
 #EXTINF:-1,MOR Entertainment
 https://stream-37.zeno.fm/26ea0anpms8uv
 #EXTINF:-1,MOR Entertainment
-http://22283.live.streamtheworld.com/MORFM_S01AAC_SC
+http://22243.live.streamtheworld.com/MORFM_S01AAC_SC
 #EXTINF:-1,MOR Entertainment (PLS Format)
-http://27253.live.streamtheworld.com/MORFM_S01_SC
+http://28103.live.streamtheworld.com/MORFM_S01_SC
 #EXTINF:-1,MOR Philippines
 https://playerservices.streamtheworld.com/api/livestream-redirect/MORFM_S01.mp3
 #EXTINF:-1,MORe - Mindanao
@@ -771,7 +795,7 @@ http://das-edge11-live365-dal03.cdnstream.com/a63316
 #EXTINF:-1,MYX P-POP Radio  
 http://ais-edge50-live365-dal02.cdnstream.com/a63316
 #EXTINF:-1,MYX Philippines
-http://22243.live.streamtheworld.com/MYXFM_SC
+http://22283.live.streamtheworld.com/MYXFM_SC
 #EXTINF:-1,Newsline Central Luzon 105.5 FM
 https://makatistream.brigadanews.ph/
 #EXTINF:-1,NewsRadio Buletin Southern Luzon
@@ -793,9 +817,15 @@ https://s2.netradiostation.com/proxy/dwgb?mp=/stream
 #EXTINF:-1,OK-FM Sorsogon
 http://s20.reliastream.com:18178/stream
 #EXTINF:-1,OK-FM Sorsogon
+https://radio.garden/api/ara/content/listen/i5Au89ck/channel.mp3?1768232045244
+#EXTINF:-1,OK-FM Sorsogon
 https://s20.reliastream.com:8178/stream
 #EXTINF:-1,OPM Christmas
 https://listen.streamaudio.co/proxy/kaibiganradio/opmxmas
+#EXTINF:-1,OPM Kaibigan (Kaibigan Radio)
+https://listen.streamaudio.co/proxy/kaibiganradio/kaibigan
+#EXTINF:-1,OPM Radio 105.5 FM
+https://listen.streamaudio.co/proxy/kaibiganradio/opm
 #EXTINF:-1,OPM Rise Up Radio
 https://listen.streamaudio.co/proxy/opmriseupradio/opmriseup
 #EXTINF:-1,PAGUDPUD BEACH RADIO
@@ -1072,8 +1102,8 @@ http://88.198.70.25:8236/stream
 http://88.198.70.25:8169/stream
 #EXTINF:-1,RPN DZKB Radyo Ronda 990 AM Manila
 http://dwizmanila.radioca.st:9079/stream
-#EXTINF:-1,RTG FM ㋡
-https://regiocast.streamabc.net/regc-radiobobmetalcore1855704-mp3-192-1809267?sABC=67sn43rs%231%23ahyy%23ubzrcntr_jnpxra&mode=preroll&aw_0_1st.skey=1744454636&cb=424203436&listenerid=null&aw_0_1st.playerid=homepage_wacken&amsparams=playerid:homepage_wacken;skey:1744454639?.mp3;audio.mp3
+#EXTINF:-1,RPN DZRL Batac
+http://88.198.70.25:8956/stream
 #EXTINF:-1,San Jose City Hottest Online Radio
 https://usa13.fastcast4u.com/proxy/itunerworldwide?mp=/1
 #EXTINF:-1,SANIB PWERSA 101.7 YLFM & 90.5 HFM
@@ -1092,8 +1122,6 @@ https://stream.zeno.fm/zz4urrfhjzovv
 https://cast.spcscool1067fm.com/listen/cool_106.7_-_fm/radio.mp3
 #EXTINF:-1,Spirit FM Gumaca
 https://stream.zeno.fm/ybdnwr4ws4zuv
-#EXTINF:-1,Spirit FM Legazpi
-https://stream.zeno.fm/dkeieomtv0ruv
 #EXTINF:-1,Spirit FM Lucena
 http://stream.zeno.fm/fz4z4r8sty8uv
 #EXTINF:-1,Spirit FM Lucena
@@ -1112,8 +1140,10 @@ https://stream-144.zeno.fm/sa27v4d29heuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ
 https://stream.zeno.fm/kg6tx8w4t9duv
 #EXTINF:-1,Star FM Baguio
 https://stream.zeno.fm/sa27v4d29heuv
-#EXTINF:-1,Star FM Cotabato
-https://stream.zeno.fm/hf1yubc29heuv
+#EXTINF:-1,Star FM Cebu
+https://stream.zeno.fm/60cb36c29heuv
+#EXTINF:-1,Star FM Davao
+https://stream.zeno.fm/sdtv271nz9duv
 #EXTINF:-1,Star FM Manila
 https://stream.zeno.fm/536cwdq78heuv
 #EXTINF:-1,Star FM Manila
@@ -1126,10 +1156,6 @@ http://cast5.asurahosting.com/proxy/mosfet/stream
 https://stream.zeno.fm/ja3azzofj40tv?_t=mx904xjd
 #EXTINF:-1,Sweet 97.7 FM Santiago
 https://radio.garden/api/ara/content/listen/Cf0PBMJg/channel.mp3?1783643725859
-#EXTINF:-1,Sweet Cali Dylan
-https://stream3.hornhost.com/8094/stream
-#EXTINF:-1,Sweet FM 90.1 Governor Generoso, Davao Oriental
-https://sweetfm901.tail6f5939.ts.net/stream
 #EXTINF:-1,Switch FM
 http://stream.zeno.fm/st932y9xs98uv
 #EXTINF:-1,TAPS RADIO ALICIA
@@ -1148,5 +1174,3 @@ https://stream-31.zeno.fm/2ss1hgnu6hhvv
 http://s6.voscast.com:8044/;stream.mp3
 #EXTINF:-1,Tops Media Center
 https://s2.radio.co/s8d8aade20/listen
-#EXTINF:-1,True Life in God Radio Filipino
-https://stream.tligradio.org/listen/filipino/radio.mp3

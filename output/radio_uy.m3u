@@ -29,6 +29,8 @@ http://server-uk1.radioseninternet.net:8034/;
 https://azul-1.nty.uy/
 #EXTINF:-1,Azul FM 101.9
 https://azul-2.nty.uy/
+#EXTINF:-1,Azul Punta del Este 93.5
+https://icecasthd.net/proxy/azulp/live
 #EXTINF:-1,Babel FM 97.1
 https://radios.iwstreaming.uy/8030/stream
 #EXTINF:-1,Boliche Radio
@@ -139,8 +141,6 @@ https://streaming2.locucionar.com/proxy/laleyfm?mp=/stream
 https://radiolatina.live:10848/stream
 #EXTINF:-1,FM Magica 93.5
 https://playerservices.streamtheworld.com/api/livestream-redirect/MAGICAAAC_SC
-#EXTINF:-1,FM Naturaleza 88.1
-http://stm.gmpro.top:7006/
 #EXTINF:-1,Fm Punta Cumbia
 https://server.laradio.online/proxy/eduardo_correa2?mp=%2Fstream
 #EXTINF:-1,Fm San Ramón
@@ -165,8 +165,6 @@ https://infoideas-zikoxweb2.radioca.st/stream.mp3
 https://inolvidable-1.nty.uy/
 #EXTINF:-1,Inolvidables
 https://streaming1.locucionar.com/proxy/inolvidables?mp=%2Fstream
-#EXTINF:-1,Kairos FM Uruguay
-https://panel.streamenviron.com:8264/radiokairos
 #EXTINF:-1,La Bottega Radio Online
 https://streaming6.locucionar.com:24048/stream
 #EXTINF:-1,La Clave Uruguay 92.9 FM
@@ -177,8 +175,6 @@ https://radiolatina.live/8156/stream
 http://stream.zeno.fm/s6hdmgb9na0uv
 #EXTINF:-1,La Otra - FM 104.5
 https://cento02.mipanelradio.com/proxy/fmlaotra?mp=/stream
-#EXTINF:-1,La Regional 94.7 FM - Salto
-https://emisora.unorte.edu.uy/
 #EXTINF:-1,La Voz De Melo
 https://stream.zeno.fm/fzc86k96yy8uv
 #EXTINF:-1,La voz de Paysandú - AM 1320
@@ -227,6 +223,8 @@ https://streaming1.hostingmontevideo.com:7014/;
 https://onlineradiobox.com/json/uy/acuarela/play?platform=web
 #EXTINF:-1,Radio Bella Union
 https://medios.ciudaddigital.com.uy:18092/BellaUnion?_=1797628052401
+#EXTINF:-1,Radio Bella Union
+https://medios.ciudaddigital.com.uy:18092/BellaUnion
 #EXTINF:-1,Radio Carmelo
 https://server.laradio.online/proxy/martin_barragan05?mp=/stream
 #EXTINF:-1,Radio carve
