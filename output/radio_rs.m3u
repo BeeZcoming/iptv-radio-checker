@@ -139,6 +139,8 @@ http://magnum.web-srbija.net:8121/;
 https://radio.inthemansion.com/listen/mansionnet/radio.mp3
 #EXTINF:-1,Mária Rádió Szerbia
 http://dreamsiteradiocp.com:8014/;
+#EXTINF:-1,MAX FM
+https://stream.radiodak.rs/maxfm
 #EXTINF:-1,MIX radio Beograd
 https://folkbgd.radioca.st/streams/128kbps
 #EXTINF:-1,Moj Radio
@@ -641,14 +643,6 @@ http://stream.rsg.rs:8043/;stream.nsv
 https://stream.rsg.rs/live/
 #EXTINF:-1,Radio Studio B
 http://radio.studiob.rs:8004/
-#EXTINF:-1,Radio Šumadinac
-https://media.srb-streaming.com/stream/radio-sumadinac-uzivo
-#EXTINF:-1,Radio Šumadinac Južni Vetar
-https://media.srb-streaming.com/stream/radio-sumadinac-juzni
-#EXTINF:-1,Radio Šumadinac Krajiška
-https://media.srb-streaming.com/stream/radio-sumadinac-krajiska
-#EXTINF:-1,Radio Šumadinac Narodna
-https://media.srb-streaming.com/stream/radio-sumadinac-narodna
 #EXTINF:-1,Radio Sunset
 http://cmr-hosting.com:8425/stream
 #EXTINF:-1,Radio Tavor
@@ -667,8 +661,6 @@ https://s17.ssl-stream.com/proxy/vidovdan?mp=%2Fstream
 http://vip128.streaming.rs:8110/
 #EXTINF:-1,Radio Vladimirci
 http://icecast.astratelekom.com:8000/vladimirci
-#EXTINF:-1,Radio Vrnjačka Banja
-https://live.rtvvrnjackabanja.com/rvb.mp3
 #EXTINF:-1,Radio Zelengrad - Milwaukee - USA
 http://usa5.fastcast4u.com:16276/;stream.nsv
 #EXTINF:-1,RADIO.D59B
@@ -697,8 +689,6 @@ http://212.200.230.50:1935/rns2/drugiprogram/livestream/stream.m3u8
 http://212.200.230.50:1935/rns3/treciprogram/livestream/stream.m3u8
 #EXTINF:-1,Spa 105
 https://stream.it4radio.com/listen/spa105/radio.mp3
-#EXTINF:-1,Starica Radio
-https://stream.radiojar.com/z31unp2afepwv.m4a
 #EXTINF:-1,Su-Data Radio
 https://radio.su-data.com/listen/su-data/radio.mp3
 #EXTINF:-1,Sun Radio Novi Sad
@@ -713,8 +703,6 @@ http://stream.nmih.hu:4110/live.mp3
 https://streaming.tdiradio.com/tdiradiobezreklama.mp3
 #EXTINF:-1,TDI Radio
 http://streaming.tdiradio.com:8000/tdiradio
-#EXTINF:-1,TDI Radio - Love
-http://streaming.tdiradio.com:8000/love
 #EXTINF:-1,TDI Radio CRNA GORA
 https://streaming.tdiradio.com/crnagora.mp3
 #EXTINF:-1,Tempo Naxi Radio

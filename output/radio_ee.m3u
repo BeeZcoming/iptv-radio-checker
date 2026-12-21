@@ -63,8 +63,6 @@ https://a10.asurahosting.com:7640/radio.mp3
 https://radio.vlevelscdn.net/radio/kaguraadio.stream/chunklist_w936127105.m3u8
 #EXTINF:-1,Kiss FM
 https://stream.skymedia.ee/live/KISS
-#EXTINF:-1,Kiss FM
-https://edge02.cdn.bitflip.ee:8888/KISS
 #EXTINF:-1,KlaRa Jazz
 https://icecast.err.ee/klarajazz.mp3
 #EXTINF:-1,Klara Jazz
@@ -80,8 +78,6 @@ http://icecast.err.ee/klaranostalgia.opus
 #EXTINF:-1,Klassikaraadio (128 kbps Ogg Opus) | Eesti Rahvusringhääling | klassikaraadio.err.ee
 http://icecast.err.ee/klassikaraadio.opus
 #EXTINF:-1,Legendaarne Raadio
-https://edge01.cdn.bitflip.ee:8888/Legendaarne?_i=52831a92
-#EXTINF:-1,Legendaarne Raadio
 https://stream.skymedia.ee/live/Legendaarne
 #EXTINF:-1,MyHits
 http://router.euddn.net/8103046e16b71d15d692b57c187875c7/myhits.aac
@@ -93,14 +89,10 @@ https://router.euddn.net/8103046e16b71d15d692b57c187875c7/MHR_myhitsrock.aac
 https://a13.asurahosting.com/listen/neuroscope_fm/radio.mp3
 #EXTINF:-1,NEUROSCOPE FM (mobile 128k)
 https://a13.asurahosting.com/listen/neuroscope_fm/mobile.mp3
-#EXTINF:-1,NRJ
-https://edge01.cdn.bitflip.ee:8888/NRJ?_i=5b8169cb
 #EXTINF:-1,NRJ DnB
 https://stream.skymedia.ee/live/NRJdnb
 #EXTINF:-1,NRJ Estonia
 https://stream.skymedia.ee/live/NRJ
-#EXTINF:-1,NRJ Tallinn
-https://edge03.cdn.bitflip.ee:8888/NRJ
 #EXTINF:-1,PCR.FM (Parnu Club Radio)
 https://pcrfm.radiocult.fm/stream
 #EXTINF:-1,Pereraadio Kuressaare
@@ -147,8 +139,6 @@ http://icecast.err.ee/raadio2korge.mp3
 http://icecast.err.ee/r4retro.mp3
 #EXTINF:-1,Raadio 4 - ER4
 https://icecast.err.ee/raadio4madal.mp3
-#EXTINF:-1,Raadio 7
-https://edge05.cdn.bitflip.ee:8888/R7
 #EXTINF:-1,Raadio Duo
 https://le03.euddn.net/643e1d6549b37ef476e9291c8a2416f4c7a26fd8c57720075bfc75e9f8989cec756cd63e9bedeab335cb6d27c3cf06643a3b5e57c811be0e6789ef0d2b81e1d1a37bb18b37f32cd4af628f7044d43fa5f323de0c4edf8f1019b07a3fdeb4bac2410fbbe27a31a7c3f9c3d63da38af0935a770bf4447693219bf8317e70ab02c958b988455d7b1b47dc0715c9eaf503c9ecccde7213c5b4c9a328e2377aeac41517a186c7148f9b516b9cd799b32b8d8c/radioduo.aac
 #EXTINF:-1,Raadio Elmar
@@ -179,12 +169,8 @@ https://listen.teekonda.media/europeradio.mp3
 https://stream.radiomaximum.ee/stream
 #EXTINF:-1,Radio Nostalgia Estonia
 https://c16.radioboss.fm:8327/stream
-#EXTINF:-1,Radio Olematu
-https://radio.olematu.ee/listen/radio_olematu/radio.mp3
 #EXTINF:-1,Radio Pangea
 https://eu4.fastcast4u.com/proxy/r123312/stream
-#EXTINF:-1,Rahvaraadio
-http://streamer.tt.ee:8000/rahvaraadio
 #EXTINF:-1,Relax cafe
 https://stream.relaxfm.ee/cafe
 #EXTINF:-1,Relax FM Eesti
@@ -201,8 +187,6 @@ https://stream.skymedia.ee/live/retro2.mp3
 https://stream.skymedia.ee/live/RETRO_AAC
 #EXTINF:-1,Ring FM
 https://sc2.treraadio.ee/ringfm
-#EXTINF:-1,Rock FM
-https://edge02.cdn.bitflip.ee:8888/rck?_i=5f5ab186
 #EXTINF:-1,RUUT FM
 https://a1.asurahosting.com/listen/ruut_fm/radio.mp3
 #EXTINF:-1,Semeinoje Radio
@@ -231,7 +215,3 @@ https://stream.skymedia.ee/live/rrock
 https://mcr.streams.gr:10416/stream
 #EXTINF:-1,Taifuun FM
 https://eagle.streemlion.com/proxy/taifuunfm?mp=/stream
-#EXTINF:-1,Tre Raadio Põhja-Eesti
-http://cdn.treraadio.ee/pohja-tre
-#EXTINF:-1,Tre Raadio Ring FM
-https://cdn.treraadio.ee/ringfm

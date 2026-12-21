@@ -31,6 +31,8 @@ https://aud-stream-groove.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
 http://radyo.hamsi.fm:8050/stream.nsv
 #EXTINF:-1,Happy Holidays! (Jouluradio)
 https://aud-stream-jouluradio08.nm-elemental.nelonenmedia.fi/master.m3u8
+#EXTINF:-1,HaulFM
+https://stream.haul.fm/haulmpfm.mp3
 #EXTINF:-1,HitMix
 https://aud-stream-hitmix.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
 #EXTINF:-1,HYPR demoscene radio
@@ -75,8 +77,6 @@ https://aud-stream-loop.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8
 https://everestcast.streams.ovh/MOIWebRadio
 #EXTINF:-1,Navahang TV
 https://hls.navahang.live/hls/stream.m3u8
-#EXTINF:-1,NinjaBox 24/7
-https://djuplink.com/ninjabox.mp3
 #EXTINF:-1,Nostalgia
 https://stream-redirect.bauermedia.fi/nostalgia/nostalgia_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
 #EXTINF:-1,NRJ
@@ -141,6 +141,8 @@ https://radiokaleva.digitacdn.net/radio/kaleva/master.m3u8
 https://listen.radioking.com/radio/283663/stream/329548
 #EXTINF:-1,Radio Keskisuomalainen
 https://cast.radiokeskisuomalainen.fi/radiokeskisuomalainen
+#EXTINF:-1,Radio LFF
+https://lff.radiotaajuus.fi:9042/lff
 #EXTINF:-1,Radio Mega
 https://streaming.radioplay.fi/fi_radiomega_128.mp3
 #EXTINF:-1,Radio Moreeni
@@ -207,6 +209,8 @@ https://a10.asurahosting.com:7700/radio.mp3
 https://replaynewsfi.ice.infomaniak.ch/replaynewsfi-128.mp3
 #EXTINF:-1,Roll FM
 http://stream.rollfm.fi/
+#EXTINF:-1,RollFM
+https://rollfm.online/
 #EXTINF:-1,Rondo Classic Klasu
 https://iradio.fi/klasu.flac
 #EXTINF:-1,Rondo Classic Klasu

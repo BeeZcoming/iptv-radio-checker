@@ -174,7 +174,7 @@ https://25453.live.streamtheworld.com/PROGRAM2AAC.aac
 #EXTINF:-1,HRT Glas Hrvatske
 http://27783.live.streamtheworld.com/VOICEOFCROATIAAAC_SC
 #EXTINF:-1,HRT HR 1 - Prvi program
-http://27873.live.streamtheworld.com/PROGRAM1AAC_SC
+http://27783.live.streamtheworld.com/PROGRAM1AAC_SC
 #EXTINF:-1,HRT HR 1 - Prvi program
 http://27783.live.streamtheworld.com/PROGRAM1_SC
 #EXTINF:-1,HRT HR 2
@@ -184,7 +184,7 @@ http://25643.live.streamtheworld.com/PROGRAM2AAC_SC
 #EXTINF:-1,HRT HR 3 - Treći program
 http://25643.live.streamtheworld.com/PROGRAM3AAC_SC
 #EXTINF:-1,HRT Radio Dubrovnik
-http://25703.live.streamtheworld.com/DUBROVNIKAAC_SC
+http://27943.live.streamtheworld.com/DUBROVNIKAAC_SC
 #EXTINF:-1,HRT Radio Knin
 http://25693.live.streamtheworld.com/KNINAAC_SC
 #EXTINF:-1,HRT Radio Osijek
@@ -192,9 +192,9 @@ http://22193.live.streamtheworld.com/OSIJEKAAC_SC
 #EXTINF:-1,HRT Radio Pula
 http://28033.live.streamtheworld.com/PULAAAC_SC
 #EXTINF:-1,HRT Radio Rijeka
-http://25603.live.streamtheworld.com/RIJEKAAAC_SC
+http://20133.live.streamtheworld.com/RIJEKAAAC_SC
 #EXTINF:-1,HRT Radio Sljeme
-http://22733.live.streamtheworld.com/SLJEMEAAC_SC
+http://27913.live.streamtheworld.com/SLJEMEAAC_SC
 #EXTINF:-1,HRT Radio Sljeme (mp3)
 https://playerservices.streamtheworld.com/api/livestream-redirect/SLJEME.mp3
 #EXTINF:-1,HRT Radio Split
@@ -347,8 +347,6 @@ http://s8.iqstreaming.com:8066/stream
 http://radiocentar.hr:8282/stream.aac
 #EXTINF:-1,Radio Centar Studio Poreč
 http://radiocentar.hr:8282/mp3
-#EXTINF:-1,Radio Crkvica
-http://178.218.163.171:8016/stream
 #EXTINF:-1,Radio Cvoksi
 https://stream.zeno.fm/k5a6yoyw6eltv
 #EXTINF:-1,Radio Dalmacija
@@ -433,8 +431,6 @@ http://dreamsiteradiocp.com:8026/stream?type=http&nocache=215
 http://dreamsiteradiocp4.com:8080/stream
 #EXTINF:-1,Radio Marija
 http://dreamsiteradiocp4.com:8080/
-#EXTINF:-1,Radio Marija Bistrica
-http://178.218.163.171:8024/stream
 #EXTINF:-1,Radio Marija Hrvatska
 https://dreamsiteradiocp2.com/proxy/rmcroatia?mp=/stream
 #EXTINF:-1,Radio Max
@@ -531,12 +527,8 @@ https://a1.asurahosting.com/listen/radio_slatina/radio.mp3
 https://replaynewshr.ice.infomaniak.ch/replaynewshr-128.mp3
 #EXTINF:-1,Room FM
 http://65.108.198.245:8856/;
-#EXTINF:-1,Rovinj FM
-https://rovinj.fm:9000/
 #EXTINF:-1,Slavonski Radio
 https://ec2s.crolive.com.hr:8035/stream
-#EXTINF:-1,Soundset Ragusa
-http://178.218.163.171:8012/stream
 #EXTINF:-1,Studentski radio UNIOS
 http://radio.unios.hr:8000/stream.mp3
 #EXTINF:-1,Super Radio
@@ -569,5 +561,3 @@ http://116.202.235.114:8408/
 http://116.202.235.114:8402/
 #EXTINF:-1,Tranzistor
 https://ec2s.crolive.com.hr/tranzistor
-#EXTINF:-1,Trend
-https://stream1.dns69it.com/stream.mp3
