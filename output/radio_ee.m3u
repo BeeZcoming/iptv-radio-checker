@@ -39,8 +39,6 @@ http://icecast.err.ee/raadio4.mp3?type=.mp3/;stream.mp3
 http://maggie.torontocast.com:8110/stream
 #EXTINF:-1,FinEst Radio
 https://shoutcast.finestfm.fi/stream/1/:80/;stream
-#EXTINF:-1,Global Export FM
-https://radio.globalexport.ee/stream.mp3
 #EXTINF:-1,Hardcore Predictor FM
 https://azura.hpsbassline.club/listen/hardcore_predictorfm/radio.mp3
 #EXTINF:-1,Hitmix Estonia
@@ -171,6 +169,8 @@ https://stream.radiomaximum.ee/stream
 https://c16.radioboss.fm:8327/stream
 #EXTINF:-1,Radio Pangea
 https://eu4.fastcast4u.com/proxy/r123312/stream
+#EXTINF:-1,Rahvaraadio
+http://streamer.tt.ee:8000/rahvaraadio
 #EXTINF:-1,Relax cafe
 https://stream.relaxfm.ee/cafe
 #EXTINF:-1,Relax FM Eesti

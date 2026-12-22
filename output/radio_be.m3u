@@ -1,10 +1,12 @@
 #EXTM3U
 #EXTINF:-1, Bruce-Radio
 https://stream.bruce-radio.be/bruce-classic-rock
+#EXTINF:-1, Radio RGR Dance Rotselaar, Be
+https://stream2.rgrfm.be/
 #EXTINF:-1,’t Is Vloms
 https://c38.radioboss.fm/stream/246
 #EXTINF:-1,"name": "'undefined' -> 'AFN 360 Benelux'",
-http://27913.live.streamtheworld.com/AFNE_BLX_SC
+http://25583.live.streamtheworld.com/AFNE_BLX_SC
 #EXTINF:-1,1 Belgian On Demand Radio
 http://bodr.ddns.net:9052/;
 #EXTINF:-1,10 FM
@@ -91,16 +93,12 @@ https://clubfmserver.be/pink.mp3
 http://charlekingradio.ice.infomaniak.ch/ckradio-192.mp3
 #EXTINF:-1,Chérie Belgique
 https://stream.rcs.revma.com/r3cprzsqtg0uv
-#EXTINF:-1,Christina FM
-https://shoutcast2.wirelessbelgie.be/christina
 #EXTINF:-1,CityMusic
 http://play.citymusic.be/citymusic.mp3
 #EXTINF:-1,CK Bleu
 https://mixmyday.ice.infomaniak.ch/ckbleu.mp3
 #EXTINF:-1,CK Bleu
 https://mixmyday.ice.infomaniak.ch/bleu128.mp3
-#EXTINF:-1,CK Deejay
-https://radio-pub.be/CKDJ/ckdjmix.mp3
 #EXTINF:-1,CK Radio
 https://charlekingradio.ice.infomaniak.ch/charlekingradio.mp3
 #EXTINF:-1,CK RADIO Belgique
@@ -353,6 +351,8 @@ http://stream.rcs.revma.com/th89pet3pzzuv
 http://s2.ssl-stream.com:8070/1;
 #EXTINF:-1,LouïZ
 https://louizradio.ice.infomaniak.ch/louizradio-128.aac
+#EXTINF:-1,m789
+https://listen.radioking.com/radio/407248/stream/459655
 #EXTINF:-1,Magic Radio Herentals
 http://shoutcast.movemedia.eu/pdgfm
 #EXTINF:-1,Max FM
@@ -747,6 +747,8 @@ http://s44.myradiostream.com:8612/listen.m4a
 http://shoutcast2.wirelessbelgie.be:8510/
 #EXTINF:-1,Radio RGR 2
 https://media1.hostin.cc/rgr2.mp3
+#EXTINF:-1,Radio RGR Classic Hits Rotselaar, Be
+https://stream1.rgrfm.be/
 #EXTINF:-1,Radio Roya  - Brugge, be
 https://server-26.stream-server.nl:18632/stream
 #EXTINF:-1,Radio Ruby  - Gent, be
@@ -767,6 +769,8 @@ http://ks393340.kimsufi.com:8000/RadioStars-Ant
 http://stream.radiostars.be:9850/RadioStars.mka
 #EXTINF:-1,Radio Stars 98.5 FM & DAB+ (Belgium)
 http://stream.radiostars.be:8000/RadioStars.mka
+#EXTINF:-1,Radio Stars FM & DAB+
+https://proxy.webradio.tools/stream.RadioStars.be:9850/RadioStars.mka
 #EXTINF:-1,Radio Sud
 https://streaming.domainepublic.net/radiosud.mp3
 #EXTINF:-1,Radio Sunshine 97,5 Ostbelgien
@@ -809,10 +813,6 @@ https://mcp-2.mm-stream.nl:8126/WFM
 https://play.radioking.io/iujenbriagburgas/524027
 #EXTINF:-1,Radio ZRO
 https://stream.zro.be/zro.mp3
-#EXTINF:-1,Radio Zuidrand
-https://shoutcast2.wirelessbelgie.be/zuidrand/;audio.mp3.
-#EXTINF:-1,Radio Zuidrand - Hove, be
-https://shoutcast2.wirelessbelgie.be/zuidrand/;audio.mp3
 #EXTINF:-1,Radio Южен бряг - Бургас : [Power Station]
 https://listen.radioking.com/radio/454916/stream/524027
 #EXTINF:-1,Radiofunvlaanderen
@@ -849,6 +849,8 @@ https://listen.radioking.com/radio/187990/stream/230149
 https://stream.zeno.fm/fqwxrqhtknruv
 #EXTINF:-1,RGR classic
 https://media1.hostin.cc/rgr-classic-hits.mp3
+#EXTINF:-1,RGR Classic Hits
+https://stream1.rgrfm.be/
 #EXTINF:-1,RGR FM 106.5Fm Heist op den Berg, Be
 http://uplink.intronic.nl/rgrfm
 #EXTINF:-1,RLO
@@ -869,58 +871,20 @@ https://radios.rtbf.be/wr-m3-baroque-128.mp3
 https://radios.rtbf.be/classic21-64.aac
 #EXTINF:-1,RTBF Classic 21
 https://radios.rtbf.be/classic21-128.mp3
-#EXTINF:-1,RTBF Classic 21
-http://radio.rtbf.be/c21/aac-128/fl
-#EXTINF:-1,RTBF Classic 21 - 60's
-https://radios.rtbf.be/wr-c21-60-128.mp3
-#EXTINF:-1,RTBF Classic 21 - 80's
-https://radios.rtbf.be/wr-c21-80-128.mp3
 #EXTINF:-1,RTBF Classic 21 - 90's
 https://radios.rtbf.be/wr-c21-90-128.mp3
-#EXTINF:-1,RTBF Classic 21 - Live
-https://radios.rtbf.be/wr-c21-live-128.mp3
-#EXTINF:-1,RTBF Classic 21 - Metal
-https://radios.rtbf.be/wr-c21-metal-128.mp3
-#EXTINF:-1,RTBF Classic 21 - Reggae
-https://radios.rtbf.be/wr-eventradio-128.mp3
-#EXTINF:-1,RTBF Classic 21 - Route 66
-https://radios.rtbf.be/wr-c21-route66-128.mp3
 #EXTINF:-1,RTBF Classic 21 - Soul Power
 https://radios.rtbf.be/wr-c21-soul-128.mp3
 #EXTINF:-1,RTBF Classic 21 - Underground
 https://radios.rtbf.be/wr-c21-underground-128.mp3
 #EXTINF:-1,RTBF Jam.
 https://radios.rtbf.be/jam-128.mp3
-#EXTINF:-1,RTBF La Première
-https://radios.rtbf.be/laprem1ere-64.aac
-#EXTINF:-1,RTBF Mix
-http://radio.rtbf.be/mix/aac-128/fl
-#EXTINF:-1,RTBF Musiq 3
-https://radio.rtbf.be/musiq3/mp3-320/mt
-#EXTINF:-1,RTBF Musiq3
-https://radios.rtbf.be/musiq3-128.aac
-#EXTINF:-1,RTBF Pure FM
-https://radios.rtbf.be/pure-64.aac
-#EXTINF:-1,RTBF Tarmac
-https://radios.rtbf.be/tarmac-128.mp3
-#EXTINF:-1,RTBF Tipik
-https://radio.rtbf.be/tipik/mp3-160/me
 #EXTINF:-1,RTBF Viva+
 https://radios.rtbf.be/vivaplus-128.mp3
-#EXTINF:-1,RTBF VivaCité Bruxelles
-https://radios.rtbf.be/vivabxl-64.aac
-#EXTINF:-1,RTBF VivaCité Charleroi
-https://radios.rtbf.be/vivacharleroi-64.aac
 #EXTINF:-1,RTBF VivaCité Hainaut
 https://radios.rtbf.be/vivahainaut-64.aac
-#EXTINF:-1,RTBF Vivacité Liège
-https://redbeemedia.streamabc.net/redbm-vivaliege-aac-128-4751338
 #EXTINF:-1,RTBF VivaCité Liège
 https://radios.rtbf.be/vivaliege-64.aac
-#EXTINF:-1,RTBF VivaCité Luxembourg
-https://radios.rtbf.be/vivalux-64.aac
-#EXTINF:-1,RTBF VivaCité Namur & Brabant Wallon
-https://radios.rtbf.be/vivanamurbw-64.aac
 #EXTINF:-1,scorpio
 https://stream.radioscorpio.be/stream
 #EXTINF:-1,Sea Fun
@@ -945,8 +909,6 @@ https://mscp2.live-streams.nl:8132/live
 http://54.36.89.71:8754/ommeland
 #EXTINF:-1,Stadsradio Vlaanderen
 http://randstad.wirelessbelgie.be:8330/stream.mp3
-#EXTINF:-1,Star FM Belgium
-https://shoutcast2.wirelessbelgie.be/starfm
 #EXTINF:-1,Stereo Fm
 https://icecast.movemedia.be/stereofm
 #EXTINF:-1,Studio Brussel
