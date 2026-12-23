@@ -197,8 +197,6 @@ https://stream.zeno.fm/0r0xa792kwzuv
 http://stream.laut.fm/ahuga
 #EXTINF:-1,Ahuga!
 https://stream.laut.fm/ahuga
-#EXTINF:-1,Akkini FI
-https://akkinifm-unicast2u.radioca.st/stream
 #EXTINF:-1,All time Urban Gospel
 https://strm112.1.fm/gospel_mobile_mp3
 #EXTINF:-1,AlpineBeats
@@ -303,10 +301,6 @@ https://energy22.stream.laut.fm/energy22
 https://stream.laut.fm/faennisfm
 #EXTINF:-1,FEEL GOOD Jura
 https://stream.radiofeelgood.ch/feelgood
-#EXTINF:-1,FLASHBACK FM
-https://flashback.streambase.ch/001
-#EXTINF:-1,FLASHBACK FM
-http://flashback.streambase.ch/001
 #EXTINF:-1,FLASHBACK FM Nonstop
 https://stream.streambase.ch/ffmnnstp/mp3-192/
 #EXTINF:-1,Folk Fantazija
@@ -567,6 +561,8 @@ https://photeo.fm/api/stream/photeo-focus.mp3
 https://photeo.fm/api/broadcast/photeo-main/playlist.m3u8
 #EXTINF:-1,Photeo Global Beats FM
 https://photeo.fm/api/broadcast/photeo-global/playlist.m3u8
+#EXTINF:-1,Photeo Select Masterpieces FM
+https://photeo.fm/api/stream/photeo-select.mp3
 #EXTINF:-1,Photeo Ski, Powder & Apres FM
 https://photeo.fm/api/stream/photeo-ski.mp3
 #EXTINF:-1,Photeo Swiss & Alpine FM
@@ -631,6 +627,8 @@ http://stream.radio1.ch/128k.m3u
 https://stream.radio1.ch/128k
 #EXTINF:-1,Radio 1 Zürich
 https://stream.radio1.ch/128k?utm_source=chatgpt.com
+#EXTINF:-1,Radio 24
+https://stream.streambase.ch/radio24/mp3-128/direct/
 #EXTINF:-1,Radio 24
 https://stream.streambase.ch/radio24/mp3-192/direct/
 #EXTINF:-1,Radio 24 2000er Hits
@@ -1331,9 +1329,3 @@ https://stream.zeno.fm/g0zpm0pypuhvv
 https://stream01.my105.ch/my105todaysbestmusic.mp3
 #EXTINF:-1,TopCC Radio
 https://streams.radio.co/s8bb31860b/listen
-#EXTINF:-1,Toxic FM 107.1
-https://toxicfm.ice.infomaniak.ch/toxicfm-128.mp3
-#EXTINF:-1,toxic.fm
-http://toxicfm.ice.infomaniak.ch/toxicfm-128.mp3
-#EXTINF:-1,toxic.fm
-http://toxicfm.ice.infomaniak.ch/toxicfm-128

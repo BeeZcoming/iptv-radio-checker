@@ -173,8 +173,6 @@ https://stream.player.arrow.nl/arrowcr
 http://caster05.streampakket.com:9056/stream
 #EXTINF:-1,AudioMaze Radio
 https://s81.radiolize.com:8000/radio.mp3
-#EXTINF:-1,Avalon Radio
-http://92.108.104.148:8000/live
 #EXTINF:-1,Baars Classic Rock
 https://stream.iceradio.nl/baarsclassicrock
 #EXTINF:-1,Baars classic Rock
@@ -201,6 +199,8 @@ https://mscp2.live-streams.nl:8042/live.mp3
 http://listen.bee.radio/classics
 #EXTINF:-1,beeRadio
 https://stream.beeradio.nl/main
+#EXTINF:-1,Bens Web Radio
+https://benswebradio.nl/radio
 #EXTINF:-1,BesteHitsNL PiratenHits!
 https://luister.bestehits.nl/stream
 #EXTINF:-1,Bie Os Radio
@@ -315,30 +315,24 @@ https://caster04.streampakket.com/proxy/8031/stream
 https://i2.cdn.jetstre.am:8000/sz=RCOLiveWebradio=mp3-192?token=574b9ab1904fb5420aa2eaeae31feff2&time=6703887c
 #EXTINF:-1,Concertzender - De Gehoorde Stilte
 http://streams.greenhost.nl:8080/gehoordestilte
-#EXTINF:-1,Concertzender - Hard Bop
-http://streams.greenhost.nl:8080/hardbop
-#EXTINF:-1,Concertzender Baroque
-http://streams.greenhost.nl:8080/barok
 #EXTINF:-1,Concertzender De Muzikant
 http://streams.greenhost.nl:8080/amateurmuziek
 #EXTINF:-1,Concertzender Filmmuziek
 http://streams.greenhost.nl:8080/film
+#EXTINF:-1,Concertzender Folk it!
+http://streams.greenhost.nl:8080/folkit
 #EXTINF:-1,Concertzender Geen dag zonder Bach
 http://streams.greenhost.nl:8080/bach
-#EXTINF:-1,Concertzender Gregoriaans
-http://streams.greenhost.nl:8080/gregoriaans
-#EXTINF:-1,ConcertZender Klassieke Muziek
-http://streams.greenhost.nl:8080/klassiek
 #EXTINF:-1,Concertzender Nieuwe Muziek
 http://streams.greenhost.nl:8080/nieuwemuziek
-#EXTINF:-1,Concertzender November Music
-http://streams.greenhost.nl:8080/novembermusic
-#EXTINF:-1,Concertzender Radiophonics
-http://streams.greenhost.nl:8080/radiophonics
+#EXTINF:-1,Concertzender Oriënt Express
+http://streams.greenhost.nl:8080/orientexpress
 #EXTINF:-1,Concertzender Solta a Franga
 http://streams.greenhost.nl:8080/slotaafranga
 #EXTINF:-1,Concertzender Wereldmuziek
 http://streams.greenhost.nl:8080/wereldmuziek
+#EXTINF:-1,Concertzender X-Rated
+http://streams.greenhost.nl:8080/concertzenderlive
 #EXTINF:-1,Cool Dance Radio
 https://stream.cooldanceradio.com/stream1/stream.mp3
 #EXTINF:-1,Cool Radio Station no ads
@@ -367,6 +361,8 @@ http://solid1.streamupsolutions.com:8041/d2bs
 https://streams.dancefm.net/mix
 #EXTINF:-1,Dance Radio 1
 https://onair7.xdevel.com/proxy/xautocloud_xzyu_2675?mp=/;1/
+#EXTINF:-1,Dance Radio 1
+https://icy.cloudrad.io/0982c41e
 #EXTINF:-1,Dance Radio Amsterdam
 https://icecast.bytesheep.net/danceradio.mp3
 #EXTINF:-1,Dance.FM
@@ -393,6 +389,8 @@ https://everestcast.live-streams.nl:8025/stream
 https://radio.dastotalerlebnis.com/listen/main/hifi.aac
 #EXTINF:-1,dB962 Amsterdam
 http://stream.db962.nl:8030/;
+#EXTINF:-1,De 538 Ochtendshow
+https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR29.mp3
 #EXTINF:-1,de beste piraten
 https://stream.debestepiraten.nl/listen/stream.debestepiraten.nl/radio.mp3
 #EXTINF:-1,De Muziek Gigant
@@ -433,10 +431,6 @@ https://kermisklanten.stream.laut.fm/kermisklanten
 https://dilemaradiolive.radioca.st/mobile
 #EXTINF:-1,Dirty Disco Radio 24/7
 https://stream.dirtydiscoradio.com/listen/dirty_disco_radio_247/radio.mp3
-#EXTINF:-1,Disco Classic Radio
-https://discoclassicradio.nl/stream?1778855762213
-#EXTINF:-1,Disco Classic Radio
-https://discoclassicradio.nl/stream?1774627917867
 #EXTINF:-1,Disco Classics
 https://play.streamhost.nl/listen/disco/radio.mp3
 #EXTINF:-1,Disco Factory
@@ -482,7 +476,7 @@ http://azuraserv3.live-streams.nl:8040/stream.mp3
 #EXTINF:-1,Eemland 1
 https://live.eemland1.nl/radio
 #EXTINF:-1,Efteling Kids Radio
-http://20073.live.streamtheworld.com/TLPSTR07_SC
+http://22343.live.streamtheworld.com/TLPSTR07_SC
 #EXTINF:-1,Efteling Kids Radio (nieuw)
 https://media.hostin.live/audio/efteling.mp3?source=eftelingcom
 #EXTINF:-1,Epic Prog Radio
@@ -737,6 +731,8 @@ https://solid41.streamupsolutions.com/proxy/toyfkozk?mp=/stream
 https://caster.hosting078.nl:1405/stream
 #EXTINF:-1,HollandHitNL
 https://stream.hollandhit.nl/stream1
+#EXTINF:-1,Hollands Geluid
+https://caster09.streampakket.com/proxy/hxqyvlrr/stream
 #EXTINF:-1,Hollands Op Zijn Best
 https://mediaserv33.live-streams.nl:8009/stream
 #EXTINF:-1,Hollands Palet
@@ -952,7 +948,7 @@ https://28573.live.streamtheworld.com/KINKAAC2_SC
 #EXTINF:-1,Kink 90's
 https://22323.live.streamtheworld.com/KINK_90S_SC
 #EXTINF:-1,KINK CLASSICS
-http://29033.live.streamtheworld.com/KINK_DNA_SC
+http://28553.live.streamtheworld.com/KINK_DNA_SC
 #EXTINF:-1,KINK Distortion
 https://22613.live.streamtheworld.com/KINK_DISTORTION_SC
 #EXTINF:-1,KINK DISTORTION
@@ -1295,6 +1291,8 @@ http://loa.beheerstream.nl:8048/stream
 https://mpc2.mediacp.eu:8268/omroephouten
 #EXTINF:-1,Omroep Maasduinen
 https://radio.omroepmaasduinen.nl/listen/omroepmaasduinen/radio.mp3
+#EXTINF:-1,Omroep P&M
+http://ms3ic.mx-cd.net/153-661255/Radio_Peel_en_Maas
 #EXTINF:-1,Omroep Tilburg New
 https://tunein-ondemand.cdnstream1.com/multi_bump_sonic_pre_pre.mp3?aw_0_1st.playerid=LogitechSqueeze&aw_0_1st.skey=1797883269&aw_0_1st.abtest=&partnerId=LogitechSqueeze&aw_0_1st.stationId=s119938&aw_0_1st.premium=false&source=TuneIn&aw_0_req.gdpr=true&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g2748&aw_0_1st.class=music&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2cnl&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.bandId=2&delivery=1
 #EXTINF:-1,Omroep Venray
@@ -1453,6 +1451,10 @@ https://stream.piratenvrienden.nl/listen/piratenvrienden.nl/radio.mp3?1744303180
 https://stream.radio.co/sd1419d32a/listen
 #EXTINF:-1,PJD2 The Voice of Sint Maarten 102.7 FM
 http://142.4.219.8:8181/stream
+#EXTINF:-1,PJD2 Voice of Sint Maarten 102.7 FM Philipsburg
+http://pjd2radiofm.radioca.st:8181/stream
+#EXTINF:-1,PJD2 Voice of Sint Maarten 1300 AM Philipsburg
+http://pjd2radioam.radioca.st:8193/stream
 #EXTINF:-1,PokoeFM
 https://sonic.magicdragon.nl/8024/stream
 #EXTINF:-1,Polder radio
@@ -1479,8 +1481,6 @@ http://stream.tbmp.nl/listen/pride_dot_radio/prideradiohigh.aac
 https://progressieverock.nl/luisteren
 #EXTINF:-1,Progressieve Rock
 https://progressieverock.nl/flac
-#EXTINF:-1,Progressieve Rock
-http://progressieverock.nl/luisteren
 #EXTINF:-1,PRORADIO
 https://stream-10.pmteurope.com:8012/stream
 #EXTINF:-1,Pure Lounge Radio
@@ -1618,7 +1618,7 @@ http://28573.live.streamtheworld.com/TLPSTR19_SC
 #EXTINF:-1,Radio 538 Nonstop
 http://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR09.mp3
 #EXTINF:-1,Radio 538 Nonstop
-http://25223.live.streamtheworld.com/TLPSTR09_SC
+http://22613.live.streamtheworld.com/TLPSTR09_SC
 #EXTINF:-1,Radio 538 Party
 http://28973.live.streamtheworld.com/TLPSTR16_SC
 #EXTINF:-1,Radio 538 Verrückte Stunde
@@ -2079,8 +2079,6 @@ http://77.165.92.45:8000/audio.mp3
 https://mscp3.live-streams.nl:8022/radio
 #EXTINF:-1,Rick FM
 http://rickfm.myqnapcloud.com:8000/studio.mp3
-#EXTINF:-1,Ridder radio
-http://mp3.ridderradio.com/
 #EXTINF:-1,Rijnstreek FM Wageningen
 https://stream.rtvrijnstreek.nl:1973/rtvrstreek
 #EXTINF:-1,Riverside Radio
@@ -2125,8 +2123,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR15.mp3
 https://mcp-1.streampanel.nl:30103/stream
 #EXTINF:-1,RTV Connect
 https://stream.rtvconnect.nl/radio/8000/ffm-320-mp3
-#EXTINF:-1,RTV Connect Radio
-https://nlpo.stream.vip/connectfm/mp3-192/nlpo.stream.vip/
 #EXTINF:-1,RTV Gemeente Oldambt
 http://icecast.radiowesterwolde.nl:8000/G1_RTVLOGO
 #EXTINF:-1,RTV Hollands Midden
@@ -2145,20 +2141,12 @@ https://stream.rtvnof.nl/rtvnof1
 http://media.rtvnoord.nl/icecast/rtvnoord/radio
 #EXTINF:-1,RTV Noord Holland (NH Radio)
 https://ice.cr6.streamzilla.xlcdn.com:8000/sz=nhnieuws=NHRadio_mp3
-#EXTINF:-1,RTV Oost Radio
-http://streams.rtvoost.nl/audio/oost/mp3
 #EXTINF:-1,RTV Parkstad
 https://stream.rtvparkstad.nl/rtvparkstad.mp3
-#EXTINF:-1,RTV Seaport
-https://nlpo.stream.vip/seaport/mp3-192/nlpo.stream.vip/
 #EXTINF:-1,RTV Sellingen
 https://rtvsellingen.stream.laut.fm/rtvsellingen
 #EXTINF:-1,RTV Tynaarlo
 https://mediaserv68.live-streams.nl:18019/stream
-#EXTINF:-1,RTV4
-https://streams.rtv4.nl/rtv4.mp3
-#EXTINF:-1,RTV794
-https://nlpo.stream.vip/radio794fm/mp3-192/nlpo/
 #EXTINF:-1,rtvlove Volendam
 https://webstream.rtvlove.nl/live
 #EXTINF:-1,RTVRadio - Funk & Disco
@@ -2241,8 +2229,14 @@ http://22723.live.streamtheworld.com/SRGSTR03AAC_SC
 https://playerservices.streamtheworld.com/api/livestream-redirect/SKYRADIO.mp3?dist=skyradio_web&amp;ttag=talpa_consent:1&amp;gdpr=1&amp;gdpr_consent=CPd5woAPd5woAADABBNLCcCsAP_AAEJAAAAAGgQGAAKgAXABAADIAIkATABNACeAGIANwAfgBAACMAHeAQgAi0BHAEdAJcATsArICKQF5gL2AYIA0ADBICYAFQALgAgABkAEQAJoATwAxAB-AEAAIwAd4BCACLQEcAR0AnYCKQF5gMEAKCQCQAKgAgABkAEQAJgATwB3gEcAXmKgBgBMAI4AvMZADACYARwBeY6AWABUAEAAMgAiABMACeAGIAd4BFgCOALzHAAgALgEIIQBAAmABiAHeARwkABAAuSgDABEACYAGIAd4BHAF5lIBYAFQAQAAyACIAEwAJ4AYgB3gEWAI4AvMoABAAuA.e8AAAAAAA7AA%22%20title=%22Sky%20Radio%20-%20Non-Stop%22
 #EXTINF:-1,Sky Radio Nice & Easy
 http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR07.mp3
+#EXTINF:-1,Sky Radio Non-Stop
+https://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR24.mp3
 #EXTINF:-1,Sky Radio Smooth Hits
 http://22333.live.streamtheworld.com/SRGSTR15AAC_SC
+#EXTINF:-1,Sky Radio Summer Hits
+https://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR28.mp3
+#EXTINF:-1,SkyRadio Christmas
+https://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR08.mp3
 #EXTINF:-1,SkyRadio Non-Stop
 https://playerservices.streamtheworld.com/api/livestream-redirect/SKYRADIOAAC.aac
 #EXTINF:-1,SLAM
@@ -2387,14 +2381,14 @@ https://audiostreamen.nl/twente
 http://arabnights-prod.live-streams.nl:8020/live
 #EXTINF:-1,The Beat of Mokum
 https://server-27.stream-server.nl:18706/stream/1/
-#EXTINF:-1,the dutch eagles
-https://paneel.streambudget.nl/listen/thedutcheagles/stream
 #EXTINF:-1,The Finest Amsterdam
 https://ex52.voordeligstreamen.nl/8206/stream
 #EXTINF:-1,The Finest Amsterdam
 https://live.thefinest.amsterdam/hq
 #EXTINF:-1,The Finest Amsterdam
 https://live.thefinest.amsterdam/
+#EXTINF:-1,The Finest Beat Street
+https://beatstreet.thefinest.amsterdam/listen
 #EXTINF:-1,The Great American Songbook
 http://tgas.dyndns.org:8001/;
 #EXTINF:-1,The Holy Spirit Radio
@@ -2417,9 +2411,3 @@ https://server-28.stream-server.nl:8846/stream
 https://server-26.stream-server.nl:18696/stream
 #EXTINF:-1,Tomorrowland One World Radio
 https://streams.radio.dpgmedia.cloud/redirect/one_world_radio_qnl/aac?gdpr=1&gdpr_consent=
-#EXTINF:-1,TOXIC
-https://music.wixstatic.com/mp3/41d682_bb0f0fe50104482a9317480980b91e57
-#EXTINF:-1,Traffic Radio
-https://streaming.hofhosting.nl/proxy/traffic_main?mp=%2Fstream
-#EXTINF:-1,TRANCE 21
-http://mscp3.live-streams.nl:8020/live.mp3

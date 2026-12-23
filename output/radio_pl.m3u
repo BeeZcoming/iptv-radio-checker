@@ -23,6 +23,10 @@ https://s1.slotex.pl:7102/stream/1/
 https://myradio24.org/2455
 #EXTINF:-1,Affi Radio
 https://affiradio.pl/listen/radio-browser/stream.mp3
+#EXTINF:-1,AH.FM - Afterhours FM
+https://hls.ah.fm/live.m3u8
+#EXTINF:-1,AH.FM - Afterhours FM
+https://us.ah.fm/live
 #EXTINF:-1,AIcustic Radio
 https://radio.castpol.pl:8460/radio.mp3
 #EXTINF:-1,Akademickie Radio Centrum (Lublin)
@@ -333,8 +337,6 @@ https://ssl-1.radiohost.pl:8018/stream
 https://stream.radio.co/s1136b59f3/listen
 #EXTINF:-1,Jazzkultura
 http://stream.radio.co/s1136b59f3/listen
-#EXTINF:-1,JUMP Radio
-http://radioo.eu:9900/
 #EXTINF:-1,Katolickie Radio Diecezji Plockiej
 http://s1.slotex.pl:7760/
 #EXTINF:-1,Katolickie Radio Fiat
@@ -485,8 +487,6 @@ https://pawarota-radio-c82a7d2e.radiocult.fm/stream
 http://pl01.cdn.eurozet.pl/pla-net.mp3
 #EXTINF:-1,PLUS
 http://plus-gdansk-01.eurozet.pl:8500/
-#EXTINF:-1,Plus Radio  Legnica.FM
-https://player.legnica.fm/listen/radio_plus_legnica/radio256.mp3
 #EXTINF:-1,Polish Radio Second - Classical
 https://stream12.polskieradio.pl/pr2/pr2.sdp/playlist.m3u8
 #EXTINF:-1,Polmax 2
@@ -547,6 +547,8 @@ https://stream15.polskieradio.pl/pr24/pr24.sdp/playlist.m3u8
 https://rs202-krk-cyfronet.rmfstream.pl/20LAT
 #EXTINF:-1,Radio 357
 https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0
+#EXTINF:-1,Radio 357
+https://stream.radio357.pl/
 #EXTINF:-1,Radio 4youfm
 https://s3.slotex.pl/shoutcast/7078/stream?sid=1
 #EXTINF:-1,Radio 5
@@ -951,8 +953,6 @@ http://s0.radiohost.pl:9569/;
 https://ssl-1.radiohost.pl:9569/stream
 #EXTINF:-1,Radio Mirage - ItaloDance Channel
 http://91.232.4.33:9569/Stream1
-#EXTINF:-1,Radio Mirage - kanał główny
-https://azura.radiomirage.net/listen/radiomirage/radio.mp3
 #EXTINF:-1,Radio Mirage - Prywatka
 https://ssl-1.radiohost.pl:7214/stream?ver=661798
 #EXTINF:-1,Radio Mirage - Prywatka Channel
@@ -965,8 +965,6 @@ https://radio.castpol.pl:8020/radio.mp3
 http://91.232.4.33:7214/
 #EXTINF:-1,Radio Misiek
 http://stream.zeno.fm/5hfdntgf8yzuv
-#EXTINF:-1,Radio Moc
-https://radiomoc.pl/stream.php
 #EXTINF:-1,Radio Moni Raj
 https://s1.slotex.pl/shoutcast/7646/stream
 #EXTINF:-1,Radio Mors
@@ -1181,8 +1179,6 @@ http://radio2.rozaniec.info:5696/stream
 https://stream.rcs.revma.com/94fud6a6z72vv
 #EXTINF:-1,RADIO RTO TRANCE
 http://s3.slotex.pl:7056/
-#EXTINF:-1,Radio Rzeszów
-https://streaming.g-news.pl:8040/rzeszow
 #EXTINF:-1,Radio Safira
 https://ec1.yesstreaming.net:2340/stream
 #EXTINF:-1,Radio SAR - Studencka Agencja Radiowa
@@ -1303,8 +1299,6 @@ http://s1.slotex.pl:7446/;
 http://51.255.8.139:8380/stream
 #EXTINF:-1,RADIO WIELKOPOLSKA
 http://217.182.76.63:8000/webstream
-#EXTINF:-1,Radio wierzchlas
-https://stream.radiowierzchlas.pl/live
 #EXTINF:-1,Radio Wizje
 https://listen.radioking.com/radio/175279/stream/216784
 #EXTINF:-1,Radio Włocławek 101,4 FM
@@ -1375,8 +1369,6 @@ https://radiostream.pl/tuba8900-1.mp3?cache=1647512038
 https://radiostream.pl/tuba8928-1.mp3
 #EXTINF:-1,Radio Złote Przeboje Wrocław
 https://radiostream.pl/tuba9-1.mp3
-#EXTINF:-1,Radio Zmysłowe
-https://s3.slotex.pl/shoutcast/7166/stream?sid=1
 #EXTINF:-1,Radio Znin FM
 http://stream4.nadaje.com:8052/
 #EXTINF:-1,Radio Żory
@@ -1496,7 +1488,7 @@ http://195.150.20.9/80S
 #EXTINF:-1,RMF 80s + FAKTY
 http://195.150.20.9/80SF
 #EXTINF:-1,RMF 80s disco
-http://31.192.216.3/rmf_80s_disco
+http://195.150.20.4/rmf_80s_disco
 #EXTINF:-1,RMF 80s Disco
 http://195.150.20.9/80SDISCO
 #EXTINF:-1,RMF 80s Disco + FAKTY
@@ -1532,7 +1524,7 @@ http://31.192.216.8/BRAVOF
 #EXTINF:-1,RMF Chillout
 http://31.192.216.8/CHILLOUT
 #EXTINF:-1,RMF Chillout
-http://217.74.72.10/rmf_chillout
+http://31.192.216.4/rmf_chillout
 #EXTINF:-1,RMF Chillout + FAKTY
 http://31.192.216.8/CHILLOUTF
 #EXTINF:-1,RMF Chopin + FAKTY
@@ -1586,7 +1578,7 @@ http://31.192.216.10/DANCEF
 #EXTINF:-1,RMF DANCE FAKTY
 http://195.150.20.7/rmf_dance_f
 #EXTINF:-1,RMF Disco polo
-http://195.150.20.245/rmf_disco_polo
+http://195.150.20.3/rmf_disco_polo
 #EXTINF:-1,RMF Dla dzieci
 http://195.150.20.8/BABY
 #EXTINF:-1,RMF Dla dzieci + FAKTY
@@ -1660,7 +1652,7 @@ https://rs103-krk-cyfronet.rmfstream.pl/MAXXXPOZ
 #EXTINF:-1,RMF MAXX ŚLĄSK
 https://rs202-krk-cyfronet.rmfstream.pl/MAXXXSLK?aw_0_req.gdpr=true&aw_0_req.userConsentV2=CPwKwZzPwKwZzFKACAPLDNCsAP_AAEPAAB5YJitX_H__bW9r8f7_aft0eY1P9_j77uQxBhfJk-4F3LvW-JwX52E5NF36tqoKmR4Eu3LBIUNlHNHUTVmwaokVryHsak2cpTNKJ6BEkHMRM2dYCF5rmxtjeQKY5_p_d3fx2D-t_dv839z3z81Xn3dZf--0-PCdU5-9Dfn9fRfb-9IP9_78v8v8_9_rk2_eT13_79_7_D9-f_87_WCYoBJhqXEAXYEDITaBhFCiBGFYQEUCgAAAEgaICAFwYFOiMAn1gMgBQigCOCAEMAKMiAQAAAQBIRABIEWCAACAQCAAEACAQCAAgYABQAWAgEAAIDoGKYUACgWECRAREKYEJUCQQEtlQglBdIaYQBVlgBQCI2CgARAACKwABAWLgGCJASoSCBLqDaAAAgAQCiVCsQSemgAUEjZagAAA.YAAAD4AAAAAA&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.rmf_disable_preroll=false
 #EXTINF:-1,RMF Maxx Włocławek
-http://195.150.20.244/rmf_maxxx_wlc
+http://195.150.20.4/rmf_maxxx_wlc
 #EXTINF:-1,RMF MAXXX 99.7 Pomorze
 https://rs202-krk-cyfronet.rmfstream.pl/rmf_maxxx?aw_0_1st.playerid=RMF_TuneIn&skey=1616600473
 #EXTINF:-1,RMF MAXXX Hop bec
@@ -1706,11 +1698,11 @@ http://31.192.216.7/PIOSENKALITERACKA
 #EXTINF:-1,RMF Piosenka literacka + FAKTY
 http://31.192.216.7/PIOSENKALITERACKAF
 #EXTINF:-1,RMF Pobudka
-http://195.150.20.4/rmf_pobudka
+http://195.150.20.246/rmf_pobudka
 #EXTINF:-1,RMF Polska Alternatywa
 http://195.150.20.7/POLSKAALTERNATYWA
 #EXTINF:-1,RMF Polska prywatka
-http://195.150.20.5/rmf_polska_prywatka
+http://31.192.216.3/rmf_polska_prywatka
 #EXTINF:-1,RMF Polski Hip Hop
 http://217.74.72.10/rmf_trend_sounds
 #EXTINF:-1,RMF Polski Rock
@@ -1750,7 +1742,7 @@ http://195.150.20.8/SPRZEBOJE
 #EXTINF:-1,RMF Sloneczne Przeboje + FAKTY
 http://195.150.20.8/SPRZEBOJEF
 #EXTINF:-1,RMF Smooth jazz
-http://31.192.216.5/rmf_smooth_jazz
+http://31.192.216.3/rmf_smooth_jazz
 #EXTINF:-1,RMF Smooth Jazz
 http://31.192.216.8/SJAZZ
 #EXTINF:-1,RMF Smooth Jazz + FAKTY
@@ -1758,7 +1750,7 @@ http://31.192.216.8/SJAZZF
 #EXTINF:-1,RMF Styl
 http://31.192.216.7/STYL
 #EXTINF:-1,RMF Styl
-http://195.150.20.245/rmf_styl
+http://31.192.216.3/rmf_styl
 #EXTINF:-1,RMF Styl + FAKTY
 http://31.192.216.7/STYLF
 #EXTINF:-1,RMF Swieta
@@ -1901,5 +1893,7 @@ http://s01.toksyna.fm:8010/
 http://s01.toksyna.fm:8020/
 #EXTINF:-1,Toksyna FM PsyTrance
 http://s01.toksyna.fm:8030/
+#EXTINF:-1,Tomasz
+https://cast.gossdhosting.com/listen/homilie24/radio.mp3
 #EXTINF:-1,top80.pl
 https://top80.pl:8000/listen.mp3

@@ -25,6 +25,8 @@ http://radioserver.dk/alwayselvisradio
 https://radioserver.dk/alwayselvisradio
 #EXTINF:-1,ANR
 http://stream.anr.dk/anr
+#EXTINF:-1,Arkens Radio
+http://85.218.176.74:88/broadwave.mp3
 #EXTINF:-1,Boybands Forever
 https://live-bauerdk.sharp-stream.com/RP10_premium_96.aac
 #EXTINF:-1,Charlie Classical
@@ -257,8 +259,6 @@ https://hits1-audiomediaradio.radioca.st/hits1?dk=
 http://ca6.rcast.net:4058/;stream
 #EXTINF:-1,Julekanalen (Classic FM Jul)
 https://netradio.julekanalen.dk/julekanalen
-#EXTINF:-1,Kalaallit Nunaata Radioa
-https://knr.gl/radiolivestream
 #EXTINF:-1,København Jazz Radio 
 https://asima.out.airtime.pro:8000/radiojazzcopenhagen_a
 #EXTINF:-1,Kvaegtorv Parser b18ea9 ctl
@@ -481,6 +481,8 @@ https://live-bauerdk.sharp-stream.com/radiosoft_dk_tunein_mp3
 https://radioserver.dk/solo
 #EXTINF:-1,Radio Sonik - 80s and more
 https://str01.fluidstream.net/Fluid01_7210.aac
+#EXTINF:-1,Radio Storbyen
+https://netradio.blra.dk/
 #EXTINF:-1,Radio Sydhavsoerne Lolland
 https://radio1.jfmtech.dk/sydhavlolland
 #EXTINF:-1,Radio SydhavsØerne
