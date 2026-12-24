@@ -41,6 +41,12 @@ https://cdn.live.easybroadcast.io/medi1radio/Hits
 https://cdn.live.easybroadcast.io/live/83_medi1radio-maghreb_8s9i4bn/playlist.m3u8
 #EXTINF:-1,Medi1 Tarab
 https://cdn.live.easybroadcast.io/medi1radio/Tarab
+#EXTINF:-1,MEDINA FM
+https://medinafm.ice.infomaniak.ch/medinafm-64.mp3
+#EXTINF:-1,Medina FM (128 kbps)
+https://medinafm.ice.infomaniak.ch/medinafm-128.mp3
+#EXTINF:-1,Medina FM Amazigh (128 kbps)
+https://medinaamazigh.ice.infomaniak.ch/medinaamazigh-128.mp3
 #EXTINF:-1,Medina FM Andalou (128 kbps)
 https://medinaandalou.ice.infomaniak.ch/medinaandalou-128.mp3
 #EXTINF:-1,Medina FM Nostalgie (128 kbps)
@@ -89,6 +95,8 @@ https://radiomars.ice.infomaniak.ch/radiomars-128.mp3
 https://stream.zeno.fm/cfuk22ssv4zuv
 #EXTINF:-1,Radio PlenitudeS Vie
 https://listen.radioking.com/radio/443582/stream/497990
+#EXTINF:-1,Radio plus
+https://hosting.studioradiomedia.fr:3040/stream
 #EXTINF:-1,Radio Plus Agadir FM 92.4
 https://stream-158.zeno.fm/bqdbb6hd0neuv
 #EXTINF:-1,Radio Sawt Alamal

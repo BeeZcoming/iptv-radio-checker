@@ -31,12 +31,10 @@ https://stream.zeno.fm/s38pdt9h268uv
 http://radio2.tirek.hu:8000/agnusradio
 #EXTINF:-1,Agnus Rádió -Cluj Napoca 88,3 FM
 https://agnusradio.ro/radio-stream/
-#EXTINF:-1,Alien Club Fantasy
-http://radio.club-fantasy-hub.ro:8000/;
 #EXTINF:-1,Alpimur
 https://ssl.asculta.live/8444/stream
 #EXTINF:-1,Altfel FM
-https://azuralive.streams.ovh/listen/radioaltfel/320.mp3
+http://live.altfelfm.ro/listen/radioaltfel/320.mp3
 #EXTINF:-1,Andreea VIP Radio
 https://malaimare.eu/listen/andreea/radio.mp3
 #EXTINF:-1,Antena satelor
@@ -291,6 +289,8 @@ https://astreaming.edi.ro:8443/EuropaFM_aac
 http://astreaming.europafm.ro:8000/europafm_aacp48k
 #EXTINF:-1,Europa FM
 http://astreaming.europafm.ro:8000/europafm_aacp48k?nocache=1775795565858
+#EXTINF:-1,Europa FM România
+https://astreaming.edi.ro:8443/europafm_aacp48k
 #EXTINF:-1,Europa FM-AAC
 http://astreaming.virginradio.ro:8000/EuropaFM_aac
 #EXTINF:-1,EuropaFM
@@ -615,6 +615,8 @@ http://live.playradio.org:9090/UrbanHD
 https://free.rcast.net/400
 #EXTINF:-1,PlayRadio Urban
 https://live.playradio.org:8443/UrbanHD
+#EXTINF:-1,Plusz FM Margitta - Marghita BH 105,5 FM
+https://stream2.radiotransilvania.ro/Margitta
 #EXTINF:-1,Plusz FM Nagyvárad - Oradea BH 89,6 FM
 https://stream2.radiotransilvania.ro/Nagyvarad
 #EXTINF:-1,PluszFM
@@ -679,8 +681,6 @@ http://85.120.220.205:8000/radio-arad
 http://radioarad.arad1.ro:8000/radio-arad
 #EXTINF:-1,Radio Arges
 http://89.39.189.53:8000/stream
-#EXTINF:-1,Radio Argeș Expres FM - Curtea de Argeș 94,6 FM
-https://stream.expres.sk/128.mp3
 #EXTINF:-1,Radio Armonia Romania
 http://a1.bisericilive.com/mainradioarmoniaro.mp3
 #EXTINF:-1,Radio AS fm petrecere -Buzău
@@ -835,6 +835,8 @@ https://www.radiodomeldo.ro/movie
 https://rlive.doxologia.ro/stream.mp3
 #EXTINF:-1,Radio Doxologia
 http://rlive.doxologia.ro/stream.mp3
+#EXTINF:-1,Radio Doza Manele
+http://manele.radiodoza.eu:8100/stream
 #EXTINF:-1,Radio Doza Urban
 https://stream.zeno.fm/cezx5b1nw98uv
 #EXTINF:-1,RADIO EASY BACĂU
@@ -1029,6 +1031,8 @@ https://s138.radiolize.com/radio/8070/radio.mp3
 https://s31.radiolize.com/radio/8020/radio.mp3
 #EXTINF:-1,Radio Marketescu Reggae&Trip-Hop
 https://s37.radiolize.com/radio/8100/radio.mp3
+#EXTINF:-1,Radio MehedintiAzi
+https://radio.mehedintiazi.ro/radio
 #EXTINF:-1,Radio Mellomania -Cluj Napoca 96,3 FM
 https://radio.sonicpanel.ro/8036/stream
 #EXTINF:-1,Radio Mioveni
@@ -1289,6 +1293,8 @@ https://live.radiotop.ro/radio/8000/radio.mp3
 https://stream.zeno.fm/jjszouchk0hvv
 #EXTINF:-1,Radio Trandafirul Rosu -Oradea
 https://stream.zeno.fm/46mdd8ebdchvv
+#EXTINF:-1,Radio Transilvania - Turda 89,9 FM
+https://stream2.radiotransilvania.ro/Cluj
 #EXTINF:-1,Radio Transilvania (📌 Aleșd 📡 95,8 FM)
 https://stream2.radiotransilvania.ro/Oradea
 #EXTINF:-1,Radio Transilvania (📌 Beclean 📡 91,5 FM)
@@ -1479,8 +1485,6 @@ http://asculta.radiosimplu.ro:7500/stream
 https://ssl.asculta.live/8006/stream
 #EXTINF:-1,Sky FM - Radio Sky Constanța 101.1 FM
 https://live.radiosky.ro/radiosky.mp3
-#EXTINF:-1,Sky Radio Bucuresti
-https://20593.live.streamtheworld.com/KNEIFM_SC
 #EXTINF:-1,Sky Sound Radio
 https://puma.streemlion.com:1705/stream
 #EXTINF:-1,Sláger Rádió -Slager FM Sepsiszentgyörgy/Sfântu Gheorghe 105.9 FM
@@ -1597,8 +1601,6 @@ http://asculta.muzicaok.de:8046/stream
 https://live.superfm.ro/stream.mp3?nocache=0.19023860954617056
 #EXTINF:-1,Supersonic Radio
 https://s5.radio.co/s08e5c5875/listen
-#EXTINF:-1,Supersonic Radio
-https://radiotrucker.com/en/play/supersonic-radio
 #EXTINF:-1,Superstar_Vip
 https://asculta.muzicaok.de:8020/stream
 #EXTINF:-1,Supravibe Radio
@@ -1645,13 +1647,3 @@ http://188.26.110.59:8000/terra_hq.mp3
 http://188.26.110.59:8000/terra.mp3
 #EXTINF:-1,Terranova Radio
 https://e20.yesstreaming.net:7410/stream
-#EXTINF:-1,TimiBanat -Eurodisco
-https://streaming12.elitecomunicacion.es:8102/stream3
-#EXTINF:-1,TimiBanat -Populară
-https://streaming12.elitecomunicacion.es:8096/stream3
-#EXTINF:-1,Titu Radio
-https://asculta.radiohitfm.net/8340/stream
-#EXTINF:-1,TLIG Radio Romania
-https://stream.tligradio.org/listen/romanian/radio.mp3
-#EXTINF:-1,TOP Radio -Suceava 104.0 FM
-http://live.radiotop.ro:8000/radio.mp3

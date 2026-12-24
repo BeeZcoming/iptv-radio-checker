@@ -31,8 +31,6 @@ https://stream.dagnysjukebox.se/dagny
 https://ssl-streaming.nordblommedia.se/dagny.mp3
 #EXTINF:-1,Dagnys Musikcafe
 https://ice.nordblommedia.se/dagny.mp3
-#EXTINF:-1,Dansbandskanalen
-https://fm09-ice.stream.khz.se/fm09_mp3
 #EXTINF:-1,Dansbandskanalen.se*
 https://stream.dbmedia.se/dbkMP3
 #EXTINF:-1,DansBandsRadio.se
@@ -41,14 +39,14 @@ https://sc.dansbandsradio.se/dbr64.aac
 https://sc.dansbandsradio.se/dbr96.aac
 #EXTINF:-1,delusions
 http://icy.aweradio.app/delusions/music
-#EXTINF:-1,Disco 54
-https://wr15-ice.stream.khz.se/wr15_mp3
 #EXTINF:-1,DistFM
 https://ams1.reliastream.com/proxy/distfmsam192?mp=%2Fstream
 #EXTINF:-1,Dunken FM
 http://stream.nsp.se:8000/DFM_AAC_Hi
 #EXTINF:-1,Dunken FM
 http://stream.nsp.se:8000/DFM_MP3_Hi
+#EXTINF:-1,Dunken FM
+https://stream.nsp.se/DFM_AAC_Lo
 #EXTINF:-1,ericade.radio
 https://radio.ericade.net/sc/stream/1/
 #EXTINF:-1,FUN RADIO 95,3 Sweden
@@ -123,6 +121,10 @@ https://broadcast.sonologic.net/numberstations.mp3
 https://stream3.themediasite.co.uk:8030/
 #EXTINF:-1,Oldies FM Gävle
 https://stream3.themediasite.co.uk:8030/stream
+#EXTINF:-1,Örebro Närradio
+http://81.94.165.187:4445/live
+#EXTINF:-1,Örkelljunga Närradio
+https://deb.patrikmalmgrenrask.se:8445/;
 #EXTINF:-1,P4 Jämtland
 https://live1.sr.se/p4jmtl-aac-320
 #EXTINF:-1,P4 Kalmar
@@ -233,6 +235,10 @@ http://radio.tabyenskilda.se:8050/
 https://live-bauerse-fm.sharp-stream.com/nostalgi_aacp
 #EXTINF:-1,Radio Nostalgi SE
 https://live-bauerse-fm.sharp-stream.com/nostalgi_mp3
+#EXTINF:-1,Radio Nybro
+http://deb.patrikmalmgrenrask.se:8020/;
+#EXTINF:-1,Radio Öckerö
+https://radio.darub.se/ockero.mp3
 #EXTINF:-1,radio öland
 https://gra16-eu-icy.clrd.net/5c040def?_ic2=1797027187016&fbclid=IwVERFWAWJVOhleHRuA2FlbQIxMQBwZG9mAWZkaWQWUT6ca7DVtQk5sjBNfJw7me7whwvg9HNydGMGYXBwX2lkDzE3Mzg0NzY0MjY3MDM3MAABH2FKkcyh1zPkSDjZ2bte2vJTKZYd0Zq-Q4VxlCSgO2nO3cyehilIFThQ8JoQ_aem_xSsvFkPO4yUa4-UKY66xxw
 #EXTINF:-1,Radio Orinoco
@@ -257,6 +263,8 @@ http://radiosydvast.duckdns.org:12932/stream
 http://streaming.943.se/treby878
 #EXTINF:-1,Radio Trelleborg
 https://stream.nsp.se/RaTbg_AAC_Hi
+#EXTINF:-1,Radio Trelleborg
+https://stream.nsp.se/RaTbg_MP3_Lo
 #EXTINF:-1,Radio Uppsala
 https://radio.mediarosenqvist.com/listen/radio-uppsala/radio.mp3
 #EXTINF:-1,Radio Vättervåg
@@ -305,6 +313,8 @@ https://streams.scenesat.com/main/hq.mp3
 http://radio.dawnshadow.se:8000/stream
 #EXTINF:-1,Slay
 http://relay3.slayradio.org:8100/
+#EXTINF:-1,Soulfood
+https://laut.fm/soulfood
 #EXTINF:-1,Spinning Seal FM
 https://stream.zeno.fm/9q3ez3k3fchvv
 #EXTINF:-1,SR P1
@@ -395,5 +405,3 @@ https://play.radiorivendell.com/radio/8010/radio.mp3
 https://broadcast.sonologic.net/modstation.ogg
 #EXTINF:-1,The ModStation - Amiga ProTracker Modules
 https://broadcast.sonologic.net/modstation.mp3
-#EXTINF:-1,Tjenamors Radio!
-https://radio.tjenamors.se/listen/tjenamors_radio/radio.mp3

@@ -33,10 +33,10 @@ https://listen8.myradio24.com/8415
 http://62.213.14.14:8000/stream192.aac
 #EXTINF:-1,-=- Relax-FM -=-
 http://ic4.101.ru:8000/stream/air/aac/64/200
+#EXTINF:-1,?????? ??????????
+https://stream.1slavic.ru/mp3-320
 #EXTINF:-1,..:: KIDS HIT - ДЕТСКИЙ ХИТ - РЕЗЕРВ ::..
 https://deti.amgradio.ru/Deti
-#EXTINF:-1,(( RES ))
-https://res.lirz.ru/listen/res/radio.mp3
 #EXTINF:-1,[GTA IV] Electro Choc [GTARadio.net]
 https://audio.gtaradio.net/4/dance_mix
 #EXTINF:-1,[GTA IV] Fusion FM [GTARadio.net]
@@ -185,6 +185,8 @@ http://213.141.131.10:8004/70collection
 https://myradio24.org/1z1radio
 #EXTINF:-1,2Pac
 https://stream.pcradio.app/pac2-med
+#EXTINF:-1,3 Music 
+http://misato.ru-hoster.com:8057/stream
 #EXTINF:-1,32 Radio
 https://online.guberniya.tv:8443/32radio
 #EXTINF:-1,32 Радио Брянск 87.9 FM
@@ -283,8 +285,6 @@ https://listen7.myradio24.com/artcity
 https://myradio24.org/artcity
 #EXTINF:-1,Ascior FM
 https://api.ascior.pw/ascior.mp3
-#EXTINF:-1,ASMR
-https://live.lofiradio.ru/asmr_mp3_320
 #EXTINF:-1,atmoradio
 http://myradio24.org/atmo
 #EXTINF:-1,Atmosfera
@@ -758,7 +758,7 @@ http://hls-01-fresh.emgsound.ru//9//playlist.m3u8
 #EXTINF:-1,EuropaPplus Lihgt
 http://mp3128.light.streamr.ru/
 #EXTINF:-1,EuropaPplus New
-http://emg02.hostingradio.ru:80/ep-new128.mp3
+http://mp3128.new.streamr.ru/
 #EXTINF:-1,EuropaPplus Party
 http://epdop.hostingradio.ru:8033//epparty128.mp3
 #EXTINF:-1,EuropaPplus Top 40
@@ -1131,8 +1131,6 @@ http://95.47.244.172:8000/live
 http://198.7.62.157:8043/live
 #EXTINF:-1,Lo-Fi
 http://79.111.14.76:8000/lo-fi
-#EXTINF:-1,loFi Радио
-http://live.lofiradio.ru:8000/lofi_mp3_320
 #EXTINF:-1,Lofi-1
 https://live.lofiradio.ru/lofi_mp3_128
 #EXTINF:-1,Love City 3D
@@ -1287,8 +1285,6 @@ https://stream.radionever.ru/
 https://listen7.myradio24.com/nevermind
 #EXTINF:-1,New Age Radio
 http://a7.radioheart.ru:8044/newageradio?_ga=2.255684622.769977034.1646991967-126118534.1646991967
-#EXTINF:-1,NEW HIP-HOP - качаем по-новому!
-http://live.lofiradio.ru:8000/hiphop_mp3_320
 #EXTINF:-1,New Life Radio
 https://nlradio.net/stream/nlradio-low.aac
 #EXTINF:-1,New Pride FM
@@ -1311,8 +1307,6 @@ https://lofifm.ru/listen/north_lofi_fm/radio.mp3
 https://radio.zelixo.net/listen/nostalgia_ost/stream
 #EXTINF:-1,Nostalgie FM Makhachkala
 https://nostalgie.dagfm.ru/
-#EXTINF:-1,Novocherkassk Ambient Station
-https://novocherkassk-ambient.tail9fca8a.ts.net/stream.mp3
 #EXTINF:-1,NOVOE - Novosibirsk
 https://online2.gkvr.ru:8000/novoe_nsb_64.aac
 #EXTINF:-1,NRJ Russia
@@ -1357,10 +1351,6 @@ https://pub0201.101.ru:8443/stream/pro/aac/64/375?token=eyJ0eXAiOiJKV1QiLCJhbGci
 http://79.111.14.76:8000/pianorock
 #EXTINF:-1,Piano Worship
 https://s.ruworship.ru:4045/stream
-#EXTINF:-1,Pilot Dance
-https://online.pilotfm.ru/pilot_dance
-#EXTINF:-1,PilotFM
-https://online.pilotfm.ru/pilot?v=1788326407182
 #EXTINF:-1,piter fm
 https://icecast-piterfm.cdnvideo.ru/piterfm
 #EXTINF:-1,Polygon FM
@@ -1394,7 +1384,7 @@ http://79.111.14.76:8000/powerelectronics
 #EXTINF:-1,Power Hit (Мурманск)
 https://radio.dline-media.com/powerhit128
 #EXTINF:-1,Power Hit Radio
-https://radio.dline-media.com/powerhit128
+http://radio.dline-media.com/powerhit128
 #EXTINF:-1,Premium
 https://listen2.rpfm.ru/premium128
 #EXTINF:-1,Premium FM
@@ -2288,7 +2278,7 @@ https://geshou.s02.radio-tochka.com:5005/stream?x=1797117528873
 #EXTINF:-1,Radio Muzyka Moyego Goroda
 https://webradio.mcm.fm:10443/hit128
 #EXTINF:-1,Radio Myata
-https://drh-node-03.dline-media.com/myata
+http://radio.dline-media.com/myata
 #EXTINF:-1,Radio Myata - Gold Hits
 https://radio.dline-media.com/gold
 #EXTINF:-1,Radio Myata XTRA
@@ -2303,8 +2293,6 @@ http://pub0102.101.ru:8000/stream/personal/aacp/64/787826
 http://91.194.120.107:8000/256
 #EXTINF:-1,Radio OldHit
 https://oldhit.org:8000/
-#EXTINF:-1,Radio Olimp 104.5 FM
-https://online.olimpfm.ru/olimp?1723041635
 #EXTINF:-1,Radio Orpheus
 https://orfeyfm.hostingradio.ru:8034/orfeyfm128.mp3
 #EXTINF:-1,Radio Orthodox Chants
@@ -2413,8 +2401,6 @@ https://evcast.mediacp.eu:1965/stream
 https://myradio24.org/2666
 #EXTINF:-1,Radio Sputnik Mundo Latam
 https://icecast-rian.cdnvideo.ru/voicespa
-#EXTINF:-1,Radio Sputnik Volgograd 105.1FM
-https://online.sputnikfm.ru/sputnik_mp3
 #EXTINF:-1,Radio Svetigora
 http://159.69.117.253:8879/;
 #EXTINF:-1,Radio Tourist
@@ -2431,8 +2417,6 @@ https://omskfm.ru:8443/881-128.mp3
 http://icecast-radiovanya.cdnvideo.ru/radiovanya
 #EXTINF:-1,Radio Vesna (Smolensk)
 http://91.203.176.214:8000/vesnafm
-#EXTINF:-1,Radio Vibe
-http://live.lofiradio.ru:8000/vibe_mp3_320
 #EXTINF:-1,Radio Voice of Burma
 http://myradio24.org/39982
 #EXTINF:-1,Radio Xammep
@@ -2707,6 +2691,8 @@ http://79.111.14.76:8000/soulblues
 http://79.111.14.76:8004/soulblues
 #EXTINF:-1,Soul Jazz
 http://79.111.14.76:8000/souljazz
+#EXTINF:-1,SOULLIVE
+http://radio.soullive.ru:8000/soul128
 #EXTINF:-1,soundpark deep
 https://h.getradio.me/spdeep/hls.m3u8
 #EXTINF:-1,Sovietwave
@@ -2771,13 +2757,5 @@ http://213.141.131.10:8000/techtrance
 http://79.111.14.76:8000/texasblues
 #EXTINF:-1,The first railway radio - RocK channel
 http://1zd.su:8030/radio
-#EXTINF:-1,The Maestro Radio – Russia
-https://radio.themaestroradio.com/listen/maestro_russia/radio.mp3
 #EXTINF:-1,THE RAVE ZONE
 http://stream.radio-zone.ru:8000/rz_de_low_mp3_64
-#EXTINF:-1,Thrash Heavy Metal - Caprice Radio
-http://213.141.131.10:8000/thrashheavy
-#EXTINF:-1,Three Angels TV
-http://hls.tv.3angels.ru/stream/HQ.m3u8
-#EXTINF:-1,THT Music Radio
-http://tntradio.hostingradio.ru:8027/tntradio128.mp3

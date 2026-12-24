@@ -43,6 +43,8 @@ http://s3.radio.co/se83499ee0/listen
 http://c5.hostingcentar.com:8059/stream
 #EXTINF:-1,Bravo
 http://c5.hostingcentar.com:8059/;
+#EXTINF:-1,Bravo Icons (Christmas)
+https://relay1.social3.hr/radio/8330/radio.mp3
 #EXTINF:-1,bravo!
 http://c5.hostingcentar.com:8059/stream?4960
 #EXTINF:-1,bravo! balade
@@ -123,6 +125,8 @@ https://ec2s.crolive.com.hr:6035/stream
 http://live.goldfm.hr:8068/stream
 #EXTINF:-1,Gold FM
 http://live.goldfm.hr:8068/
+#EXTINF:-1,Gradski radio Virovitica
+http://85.17.172.242:8040/live.mp3
 #EXTINF:-1,Happy Fest
 https://audio.social3.hr/listen/happy_fest/stream?9763
 #EXTINF:-1,Happy FM
@@ -161,52 +165,48 @@ http://s8.iqstreaming.com:8012/;stream.mp3
 http://s8.iqstreaming.com:8012/stream
 #EXTINF:-1,HKR
 http://stream.hkr.hr:8000/hkr.mp3
+#EXTINF:-1,HR Hrvatski radio - Tambure
+https://playerservices.streamtheworld.com/api/livestream-redirect/HR_ETNOAAC.m3u8?rp_source=1
 #EXTINF:-1,HRT - HR1
 https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM1.mp3
 #EXTINF:-1,HRT - HR3
 https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM3.mp3
-#EXTINF:-1,HRT Drugi program
-https://25453.live.streamtheworld.com/PROGRAM2AAC.aac
 #EXTINF:-1,HRT Glas Hrvatske
-http://25693.live.streamtheworld.com/VOICEOFCROATIAAAC_SC
+http://27793.live.streamtheworld.com/VOICEOFCROATIAAAC_SC
 #EXTINF:-1,HRT HR 1 - Prvi program
-http://27823.live.streamtheworld.com/PROGRAM1AAC_SC
-#EXTINF:-1,HRT HR 1 - Prvi program
-http://22193.live.streamtheworld.com/PROGRAM1_SC
+http://25503.live.streamtheworld.com/PROGRAM1_SC
 #EXTINF:-1,HRT HR 2
 https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM2.mp3
 #EXTINF:-1,HRT HR 2 - Drugi program
-http://27783.live.streamtheworld.com/PROGRAM2AAC_SC
+http://25633.live.streamtheworld.com/PROGRAM2AAC_SC
 #EXTINF:-1,HRT HR 3 - Treći program
-http://29103.live.streamtheworld.com/PROGRAM3AAC_SC
+http://23623.live.streamtheworld.com/PROGRAM3AAC_SC
 #EXTINF:-1,HRT Radio Dubrovnik
-http://23613.live.streamtheworld.com/DUBROVNIKAAC_SC
+http://25703.live.streamtheworld.com/DUBROVNIKAAC_SC
 #EXTINF:-1,HRT Radio Knin
-http://25603.live.streamtheworld.com/KNINAAC_SC
+http://23543.live.streamtheworld.com/KNINAAC_SC
 #EXTINF:-1,HRT Radio Osijek
-http://20043.live.streamtheworld.com/OSIJEKAAC_SC
+http://25503.live.streamtheworld.com/OSIJEKAAC_SC
 #EXTINF:-1,HRT Radio Pula
-http://20103.live.streamtheworld.com/PULAAAC_SC
-#EXTINF:-1,HRT Radio Rijeka
-http://25643.live.streamtheworld.com/RIJEKAAAC_SC
+http://25683.live.streamtheworld.com/PULAAAC_SC
 #EXTINF:-1,HRT Radio Sljeme
-http://25633.live.streamtheworld.com/SLJEMEAAC_SC
+http://22193.live.streamtheworld.com/SLJEMEAAC_SC
 #EXTINF:-1,HRT Radio Sljeme (mp3)
 https://playerservices.streamtheworld.com/api/livestream-redirect/SLJEME.mp3
 #EXTINF:-1,HRT Radio Split
-http://27783.live.streamtheworld.com/SPLITAAC_SC
+http://27943.live.streamtheworld.com/SPLITAAC_SC
 #EXTINF:-1,HRT Radio Zadar
-http://25553.live.streamtheworld.com/ZADARAAC_SC
+http://27913.live.streamtheworld.com/ZADARAAC_SC
 #EXTINF:-1,Hrvatski katolicki radio
 https://stream.hkr.hr/hkr.mp3
 #EXTINF:-1,Hrvatski radio - Klasik
-http://20103.live.streamtheworld.com/HR_CLASSICS_SC
+http://25633.live.streamtheworld.com/HR_CLASSICS_SC
 #EXTINF:-1,Hrvatski radio - Klasik (HRT)
-http://20043.live.streamtheworld.com/HR_CLASSICSAAC_SC
+http://25633.live.streamtheworld.com/HR_CLASSICSAAC_SC
 #EXTINF:-1,Hrvatski radio - Pop glazba
 http://25633.live.streamtheworld.com/HR_POP_SC
 #EXTINF:-1,Hrvatski radio - Rock
-http://23613.live.streamtheworld.com/HR_ROCK_SC
+http://27873.live.streamtheworld.com/HR_ROCK_SC
 #EXTINF:-1,Hrvatski radio Čakovec d.o.o. Stream
 http://live.radio-cakovec.hr:7020/stream
 #EXTINF:-1,Hrvatski radio Karlovac
@@ -289,6 +289,10 @@ http://s8.iqstreaming.com:8062/
 http://s8.iqstreaming.com:8062/stream
 #EXTINF:-1,Podravski Radio
 https://streaming.podravskiradio.hr/live
+#EXTINF:-1,Pomorski
+http://85.17.172.242:8010/live.mp3
+#EXTINF:-1,Pomorski Radio Bakar
+http://matrix-server.hr:8010/live.mp3
 #EXTINF:-1,Poslovni FM
 https://ec2s.crolive.com.hr:2665/stream
 #EXTINF:-1,Prigorski radio
@@ -339,8 +343,6 @@ http://s8.iqstreaming.com:8066/stream
 http://radiocentar.hr:8282/stream.aac
 #EXTINF:-1,Radio Centar Studio Poreč
 http://radiocentar.hr:8282/mp3
-#EXTINF:-1,Radio Crkvica
-http://178.218.163.171:8016/stream
 #EXTINF:-1,Radio Cvoksi
 https://stream.zeno.fm/k5a6yoyw6eltv
 #EXTINF:-1,Radio Dalmacija
@@ -425,8 +427,6 @@ http://dreamsiteradiocp.com:8026/stream?type=http&nocache=215
 http://dreamsiteradiocp4.com:8080/stream
 #EXTINF:-1,Radio Marija
 http://dreamsiteradiocp4.com:8080/
-#EXTINF:-1,Radio Marija Bistrica
-http://178.218.163.171:8024/stream
 #EXTINF:-1,Radio Marija Hrvatska
 https://dreamsiteradiocp2.com/proxy/rmcroatia?mp=/stream
 #EXTINF:-1,Radio Max
@@ -505,8 +505,6 @@ https://cast5.asurahosting.com/proxy/tvornica_main/stream
 https://ec2s.crolive.com.hr:2265/stream
 #EXTINF:-1,Radio Velika Gorica
 https://s8.iqstreaming.com:2020/stream/rvg
-#EXTINF:-1,Radio Vinkovci
-https://onlineradiobox.com/json/hr/vinkovci/play?platform=web
 #EXTINF:-1,Radio Zagora
 https://azuracast.myautodj.com/listen/radio_zagora/radio.mp3
 #EXTINF:-1,Radio Zelina
@@ -523,12 +521,8 @@ https://a1.asurahosting.com/listen/radio_slatina/radio.mp3
 https://replaynewshr.ice.infomaniak.ch/replaynewshr-128.mp3
 #EXTINF:-1,Room FM
 http://65.108.198.245:8856/;
-#EXTINF:-1,Rovinj FM
-https://rovinj.fm:9000/
 #EXTINF:-1,Slavonski Radio
 https://ec2s.crolive.com.hr:8035/stream
-#EXTINF:-1,Soundset Ragusa
-http://178.218.163.171:8012/stream
 #EXTINF:-1,Studentski radio UNIOS
 http://radio.unios.hr:8000/stream.mp3
 #EXTINF:-1,Super Radio
@@ -539,23 +533,3 @@ https://listen.radioking.com/radio/552965/stream/612287
 http://65.108.198.245:8856/
 #EXTINF:-1,Thompson 24/7 - Radio NU
 https://slusaj.hr:10446/stream?type=http&nocache=9
-#EXTINF:-1,TOP GOLD
-http://116.202.235.114:8414/
-#EXTINF:-1,TOP POP
-http://116.202.235.114:8420/
-#EXTINF:-1,Top Radio
-http://c5.hostingcentar.com:8000/streams/topradio/
-#EXTINF:-1,Top Radio
-https://c5.hostingcentar.com/streams/topradio/
-#EXTINF:-1,Top Radio Gold
-https://audio.social3.hr/listen/top_radio_gold/stream?7802
-#EXTINF:-1,Top Radio Pop
-https://audio.social3.hr/listen/top_radio_pop/stream?5483
-#EXTINF:-1,Top Radio Rock
-https://audio.social3.hr/listen/top_radio_rock/stream?7435
-#EXTINF:-1,Top Radio Yugo
-https://audio.social3.hr/listen/top_exyu/stream?8298
-#EXTINF:-1,TOP ROCK
-http://116.202.235.114:8408/
-#EXTINF:-1,TOP YOU
-http://116.202.235.114:8402/
