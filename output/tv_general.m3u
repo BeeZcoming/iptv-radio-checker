@@ -23,6 +23,8 @@ http://190.181.61.93:8000/play/a00m/index.m3u8
 https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8
 #EXTINF:-1,Aire de Santa Fe (1080p)
 https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
+#EXTINF:-1,Alba Carolina TV (1080p)
+https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
 #EXTINF:-1,Altas TV (720p)
 https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8
 #EXTINF:-1,America Internacional (720p)
@@ -31,6 +33,8 @@ https://api-ott.americatv.com.pe/loggingmediaurlpassthrough/a.m3u8?ads.gdpr=0&ap
 http://138.59.177.78:9999/play/a08q/index.m3u8
 #EXTINF:-1,Antofagasta TV (1080p)
 https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
+#EXTINF:-1,Ardeal TV
+https://kick.n4ri.xyz/ardealtv/index.m3u8
 #EXTINF:-1,Asi es mi Pueblo TV (720p)
 http://190.181.61.93:8000/play/a00g/index.m3u8
 #EXTINF:-1,AT5 (1080p)
@@ -67,6 +71,8 @@ http://45.186.106.207:8000/play/a09t/index.m3u8
 http://45.5.118.152:8000/play/a03i/index.m3u8
 #EXTINF:-1,Canal 7 (720p)
 http://181.119.177.253:8000/play/a03n/index.m3u8
+#EXTINF:-1,Canal 7 TeleValencia (576p)
+https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8
 #EXTINF:-1,Canal 8 (720p) [Not 24/7]
 https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
 #EXTINF:-1,Canal 8 Sincelejo (720p)
@@ -77,16 +83,12 @@ http://45.5.117.188:8000/play/a02w/index.m3u8
 https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/playlist.m3u8
 #EXTINF:-1,Canal 12 Valledupar (1080p)
 http://181.78.8.199:8000/play/a0e4/index.m3u8
-#EXTINF:-1,Canal 13 (Guatemala) (720p)
-http://168.196.127.137:6001/play/a064/index.m3u8
 #EXTINF:-1,Canal 45 Andujar (576p)
 https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8
 #EXTINF:-1,Canal C del Zulia (1080p)
 https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8
 #EXTINF:-1,Canal Guia ABE (1080p)
 http://190.181.61.93:8000/play/a00q/index.m3u8
-#EXTINF:-1,Canal Institucional (1080p)
-http://190.109.2.92:8000/play/a00z/index.m3u8
 #EXTINF:-1,Canal RCN (1080p)
 http://38.134.250.110:8000/play/a00i/index.m3u8
 #EXTINF:-1,Canal Sur (1080p)
@@ -133,10 +135,6 @@ https://unlimited1-cl-isp.dps.live/coopetv/coopetv.smil/playlist.m3u8
 http://190.181.61.93:8000/play/a005/index.m3u8
 #EXTINF:-1,Cubavision Internacional (1080p)
 http://90.183.52.46:4000/play/a04a/index.m3u8
-#EXTINF:-1,Decima TV (720p)
-https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8
-#EXTINF:-1,Dhoho TV (720p)
-https://dhohotv.siar.us/dhohotv/live/playlist.m3u8
 #EXTINF:-1,Distrito TV (1080p)
 https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
 #EXTINF:-1,DTV Den Bosch (1080p)
@@ -147,8 +145,8 @@ https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv3&output=playlist.m3u8&pro
 https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv1&output=playlist.m3u8&protocol=https&service=wowza&type=live
 #EXTINF:-1,Durangaldeko Telebista (576p)
 https://nlb2-live.emitstream.com/hls/5f9asjsehd7gmyxsdpzu/master.m3u8
-#EXTINF:-1,Duta TV (360p) [Not 24/7]
-https://dutatv.siar.us/dutatv/live/playlist.m3u8
+#EXTINF:-1,Ecos Canal 57 (1080p)
+https://live.obitv.com.do/canal57.m3u8
 #EXTINF:-1,Ecuavisa Guayaquil (1080p) [Not 24/7]
 https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
 #EXTINF:-1,En Vivo TV (1080p)
@@ -159,58 +157,60 @@ https://sincerecloud.stream/loadbalancer/public/actMdyoE.m3u8
 https://sb.err.ee/live/etv.m3u8
 #EXTINF:-1,F10 HD (1080p) [Geo-blocked]
 https://tv2.bitstreaming.net:3235/multi_live/play.m3u8
-#EXTINF:-1,Fox KCPQ (1080p)
+#EXTINF:-1,Fox (United States) KCPQ (1080p)
 https://amg00488-foxdigital-fox13seattlekcpq-vizious-a31ok.amagi.tv/playlist/amg00488-foxdigital-fox13seattlekcpq-vizious/playlist.m3u8
-#EXTINF:-1,Fox KDFW (1080p)
+#EXTINF:-1,Fox (United States) KDFW (1080p)
 https://amg00488-foxdigital-fox4dallaskdfw-vizious-g5zvc.amagi.tv/playlist/amg00488-foxdigital-fox4dallaskdfw-vizious/playlist.m3u8
-#EXTINF:-1,Fox KMSP-TV (1080p) [Geo-blocked]
+#EXTINF:-1,Fox (United States) KMSP-TV (1080p) [Geo-blocked]
 https://amg00488-foxdigital-amg00488c8-vizio-us-904.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox9minneapoliskmsp-vizious/playlist.m3u8
-#EXTINF:-1,Fox KRIV (1080p)
+#EXTINF:-1,Fox (United States) KRIV (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-kriv-lgus/playlist.m3u8
-#EXTINF:-1,Fox KSAZ-TV (1080p)
+#EXTINF:-1,Fox (United States) KSAZ-TV (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ksaz-lgus/playlist.m3u8
-#EXTINF:-1,Fox KTBC (1080p)
+#EXTINF:-1,Fox (United States) KTBC (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ktbc-lgus/playlist.m3u8
-#EXTINF:-1,Fox KTTV (1080p)
+#EXTINF:-1,Fox (United States) KTTV (1080p)
 https://amg00488-foxdigital-fox11losangeleskttv-vizious-a7b8z.amagi.tv/playlist/amg00488-foxdigital-fox11losangeleskttv-vizious/playlist.m3u8
-#EXTINF:-1,Fox KVVU-TV (1080p) [Geo-blocked]
+#EXTINF:-1,Fox (United States) KVVU-TV (1080p) [Geo-blocked]
 https://amg00312-amg00312c57-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c57-amgplt0022/playlist.m3u8
-#EXTINF:-1,Fox WAGA-TV (1080p)
+#EXTINF:-1,Fox (United States) WAGA-TV (1080p)
 https://amg00488-foxdigital-fox5atlantawaga-vizious-3m41r.amagi.tv/playlist/amg00488-foxdigital-fox5atlantawaga-vizious/playlist.m3u8
-#EXTINF:-1,Fox WALA-TV (1080p) [Geo-blocked]
+#EXTINF:-1,Fox (United States) WALA-TV (1080p) [Geo-blocked]
 https://amg00312-amg00312c36-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c36-amgplt0022/playlist.m3u8
-#EXTINF:-1,Fox WBRC (1080p) [Geo-blocked]
+#EXTINF:-1,Fox (United States) WBRC (1080p) [Geo-blocked]
 https://amg00312-amg00312c32-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c32-amgplt0022/playlist.m3u8
-#EXTINF:-1,Fox WDRB (1080p)
+#EXTINF:-1,Fox (United States) WDRB (1080p)
 https://amg00312-amg00312c33-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c33-amgplt0022/playlist.m3u8
-#EXTINF:-1,Fox WFTX-TV (720p)
+#EXTINF:-1,Fox (United States) WFTX-TV (720p)
 https://content.uplynk.com/channel/8975f81e6efd4e609873c3e8e25c7756.m3u8
-#EXTINF:-1,Fox WFXT (1080p) [Geo-blocked]
+#EXTINF:-1,Fox (United States) WFXT (1080p) [Geo-blocked]
 https://pubads.g.doubleclick.net/ssai/event/1kItNgwtQUe54NjjBiiTGg/master.m3u8
-#EXTINF:-1,Fox WHBQ-TV (1080p)
+#EXTINF:-1,Fox (United States) WHBQ-TV (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-whbqbreaking-ono/playlist.m3u8
-#EXTINF:-1,Fox WHNS (1080p) [Geo-blocked]
+#EXTINF:-1,Fox (United States) WHNS (1080p) [Geo-blocked]
 https://amg00312-amg00312c31-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c31-amgplt0022/playlist.m3u8
-#EXTINF:-1,Fox WITI (1080p)
+#EXTINF:-1,Fox (United States) WITI (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-witi-lgus/playlist.m3u8
-#EXTINF:-1,Fox WJBK (1080p)
+#EXTINF:-1,Fox (United States) WJBK (1080p)
 https://amg00488-foxdigital-fox2detroitwjbk-vizious-v1gln.amagi.tv/playlist/amg00488-foxdigital-fox2detroitwjbk-vizious/playlist.m3u8
-#EXTINF:-1,Fox WNYW (1080p)
+#EXTINF:-1,Fox (United States) WNYW (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wnyw-lgus/playlist.m3u8
-#EXTINF:-1,Fox WTTG (1080p)
+#EXTINF:-1,Fox (United States) WTTG (1080p)
 https://amg00488-foxdigital-fox5dcwttg-vizious-c0eh0.amagi.tv/playlist/amg00488-foxdigital-fox5dcwttg-vizious/playlist.m3u8
-#EXTINF:-1,Fox WTVT (1080p)
+#EXTINF:-1,Fox (United States) WTVT (1080p)
 https://amg00488-foxdigital-fox13tampabaywtvt-vizious-xr5q9.amagi.tv/playlist/amg00488-foxdigital-fox13tampabaywtvt-vizious/playlist.m3u8
-#EXTINF:-1,Fox WTXF-TV (1080p)
+#EXTINF:-1,Fox (United States) WTXF-TV (1080p)
 https://amg00488-foxdigital-fox29philadelphiawtx-vizious-x0v1b.amagi.tv/playlist/amg00488-foxdigital-fox29philadelphiawtx-vizious/playlist.m3u8
-#EXTINF:-1,Fox WVUE-DT (1080p) [Geo-blocked]
+#EXTINF:-1,Fox (United States) WVUE-DT (1080p) [Geo-blocked]
 https://amg00312-amg00312c34-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c34-amgplt0022/playlist.m3u8
-#EXTINF:-1,Fox WXIX-TV (1080p) [Geo-blocked]
+#EXTINF:-1,Fox (United States) WXIX-TV (1080p) [Geo-blocked]
 https://amg00312-amg00312c56-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c56-amgplt0022/playlist.m3u8
 #EXTINF:-1,Galavision West (720p)
 http://200.115.120.1:8000/play/ca128/index.m3u8
 #EXTINF:-1,Gamavision (1080p)
 http://181.78.211.244:8000/play/a0a2/index.m3u8
+#EXTINF:-1,Gorj TV (720p)
+https://kick.n4ri.xyz/gorjtvlive247/index.m3u8
 #EXTINF:-1,Guada TV (720p) [Not 24/7]
 https://cloud.streamingconnect.tv/hls/guadatv/guadatv.m3u8
 #EXTINF:-1,HLKJ-DTV
@@ -239,8 +239,6 @@ http://777905.live.tvstitch.com/stream.m3u8?channel=431&m=aHR0cHM6Ly9obHMtY2RuMS
 http://makomedia.mikrohalo.hu/hls/makotv.m3u8
 #EXTINF:-1,Maxivision Canal 8 (1080p)
 http://181.119.97.124:8080/play/a00w/index.m3u8
-#EXTINF:-1,MC (1080p)
-http://168.196.127.137:6001/play/a070/index.m3u8
 #EXTINF:-1,mditv (576i) [Not 24/7]
 http://91.235.165.117:8001/play/a01p/index.m3u8
 #EXTINF:-1,Mega TV (United States) WSBS-TV (1080p)
@@ -279,16 +277,14 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/nouve
 https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
 #EXTINF:-1,NTK 21 [Geo-blocked]
 https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8
-#EXTINF:-1,Nusantara TV (1080p)
-https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
 #EXTINF:-1,Omega Channel (576i)
 https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8
 #EXTINF:-1,Palenque TV (576p)
 http://190.181.61.93:8000/play/a009/index.m3u8
+#EXTINF:-1,Panamericana TV (1080p)
+http://181.224.200.5:2277/play/kkio/index.m3u8
 #EXTINF:-1,Paravision
 http://45.170.130.224:8000/play/a032/index.m3u8?hls
-#EXTINF:-1,Polsat 1 [Not 24/7]
-https://raw.githubusercontent.com/yaskar661-lgtm/poland-iptv/refs/heads/main/test/polsat1.m3u8
 #EXTINF:-1,Popular TV Murcia (1080p) [Not 24/7]
 https://cloud.fastchannel.es/mic/manifiest/populartvrm.m3u8
 #EXTINF:-1,Raajje TV
@@ -307,10 +303,12 @@ http://190.181.61.93:8000/play/a002/index.m3u8
 http://190.181.61.93:8000/play/a003/index.m3u8
 #EXTINF:-1,RNE para todos (720p)
 https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8
+#EXTINF:-1,Roman TV (720p)
+https://twitch.n4ri.xyz/romantv__/index.m3u8
 #EXTINF:-1,RTP (Bolivia) (1080p)
 http://190.181.61.93:8000/play/a00n/index.m3u8
-#EXTINF:-1,Sozcu TV (1080p)
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
+#EXTINF:-1,Salajeanul INFO (720p)
+https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8
 #EXTINF:-1,STV (Belarus) HD (720p)
 https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8
 #EXTINF:-1,SUR TV Itapua
@@ -341,6 +339,8 @@ https://amg00312-amg00312c35-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playli
 http://190.60.46.228:8888/play/a030/index.m3u8
 #EXTINF:-1,TV FANB (576p)
 http://200.59.191.177:8000/play/a0le/index.m3u8
+#EXTINF:-1,TV Peru (1080p)
+http://181.224.200.5:2277/play/a0dx/index.m3u8
 #EXTINF:-1,TV+ (1080p)
 https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8
 #EXTINF:-1,TVB Vietnam (1080p)
@@ -349,20 +349,16 @@ https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/a
 http://45.226.205.96:48000/play/a0dn/index.m3u8
 #EXTINF:-1,TVI (720p)
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
+#EXTINF:-1,TVU (1080p)
+https://unlimited1-cl-isp.dps.live/tvu/tvu.smil/playlist.m3u8
 #EXTINF:-1,TVU Sucre (720p)
 http://190.181.61.93:8000/play/a008/index.m3u8
-#EXTINF:-1,UniMas Mountain (1080p)
-http://168.228.44.241:9997/play/a09e/index.m3u8
 #EXTINF:-1,Unitel (Bolivia) (1080p)
 http://190.181.61.93:8000/play/1909/index.m3u8
 #EXTINF:-1,Unitel (Bolivia) Cochabamba (1080p)
 http://190.181.61.93:8000/play/1913/index.m3u8
 #EXTINF:-1,Unitel (Bolivia) La Paz (1080p)
 http://190.181.61.93:8000/play/1910/index.m3u8
-#EXTINF:-1,Univision WLTV-DT (720p)
-http://168.228.44.241:9997/play/a09d/index.m3u8
-#EXTINF:-1,V+ TVI (720p)
-https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
 #EXTINF:-1,Venevision (576p)
 http://181.78.8.199:8000/play/a0if/index.m3u8
 #EXTINF:-1,Venezolana de Television (480p)

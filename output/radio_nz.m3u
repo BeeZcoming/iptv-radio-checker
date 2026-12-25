@@ -57,6 +57,8 @@ https://ais-sa1.streamon.fm/7100_128k.aac
 https://ais-sa1.streamon.fm/7657_128k.aac?playerid=esPlayer&cb=481952.m4ahttps://brianfm.com
 #EXTINF:-1,Brian FM Whanganui
 https://ais-sa1.streamon.fm/7100_128k.aac/playlist.m3u8
+#EXTINF:-1,Burn 729 
+https://23093.live.streamtheworld.com/NZME_226AAC/HLS/playlist.m3u8
 #EXTINF:-1,Cave FM Southland
 https://stream.velocitynet.co.nz:8000/stream
 #EXTINF:-1,CFM Coromandel
@@ -285,10 +287,6 @@ https://s26.myradiostream.com/:20274/listen.mp3?nocache=1628504081
 https://s2.stationplaylist.com:9440/listen.aac?1780841789005
 #EXTINF:-1,Radio Hauraki
 https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_04AAC_SC
-#EXTINF:-1,Radio Hauraki
-https://23163.live.streamtheworld.com/NZME_04AAC/HLS/playlist.m3u8?aw_0_1st.playerid=iHeartRadioWebPlayer&aw_0_1st.skey=12121006026&clientType=web&companionAds=false&deviceName=web-desktop&dist=iheart&host=webapp.NZ&listenerId=&playedFrom=157&pname=live_profile&profileId=12121006026&stationid=6191&terminalId=162&territory=NZ
-#EXTINF:-1,Radio Hauraki
-https://23163.live.streamtheworld.com/NZME_04AAC/HLS/playlist.m3u8
 #EXTINF:-1,Radio Hawkes Bay
 https://live.accessmedia.nz/Kidnappers.stream/playlist.m3u8
 #EXTINF:-1,Radio Kidnappers
@@ -315,6 +313,8 @@ https://c2.radioboss.fm:18440/stream
 https://stationplaylist.com:7140/listen.aac
 #EXTINF:-1,Radio Waatea
 http://apple.irirangi.net:8000/I_Waatea.aac
+#EXTINF:-1,Radio Wanaka
+https://27273.live.streamtheworld.com/NZME_83AAC/HLS/playlist.m3u8
 #EXTINF:-1,RadioActive.FM | 88.6FM
 https://radio123-gecko.radioca.st/radioactivefm
 #EXTINF:-1,Radiowave NZ
@@ -331,10 +331,6 @@ https://cast6.asurahosting.com/proxy/ragfmcom/stream
 https://s36.myradiostream.com/20712/;?type=http&nocache=1738237956
 #EXTINF:-1,Raukawa FM
 http://apple.irirangi.net:8000/W_Raukava.aac
-#EXTINF:-1,RDU
-https://rdu985fm-gecko.radioca.st/stream
-#EXTINF:-1,RDU 98.5FM
-http://rdu985fm-gecko.radioca.st:8247/stream
 #EXTINF:-1,Real Radio Oamaru 
 https://stream4.themediasite.co.uk:8016/stream
 #EXTINF:-1,Retro Hit Radio

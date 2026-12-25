@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1,#joint radio Beat Trance
+https://jointil.com/stream-beat
+#EXTINF:-1,#joint radio Blues Rock
+https://jointil.com/stream-blues
+#EXTINF:-1,#Joint Radio Reggae
+https://jointil.com/stream-reggae
 #EXTINF:-1,100fm - 100% Movies
 http://gb25.streamgates.net/radios-audio/100Movies/icecast.audio
 #EXTINF:-1,101.5fm נותנים למוזיקה לדבר רדיו דרום
@@ -11,6 +17,8 @@ https://radio.streamgates.net/stream/101fm
 https://radio.streamgates.net/stream/1045fm
 #EXTINF:-1,5 Radio
 https://rgelive.akamaized.net/hls/live/2043150/radio5/playlist.m3u8
+#EXTINF:-1,88 FM
+https://29073.live.streamtheworld.com/KAN_88.mp3
 #EXTINF:-1,88 Kahn
 https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_88.mp3
 #EXTINF:-1,91FM
@@ -265,3 +273,5 @@ https://play.radioking.io/rak-musica/670240
 https://1062onair.runi.ac.il/idc123.mp3
 #EXTINF:-1,Star 33 Radiostation
 https://online.star33radio.com:1115/stream
+#EXTINF:-1,Tandem Radio Israël
+https://studio21.radiolize.com/radio/8190/radio.mp3

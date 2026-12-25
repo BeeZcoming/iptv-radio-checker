@@ -85,6 +85,8 @@ http://stream.fanradio.info:9000/;stream.nsv
 https://streamer.radio.co/s34d2c17d8/listen
 #EXTINF:-1,Folk Radio Beograd
 http://usa6.fastcast4u.com:5010/stream
+#EXTINF:-1,Fox Radio
+http://stream.foxradio.rs:8545/;stream.mp3
 #EXTINF:-1,FRP radio
 https://frpradio.rs/listen/frpradio/radio.mp3
 #EXTINF:-1,Gudalo i Struna
@@ -153,8 +155,6 @@ http://magnum.web-srbija.net:8121/;
 https://radio.inthemansion.com/listen/mansionnet/radio.mp3
 #EXTINF:-1,Mária Rádió Szerbia
 http://dreamsiteradiocp.com:8014/;
-#EXTINF:-1,MAX FM
-https://stream.radiodak.rs/maxfm
 #EXTINF:-1,MIX radio Beograd
 https://folkbgd.radioca.st/streams/128kbps
 #EXTINF:-1,Moj Radio
@@ -457,8 +457,6 @@ http://stream1.contrateam.com:8040/;
 http://213.239.205.210:6010/;
 #EXTINF:-1,Radio D Lucani
 http://213.239.205.210:6010/;stream.nsv
-#EXTINF:-1,Radio DAK
-https://stream.radiodak.rs/radiodak?mp=/stream
 #EXTINF:-1,Radio Delta 31
 https://cast4.asurahosting.com/proxy/dejan/stream
 #EXTINF:-1,Radio DIR
@@ -615,6 +613,8 @@ https://s4.radio.co/s0f65dad2d/listen
 https://s2.radio.co/s80eb57671/listen
 #EXTINF:-1,Radio Rodna Gruda
 http://live.radiorodnagruda.net:9203/;stream.mp3
+#EXTINF:-1,Radio Ruf
+http://77.46.153.156:8000/;
 #EXTINF:-1,Radio S
 https://53be5ef2d13aa.streamlock.net/asmedia/radios/playlist.m3u8
 #EXTINF:-1,Radio S 2000-e
@@ -673,6 +673,8 @@ https://stream.radios.rs:9028/stream
 https://stream.radios.rs:9056/stream
 #EXTINF:-1,Radio S Pop Folk
 https://stream.radios.rs:9046/stream
+#EXTINF:-1,Radio S POP&ROCK
+https://53be5ef2d13aa.streamlock.net/asmedia/radio_s_pop_80_90/playlist.m3u8
 #EXTINF:-1,Radio S Rock
 https://stream.radios.rs:9032/stream
 #EXTINF:-1,Radio S Rock Ballads
@@ -753,6 +755,8 @@ https://srv.mediastriming.com/8330/stream
 https://mpc2.mediacp.eu:8282/sremac
 #EXTINF:-1,Radio Srpski Sion
 https://radio.cyberguard.rs/
+#EXTINF:-1,Radio Stara Čaršija
+http://radio.dukahosting.com:8026/;
 #EXTINF:-1,Radio Starcevo
 http://mpc2.mediacp.eu:8350/stream
 #EXTINF:-1,Radio Stari Grad

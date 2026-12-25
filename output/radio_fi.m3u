@@ -43,6 +43,8 @@ https://jarviradio.radiotaajuus.fi:9000/jr
 https://jarviradio.radiotaajuus.fi:9000/jrpuhe
 #EXTINF:-1,Jouluradio
 https://aud-stream-jouluradio01.nm-elemental.nelonenmedia.fi/master.m3u8
+#EXTINF:-1,Julradion (Jouluradio)
+https://aud-stream-jouluradio02.nm-elemental.nelonenmedia.fi/master.m3u8
 #EXTINF:-1,Kaaos Radio 24h Chill
 http://stream.kaaosradio.fi:8000/chill
 #EXTINF:-1,Kaaos Radio Chiptune
@@ -67,8 +69,12 @@ https://c40.radioboss.fm:8056/stream
 https://kesaseuraradio.out.airtime.pro/kesaseuraradio_b
 #EXTINF:-1,Kiss
 https://stream-redirect.bauermedia.fi/kiss/kiss_64.aac?aw_0_1st.bauer_loggedin=false&aw_0_1st.playerid=BMUK_tunein
+#EXTINF:-1,Klassinen joulu (Jouluradio)
+https://aud-stream-jouluradio07.nm-elemental.nelonenmedia.fi/master.m3u8
 #EXTINF:-1,Kohina - Old School Game and Demo Music
 http://kohina.duckdns.org:8000/stream.ogg
+#EXTINF:-1,Lasten jouluradio
+https://aud-stream-jouluradio04.nm-elemental.nelonenmedia.fi/master.m3u8
 #EXTINF:-1,LBC
 http://ice-sov.musicradio.com/LBCLondon
 #EXTINF:-1,Loop
@@ -132,7 +138,7 @@ http://hear.fi:8000/hear.mp3
 #EXTINF:-1,Radio Helsinki
 https://stream.radiohelsinki.fi/stream
 #EXTINF:-1,Radio Helsinki 98,5 Mhz
-https://tunein-ondemand.cdnstream1.com/multi_bump_sonic_pre_pre.mp3?aw_0_1st.playerid=LogitechSqueeze&aw_0_1st.skey=1798022421&aw_0_1st.abtest=&partnerId=LogitechSqueeze&aw_0_1st.stationId=s97243&aw_0_1st.premium=false&source=TuneIn&aw_0_req.gdpr=true&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g22&aw_0_1st.class=music&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2cfi&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.bandId=2&delivery=1
+https://tunein-ondemand.cdnstream1.com/multi_bump_sonic_pre_pre.mp3?aw_0_1st.playerid=LogitechSqueeze&aw_0_1st.skey=1798102219&aw_0_1st.abtest=&partnerId=LogitechSqueeze&aw_0_1st.stationId=s97243&aw_0_1st.premium=false&source=TuneIn&aw_0_req.gdpr=true&aw_0_1st.platform=tunein&aw_0_1st.genre_id=g22&aw_0_1st.class=music&aw_0_1st.ads_partner_alias=ce.Other&aw_0_azn.planguage=en%2cfi&aw_0_1st.is_ondemand=false&aw_0_1st.topicId=na&aw_0_1st.bandId=2&delivery=1
 #EXTINF:-1,Radio Kaakko
 https://wr2.downtime.fi/kaakko.mp3
 #EXTINF:-1,Radio KAAKKO
@@ -211,8 +217,6 @@ https://a10.asurahosting.com:7700/radio.mp3
 https://replaynewsfi.ice.infomaniak.ch/replaynewsfi-128.mp3
 #EXTINF:-1,Roll FM
 http://stream.rollfm.fi/
-#EXTINF:-1,RollFM
-https://rollfm.online/
 #EXTINF:-1,Rondo Classic Klasu
 https://iradio.fi/klasu.flac
 #EXTINF:-1,Rondo Classic Klasu

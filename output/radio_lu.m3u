@@ -13,6 +13,12 @@ http://streaming.aoip.international:8000/cr-gilsdorf
 https://stream2.svrdedicado.org/8182/stream
 #EXTINF:-1,Eldo Radio Chill
 https://stream.rtl.lu/live/hls/radio/eldochill
+#EXTINF:-1,Eldoradio
+http://81.92.238.33/
+#EXTINF:-1,ELDORADIO - Alternative Channel
+http://sc.bce.lu/eldoalt
+#EXTINF:-1,ELDORADIO - Chill Channel
+http://sc.bce.lu/eldochill
 #EXTINF:-1,FCE Continuo
 https://listen.radioking.com/radio/551009/stream/610262
 #EXTINF:-1,FCE-CONTINUO Webradio
@@ -73,5 +79,11 @@ https://cmr-hosting.com/8312/stream
 https://stream.laut.fm/reddrock
 #EXTINF:-1,RTL Gold
 https://live-edge.rtl.lu/radio/rtlgold/playlist.m3u8
+#EXTINF:-1,RTL Gold
+https://shoutcast.rtl.lu/rtlgold
 #EXTINF:-1,RTL Radio Lëtzebuerg
 https://live-edge.rtl.lu/rtlradiowebtv/smil:rtlradiowebtv/playlist.m3u8
+#EXTINF:-1,RTL Radio Letzebuerg
+http://sc-rtllive.newmedia.lu/
+#EXTINF:-1,RTL Today
+https://shoutcast.rtl.lu/rtltodayradio
