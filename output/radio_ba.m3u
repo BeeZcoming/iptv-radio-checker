@@ -87,6 +87,8 @@ https://webtvstream.bhtelecom.ba/novi_radio_bihac.m3u8
 https://stream.leftor.com/proxy/obicanin/stream/;stream.mp3
 #EXTINF:-1,Onyx
 https://stream.master-dizajn.com/8030/stream
+#EXTINF:-1,Orlovo Polje
+http://solid24.streamupsolutions.com:8005/stream
 #EXTINF:-1,Ostra Luka
 http://144.76.172.23:8001/stream
 #EXTINF:-1,Pakao Radio
@@ -193,6 +195,8 @@ http://www.team-data.ba:8030/stream/
 https://team-data.ba:9032//;
 #EXTINF:-1,Radio M Cafe
 https://team-data.ba:9032/play?sid=1&t=1781439858301
+#EXTINF:-1,radio m caffe
+https://team-data.ba:9032/
 #EXTINF:-1,Radio M plus
 https://team-data.ba:10000/stream
 #EXTINF:-1,Radio M Plus
@@ -311,3 +315,7 @@ https://r.name.ba:7115/stream.mp3
 http://rvk2021.radioca.st:8206/stream
 #EXTINF:-1,Slon Radio Tuzla
 http://31.47.0.130:88/broadwavehigh.mp3?src=1;
+#EXTINF:-1,Thrash Metal
+http://79.120.77.11:8000/thrashmetal
+#EXTINF:-1,TNT Radio Tuzla
+https://server1.tnt.ba/proxy/tnttuzla?mp=/stream1

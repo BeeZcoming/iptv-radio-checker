@@ -39,8 +39,6 @@ http://icecast.err.ee/raadio4.mp3?type=.mp3/;stream.mp3
 http://maggie.torontocast.com:8110/stream
 #EXTINF:-1,FinEst Radio
 https://shoutcast.finestfm.fi/stream/1/:80/;stream
-#EXTINF:-1,Global Export FM
-https://radio.globalexport.ee/stream.mp3
 #EXTINF:-1,Hardcore Predictor FM
 https://azura.hpsbassline.club/listen/hardcore_predictorfm/radio.mp3
 #EXTINF:-1,Hitmix Estonia
@@ -139,6 +137,8 @@ http://icecast.err.ee/raadio2korge.mp3
 http://icecast.err.ee/r4retro.mp3
 #EXTINF:-1,Raadio 4 - ER4
 https://icecast.err.ee/raadio4madal.mp3
+#EXTINF:-1,Raadio 7
+https://stream.skymedia.ee/live/R7
 #EXTINF:-1,Raadio Duo
 https://le03.euddn.net/643e1d6549b37ef476e9291c8a2416f4c7a26fd8c57720075bfc75e9f8989cec756cd63e9bedeab335cb6d27c3cf06643a3b5e57c811be0e6789ef0d2b81e1d1a37bb18b37f32cd4af628f7044d43fa5f323de0c4edf8f1019b07a3fdeb4bac2410fbbe27a31a7c3f9c3d63da38af0935a770bf4447693219bf8317e70ab02c958b988455d7b1b47dc0715c9eaf503c9ecccde7213c5b4c9a328e2377aeac41517a186c7148f9b516b9cd799b32b8d8c/radioduo.aac
 #EXTINF:-1,Raadio Elmar

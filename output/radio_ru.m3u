@@ -31,12 +31,12 @@ https://icecast-sibinformburo.cdnvideo.ru/dipolfm
 https://listen8.myradio24.com/8415
 #EXTINF:-1, Чапаевский Гостиный двор
 http://62.213.14.14:8000/stream192.aac
-#EXTINF:-1,-=- Relax-FM -=-
-http://ic4.101.ru:8000/stream/air/aac/64/200
 #EXTINF:-1,?????? ??????????
 https://stream.1slavic.ru/mp3-320
 #EXTINF:-1,..:: KIDS HIT - ДЕТСКИЙ ХИТ - РЕЗЕРВ ::..
 https://deti.amgradio.ru/Deti
+#EXTINF:-1,(( RES ))
+https://res.lirz.ru/listen/res/radio.mp3
 #EXTINF:-1,[GTA IV] Electro Choc [GTARadio.net]
 https://audio.gtaradio.net/4/dance_mix
 #EXTINF:-1,[GTA IV] Fusion FM [GTARadio.net]
@@ -379,8 +379,6 @@ https://stream.pcradio.ru/BoneyM-hi
 https://radio-soyuz.ru:1045/stream
 #EXTINF:-1,BOT-Radio
 https://bot-radio.com/bot128
-#EXTINF:-1,Breaking Bass Air
-https://aircast.breaking-bass.ru:8443/air
 #EXTINF:-1,Breezy Lounge & Soft Tempo 
 http://188.40.109.114:8000/ices4
 #EXTINF:-1,C-Pop (Chinese Popular Music)
@@ -665,6 +663,8 @@ http://92.241.103.200:8081/dfm_sm
 https://cast.severmedia.ru:5443/DIFM_11_01
 #EXTINF:-1,Dharma1937
 http://second.dharma1937.fm:7777/live
+#EXTINF:-1,Dinamit FM
+https://myradio24.org/76923
 #EXTINF:-1,Disco
 http://79.120.77.11:8000/disco
 #EXTINF:-1,DISCO 80-90
@@ -1133,6 +1133,8 @@ https://radio.kamchatkalive.ru:8103/dance
 https://lk.castnow.ru:8100/kamonoffm-320.mp3?1744375784259=
 #EXTINF:-1,Karasevuy radio
 https://karasevuy.ru/radiostream
+#EXTINF:-1,Keygen-FM
+http://stream.keygen-fm.ru:8082/listen.mp3
 #EXTINF:-1,Kinozal.TV
 https://listen4.myradio24.com/kinozaltv
 #EXTINF:-1,Kitap Radiosy
@@ -1291,8 +1293,6 @@ https://murka.amgradio.ru/MurkaFM
 http://radio.myudm.ru:10010/efir
 #EXTINF:-1,Muse - Радио MAXIMUM
 https://maximum.hostingradio.ru/maxmuse96.aacp
-#EXTINF:-1,Musical Decadence Radio
-https://stream.musicaldecadence.ru/live
 #EXTINF:-1,Mylene Farmer
 https://stream.pcradio.ru/Mylene_Farmer-hi
 #EXTINF:-1,N-Radio 107.9 FM
@@ -1341,6 +1341,8 @@ https://lofifm.ru/listen/north_lofi_fm/radio.mp3
 https://radio.zelixo.net/listen/nostalgia_ost/stream
 #EXTINF:-1,Nostalgie FM Makhachkala
 https://nostalgie.dagfm.ru/
+#EXTINF:-1,Novocherkassk Ambient Station
+https://novocherkassk-ambient.tail9fca8a.ts.net/stream.mp3
 #EXTINF:-1,NOVOE - Novosibirsk
 https://online2.gkvr.ru:8000/novoe_nsb_64.aac
 #EXTINF:-1,NRJ Russia
@@ -2493,6 +2495,8 @@ https://radiorecord.hostingradio.ru/techno96.aacp
 http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_192kbps
 #EXTINF:-1,RadioSpinner - Buddha Bar Chill -om
 https://statics-v3.streema.com/static/audios/sample.ea78c3d52389.mp3
+#EXTINF:-1,Radonezh
+http://icecast.radonezh.cdnvideo.ru:8000/rad128
 #EXTINF:-1,RapCap - Healing
 http://213.141.131.10:8002/healing
 #EXTINF:-1,RCMdeep
@@ -2559,6 +2563,8 @@ https://res.lirz.ru/listen/rewind/radio.mp3
 https://retro.hostingradio.ru:8043/retro256.mp3
 #EXTINF:-1,Retrowave.One Radio
 http://77.108.192.88:8000/stream
+#EXTINF:-1,REVOLUTION Radio
+https://revolutionradio.ru:8443/live.mp3
 #EXTINF:-1,Riddim Dubstep
 http://79.111.119.111:8000/riddimdubstep
 #EXTINF:-1,Road Radio 91.2
@@ -2639,6 +2645,8 @@ http://flashliveradio.stream.laut.fm/flashliveradio
 http://stream.rtfm.fm/aac256
 #EXTINF:-1,RTFM.fm
 https://stream.rtfm.fm/aac256
+#EXTINF:-1,RUSHITS
+https://rushits.online/stream
 #EXTINF:-1,Ruso Life
 https://stream.mixadance.fm/ruso
 #EXTINF:-1,Russian Gold
@@ -2797,3 +2805,11 @@ http://1zd.su:8030/radio
 https://radio.themaestroradio.com/listen/maestro_russia/radio.mp3
 #EXTINF:-1,THE RAVE ZONE
 http://stream.radio-zone.ru:8000/rz_de_low_mp3_64
+#EXTINF:-1,Thrash Heavy Metal - Caprice Radio
+http://213.141.131.10:8000/thrashheavy
+#EXTINF:-1,Three Angels TV
+http://hls.tv.3angels.ru/stream/HQ.m3u8
+#EXTINF:-1,THT Music Radio
+http://tntradio.hostingradio.ru:8027/tntradio128.mp3
+#EXTINF:-1,Toto Cutugno
+https://stream06.pcradio.app/Toto_Cutugno-med

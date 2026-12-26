@@ -15,6 +15,8 @@ https://broadcast.shoutcheap.com/proxy/alban/stream
 https://cp1.sednastream.com/proxy/alporadio/stream
 #EXTINF:-1,Antenna Web Tirana
 https://albania.radioantennaweb.com/Tirana
+#EXTINF:-1,ArgusRadio
+https://stream.argusradio.net/radio.mp3
 #EXTINF:-1,Arnisa Radio HD
 https://stream.zeno.fm/7vdpuvp57zhvv
 #EXTINF:-1,AW Elbasan
@@ -43,6 +45,8 @@ https://stream.louderhost.com/nrgal
 http://80.90.86.194:1935/live/inradio/playlist.m3u8
 #EXTINF:-1,HM Radio
 https://stream.zeno.fm/1nykd3t9f7qtv
+#EXTINF:-1,ipda cañete
+https://radio.gisslive.com:8254/stream
 #EXTINF:-1,Juvenilja Radio
 http://37.27.204.229/juvr
 #EXTINF:-1,Latitude Tirana Radio
@@ -109,6 +113,8 @@ https://stream.zeno.fm/brc5btguqg8uv
 https://radios.albaniadigitalradio.al/albaniaradiodj
 #EXTINF:-1,Radio Ejani
 https://live-ol.meldingcloud.com/albanianlive/am106online.m3u8?auth_key=1711939304-0-0-c9ac7fc169f869fc45f13bfb96bbe81f
+#EXTINF:-1,Radio Emanuel
+https://cp1.sednastream.com/proxy/radioemanuel/stream
 #EXTINF:-1,Radio Emigranti
 http://www.radioemigranti.com:8000/radioauto128
 #EXTINF:-1,Radio Eurostar
@@ -161,8 +167,6 @@ https://radiocast.ch:8000/stream
 https://s64.radiolize.com/radio/8050/radio.mp3
 #EXTINF:-1,Radio Shqip - Tirana 92.0 MHz
 https://cp1.sednastream.com/proxy/radioshqip?mp=/stream
-#EXTINF:-1,Radio Shqip Folklor
-https://live.radio-zemra.eu/folklor
 #EXTINF:-1,Radio SOL
 https://cp1.sednastream.com/proxy/radiosol/stream
 #EXTINF:-1,Radio Thesaret
@@ -185,8 +189,6 @@ https://sonicpanel.totalstreaming.net:8016/stream
 http://radioviciana.org:8000/;?.mp3
 #EXTINF:-1,Radio Viciana Folklor
 http://radioviciana.org:8020/;?.mp3
-#EXTINF:-1,Radio Zemra
-https://live.radio-zemra.eu/stream
 #EXTINF:-1,Radio-Alba.com
 http://streaming.jusahost.com:9222/;stream.mp3
 #EXTINF:-1,RadioDeqani
@@ -197,3 +199,9 @@ https://mars.streamerr.co/8266/stream
 http://79.106.48.2:8000/rti
 #EXTINF:-1,Sophie Caffe Radio
 https://sophiecafferadio.live/sophie.mp3
+#EXTINF:-1,Tirana Jazz Radio
+https://live.tiranajazzradio.com:8443/stream
+#EXTINF:-1,Top Albanian Radio
+https://live.top-media.al/tar
+#EXTINF:-1,Top Gold Radio
+https://live.topgold.al/topgold

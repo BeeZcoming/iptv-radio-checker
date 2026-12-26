@@ -287,6 +287,10 @@ https://s26.myradiostream.com/:20274/listen.mp3?nocache=1628504081
 https://s2.stationplaylist.com:9440/listen.aac?1780841789005
 #EXTINF:-1,Radio Hauraki
 https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_04AAC_SC
+#EXTINF:-1,Radio Hauraki
+https://23163.live.streamtheworld.com/NZME_04AAC/HLS/playlist.m3u8?aw_0_1st.playerid=iHeartRadioWebPlayer&aw_0_1st.skey=12121006026&clientType=web&companionAds=false&deviceName=web-desktop&dist=iheart&host=webapp.NZ&listenerId=&playedFrom=157&pname=live_profile&profileId=12121006026&stationid=6191&terminalId=162&territory=NZ
+#EXTINF:-1,Radio Hauraki
+https://23163.live.streamtheworld.com/NZME_04AAC/HLS/playlist.m3u8
 #EXTINF:-1,Radio Hawkes Bay
 https://live.accessmedia.nz/Kidnappers.stream/playlist.m3u8
 #EXTINF:-1,Radio Kidnappers
@@ -331,6 +335,8 @@ https://cast6.asurahosting.com/proxy/ragfmcom/stream
 https://s36.myradiostream.com/20712/;?type=http&nocache=1738237956
 #EXTINF:-1,Raukawa FM
 http://apple.irirangi.net:8000/W_Raukava.aac
+#EXTINF:-1,RDU
+https://rdu985fm-gecko.radioca.st/stream
 #EXTINF:-1,Real Radio Oamaru 
 https://stream4.themediasite.co.uk:8016/stream
 #EXTINF:-1,Retro Hit Radio
@@ -429,3 +435,7 @@ https://digitalstreams.mediaworks.nz/rock_net_icy
 https://digitalstreams.mediaworks.nz/sound_net/playlist.m3u8
 #EXTINF:-1,The Wireless (Today's Best Country)
 https://stream.zeno.fm/lamr6x1fxrruv
+#EXTINF:-1,Tiri 2
+https://servidor34-4.brlogic.com:7138/live?source=website
+#EXTINF:-1,TLC Radio Northland
+http://203.118.136.79:88/broadwave.mp3

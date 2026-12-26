@@ -228,7 +228,7 @@ http://ic1.smcdn.pl/2250-1.mp3
 #EXTINF:-1,ESKA POZNAŃ 
 https://ic2.smcdn.pl/2140-1.aac
 #EXTINF:-1,ESKA ROCK
-http://n05-eu2.rcs.revma.com/1nnezw8qz7zuv
+http://n03-eu3.rcs.revma.com/1nnezw8qz7zuv
 #EXTINF:-1,ESKA ROCK
 https://ic2.smcdn.pl/5380-1.mp3#ESKA_ROCK
 #EXTINF:-1,ESKA ROCK
@@ -249,6 +249,8 @@ http://ic1.smcdn.pl/2260-1.mp3
 https://ic1.smcdn.pl/2160-1.mp3
 #EXTINF:-1,ESKA Tarnów 98.1 FM
 http://ic2.smcdn.pl/2160-1.aac
+#EXTINF:-1,Eska Trójmiasto
+https://ic1.smcdn.pl/2120-1.mp3
 #EXTINF:-1,Eska zamość 128
 https://ic2.smcdn.pl/2230-1.mp3
 #EXTINF:-1,ESKA2
@@ -417,8 +419,6 @@ https://ml.cdn.eurozet.pl/mel-trb.mp3
 https://ml.cdn.eurozet.pl/mel-wro.mp3
 #EXTINF:-1,Meloradio Wrocław
 https://ml02.cdn.eurozet.pl/mel-wro.mp3
-#EXTINF:-1,Metal Live Radio
-http://51.255.8.139:8738/stream
 #EXTINF:-1,Minimal Mix Radio
 http://orion.shoutca.st:8750/
 #EXTINF:-1,Minimal Mix Radio
@@ -490,7 +490,7 @@ https://pawarota-radio-c82a7d2e.radiocult.fm/stream
 #EXTINF:-1,PLANETA FM
 http://pl01.cdn.eurozet.pl/pla-net.mp3
 #EXTINF:-1,PLUS
-https://pl.cdn.eurozet.pl/plu-gdn.mp3
+http://plus-gdansk-01.eurozet.pl:8500/
 #EXTINF:-1,Plus Radio  Legnica.FM
 https://player.legnica.fm/listen/radio_plus_legnica/radio256.mp3
 #EXTINF:-1,Polish Radio Second - Classical
@@ -543,6 +543,8 @@ https://radio357.s3.eu-central-1.amazonaws.com/stream/29ce0221-3d37-47d9-97b9-55
 https://radio.dangeru.us:8000/stream.ogg
 #EXTINF:-1,Radia Zet 
 http://zet-net-01.cdn.eurozet.pl:8400/
+#EXTINF:-1,Radio 07 (Fundacja 07)
+https://radio.zlot07zglossie.pl/stream/radio-07.mp3
 #EXTINF:-1,Radio 1.7
 https://emisja.radio17.pl/stream
 #EXTINF:-1,RADIO 100
@@ -683,8 +685,6 @@ https://s1.slotex.pl/shoutcast/7432/listen.xtl?sid=1/stream
 https://s1.slotex.pl/shoutcast/7174/stream
 #EXTINF:-1,Radio Dźwięk
 https://streamhls.radiodzwiek.slask.pl/dzwiek
-#EXTINF:-1,Radio Dzwiek
-https://streamhls.radiodzwiek.slask.pl/dzwiek-mp3
 #EXTINF:-1,Radio Dzwiek
 http://s3.slotex.pl:7408/;
 #EXTINF:-1,Radio Dzwiek
@@ -1162,9 +1162,9 @@ http://195.150.20.7/2000
 #EXTINF:-1,Radio RMF - 80s Disco
 http://31.192.216.10/80SDISCO
 #EXTINF:-1,Radio RMF Classic
-http://195.150.20.246/rmf_classic
+http://31.192.216.4/rmf_classic
 #EXTINF:-1,Radio RMF FM
-http://217.74.72.10/rmf_fm
+http://195.150.20.245/rmf_fm
 #EXTINF:-1,Radio RMF Hard and Heavy
 https://rs201-krk-cyfronet.rmfstream.pl/HARDHEAVY?listenerid=22faa5bd029362874d207dd68f5e4954&awparams=companionAds%3Atrue&aw_0_1st.version=1.1.4%3Ahtml5&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.skey=1649088434&aw_0_req.gdpr=false&aw_0_req.userConsentV2=CPW7rKhPW7rKhFKACAPLCHCgAAAAAEPAAB5YAAARTAJMNS8gC7EscGRaNKoUQIwrCQqgUAFFAMLREYAODgp2VgEuoAWACAVARgRAgxBRgwCAAQCAJCIgJACwQCIAiAAAAgARgIQAETAILACwMAgAFANCxACgAECQgyOCo5TAgIkWiglsrEEoK9hTCAMssAKBRGRUACJAgAWBkJCwcxwBICXCyQJMELxACMAA.YAAAD4AAAAAA&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.rmf_disable_preroll=true
 #EXTINF:-1,Radio RMF Hard and Heavy
@@ -1182,7 +1182,7 @@ https://rs202-krk-cyfronet.rmfstream.pl/RMF24?aw_0_req.gdpr=false&aw_0_req.userC
 #EXTINF:-1,Radio Rodzina
 http://sluchaj.radiorodzina.pl/RadioRodzinaWroclawLIVE.mp3
 #EXTINF:-1,Radio Różaniec
-http://radio2.rozaniec.info:5696/listen.pls?sid=1
+http://radio2.rozaniec.info:5696/stream
 #EXTINF:-1,Radio RSC
 https://stream.rcs.revma.com/94fud6a6z72vv
 #EXTINF:-1,RADIO RTO TRANCE
@@ -1249,6 +1249,8 @@ http://stream2.nadaje.com:8012/
 http://stream4.nadaje.com:15006/sudety24
 #EXTINF:-1,RADIO SUPER EXPRESS
 http://ic1.smcdn.pl/6260-1.mp3
+#EXTINF:-1,Radio Super FM 97,5 FM - Szczecin
+https://stream.super.fm:8443/superfm.mp3?1703660705890
 #EXTINF:-1,Radio Świnoujści
 https://play.radioswinoujscie.pl/live
 #EXTINF:-1,Radio Synteza
@@ -1480,13 +1482,13 @@ https://rs103-krk.rmfstream.pl/rmf_20s
 #EXTINF:-1,RMF 24
 https://rs102-krk-cyfronet.rmfstream.pl/RMF24
 #EXTINF:-1,RMF 4 Dance & RNB
-http://195.150.20.245/rmf_4
+http://195.150.20.4/rmf_4
 #EXTINF:-1,RMF 4 DANCE & RNB
 https://rs6-krk2.rmfstream.pl/rmf_4
 #EXTINF:-1,RMF 5 Lagodne Przeboje
 http://31.192.216.8/RMF5
 #EXTINF:-1,RMF 5 Lagodne Przeboje
-http://31.192.216.4/rmf_5
+http://217.74.72.10/rmf_5
 #EXTINF:-1,RMF 5 Lagodne Przeboje + FAKTY
 http://31.192.216.8/RMF5F
 #EXTINF:-1,RMF 50s
@@ -1500,7 +1502,7 @@ http://195.150.20.9/80S
 #EXTINF:-1,RMF 80s + FAKTY
 http://195.150.20.9/80SF
 #EXTINF:-1,RMF 80s disco
-http://31.192.216.3/rmf_80s_disco
+http://195.150.20.5/rmf_80s_disco
 #EXTINF:-1,RMF 80s Disco
 http://195.150.20.9/80SDISCO
 #EXTINF:-1,RMF 80s Disco + FAKTY
@@ -1510,7 +1512,7 @@ http://31.192.216.7/90S
 #EXTINF:-1,RMF 90s + FAKTY
 http://31.192.216.7/90SF
 #EXTINF:-1,RMF 90s dance
-http://217.74.72.6/rmf_90s_dance
+http://195.150.20.5/rmf_90s_dance
 #EXTINF:-1,RMF 90s Dance
 http://195.150.20.7/90SDANCE
 #EXTINF:-1,RMF 90s Dance + FAKTY
@@ -1522,7 +1524,7 @@ http://195.150.20.7/ALTERNATYWAF
 #EXTINF:-1,RMF Ballady
 http://195.150.20.7/NOSTALGIA
 #EXTINF:-1,Rmf Ballady
-http://217.74.72.6/rmf_nostalgia
+http://31.192.216.5/rmf_nostalgia
 #EXTINF:-1,RMF Ballady + FAKTY
 http://195.150.20.7/NOSTALGIAF
 #EXTINF:-1,RMF Blues
@@ -1536,7 +1538,7 @@ http://31.192.216.8/BRAVOF
 #EXTINF:-1,RMF Chillout
 http://31.192.216.8/CHILLOUT
 #EXTINF:-1,RMF Chillout
-http://217.74.72.12/rmf_chillout
+http://195.150.20.246/rmf_chillout
 #EXTINF:-1,RMF Chillout + FAKTY
 http://31.192.216.8/CHILLOUTF
 #EXTINF:-1,RMF Chopin + FAKTY
@@ -1574,7 +1576,7 @@ https://rs103-krk.rmfstream.pl/rmf_classicplus_tar
 #EXTINF:-1,RMF Classic Thor
 https://rs103-krk.rmfstream.pl/rmf_classicplus_tho
 #EXTINF:-1,RMF Club
-http://195.150.20.3/rmf_club
+http://217.74.72.10/rmf_club
 #EXTINF:-1,RMF Club
 http://31.192.216.7/CLUB
 #EXTINF:-1,RMF Club + FAKTY
@@ -1584,7 +1586,7 @@ http://rmfstream1.interia.pl:8000/rmf_dance
 #EXTINF:-1,RMF Dance
 http://31.192.216.10/DANCE
 #EXTINF:-1,RMF Dance
-http://31.192.216.5/rmf_dance
+http://195.150.20.246/rmf_dance
 #EXTINF:-1,RMF Dance + FAKTY
 http://31.192.216.10/DANCEF
 #EXTINF:-1,RMF DANCE FAKTY
@@ -1618,7 +1620,7 @@ https://rs101-krk-cyfronet.rmfstream.pl/rmf_funk
 #EXTINF:-1,RMF Gamemusic
 http://195.150.20.243:8000/rmf_gamemusic
 #EXTINF:-1,RMF Gold
-http://217.74.72.6/rmf_gold
+http://195.150.20.245/rmf_gold
 #EXTINF:-1,RMF Gold
 http://195.150.20.9/GOLD
 #EXTINF:-1,RMF Gold + FAKTY
@@ -1663,8 +1665,10 @@ https://rs101-krk.rmfstream.pl/rmf_maxxx_lom
 https://rs103-krk-cyfronet.rmfstream.pl/MAXXXPOZ
 #EXTINF:-1,RMF MAXX ŚLĄSK
 https://rs202-krk-cyfronet.rmfstream.pl/MAXXXSLK?aw_0_req.gdpr=true&aw_0_req.userConsentV2=CPwKwZzPwKwZzFKACAPLDNCsAP_AAEPAAB5YJitX_H__bW9r8f7_aft0eY1P9_j77uQxBhfJk-4F3LvW-JwX52E5NF36tqoKmR4Eu3LBIUNlHNHUTVmwaokVryHsak2cpTNKJ6BEkHMRM2dYCF5rmxtjeQKY5_p_d3fx2D-t_dv839z3z81Xn3dZf--0-PCdU5-9Dfn9fRfb-9IP9_78v8v8_9_rk2_eT13_79_7_D9-f_87_WCYoBJhqXEAXYEDITaBhFCiBGFYQEUCgAAAEgaICAFwYFOiMAn1gMgBQigCOCAEMAKMiAQAAAQBIRABIEWCAACAQCAAEACAQCAAgYABQAWAgEAAIDoGKYUACgWECRAREKYEJUCQQEtlQglBdIaYQBVlgBQCI2CgARAACKwABAWLgGCJASoSCBLqDaAAAgAQCiVCsQSemgAUEjZagAAA.YAAAD4AAAAAA&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.rmf_disable_preroll=false
+#EXTINF:-1,RMF MAXX Trójmiasto
+https://rs6-krk2.rmfstream.pl/rmf_maxxx_gda
 #EXTINF:-1,RMF Maxx Włocławek
-http://31.192.216.4/rmf_maxxx_wlc
+http://31.192.216.5/rmf_maxxx_wlc
 #EXTINF:-1,RMF MAXXX 99.7 Pomorze
 https://rs202-krk-cyfronet.rmfstream.pl/rmf_maxxx?aw_0_1st.playerid=RMF_TuneIn&skey=1616600473
 #EXTINF:-1,RMF MAXXX Hop bec
@@ -1678,17 +1682,17 @@ https://rs102-krk.rmfstream.pl/MAXXXKRA
 #EXTINF:-1,RMF MAXXX KROSNO 
 http://rs6-krk2.rmfstream.pl/rmf_maxxx_ksn
 #EXTINF:-1,RMF MAXXX Mazowsze
-http://217.74.72.12/rmf_maxxx_cie
+http://195.150.20.245/rmf_maxxx_cie
 #EXTINF:-1,RMF MAXXX Szczecin
 http://217.74.72.10/rmf_maxxx_szc
 #EXTINF:-1,RMF Muzyka Klasyczna
-http://31.192.216.5/rmf_muzyka_klasyczna
+http://195.150.20.246/rmf_muzyka_klasyczna
 #EXTINF:-1,RMF Muzyka_Filmowa
-http://217.74.72.6/rmf_muzyka_filmowa
+http://31.192.216.4/rmf_muzyka_filmowa
 #EXTINF:-1,RMF Na wiosnę
 https://rs103-krk.rmfstream.pl/rmf_top14
 #EXTINF:-1,RMF Najwieksze Polskie Przeboje
-http://195.150.20.3/npp_rmf_on
+http://217.74.72.6/npp_rmf_on
 #EXTINF:-1,RMF Niezapomniane melodie
 http://31.192.216.10/NIEZAPOMNIANEMELODIE
 #EXTINF:-1,RMF Niezapomniane melodie + FAKTY
@@ -1696,25 +1700,25 @@ http://31.192.216.10/NIEZAPOMNIANEMELODIEF
 #EXTINF:-1,RMF Party
 http://195.150.20.7/PARTY
 #EXTINF:-1,RMF Party
-http://195.150.20.244/rmf_party
+http://217.74.72.6/rmf_party
 #EXTINF:-1,RMF Party + FAKTY
 http://195.150.20.7/PARTYF
 #EXTINF:-1,RMF Piosenka Filmowa
-http://195.150.20.244/rmf_piosenka_filmowa
+http://31.192.216.5/rmf_piosenka_filmowa
 #EXTINF:-1,RMF PIOSENKA FILMOWA
 http://217.74.72.10/rmf_piosenka_filmowa
 #EXTINF:-1,RMF Piosenka literacka
-http://195.150.20.244/rmf_piosenka_literacka
+http://195.150.20.4/rmf_piosenka_literacka
 #EXTINF:-1,RMF Piosenka literacka
 http://31.192.216.7/PIOSENKALITERACKA
 #EXTINF:-1,RMF Piosenka literacka + FAKTY
 http://31.192.216.7/PIOSENKALITERACKAF
 #EXTINF:-1,RMF Pobudka
-http://195.150.20.244/rmf_pobudka
+http://217.74.72.10/rmf_pobudka
 #EXTINF:-1,RMF Polska Alternatywa
 http://195.150.20.7/POLSKAALTERNATYWA
 #EXTINF:-1,RMF Polska prywatka
-http://217.74.72.12/rmf_polska_prywatka
+http://195.150.20.245/rmf_polska_prywatka
 #EXTINF:-1,RMF Polski Hip Hop
 http://217.74.72.10/rmf_trend_sounds
 #EXTINF:-1,RMF Polski Rock
@@ -1734,7 +1738,7 @@ http://31.192.216.10/PRZEBOJROKU
 #EXTINF:-1,RMF Przeboj roku + FAKTY
 http://31.192.216.10/PRZEBOJROKUF
 #EXTINF:-1,RMF Relaks
-http://31.192.216.4/rmf_relaks
+http://195.150.20.245/rmf_relaks
 #EXTINF:-1,RMF Relaks
 http://31.192.216.8/RELAKS
 #EXTINF:-1,RMF Relaks + FAKTY
@@ -1748,13 +1752,13 @@ http://195.150.20.8/ROCKPROGRESYWNY
 #EXTINF:-1,RMF Rock Progresywny + FAKTY
 http://195.150.20.8/ROCKPROGRESYWNYF
 #EXTINF:-1,RMF Sloneczne Przeboje
-http://195.150.20.246/rmf_sloneczne_przeboje
+http://195.150.20.3/rmf_sloneczne_przeboje
 #EXTINF:-1,RMF Sloneczne Przeboje
 http://195.150.20.8/SPRZEBOJE
 #EXTINF:-1,RMF Sloneczne Przeboje + FAKTY
 http://195.150.20.8/SPRZEBOJEF
 #EXTINF:-1,RMF Smooth jazz
-http://195.150.20.246/rmf_smooth_jazz
+http://195.150.20.5/rmf_smooth_jazz
 #EXTINF:-1,RMF Smooth Jazz
 http://31.192.216.8/SJAZZ
 #EXTINF:-1,RMF Smooth Jazz + FAKTY
@@ -1762,7 +1766,7 @@ http://31.192.216.8/SJAZZF
 #EXTINF:-1,RMF Styl
 http://31.192.216.7/STYL
 #EXTINF:-1,RMF Styl
-http://31.192.216.4/rmf_styl
+http://195.150.20.246/rmf_styl
 #EXTINF:-1,RMF Styl + FAKTY
 http://31.192.216.7/STYLF
 #EXTINF:-1,RMF Swieta
@@ -1772,7 +1776,7 @@ http://195.150.20.7/SWIETAF
 #EXTINF:-1,RMF Szanty
 http://217.74.72.11/SZANTY
 #EXTINF:-1,Rmf Szanty
-http://195.150.20.5/rmf_szanty
+http://195.150.20.3/rmf_szanty
 #EXTINF:-1,RMF Top 1000
 https://rs103-krk.rmfstream.pl/rmf_top10
 #EXTINF:-1,RMF TOP2
@@ -1806,7 +1810,7 @@ http://195.150.20.8/RMF3
 #EXTINF:-1,rmfa classic
 http://195.150.20.242:8000/rmf_classic
 #EXTINF:-1,RMFmaxx
-http://195.150.20.246/rmf_maxxx
+http://217.74.72.10/rmf_maxxx
 #EXTINF:-1,Rock Radio
 https://radiostream.pl/tuba8-1.mp3?cache=1650763965
 #EXTINF:-1,Rock Radio
@@ -1849,6 +1853,10 @@ https://smartstream.myautodj.com:8092/stream
 http://play.strefa.fm:8000/strefa.mp3
 #EXTINF:-1,Studenckie Radio Żak Politechniki Łódzkiej
 http://lodz.radio.pionier.net.pl:8000/radiozak.ogg
+#EXTINF:-1,Super FM
+http://stream.super.fm:8000/superfm.mp3
+#EXTINF:-1,Super FM 97.5
+https://stream.super.fm:8443/superfm.mp3?1697692156303
 #EXTINF:-1,SUPER NOWA RZESZÓW 
 http://ic1.smcdn.pl/1240-1.mp3
 #EXTINF:-1,supernova
@@ -1879,3 +1887,31 @@ http://play.ogon.ovh:8810/tail-fm
 http://technikum.mooo.com:4534/listen
 #EXTINF:-1,Technikum Mechanizacji Muzyki
 http://technikum.mooo.com:4534/listen
+#EXTINF:-1,TobiFM
+https://s1.slotex.pl/shoutcast/7822/stream
+#EXTINF:-1,Tok FM
+https://radiostream.pl/tuba10-2.mp3
+#EXTINF:-1,TOK FM
+http://radiostream.pl/tuba10-1.aac
+#EXTINF:-1,TOK FM Polska
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_TOKFM.mp3
+#EXTINF:-1,TokFM
+http://stream30.radiostream.pl/tuba10-1.mp3
+#EXTINF:-1,TokFM
+https://radiostream.pl/tuba10-1.mp3
+#EXTINF:-1,Toksyna FM
+http://s01.toksyna.fm:8000/
+#EXTINF:-1,Toksyna FM Chillout & More
+http://s01.toksyna.fm:8050/
+#EXTINF:-1,Toksyna FM DJ Channel
+http://s01.toksyna.fm:8040/
+#EXTINF:-1,Toksyna FM Elektronica
+http://s01.toksyna.fm:8010/
+#EXTINF:-1,Toksyna FM New Romantic
+http://s01.toksyna.fm:8020/
+#EXTINF:-1,Toksyna FM PsyTrance
+http://s01.toksyna.fm:8030/
+#EXTINF:-1,Tomasz
+https://cast.gossdhosting.com/listen/homilie24/radio.mp3
+#EXTINF:-1,top80.pl
+https://top80.pl:8000/listen.mp3

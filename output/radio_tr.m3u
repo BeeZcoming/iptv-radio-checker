@@ -48,7 +48,7 @@ https://yayin.webfirmam.com/adafm.mp3
 #EXTINF:-1,ADANA FM
 https://host.onlineradyotv.net:2020/stream/adanafm
 #EXTINF:-1,AFN 360 Incirlik
-http://25443.live.streamtheworld.com/AFNE_ICK_SC
+http://25503.live.streamtheworld.com/AFNE_ICK_SC
 #EXTINF:-1,AFN İNCİRLİK
 https://playerservices.streamtheworld.com/api/livestream-redirect/AFNE_ICK.mp3
 #EXTINF:-1,Afra Radyo
@@ -105,6 +105,8 @@ http://officialbabaradyo.radyotvonline.net/babaofficial
 http://46.20.7.116/
 #EXTINF:-1,BABYLAND TURKEY
 https://moondigitaledge.radyotvonline.net/babyland/playlist.m3u8
+#EXTINF:-1,BalkanikaFM
+https://cast6.asurahosting.com/proxy/kazanlak/stream
 #EXTINF:-1,BARIŞ FM
 https://sslyayin.netyayin.net:10990/
 #EXTINF:-1,Barış FM 103.2
@@ -209,8 +211,6 @@ https://stream.datelineip.com/hls/datelineip/live.m3u8
 https://stream.zeno.fm/xzuwreqpfg0uv
 #EXTINF:-1,DEDEMİN RADYOSU
 https://anadolu.liderhost.com.tr/9002/stream
-#EXTINF:-1,Demokrat FM
-https://sonic.dcnet.com.tr/8078/stream
 #EXTINF:-1,Denge Gundeme
 http://kesintisizyayin.com:1656/
 #EXTINF:-1,DERYA FM
@@ -381,8 +381,6 @@ https://anadolu.liderhost.com.tr:10853/;
 https://yayin.turkhosted.com:6030/
 #EXTINF:-1,GencKralFM
 https://anadolu.liderhost.com.tr/8090/stream:8090/stream
-#EXTINF:-1,GENÇLİK RADYOSU
-https://canli.radyogenclik.com:9000/
 #EXTINF:-1,Gevaş Sesi Radyosu
 https://live.radyositesihazir.com:8056/stream
 #EXTINF:-1,Giresun FM
@@ -496,7 +494,7 @@ https://live.radyofenomen.com/istanbulfm/128/playlist.m3u8
 #EXTINF:-1,Jazzland
 https://moondigitaledge.radyotvonline.net/jazzland/playlist.m3u8
 #EXTINF:-1,Joy Fm
-http://27863.live.streamtheworld.com/JOY_FMAAC_SC
+http://25603.live.streamtheworld.com/JOY_FMAAC_SC
 #EXTINF:-1,Joy FM Istanbul
 http://21633.live.streamtheworld.com/JOY_FM128AAC.aac
 #EXTINF:-1,Joy Türk Akustik
@@ -508,7 +506,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_SC?/
 #EXTINF:-1,JoyTürk Akustik
 http://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_AKUSTIK128AAC.aac
 #EXTINF:-1,joytürk fm
-https://22193.live.streamtheworld.com/JOY_TURK_SC
+https://25503.live.streamtheworld.com/JOY_TURK_SC
 #EXTINF:-1,JoyTürk Rock
 http://23613.live.streamtheworld.com/JOYTURK_ROCK128AAC.aac
 #EXTINF:-1,JoyTürk Rock
@@ -669,6 +667,10 @@ https://live.sinirsizhost.com.tr/8028/stream
 https://stream-157.zeno.fm/0cfiqwdkobavv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwY2ZpcXdka29iYXZ2IiwiaG9zdCI6InN0cmVhbS0xNTcuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ik1kcEtfTUtQUm5xS3N4Mk8yXzl5YnciLCJpYXQiOjE3MzEyNzQ1ODIsImV4cCI6MTczMTI3NDY0Mn0.0eDtTzJb2qydtHkWls4Op4nmAZvg_Q9AyObMw0XOy50
 #EXTINF:-1,MPL Radyo
 https://canli.hidayetradyolari.com/listen/mpl_radyo/radio.mp3
+#EXTINF:-1,Müslümanlar FM — İslami Sohbet ve Dini Radyo
+http://radyoserver1.okeylisans.com:7123/stream
+#EXTINF:-1,Mydonose Türk
+https://27913.live.streamtheworld.com/MYDONOSE_TURK128AAC.aac?/;stream.mp3
 #EXTINF:-1,Nostalji Keyif Radyo
 https://yayin5.radyohizmeti.com:10795/stream.mp3
 #EXTINF:-1,NTV Radyo
@@ -724,7 +726,7 @@ https://hits.pashpashradio.com:7000/stream.nsv
 #EXTINF:-1,POP 90
 https://playerservices.streamtheworld.com/api/livestream-redirect/POP90128AAC.aac
 #EXTINF:-1,pop 90 turkey
-http://25703.live.streamtheworld.com/POP90AAC_SC
+http://25643.live.streamtheworld.com/POP90AAC_SC
 #EXTINF:-1,POP HOME
 https://moondigitalmaster.radyotvonline.net/pophome/playlist.m3u8
 #EXTINF:-1,POP LAND
@@ -817,22 +819,6 @@ http://radyo.yayin.com.tr:5898/
 http://173.249.25.121:8000/
 #EXTINF:-1,radio-ruby
 https://technoplayerserver.net/8078/stream
-#EXTINF:-1,RadioTEDU
-https://stream.radiotedu.com/radio
-#EXTINF:-1,RadioTEDU Classic
-https://stream.radiotedu.com/classic
-#EXTINF:-1,RadioTEDU Classic FLAC
-https://stream.radiotedu.com/classic-flac
-#EXTINF:-1,RadioTEDU Energize
-https://stream.radiotedu.com/energize
-#EXTINF:-1,RadioTEDU Jazz
-https://stream.radiotedu.com/cazz
-#EXTINF:-1,RadioTEDU Jazz FLAC
-https://stream.radiotedu.com/cazz-flac
-#EXTINF:-1,RadioTEDU Lo-Fi
-https://stream.radiotedu.com/lofi
-#EXTINF:-1,RadioTEDU Rock
-https://stream.radiotedu.com/rock
 #EXTINF:-1,RADYO 08
 https://sslyayin.netyayin.net:10931/
 #EXTINF:-1,Radyo 13
@@ -953,8 +939,6 @@ https://radyobozcaada.80.yayin.com.tr/stream
 https://radyo.yayindakiler.com:8006/
 #EXTINF:-1,Radyo C
 https://yayin.radyoc.com:8090/stream.mp3
-#EXTINF:-1,Radyo Çağdaş
-https://icecast.netmedya.net/radyocagdas
 #EXTINF:-1,Radyo Can
 http://yayin2.yayindakiler.com:4174/;stream.mp3
 #EXTINF:-1,Radyo Cem 95.5 Mhz.
@@ -1089,6 +1073,8 @@ https://anadolu.liderhost.com.tr:10994/;
 https://radyoilef.ankara.edu.tr/live
 #EXTINF:-1,RADYO İMZA
 https://radyo.radyoimza.com:8016/
+#EXTINF:-1,Radyo İslam — Canlı İslami Radyo
+https://radyoserver1.okeylisans.com:7123/stream
 #EXTINF:-1,Radyo iyi
 https://radyoiyi.ozelip.com/8372/stream
 #EXTINF:-1,Radyo izmir fm
@@ -1292,7 +1278,7 @@ https://moondigitaledge.radyotvonline.net/relaxhome/playlist.m3u8
 #EXTINF:-1,REPLAY NEWS - Türkçe    Her 5 dakikada haber radyosu
 https://replaynewstr.ice.infomaniak.ch/replaynewstr-128.mp3
 #EXTINF:-1,retro turk
-http://25633.live.streamtheworld.com/RETROTURKAAC_SC
+http://20103.live.streamtheworld.com/RETROTURKAAC_SC
 #EXTINF:-1,Retro Turk
 https://playerservices.streamtheworld.com/api/livestream-redirect/RETROTURK_SC?/;
 #EXTINF:-1,Retro Türk
@@ -1386,7 +1372,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER2_SC.mp3
 #EXTINF:-1,Super Fm
 https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC
 #EXTINF:-1,Süper FM
-http://27743.live.streamtheworld.com/SUPER_FMAAC_SC
+http://25603.live.streamtheworld.com/SUPER_FMAAC_SC
 #EXTINF:-1,Süper Fm
 https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER2_SC
 #EXTINF:-1,SUPER FM 2 TURKEY
@@ -1407,3 +1393,9 @@ http://37.247.98.8/stream/22/.mp3?%26token=Bsx3vK2u28-xMp98IZDV2Q%26expires=1618
 http://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fead000e2128.smil/playlist.m3u8
 #EXTINF:-1,TGRT FM
 https://icecasttgrt.ihlasdigitalassets.com/tgrtfm
+#EXTINF:-1,TheRockRadio
+https://ssl4.radyotvonline.com/radyohome/therockradio.stream/playlist.m3u8
+#EXTINF:-1,TİME TÜRK
+https://radyo.yayindakiler.com:4195/
+#EXTINF:-1,TİRYAKİ FM
+https://yayin.turkhosted.com:6056/mp3
