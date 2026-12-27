@@ -141,8 +141,6 @@ http://eu1.reliastream.com:8021/stream
 http://s32.myradiostream.com:6006/live
 #EXTINF:-1,24K UK Radio
 http://cupcake.citrus3.com:8228/stream
-#EXTINF:-1,2day mix radio
-https://2day.2daymixradio.org:8000/radio.mp3
 #EXTINF:-1,2XS Radio
 http://51.77.124.139:8502/2XS
 #EXTINF:-1,3Bs Radio
@@ -1085,6 +1083,8 @@ https://radio.phil.rocks/listen/celeb-tv-live/radio.mp3
 https://uksoutha.streaming.broadcast.radio/celtic
 #EXTINF:-1,Celtica Radio
 http://eu8.fastcast4u.com:5232/stream1
+#EXTINF:-1,Central FM 103.1
+https://stream.rcs.revma.com/3p9gkcy5z72vv
 #EXTINF:-1,Central Radio
 https://n33a-eu.rcs.revma.com/aehah7wnpp3vv
 #EXTINF:-1,Central Radio North West
@@ -1259,6 +1259,8 @@ https://cast2.asurahosting.com/proxy/crimeinc/stream
 http://streaming4eartunes.dyndns.info:8039/;
 #EXTINF:-1,CRMK
 https://stream.radio.co/sdfcc41b7a/listen
+#EXTINF:-1,Cross Counties Radio
+http://streaming04.liveboxstream.uk:8094/stream
 #EXTINF:-1,Cross Rhythms City Radio
 http://stream.crossrhythms.co.uk/city/hq.mp3
 #EXTINF:-1,CrossRhythms Plymouth
@@ -1275,6 +1277,8 @@ https://usa19.fastcast4u.com:9420/stream
 https://stream.cruiseoneradio.net/256.mp3
 #EXTINF:-1,CRW Radio
 https://music-station.live/listen/crw_radio/radio.mp3
+#EXTINF:-1,Crystal FM 107.4
+http://dione.shoutca.st:8122/;
 #EXTINF:-1,Crystal Love Radio
 https://betelgeuse.nucast.co.uk:8034/stream
 #EXTINF:-1,Cumbernauld fm
@@ -1367,8 +1371,6 @@ https://dejavufm.radioca.st/;
 https://stream.deliteonline.com/live320
 #EXTINF:-1,Derby ONE
 https://stream.aiir.com/qbgoiwyhsyquv?_=475595
-#EXTINF:-1,Deveron FM
-https://streaming05.liveboxstream.uk/proxy/wpsitema?mp=/stream
 #EXTINF:-1,DevonAir Radio
 https://streaming.devonairradio.com/live
 #EXTINF:-1,Devoncast Radio
@@ -1579,8 +1581,6 @@ https://a4.asurahosting.com:8060/radio.mp3
 http://live.canstream.co.uk:8000/asianfever.mp3
 #EXTINF:-1,Field Recordings - Infinite Mixtapes | NTS
 https://stream-mixtape-geo.ntslive.net/mixtape23
-#EXTINF:-1,Files Media Radio Station 
-https://radio.filesmedia.net/listen/files_media_radio_station/radio_hq.mp3
 #EXTINF:-1,Fine Day Radio
 https://stream.aiir.com/yzidfxuujtmuv?_=827551
 #EXTINF:-1,First radio bounce northeast 
@@ -1783,6 +1783,8 @@ https://media-ice.musicradio.com/GoldMP3
 https://celicatr7-ccc438e6.radiocult.fm/stream
 #EXTINF:-1,Golden Radio
 https://stream.dulcet.cloud/golden
+#EXTINF:-1,Goodnight Sweetheart Radio
+https://a3.asurahosting.com/listen/goodnight_sweetheart_radio/radio.mp3
 #EXTINF:-1,GRACE UNVEILED RADIO
 https://icy.cloudrad.io/0e198bfe
 #EXTINF:-1,Grampian Hospital Radio
@@ -1977,64 +1979,488 @@ https://solid24.streamupsolutions.com/proxy/zzjcamth?mp=/stream
 https://healthcarenowradio.out.airtime.pro/healthcarenowradio_a
 #EXTINF:-1,Hearme     Baroque
 http://hearme.fm:10001/stream
+#EXTINF:-1,HearMe - 00s Club Hits Radio
+https://radio.hearme.fm:9970/stream
+#EXTINF:-1,HearMe - 00s Country Radio
+https://radio.hearme.fm:9950/stream
+#EXTINF:-1,HearMe - 00s Dance Radio
+https://radio.hearme.fm:9960/stream
+#EXTINF:-1,HearMe - 00s R&B Radio
+https://radio.hearme.fm:9980/stream
 #EXTINF:-1,HearMe - 00s rock
 https://radio.hearme.fm:8130/stream
 #EXTINF:-1,HearMe - 1990s pop music
 https://radio.hearme.fm:8050/stream
+#EXTINF:-1,HearMe - 20th Century Classical Music
+https://radio.hearme.fm:8150/stream
+#EXTINF:-1,HearMe - 21st Century
+https://radio.hearme.fm:9010/stream
+#EXTINF:-1,HearMe - 60s Hits Radio
+https://radio.hearme.fm:8840/stream
+#EXTINF:-1,HearMe - 70s Hits Radio
+https://radio.hearme.fm:8700/stream
 #EXTINF:-1,HearMe - 70s Rock
 https://radio.hearme.fm:8240/stream
+#EXTINF:-1,HearMe - 80s Alt & New Wave Radio
+https://radio.hearme.fm:9910/stream
+#EXTINF:-1,HearMe - 80s Hits Radio
+https://radio.hearme.fm:8860/stream
 #EXTINF:-1,Hearme - 80s rock
 https://radio.hearme.fm:8310/stream
+#EXTINF:-1,HearMe - 80s Rock Hits
+https://radio.hearme.fm:9900/stream
+#EXTINF:-1,HearMe - 90s Country
+https://radio.hearme.fm:9860/stream
+#EXTINF:-1,HearMe - 90s Dance
+https://radio.hearme.fm:9850/stream
+#EXTINF:-1,HearMe - 90s Hits
+https://radio.hearme.fm:9840/stream
+#EXTINF:-1,HearMe - 90s R&B
+https://radio.hearme.fm:9730/stream
+#EXTINF:-1,HearMe - 90s Rock
+https://radio.hearme.fm:8510/stream
+#EXTINF:-1,HearMe - Acoustic Vocal Chillout Radio
+https://radio.hearme.fm:8122/stream
+#EXTINF:-1,HearMe - Adagios Radio
+https://radio.hearme.fm:9030/stream
+#EXTINF:-1,HearMe - Afro Jazz
+https://radio.hearme.fm:8090/stream
+#EXTINF:-1,HearMe - Alternative Rock
+https://radio.hearme.fm:8520/stream
+#EXTINF:-1,HearMe - Ambient Chillout Radio
+https://radio.hearme.fm:9170/stream
+#EXTINF:-1,HearMe - Atmospheric Dreams Radio
+https://radio.hearme.fm:8126/stream
+#EXTINF:-1,HearMe - Baby Sleep Radio
+https://radio.hearme.fm:8128/stream
+#EXTINF:-1,HearMe - Ballets Radio
+https://radio.hearme.fm:8006/stream
+#EXTINF:-1,HearMe - Baroque Period Radio
+https://radio.hearme.fm:8008/stream
+#EXTINF:-1,HearMe - Bass Jazz
+https://radio.hearme.fm:8660/stream
+#EXTINF:-1,HearMe - Bebop Radio
+https://radio.hearme.fm:9880/stream
+#EXTINF:-1,HearMe - Big Beat
+https://radio.hearme.fm:9720/stream
+#EXTINF:-1,HearMe - Big Room House
+https://radio.hearme.fm:9770/stream
+#EXTINF:-1,HearMe - Blues Rock
+https://radio.hearme.fm:8280/stream
+#EXTINF:-1,HearMe - Bossa Nova
+https://radio.hearme.fm:8210/stream
+#EXTINF:-1,HearMe - Brahms Radio
+https://radio.hearme.fm:9060/stream
+#EXTINF:-1,HearMe - Breaks
+https://radio.hearme.fm:9740/stream
 #EXTINF:-1,HearMe - Cafe de Paris Radio
 https://radio.hearme.fm:8880/stream
+#EXTINF:-1,HearMe - Cello Radio
+https://radio.hearme.fm:9180/stream
+#EXTINF:-1,HearMe - Cello Works
+https://radio.hearme.fm:9070/stream
+#EXTINF:-1,HearMe - Chamber Works Radio
+https://radio.hearme.fm:9080/stream
+#EXTINF:-1,HearMe - Chill & Tropical House
+https://radio.hearme.fm:8380/stream
+#EXTINF:-1,HearMe - Chill EDM Radio
+https://radio.hearme.fm:9830/stream
+#EXTINF:-1,HearMe - Chill Hop Radio
+https://radio.hearme.fm:9230/stream
+#EXTINF:-1,HearMe - Chillout
+https://radio.hearme.fm:8390/stream
+#EXTINF:-1,HearMe - Chillout Dreams
+https://radio.hearme.fm:8400/stream
+#EXTINF:-1,HearMe - Chopin Radio
+https://radio.hearme.fm:9090/stream
+#EXTINF:-1,HearMe - Choral Works Radio
+https://radio.hearme.fm:8024/stream
+#EXTINF:-1,HearMe - Classic EuroDance
+https://radio.hearme.fm:9710/stream
 #EXTINF:-1,HearMe - Classic EuroDisco
 https://radio.hearme.fm:9810/stream
+#EXTINF:-1,HearMe - Classic EuroDisco Radio
+https://radio.hearme.fm:9780/stream
 #EXTINF:-1,HearMe - Classic Hard Rock
 https://radio.hearme.fm:8250/stream
+#EXTINF:-1,HearMe - Classic Jazz
+https://radio.hearme.fm:9700/stream
 #EXTINF:-1,HearMe - Classic Rock
 https://radio.hearme.fm:8270/stream
+#EXTINF:-1,HearMe - Classic Trance Radio
+https://radio.hearme.fm:9790/stream
+#EXTINF:-1,HearMe - Classical Baroque
+https://radio.hearme.fm:8010/stream
+#EXTINF:-1,HearMe - Classical Christmas
+https://radio.hearme.fm:8160/stream
+#EXTINF:-1,HearMe - Classical Guitar Works
+https://radio.hearme.fm:8120/stream
+#EXTINF:-1,HearMe - Classical Harp Radio
+https://radio.hearme.fm:9250/stream
+#EXTINF:-1,HearMe - Classical Period Radio
+https://radio.hearme.fm:9110/stream
+#EXTINF:-1,HearMe - Classical Piano Trios Radio
+https://radio.hearme.fm:8026/stream
+#EXTINF:-1,HearMe - Classical Solo Piano Radio
+https://radio.hearme.fm:9140/stream
+#EXTINF:-1,HearMe - Classical Violin Radio
+https://radio.hearme.fm:9210/stream
 #EXTINF:-1,HearMe - Club Bollywood
 https://radio.hearme.fm:8028/stream
+#EXTINF:-1,HearMe - Club Dubstep Radio
+https://radio.hearme.fm:8032/stream
+#EXTINF:-1,HearMe - Club Hits (Slavic)
+https://radio.hearme.fm:9760/stream
+#EXTINF:-1,HearMe - Club Radio
+https://radio.hearme.fm:8272/stream
+#EXTINF:-1,HearMe - Cocktail Jazz
+https://radio.hearme.fm:8670/stream
+#EXTINF:-1,HearMe - Coffee Jazz
+https://radio.hearme.fm:8200/stream
+#EXTINF:-1,HearMe - Contemporary Christian Radio
+https://radio.hearme.fm:8034/stream
+#EXTINF:-1,HearMe - Contemporary Period Radio
+https://radio.hearme.fm:8004/stream
+#EXTINF:-1,HearMe - Cool Jazz
+https://radio.hearme.fm:8680/stream
+#EXTINF:-1,HearMe - Country Radio
+https://radio.hearme.fm:8890/stream
 #EXTINF:-1,HearMe - Cuban Lounge
 https://radio.hearme.fm:8036/stream
+#EXTINF:-1,HearMe - Dark Psy Trance Radio
+https://radio.hearme.fm:8278/stream
 #EXTINF:-1,HearMe - DaTempo Lounge Radio
 https://radio.hearme.fm:8038/stream
+#EXTINF:-1,HearMe - Dave Koz
+https://radio.hearme.fm:9640/stream
+#EXTINF:-1,HearMe - Deep Concentration Radio
+https://radio.hearme.fm:8136/stream
+#EXTINF:-1,HearMe - Deep Focus Radio
+https://radio.hearme.fm:8138/stream
+#EXTINF:-1,HearMe - Deep Nu Disco Radio
+https://radio.hearme.fm:8282/stream
+#EXTINF:-1,HearMe - Deep Organic House Radio
+https://radio.hearme.fm:8284/stream
+#EXTINF:-1,HearMe - Deep Progressive House
+https://radio.hearme.fm:8420/stream
+#EXTINF:-1,HearMe - Deep Progressive Trance Radio
+https://radio.hearme.fm:8286/stream
+#EXTINF:-1,HearMe - Deep Tech Radio
+https://radio.hearme.fm:8288/stream
+#EXTINF:-1,HearMe - Detroit House n Techno Radio
+https://radio.hearme.fm:8292/stream
+#EXTINF:-1,HearMe - Disco House Radio
+https://radio.hearme.fm:8294/stream
+#EXTINF:-1,HearMe - Disco Party Radio
+https://radio.hearme.fm:8042/stream
+#EXTINF:-1,HearMe - Downtempo Lounge Radio
+https://radio.hearme.fm:8044/stream
+#EXTINF:-1,HearMe - Drum and Bass
+https://radio.hearme.fm:8360/stream
+#EXTINF:-1,HearMe - Drumstep Radio
+https://radio.hearme.fm:8298/stream
+#EXTINF:-1,HearMe - Dub Radio
+https://radio.hearme.fm:8302/stream
+#EXTINF:-1,HearMe - Dub Techno Radio
+https://radio.hearme.fm:8304/stream
+#EXTINF:-1,HearMe - Dubstep
+https://radio.hearme.fm:8340/stream
+#EXTINF:-1,HearMe - East Asian Meditation Radio
+https://radio.hearme.fm:8144/stream
+#EXTINF:-1,HearMe - Easy Classical
+https://radio.hearme.fm:8330/stream
+#EXTINF:-1,HearMe - Electro House Radio
+https://radio.hearme.fm:8308/stream
+#EXTINF:-1,HearMe - Electro Pop Radio
+https://radio.hearme.fm:8316/stream
+#EXTINF:-1,HearMe - Electro Swing Radio
+https://radio.hearme.fm:8312/stream
+#EXTINF:-1,HearMe - Electronic Pioneers Radio
+https://radio.hearme.fm:8314/stream
 #EXTINF:-1,HearMe - Epic Music
 https://radio.hearme.fm:8052/stream
+#EXTINF:-1,HearMe - Epic Trance Radio
+https://radio.hearme.fm:8318/stream
+#EXTINF:-1,HearMe - Euro Dance Radio
+https://radio.hearme.fm:8048/stream
+#EXTINF:-1,HearMe - Funky House Radio
+https://radio.hearme.fm:8322/stream
+#EXTINF:-1,HearMe - Future Bass
+https://radio.hearme.fm:8350/stream
+#EXTINF:-1,HearMe - Future Garage Radio
+https://radio.hearme.fm:8324/stream
+#EXTINF:-1,HearMe - Future Synth Pop Radio
+https://radio.hearme.fm:8326/stream
 #EXTINF:-1,HearMe - Gabber
 https://radio.hearme.fm:8328/stream
+#EXTINF:-1,HearMe - Glitch Hop Radio
+https://radio.hearme.fm:8332/stream
+#EXTINF:-1,HearMe - Gregorian Chant Radio
+https://radio.hearme.fm:9120/stream
+#EXTINF:-1,HearMe - Guitar Jazz
+https://radio.hearme.fm:9690/stream
+#EXTINF:-1,HearMe - Guitar Meditation Radio
+https://radio.hearme.fm:8152/stream
+#EXTINF:-1,HearMe - Gypsy Jazz
+https://radio.hearme.fm:9670/stream
+#EXTINF:-1,HearMe - Hard Dance Radio
+https://radio.hearme.fm:8338/stream
 #EXTINF:-1,HearMe - Hard Techno Radio
 https://radio.hearme.fm:8342/stream
+#EXTINF:-1,HearMe - Hardcore Radio
+https://radio.hearme.fm:8344/stream
+#EXTINF:-1,HearMe - Hardstyle Radio
+https://radio.hearme.fm:8346/stream
+#EXTINF:-1,HearMe - Haydn Radio
+https://radio.hearme.fm:8116/stream
+#EXTINF:-1,HearMe - Heavy Metal
+https://radio.hearme.fm:8260/stream
+#EXTINF:-1,HearMe - Indie Beats Radio
+https://radio.hearme.fm:8352/stream
+#EXTINF:-1,HearMe - Indie Dance Radio
+https://radio.hearme.fm:8054/stream
 #EXTINF:-1,HearMe - Indie Rock
 https://radio.hearme.fm:8056/stream
+#EXTINF:-1,HearMe - J-Pop Radio
+https://radio.hearme.fm:8058/stream
 #EXTINF:-1,HearMe - Jazz Ballads
 https://radio.hearme.fm:8690/stream
 #EXTINF:-1,HearMe - Jazz Blues
 https://radio.hearme.fm:9430/stream
+#EXTINF:-1,HearMe - Jazz Classics Radio
+https://radio.hearme.fm:8062/stream
+#EXTINF:-1,HearMe - Jazz Hop Radio
+https://radio.hearme.fm:9650/stream
+#EXTINF:-1,HearMe - Jazz House Radio
+https://radio.hearme.fm:8354/stream
+#EXTINF:-1,HearMe - Jungle Radio
+https://radio.hearme.fm:8356/stream
+#EXTINF:-1,HearMe - K-Pop Radio
+https://radio.hearme.fm:8064/stream
+#EXTINF:-1,HearMe - Latin House Radio
+https://radio.hearme.fm:8358/stream
+#EXTINF:-1,HearMe - Latin Jazz Radio
+https://radio.hearme.fm:9350/stream
 #EXTINF:-1,HearMe - Latin Pop Hits
 https://radio.hearme.fm:8066/stream
+#EXTINF:-1,HearMe - Liquid DnB
+https://radio.hearme.fm:8430/stream
+#EXTINF:-1,HearMe - Liquid Trap Radio
+https://radio.hearme.fm:8364/stream
+#EXTINF:-1,HearMe - Liszt Radio
+https://radio.hearme.fm:8118/stream
 #EXTINF:-1,HearMe - Lofi HipHop Radio
 https://radio.hearme.fm:8366/stream
+#EXTINF:-1,HearMe - Lofi Lounge n Chill Radio
+https://radio.hearme.fm:8368/stream
+#EXTINF:-1,HearMe - Lounge
+https://radio.hearme.fm:8440/stream
+#EXTINF:-1,HearMe - Love n Relaxation Radio
+https://radio.hearme.fm:8146/stream
+#EXTINF:-1,HearMe - Love Smooth Jazz
+https://radio.hearme.fm:9680/stream
 #EXTINF:-1,HearMe - Love songs
 https://radio.hearme.fm:8140/stream
+#EXTINF:-1,HearMe - Medieval Period Radio
+https://radio.hearme.fm:8218/stream
+#EXTINF:-1,HearMe - Meditation Radio
+https://radio.hearme.fm:8940/stream
+#EXTINF:-1,HearMe - Mellow Jazz Radio
+https://radio.hearme.fm:8720/stream
+#EXTINF:-1,HearMe - Mellow Smooth Jazz Radio
+https://radio.hearme.fm:8740/stream
+#EXTINF:-1,HearMe - Melodic Progressive
+https://radio.hearme.fm:8450/stream
+#EXTINF:-1,HearMe - Metal
+https://radio.hearme.fm:8540/stream
+#EXTINF:-1,HearMe - Modern Big Band
+https://radio.hearme.fm:9620/stream
+#EXTINF:-1,HearMe - Modern Blues Radio
+https://radio.hearme.fm:8068/stream
+#EXTINF:-1,HearMe - Modern Rock
+https://radio.hearme.fm:8580/stream
+#EXTINF:-1,HearMe - Modern Vocal Jazz
+https://radio.hearme.fm:8220/stream
+#EXTINF:-1,HearMe - Mostly Classical Radio
+https://radio.hearme.fm:8072/stream
+#EXTINF:-1,HearMe - Mozart
+https://radio.hearme.fm:8320/stream
+#EXTINF:-1,HearMe - Native American Flute Radio
+https://radio.hearme.fm:8154/stream
+#EXTINF:-1,HearMe - Nature Radio
+https://radio.hearme.fm:8950/stream
+#EXTINF:-1,HearMe - New Age Radio
+https://radio.hearme.fm:8960/stream
+#EXTINF:-1,HearMe - Nightcore Radio
+https://radio.hearme.fm:8376/stream
+#EXTINF:-1,HearMe - Nocturnes
+https://radio.hearme.fm:8300/stream
+#EXTINF:-1,HearMe - Nu Disco Radio
+https://radio.hearme.fm:8378/stream
+#EXTINF:-1,HearMe - Nu-Metal Radio
+https://radio.hearme.fm:8570/stream
+#EXTINF:-1,HearMe - Ocean Sounds Radio
+https://radio.hearme.fm:8162/stream
+#EXTINF:-1,HearMe - Old School Funk and Soul Radio
+https://radio.hearme.fm:8076/stream
 #EXTINF:-1,HearMe - Old School House
 https://radio.hearme.fm:8384/stream
+#EXTINF:-1,HearMe - Old School Rave Radio
+https://radio.hearme.fm:8386/stream
+#EXTINF:-1,HearMe - Opera Highlights Radio
+https://radio.hearme.fm:8224/stream
+#EXTINF:-1,HearMe - Orchestral Works Radio
+https://radio.hearme.fm:8232/stream
+#EXTINF:-1,HearMe - Organ Works Radio
+https://radio.hearme.fm:8234/stream
+#EXTINF:-1,HearMe - Overtunes Radio
+https://radio.hearme.fm:8236/stream
+#EXTINF:-1,HearMe - Paris Cafe Radio
+https://radio.hearme.fm:8760/stream
+#EXTINF:-1,HearMe - Peaceful Healing Radio
+https://radio.hearme.fm:8164/stream
+#EXTINF:-1,HearMe - Perfect Sunsets Radio
+https://radio.hearme.fm:8166/stream
+#EXTINF:-1,HearMe - Piano Jazz Radio
+https://radio.hearme.fm:8770/stream
+#EXTINF:-1,HearMe - Piano Trios Radio
+https://radio.hearme.fm:8780/stream
+#EXTINF:-1,HearMe - Pop Rock
+https://radio.hearme.fm:8590/stream
+#EXTINF:-1,HearMe - Prog Metal Radio
+https://radio.hearme.fm:9240/stream
+#EXTINF:-1,HearMe - Progressive
+https://radio.hearme.fm:8460/stream
+#EXTINF:-1,HearMe - Progressive Psy Radio
+https://radio.hearme.fm:8392/stream
+#EXTINF:-1,HearMe - Psy Chill Radio
+https://radio.hearme.fm:8394/stream
 #EXTINF:-1,HearMe - Reggae Fusion Radio
 https://radio.hearme.fm:9290/stream
+#EXTINF:-1,HearMe - Reggaeton Radio
+https://radio.hearme.fm:9410/stream
+#EXTINF:-1,HearMe - Reiki Radio
+https://radio.hearme.fm:8168/stream
+#EXTINF:-1,HearMe - Relaxing Classical Radio
+https://radio.hearme.fm:8174/stream
+#EXTINF:-1,HearMe - Relaxing Flute Radio
+https://radio.hearme.fm:9130/stream
+#EXTINF:-1,HearMe - Relaxing Guitar Radio
+https://radio.hearme.fm:8178/stream
+#EXTINF:-1,HearMe - Relaxing Piano
+https://radio.hearme.fm:8290/stream
+#EXTINF:-1,HearMe - Relaxing Span Massage Radio
+https://radio.hearme.fm:8184/stream
+#EXTINF:-1,HearMe - Rock Ballads
+https://radio.hearme.fm:8620/stream
+#EXTINF:-1,HearMe - Romantic Period Radio
+https://radio.hearme.fm:8078/stream
+#EXTINF:-1,HearMe - Romantica Latina Radio
+https://radio.hearme.fm:8084/stream
 #EXTINF:-1,HearMe - Romantica Radio
 https://radio.hearme.fm:8082/stream
+#EXTINF:-1,HearMe - Sacred Works Radio
+https://radio.hearme.fm:8248/stream
+#EXTINF:-1,HearMe - Salsa Radio
+https://radio.hearme.fm:8086/stream
+#EXTINF:-1,HearMe - Saxophone Jazz
+https://radio.hearme.fm:9630/stream
 #EXTINF:-1,HearMe - Schubert
 https://radio.hearme.fm:8256/stream
 #EXTINF:-1,HearMe - Shamanic Music
 https://radio.hearme.fm:8186/stream
+#EXTINF:-1,HearMe - Sinatra Style Radio
+https://radio.hearme.fm:8790/stream
+#EXTINF:-1,HearMe - Sleep Relaxation Radio
+https://radio.hearme.fm:9000/stream
+#EXTINF:-1,HearMe - Slow RnB Radio
+https://radio.hearme.fm:8088/stream
+#EXTINF:-1,HearMe - Smooth Ambient Radio
+https://radio.hearme.fm:9190/stream
+#EXTINF:-1,HearMe - Smooth Beats Radio
+https://radio.hearme.fm:8092/stream
+#EXTINF:-1,HearMe - Smooth Bossa Nova Radio
+https://radio.hearme.fm:8800/stream
+#EXTINF:-1,HearMe - Smooth Jazz
+https://radio.hearme.fm:8190/stream
+#EXTINF:-1,HearMe - Smooth Jazz 24/7 Radio
+https://radio.hearme.fm:8094/stream
+#EXTINF:-1,HearMe - Smooth Vocals Radio
+https://radio.hearme.fm:8820/stream
+#EXTINF:-1,HearMe - Soft Rock
+https://radio.hearme.fm:8630/stream
+#EXTINF:-1,HearMe - Solo Piano
+https://radio.hearme.fm:8110/stream
+#EXTINF:-1,HearMe - Sonatas Radio
+https://radio.hearme.fm:8264/stream
 #EXTINF:-1,HearMe - Sounds of Rain Radio
 https://radio.hearme.fm:8192/stream
+#EXTINF:-1,HearMe - Stress Relief Radio
+https://radio.hearme.fm:8196/stream
+#EXTINF:-1,HearMe - Strictly House
+https://radio.hearme.fm:8020/stream
+#EXTINF:-1,HearMe - String Works Radio
+https://radio.hearme.fm:8266/stream
+#EXTINF:-1,HearMe - Study Music Radio
+https://radio.hearme.fm:8198/stream
+#EXTINF:-1,HearMe - Swing Jazz Radio
+https://radio.hearme.fm:9520/stream
+#EXTINF:-1,HearMe - Symphonic Metal
+https://radio.hearme.fm:8640/stream
+#EXTINF:-1,HearMe - Symphonies Radio
+https://radio.hearme.fm:9150/stream
+#EXTINF:-1,HearMe - Tchaikovsky Radio
+https://radio.hearme.fm:9160/stream
+#EXTINF:-1,HearMe - Techno
+https://radio.hearme.fm:8070/stream
+#EXTINF:-1,HearMe - Telemann Radio
+https://radio.hearme.fm:8268/stream
+#EXTINF:-1,HearMe - The Very Best of Handel Radio
+https://radio.hearme.fm:9590/stream
+#EXTINF:-1,HearMe - Tibetan Music Radio
+https://radio.hearme.fm:8202/stream
+#EXTINF:-1,HearMe - Top Hits Radio
+https://radio.hearme.fm:9020/stream
 #EXTINF:-1,HearMe - trance
 https://radio.hearme.fm:8100/stream
+#EXTINF:-1,HearMe - Tranquility n Healing Radio
+https://radio.hearme.fm:8206/stream
+#EXTINF:-1,HearMe - Trumpet Works Radio
+https://radio.hearme.fm:8254/stream
 #EXTINF:-1,HearMe - Uptempo Smooth Jazz
 https://radio.hearme.fm:8096/stream
+#EXTINF:-1,HearMe - Urban Hits Radio
+https://radio.hearme.fm:8098/stream
+#EXTINF:-1,HearMe - Urban Pop Hits Radio
+https://radio.hearme.fm:8102/stream
+#EXTINF:-1,HearMe - Very Best of Classical
+https://radio.hearme.fm:8500/stream
+#EXTINF:-1,HearMe - Very Best of Hip Hop Radio
+https://radio.hearme.fm:9220/stream
+#EXTINF:-1,HearMe - Violin Works Radio
+https://radio.hearme.fm:8252/stream
+#EXTINF:-1,HearMe - Vocal Chillout Radio
+https://radio.hearme.fm:8106/stream
+#EXTINF:-1,HearMe - Vocal Legends Radio
+https://radio.hearme.fm:8830/stream
+#EXTINF:-1,HearMe - Vocal New Age Radio
+https://radio.hearme.fm:8108/stream
+#EXTINF:-1,HearMe - Vocal Smooth Jazz Radio
+https://radio.hearme.fm:8112/stream
+#EXTINF:-1,HearMe - Vocal Trance
+https://radio.hearme.fm:8470/stream
 #EXTINF:-1,HearMe - Waltzes Polkas and Marches
 https://radio.hearme.fm:8242/stream
+#EXTINF:-1,HearMe - Windworks Radio
+https://radio.hearme.fm:8222/stream
+#EXTINF:-1,HearMe - World Radio
+https://radio.hearme.fm:8114/stream
+#EXTINF:-1,HearMe - Yacht Rock
+https://radio.hearme.fm:8650/stream
+#EXTINF:-1,HearMe - Yoga Radio
+https://radio.hearme.fm:8214/stream
+#EXTINF:-1,HearMe - Zen Radio
+https://radio.hearme.fm:8216/stream
 #EXTINF:-1,HearMe 2010s pop music
 https://radio.hearme.fm:8030/stream
 #EXTINF:-1,Hearme Movie Soundtracks Radio 
@@ -2263,8 +2689,6 @@ https://stream.cloudrad.io/5913/8160
 https://azuracast.hifiradio.net/radio/8020/radio.mp3?1735160261
 #EXTINF:-1,High Peak 1
 https://stream3.themediasite.co.uk:8260/stream
-#EXTINF:-1,Hillz FM
-https://radio.canstream.co.uk:8156/live.mp3
 #EXTINF:-1,Hits hull & East York
 https://listen-nation.sharp-stream.com/hull.mp3?aw_0_1st.playerid=BMUK_html5
 #EXTINF:-1,Hits Radio (Ayrshire)
@@ -2449,6 +2873,10 @@ https://streaming04.liveboxstream.uk/proxy/hwdhospi?mp=/stream
 https://mrwolfman2.radioca.st/;
 #EXTINF:-1,IANL
 http://live.ianl.org.uk:4016/stream.mp3
+#EXTINF:-1,IBC Tamil Radio
+http://icy.cloudrad.io/32dced12
+#EXTINF:-1,IBC Tamil Radio
+https://gra15-eu-icy.clrd.net/32dced12
 #EXTINF:-1,Icebox Radio Theater
 http://janus.shoutca.st:9245/stream
 #EXTINF:-1,iCON Radio
@@ -2513,8 +2941,6 @@ https://s131.radiolize.com/radio/8110/radio.mp3
 https://uksoutha.streaming.broadcast.radio/invernesshr?1699799769753=
 #EXTINF:-1,Ipswich Community Radio
 https://alexa.icrfm.com/ICR
-#EXTINF:-1,Irvine Beat FM
-https://uksoutha.streaming.broadcast.radio/irvinebeatfm
 #EXTINF:-1,Island Time - Infinite Mixtapes | NTS
 https://stream-mixtape-geo.ntslive.net/mixtape21
 #EXTINF:-1,Islands FM
@@ -2707,8 +3133,6 @@ http://media-sov.musicradio.com/LBC973MP3Low
 https://streaming.broadcast.radio/lincoln
 #EXTINF:-1,LDC Radio 97.8FM
 https://stream.ldcradio.co.uk/radio/8000/aac2
-#EXTINF:-1,Leandra's Grooves Radio
-https://streaming.live365.com/a26618
 #EXTINF:-1,Led Zeppelin
 https://stream.pcradio.ru/Led_Zeppelin-hi
 #EXTINF:-1,Leeds Student Radio
@@ -3013,6 +3437,8 @@ https://radio.milezero.live/radio?_=1786284372444
 https://stream4.hippynet.co.uk/stream/8012/stream
 #EXTINF:-1,Mix 92.6 (backup)
 http://stream4.hippynet.co.uk:8012/backup
+#EXTINF:-1,Mix and Mingle Radio
+https://azura13.instainternet.com/listen/ucz66909/radio.mp3
 #EXTINF:-1,Mix Radio
 http://45.67.156.157:18006/live
 #EXTINF:-1,Mix365 Radio
@@ -3171,6 +3597,8 @@ https://stream.aiir.com/xao4bpifqzruv?_=752938
 https://netilradio.out.airtime.pro/netilradio_a
 #EXTINF:-1,Nevis Radio
 https://streaming04.liveboxstream.uk/proxy/nevisrad/stream
+#EXTINF:-1,New Direction Radio
+https://usa20.fastcast4u.com/newdirradio
 #EXTINF:-1,Newport City Radio
 https://stream3.themediasite.co.uk/stream/newportcityradio
 #EXTINF:-1,News Radio UK
@@ -3255,8 +3683,6 @@ http://stream.laut.fm/numanme
 http://bitsmitter.com:8000/
 #EXTINF:-1,Offshore Music Station
 http://bitsmitter.com:8000/omr%20;stream.mp3
-#EXTINF:-1,Old Gold Radio
-https://oldgoldradio.com:10443/listen/oldgoldradio/radio.mp3
 #EXTINF:-1,Old Skool Anthems
 http://138.201.198.218:8101/stream
 #EXTINF:-1,Old Skool Rave Tapes
@@ -3493,6 +3919,8 @@ https://uksoutha.streaming.broadcast.radio/quality_FM
 https://radio.erb.pw/listen/subspace/radio.mp3
 #EXTINF:-1,Queen
 https://stream.pcradio.ru/Queen-hi
+#EXTINF:-1,Raaj FM
+http://live.canstream.co.uk:8000/raajfm.mp3
 #EXTINF:-1,Radio Africana
 http://kepler.shoutca.st:8201/stream
 #EXTINF:-1,Radio Albion
@@ -3541,6 +3969,8 @@ http://sc2.radiocaroline.net:10558/;
 http://78.129.202.10:8010/;
 #EXTINF:-1,Radio Caroline North (Ross Revenge live broadcasts)
 http://sc2.radiocaroline.net:8100/;
+#EXTINF:-1,Radio Carrylane
+http://www.carrybridge.co.uk:8000/rock.ogg
 #EXTINF:-1,Radio Central 24
 http://philae.shoutca.st:8459/
 #EXTINF:-1,Radio Central 24
@@ -3669,6 +4099,8 @@ https://streaming.broadcastradio.com/wmcorg
 http://stream.radioplus.org.uk:8000/plus320k
 #EXTINF:-1,Radio Pro Music 90s
 http://88.198.70.25:8414/;
+#EXTINF:-1,Radio Ramadan Glasgow 87.7 FM
+https://s2.radio.co/sce5b3016e/listen
 #EXTINF:-1,Radio Ramadhan World
 https://ramadhan786.radioca.st/
 #EXTINF:-1,Radio Redhill
@@ -3689,8 +4121,6 @@ http://stream.zeno.fm/dpdd77k99f0uv
 https://s3.radio.co/s201b7a9d0/listen
 #EXTINF:-1,Radio Seerah
 https://icecast.maxxwave.co.uk/radioseerah
-#EXTINF:-1,Radio Six International
-http://www.radiosix.com/radiosix.mp3
 #EXTINF:-1,Radio Skye
 https://streaming.broadcast.radio/radioskye
 #EXTINF:-1,Radio Sudd
@@ -3855,8 +4285,6 @@ https://eu10.fastcast4u.com/rrr1
 https://streams.radio.co/s1df61e0af/listen
 #EXTINF:-1,Real World Sounds
 http://uk5.internet-radio.com:8260/;stream
-#EXTINF:-1,Recycle Radio Speakeasy
-https://ice.recycleradio.co.uk:8443/rradio.opus
 #EXTINF:-1,Red Kite Radio
 http://23.81.33.82:24944/stream
 #EXTINF:-1,Redroad FM 102.4
@@ -3915,12 +4343,16 @@ https://uksouth.streaming.broadcast.radio/ribblefm
 http://uksouth.streaming.broadcast.radio:15280/ribblefm
 #EXTINF:-1,Rinse FM
 https://admin.stream.rinse.fm/proxy/rinse_uk/stream
+#EXTINF:-1,RISE RADIO
+https://streamer.radio.co/s54fba3cf8/listen
 #EXTINF:-1,Riverside Radio
 https://streaming04.liveboxstream.uk/proxy/mtunstil?mp=/stream
 #EXTINF:-1,RKNW Pirate Radio
 http://quasar.shoutca.st:8108/stream
 #EXTINF:-1,RNIB Connect
 https://n16a-eu.rcs.revma.com/yv4znr4xcg0uv?rj-ttl=5&rj-tok=AAABnl5wXO0Aet0lz4-9zVe5wQ
+#EXTINF:-1,RNIB Connect Radio
+https://stream.rcs.revma.com/yv4znr4xcg0uv
 #EXTINF:-1,Rock Radio UK
 https://rock-radio-uk-d66e3635.radiocult.fm/stream
 #EXTINF:-1,Rock.Scot
@@ -4077,8 +4509,6 @@ http://stream.zeno.fm/gppe0uht9c0uv
 https://listen-totallyradio.sharp-stream.com/90_slack_city_192
 #EXTINF:-1,SlaveFM
 http://slavefm.duckdns.org/radio
-#EXTINF:-1,SLAY Radio
-http://relay4.slayradio.org:8000/
 #EXTINF:-1,SLE RADIO ONE
 https://sleradiogroup.com/listen/sle_radio_1/sleone.mp3
 #EXTINF:-1,SLE Radio One
@@ -4293,8 +4723,6 @@ http://31.3.245.162:8000/
 https://stream1.hippynet.co.uk:8075/stream
 #EXTINF:-1,SpotPixle Radio - Ashford (MP3)
 http://stream.zeno.fm/ck4rxvgazs8uv
-#EXTINF:-1,SSRadio
-https://ssradiol.radioca.st/listen.mp3
 #EXTINF:-1,Starlet X Waves
 https://listen.radioking.com/radio/961596/stream/1033841
 #EXTINF:-1,Starpoint Radio
@@ -4463,6 +4891,8 @@ http://uk7.internet-radio.com:8352/
 https://uksoutha.streaming.broadcast.radio/hitmixhigh
 #EXTINF:-1,The Mix Radio 80s
 https://tmr80s.radioca.st/stream
+#EXTINF:-1,The Nudge
+https://streaming.galaxywebsolutions.com/9004/stream
 #EXTINF:-1,The People's Radio - A Star Citizen Community Radio Station
 https://us1.streamingpulse.com/ssl/7058
 #EXTINF:-1,The Pit | NTS
@@ -4539,19 +4969,3 @@ https://stream.toohotradio.net/128
 http://s3.radio.co/s143113707/listen
 #EXTINF:-1,Top Tunes Radio (MP3)
 http://stream.zeno.fm/d9e0p8539f8uv
-#EXTINF:-1,Torbay Hospital Radio
-http://s29.myradiostream.com:15188/;
-#EXTINF:-1,Torbay Radio
-https://stream.cotswoldgrp.com:8017/torbay-main
-#EXTINF:-1,Totally 70s Radio
-https://totallyradionetwork.co.uk/listen/totally70sradio/radio.mp3
-#EXTINF:-1,Totally 80s Radio
-https://ukstream.radiohost.co.uk/listen/totally_80s_radio/radio.mp3
-#EXTINF:-1,Totalmusic 2000s
-https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1,TotalRock Radio
-https://s3.citrus3.com:8056/stream
-#EXTINF:-1,Towerblock Radio
-https://a9.asurahosting.com/listen/towerblock_radio/radio.mp3
-#EXTINF:-1,Toxic Sickeness Radio
-https://s7.citrus3.com:8152/stream

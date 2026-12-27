@@ -89,8 +89,6 @@ https://play.primeradio.al/prime
 https://play.primeradio.al/primeshqip
 #EXTINF:-1,Radio 1
 https://livestream.radio1.al/hls/radio.m3u8
-#EXTINF:-1,Radio 4+
-https://play.4plusmedia.tv/radio.mp3
 #EXTINF:-1,Radio 7
 https://rpn.bozztv.com/radio/Med7-RadioTirana/icecast.audio
 #EXTINF:-1,Radio Aksa
@@ -129,10 +127,6 @@ https://live.radiostreaming.al:8002/stream;
 https://radiokoha.radioca.st/stream
 #EXTINF:-1,Radio Liria
 https://live.radiostreaming.al/9998/stream
-#EXTINF:-1,Radio Logos
-https://s2.stationplaylist.com:9280/listen.aac
-#EXTINF:-1,Radio Logos MK
-https://s2.stationplaylist.com:9280/macedonia.aac
 #EXTINF:-1,Radio Lushnja
 https://stream.radiolushnja.al/listen/radio_lushnja/radio.mp3
 #EXTINF:-1,Radio Maria
@@ -167,6 +161,8 @@ https://radiocast.ch:8000/stream
 https://s64.radiolize.com/radio/8050/radio.mp3
 #EXTINF:-1,Radio Shqip - Tirana 92.0 MHz
 https://cp1.sednastream.com/proxy/radioshqip?mp=/stream
+#EXTINF:-1,Radio Shqip Folklor
+https://live.radio-zemra.eu/folklor
 #EXTINF:-1,Radio SOL
 https://cp1.sednastream.com/proxy/radiosol/stream
 #EXTINF:-1,Radio Thesaret
@@ -197,8 +193,6 @@ https://mars.streamerr.co/8052/stream
 https://mars.streamerr.co/8266/stream
 #EXTINF:-1,RTSH Radio Tirana International
 http://79.106.48.2:8000/rti
-#EXTINF:-1,Sophie Caffe Radio
-https://sophiecafferadio.live/sophie.mp3
 #EXTINF:-1,Tirana Jazz Radio
 https://live.tiranajazzradio.com:8443/stream
 #EXTINF:-1,Top Albanian Radio

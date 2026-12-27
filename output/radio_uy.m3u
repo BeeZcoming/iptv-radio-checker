@@ -45,6 +45,8 @@ http://server-uk1.radioseninternet.net:8034/;
 https://azul-1.nty.uy/
 #EXTINF:-1,Azul FM 101.9
 https://azul-2.nty.uy/
+#EXTINF:-1,Azul Punta del Este 93.5
+https://icecasthd.net/proxy/azulp/live
 #EXTINF:-1,Babel FM 97.1
 https://radios.iwstreaming.uy/8030/stream
 #EXTINF:-1,Bohemia FM 98.9 Punta del Este
@@ -149,6 +151,8 @@ https://cast1.asurahosting.com/proxy/radiom16/stream
 https://as100.globalhost1.com/8082/stream
 #EXTINF:-1,Emisora Chana
 https://stream.zenolive.com/u7c19u0u72quv
+#EXTINF:-1,Emisora Color FM 90.3 Cardona
+https://streaming6.locucionar.com:24134/stream
 #EXTINF:-1,Emisora del Lago 88.3 Salto
 http://emisiones.com.uy:8116/lago
 #EXTINF:-1,Emisora Libertad 88.5 Fm
@@ -185,6 +189,8 @@ https://01.solumedia.com.ar:8352/stream
 http://radio.solumedia.com.ar:8352/stream
 #EXTINF:-1,FM Ciudadela 88.7
 https://streaming1.locucionar.com/proxy/fmciudadela887?mp=/stream
+#EXTINF:-1,FM Claridad 88.7 Florida
+https://streaming3.hostingmontevideo.com/8020/stream
 #EXTINF:-1,FM cordialidad 94.9
 https://cordialidad-zikoxweb2.radioca.st/stream
 #EXTINF:-1,FM Del Plata 95.5
@@ -195,8 +201,6 @@ http://server.laradio.online:9114/;
 https://radio.servidorstreaming.com/8084/stream
 #EXTINF:-1,FM Florida 89.3
 https://s2.rootuy.xyz/listen/fm_florida/stream
-#EXTINF:-1,FM Galicia 100.3 Mercedes
-http://emisiones.com.uy:8105/sb
 #EXTINF:-1,FM Gente 107.1 Maldonado
 https://cast1.asurahosting.com/proxy/btsasalv/stream
 #EXTINF:-1,FM HIT 90.3 Uruguay
@@ -215,6 +219,8 @@ https://radiolatina.live:10848/stream
 https://playerservices.streamtheworld.com/api/livestream-redirect/MAGICAAAC_SC
 #EXTINF:-1,FM Musica 88.9 Tacuarembó
 https://server-usa2.radioseninternet.net:7021/stream
+#EXTINF:-1,FM Naturaleza 88.1
+http://stm.gmpro.top:7006/
 #EXTINF:-1,Fm Punta Cumbia
 https://server.laradio.online/proxy/eduardo_correa2?mp=%2Fstream
 #EXTINF:-1,FM Rio 90.9 Nueva Palmira
@@ -225,8 +231,12 @@ https://radiosar.com/9408/stream
 https://sanramon-zikoxweb.radioca.st/stream
 #EXTINF:-1,FM Skorpio 89.7 Dolores
 https://server-usa2.radioseninternet.net:7023/stream
+#EXTINF:-1,FM Tiempo 101.7 Tacuarembó
+https://as100.globalhost1.com/8144/stream
 #EXTINF:-1,FM Tranqueras 107.3
 https://srv1.radiostreamuy.com/listen/tranqueras_fm/radio.mp3
+#EXTINF:-1,FM Universo 103.7 Bella Union
+https://streaming2.locucionar.com/proxy/fmuniverso?mp=/stream
 #EXTINF:-1,FolkloreUY
 https://radio.folkloreuy.com/folkloreuy
 #EXTINF:-1,For Me Radio
@@ -253,6 +263,8 @@ http://medios.ciudaddigital.com.uy:8078/HorizonteFM
 https://streaming3.locucionar.com/proxy/fmideal901?mp=/stream
 #EXTINF:-1,Impacto 100.3 Colonia
 https://streaming3.hostingmontevideo.com/8012/stream
+#EXTINF:-1,Impacto FM - Fray Bentos
+https://a3.asurahosting.com:7740/radio.mp3
 #EXTINF:-1,Indie Pop
 https://indiepopradio.com.uy/stream
 #EXTINF:-1,Info Ideas Radio
@@ -299,8 +311,6 @@ https://uy.conecta-la.com/stream.php
 https://stream.zeno.fm/fzc86k96yy8uv
 #EXTINF:-1,Laser FM
 https://server.laradio.online/proxy/eduardo_correa?mp=/stream
-#EXTINF:-1,Latorre FM 103.9 Fray Marcos
-https://ssl.radios-online.info/stream/2960.mp3
 #EXTINF:-1,Liberty Rock
 https://stream.zeno.fm/cfa4y2wytk8uv
 #EXTINF:-1,Lider FM 89.1 General Enrique Martinez
@@ -315,8 +325,6 @@ https://one.cloudstreaming.eu:7002/stream
 https://salida.stream.com.uy:8514/stream
 #EXTINF:-1,Mega FM
 https://radio.cimaspeed.com/8070/stream
-#EXTINF:-1,Megahits Radio Online
-https://ohradio.cc:8104/stream
 #EXTINF:-1,Metropolis 104.9
 https://metropolis-web-1.nty.uy/
 #EXTINF:-1,Metropolis Punta 95.9
@@ -379,6 +387,8 @@ https://radio-1.waugi.com:8010/radio.mp3
 https://radio.pulsouy.live/radio1
 #EXTINF:-1,Radio 098 
 https://stream.zeno.fm/aam2ts855p8uv
+#EXTINF:-1,Radio Activa Florida 101.1
+https://streaming1.hostingmontevideo.com:7014/;
 #EXTINF:-1,Radio Activa Online
 https://stream.zeno.fm/v6ay1m67gwzuv
 #EXTINF:-1,Radio Acuarela
@@ -405,8 +415,6 @@ https://cast.youngtech.radio.br/radio/8780/fm
 https://comodin.uy/listen/chiveo/320.mp3
 #EXTINF:-1,Radio Chiveo
 https://comodin.uy/listen/chiveo/128.mp3
-#EXTINF:-1,Radio Cien Rivera
-https://ssl.radios-online.info/stream/3290.mp3
 #EXTINF:-1,Radio Cien Web
 https://stream.xweb.ar/8096/stream
 #EXTINF:-1,Radio Cinco 89.7 FM Trinidad
@@ -425,6 +433,8 @@ https://stream.zeno.fm/2ymusw8xcfhvv
 http://usa15.ciudaddigital.com.uy:29028/Cuareim
 #EXTINF:-1,Radio Cultura AM 1280
 https://radios.iwstreaming.uy/8034/stream
+#EXTINF:-1,Radio CW 39
+https://salida.stream.com.uy:8508/stream
 #EXTINF:-1,Radio del Oeste 1490 AM Nueva Helvecia
 https://radiolatina.live/8106/stream
 #EXTINF:-1,Radio Delirio
@@ -453,6 +463,10 @@ https://stream.zeno.fm/v6dm81pbbm8uv
 https://stream.zeno.fm/61epffwku0quv
 #EXTINF:-1,RADIO FELICIDAD - URUGUAY
 https://medios.ciudaddigital.com.uy:18042/Felicidad
+#EXTINF:-1,Radio Folclorisima Uruguay
+https://stream.zeno.fm/ds3s00u3ry8uv
+#EXTINF:-1,Radio Folclorisima Uruguay
+https://node-08.zeno.fm/ds3s00u3ry8uv
 #EXTINF:-1,Radio Fortaleza 1320 AM Rocha
 https://server-usa2.radioseninternet.net:7016/stream
 #EXTINF:-1,Radio Futura - 91.1 FM
@@ -603,3 +617,5 @@ https://https.nvradios.com/radio/9330/radio.mp3
 https://tacuarembo-zikoxweb2.radioca.st/stream
 #EXTINF:-1,TF5 Radio
 https://streaming1.hostingmontevideo.com/8024/stream
+#EXTINF:-1,Tiempos FM DE CERRO CHATO
+https://streaming2.mundoradio.com.ar/9668/stream
