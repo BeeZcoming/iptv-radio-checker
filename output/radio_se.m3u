@@ -7,20 +7,6 @@ https://radio.aiplaylist.io/radio.mp3
 https://auralis-radio.com/radio.mp3
 #EXTINF:-1,BANANRADION
 https://lyssna.bananradion.se/listen/bananradion/128aac
-#EXTINF:-1,Bandit Alternative
-http://wr05-ice.stream.khz.se/wr05_mp3
-#EXTINF:-1,Bandit Ballads
-https://wr21-ice.stream.khz.se/wr21_aac
-#EXTINF:-1,Bandit Classic Rock
-https://wr11-ice.stream.khz.se/wr11_mp3
-#EXTINF:-1,Bandit ÍRock
-https://fm02-ice.stream.khz.se/fm02_mp3
-#EXTINF:-1,Bandit Metal
-https://wr03-ice.stream.khz.se/wr03_mp3
-#EXTINF:-1,Bandit Metal
-http://wr03-ice.stream.khz.se/wr03_mp3
-#EXTINF:-1,Bandit Rock
-http://fm02-ice.stream.khz.se/fm02_mp3
 #EXTINF:-1,Banjalučki Sevdah Radio Šeherčani
 https://stream-172.zeno.fm/wazhcyi9ak5vv?zs=tApDLixiTGuqRhXqTfctZQ&1709234440014
 #EXTINF:-1,Best Music Ever
@@ -53,6 +39,8 @@ https://sc.dansbandsradio.se/dbr64.aac
 https://sc.dansbandsradio.se/dbr96.aac
 #EXTINF:-1,delusions
 http://icy.aweradio.app/delusions/music
+#EXTINF:-1,DistFM
+https://ams1.reliastream.com/proxy/distfmsam192?mp=%2Fstream
 #EXTINF:-1,Dunken FM
 http://stream.nsp.se:8000/DFM_AAC_Hi
 #EXTINF:-1,Dunken FM
@@ -91,10 +79,14 @@ https://stream.radiojar.com/pyea7q9h5ehvv.m4a
 http://deb.patrikmalmgrenrask.se:8010/
 #EXTINF:-1,Himlen TV7
 http://vod.tv7.fi:1935/tv7-se/mp4:tv7-se.stream_720p/playlist.m3u8
+#EXTINF:-1,Hitzfm 97,8 Sommenbygd
+https://s2.stationplaylist.com:7098/listen.mp3
 #EXTINF:-1,Hoganas Narradio
 http://deb.patrikmalmgrenrask.se:10000/high/
 #EXTINF:-1,Höganäs Närradio
 https://deb.patrikmalmgrenrask.se:10443/
+#EXTINF:-1,K103
+https://stream.k103.se/webradio.mp3
 #EXTINF:-1,LeonFM
 https://leonfmlive.stream.laut.fm/leonfmlive
 #EXTINF:-1,Linköpings närradio
@@ -107,8 +99,6 @@ http://live.litefm.se:8000/stream_mp3
 http://lyssna.ljungbykanalen.se/lkweb
 #EXTINF:-1,Lórien
 https://play.radiorivendell.com/radio/8020/radio.mp3
-#EXTINF:-1,Lugna Favoriter Stockholm
-http://fm03-ice.stream.khz.se/fm03_mp3?
 #EXTINF:-1,Magic Radio
 http://stream.magicradio.se/magic
 #EXTINF:-1,Mittradion
@@ -141,14 +131,14 @@ http://81.94.165.187:4445/live
 https://deb.patrikmalmgrenrask.se:8445/;
 #EXTINF:-1,P4 Jämtland
 https://live1.sr.se/p4jmtl-aac-320
-#EXTINF:-1,P4 Kalmar
-https://live1.sr.se/p4kalm-mp3-96
 #EXTINF:-1,P4 Plus
 https://live1.sr.se/p4plus-mp3-96
 #EXTINF:-1,P4 Värmland
 https://live1.sr.se/p4vrml-aac-320
 #EXTINF:-1,P4 Västernorrland
 https://live1.sr.se/p4vnrl-mp3-96
+#EXTINF:-1,P4 Västmanland
+https://live1.sr.se/p4vstm-mp3-96
 #EXTINF:-1,Pain
 https://stream.pcradio.ru/Pain-hi
 #EXTINF:-1,Pieces of Pix
@@ -169,8 +159,6 @@ http://stream.ueteknik.se:8000/poporock
 http://master.shoutcast.com:8000/popradio-stockholm
 #EXTINF:-1,Popradio Stockholm
 https://popradiostream.se/streamIn
-#EXTINF:-1,Psy Radio - Alternative
-http://streamer.psyradio.org:8040/listen.mp3
 #EXTINF:-1,Puls FM Borås
 http://stream.pulsfm.se:8908/stream
 #EXTINF:-1,RaaFM Sinhala Radio
@@ -193,8 +181,6 @@ https://streams.radiomast.io/0cf89221-143e-4e91-8c1a-3668a99404ac
 https://rb.enson.se/rb1
 #EXTINF:-1,Radio bubb.la
 http://live.radio.bubb.la/stream.mp3
-#EXTINF:-1,Radio Edsbyn 99.4
-http://s16.myradiostream.com:5302/listen.mp3
 #EXTINF:-1,Radio Euvropa
 https://radio-euvropa.fablesh.com/radio.mp3
 #EXTINF:-1,Radio Fablesh
@@ -329,6 +315,8 @@ http://radio.dawnshadow.se:8000/stream
 https://listen.nobexradio.com/station_sierrabroadcastnetwork?ref=radiobrowser
 #EXTINF:-1,Slay
 http://relay3.slayradio.org:8100/
+#EXTINF:-1,Soulfood
+https://laut.fm/soulfood
 #EXTINF:-1,Spinning Seal FM
 https://stream.zeno.fm/9q3ez3k3fchvv
 #EXTINF:-1,SR P1
@@ -351,14 +339,14 @@ http://live.narradio.se:8010/;stream.mp3
 https://953.narradio.se/;stream.mp3
 #EXTINF:-1,Sveiges Radio - P4 Kristianstad
 https://live1.sr.se/p4krist-mp3-96
+#EXTINF:-1,Sveiges Radio - P4 Malmöhus
+https://sverigesradio.se/topsy/direkt/207-hi.mp3
 #EXTINF:-1,Svensk Folkmusik - AkkA radio
 http://mediaserv38.live-streams.nl:8107/stream
 #EXTINF:-1,Sveriges Radio - P1
 https://live1.sr.se/p1-aac-320
 #EXTINF:-1,Sveriges Radio - P2 Språk och musik
 https://live1.sr.se/p2sm-aac-320
-#EXTINF:-1,Sveriges Radio - P3
-https://live1.sr.se/p3-aac-320
 #EXTINF:-1,Sveriges Radio - P3 Din gata
 https://live1.sr.se/dingata-aac-320
 #EXTINF:-1,Sveriges Radio - P4 Blekinge

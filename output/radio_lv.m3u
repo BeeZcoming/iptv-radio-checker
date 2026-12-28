@@ -151,6 +151,8 @@ https://muste.latvijasradio.lv/pieci/smil:k2.smil/playlist.m3u8
 https://stream.loungefm.lv:8443/lounge
 #EXTINF:-1,LOUNGE PRIVATE
 https://streams.radioskonto.lv:8443/lounge-private
+#EXTINF:-1,LRADIO BALTIJA
+http://balticom-238-238.balticom.lv/live.aac
 #EXTINF:-1,LRMAROCKRADIO
 https://c22.radioboss.fm:18318/stream
 #EXTINF:-1,Lustīgs Radio
@@ -279,7 +281,3 @@ http://radio.kuums.lv:5555/;stream.mp3
 http://radio.kuums.lv:5555/
 #EXTINF:-1,Tīrkultūra
 https://s3.radio.co/s216811754/listen
-#EXTINF:-1,TOP radio
-https://topradio.live.advailo.com/topradio/mp3/icecast.audio
-#EXTINF:-1,TOP radio lv
-https://live.advailo.com/topradio/live/playlist.m3u8

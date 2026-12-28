@@ -129,6 +129,8 @@ http://live.slovakradio.sk:8000/Devin_256.mp3
 https://stream.zeno.fm/0rfe16umv98uv
 #EXTINF:-1,Radio Ekspres
 https://stream.nextmedia.si/proxy/ekspres1?mp=/stream
+#EXTINF:-1,RÁDIO EXPRES
+http://stream.expres.sk/128.mp3
 #EXTINF:-1,Radio Expres
 https://stream.bauermedia.sk/expres-hi.mp3
 #EXTINF:-1,RÁDIO EXPRES
@@ -159,6 +161,8 @@ https://online.radiokiks.sk:8000/kiks_big80s.mp3
 https://online.radiokiks.sk:8000/kiks_big90s.mp3
 #EXTINF:-1,Rádio KIKS - Rock Music
 https://online.radiokiks.sk:8000/kiks_rock.mp3
+#EXTINF:-1,Radio KIKS Československo
+https://online.radiokiks.sk:8000/kiks_czsk.mp3
 #EXTINF:-1,Rádio Košice
 http://stream.ecce.sk:8000/radiokosice-128.mp3
 #EXTINF:-1,Rádio Košice BA
@@ -205,8 +209,6 @@ https://s2.ssl-stream.com/listen/radiosebastian/radio.mp3
 https://radiosity.online:8000/aac
 #EXTINF:-1,Radio Slovensko
 https://icecast.stv.livebox.sk/slovensko_128.mp3
-#EXTINF:-1,Radio Suita
-https://radioserver.online/proxy/radiosuita/radiosuita.mp3
 #EXTINF:-1,Radio Tatras International
 http://s32.myradiostream.com:10486/
 #EXTINF:-1,RÁDIO VIVA
@@ -287,5 +289,3 @@ http://stream.subfm.sk/subfm
 https://stream.subfm.sk/subfm
 #EXTINF:-1,TA3
 https://n13.stv.livebox.sk/ta3/685d9a141bd846e8facf83bc378da26b/1.smil/chunklist_b2691072.m3u8
-#EXTINF:-1,Top Rádio
-https://solid1.streamupsolutions.com/proxy/vhhggmih/stream

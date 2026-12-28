@@ -73,10 +73,6 @@ http://ice4.abradio.cz/coop128.mp3
 http://icecast2.play.cz:8000/country128aac
 #EXTINF:-1,County
 http://icecast4.play.cz/country128.mp3
-#EXTINF:-1,Crazy Rádio
-http://live.topradio.cz:8000/crazy128
-#EXTINF:-1,CrazyRadio.cz
-https://stream.rcast.net/72851
 #EXTINF:-1,ČRo D-dur
 https://rozhlas.stream/ddur.mp3
 #EXTINF:-1,ČRo D-dur HD
@@ -199,6 +195,8 @@ https://genwave-radio.com/listen/genwave/radio.mp3
 http://servidor39.brlogic.com:8252/live?type=.m3u
 #EXTINF:-1,Gold Impuls
 https://stream.sepia.sk/gold128.mp3
+#EXTINF:-1,Halloradio Hultschin
+http://live.halloradiohultschin.cz:8000/halloradio.mp3?type=mp3
 #EXTINF:-1,Haná
 http://icecast8.play.cz/hana128.mp3
 #EXTINF:-1,HARDCORERADIO.CZ
@@ -218,7 +216,7 @@ http://ice.abradio.cz/cernahora64.mp3
 #EXTINF:-1,Hitrádio Černá Hora 128
 http://ice.abradio.cz/cernahora128.mp3
 #EXTINF:-1,Hitrádio City 93.7 FM
-http://25503.live.streamtheworld.com/HITRADIO_CITY_PRAHA_SC
+http://23613.live.streamtheworld.com/HITRADIO_CITY_PRAHA_SC
 #EXTINF:-1,Hitrádio City Brno
 http://ice.abradio.cz/magicbrno128.mp3
 #EXTINF:-1,hitradio City zona Lasky
@@ -579,6 +577,8 @@ https://ice5.radia.cz/romaradio128.mp3
 http://icecast2.play.cz:8000/samsonfm128aac
 #EXTINF:-1,SeeJay Radio
 http://icecast6.play.cz/seejay128.mp3
+#EXTINF:-1,Shinto
+https://s49.myradiostream.com/8142/listen.mp3
 #EXTINF:-1,Signál Rádio
 http://icecast1.play.cz/signal128.mp3
 #EXTINF:-1,Signál Rádio Brno
@@ -589,6 +589,8 @@ http://icecast8.play.cz/skyrock128.mp3
 https://stream.slagr-radio.cz/mp3
 #EXTINF:-1,Slow Down Rádijo
 http://icecast9.play.cz/slowdown.mp3
+#EXTINF:-1,Slymacks Radio
+https://stream.slymacks.com/
 #EXTINF:-1,Spin
 https://icecast4.play.cz/spin128.mp3
 #EXTINF:-1,Stanice Hvězda

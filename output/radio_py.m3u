@@ -41,8 +41,6 @@ https://stream.zeno.fm/kd0p50swchruv
 https://stream.zeno.fm/8p9ypyq537zuv
 #EXTINF:-1,FM Rio 105.1
 https://streaming01.radiosenlinea.com.ar:10390/stream
-#EXTINF:-1,GO Radio
-https://rds3.desdeparaguay.net:8002/go
 #EXTINF:-1,Golden Classic Radio PY
 https://stream.zeno.fm/9wxcnjd0dievv
 #EXTINF:-1,Hits Classic Rock,Pop & Disco
@@ -89,20 +87,20 @@ https://stream.zeno.fm/tvsx850x1f8uv
 https://streamsoymedios.com/8084/stream
 #EXTINF:-1,Radio 1000 AM
 https://1000noticias.live:8000/radio.mp3
-#EXTINF:-1,Radio ABC Cardinal 730 AM
-http://sc.abc.com.py:8000/stream
 #EXTINF:-1,Radio ABC FM 98.5
 http://200.3.249.91:8000/abcradio/fm.mp3
 #EXTINF:-1,Radio Amambay 100.5 FM
 http://cp9.serverse.com:7221/stream
+#EXTINF:-1,Radio Aranduka 87.9 FM
+http://rds3.desdeparaguay.net/movaranduka/movaranduka.stream/playlist.m3u8
 #EXTINF:-1,Radio Arasuncion
 https://stream.radiaura.net/station-2ab200ee-b166-415a-b8df-7b20c6a37ff9
+#EXTINF:-1,Radio Aspen 102.7 FM
+https://rds3.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8
 #EXTINF:-1,Radio Aspen Paraguay
 https://tigocloud.desdeparaguay.net/movaspen/movaspen.stream/playlist.m3u8?k=cab33b6f9bb8d7e340d2a8ce8d4476e4576ce92fbc993b81666e7db795dc1da7&exp=1664206557
 #EXTINF:-1,Radio Caacupé RSM
 https://radio.host.com.py/8040/stream
-#EXTINF:-1,RADIO CAAPUCU FM 91.7
-http://radio.host.com.py:9452/;
 #EXTINF:-1,Radio Capiata Music
 https://stream.zeno.fm/vtmqzahq6tzuv
 #EXTINF:-1,Radio Capital 101.7 FM
@@ -131,6 +129,8 @@ http://rds1.radiomagic.com.py:8000/stream
 https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_PAR_ASAAC.m3u8?dist=web-radiodisney
 #EXTINF:-1,Radio Estación 40 91.1 FM
 http://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/62d81cfbbfbcee0837ba1b60
+#EXTINF:-1,Radio Estación 40 91.1 FM
+http://rds3.desdeparaguay.net/transestacion40/transestacion40/playlist.m3u8
 #EXTINF:-1,RADIO EXITOS DE AYER
 http://stream.zeno.fm/hvnh6d5uebruv
 #EXTINF:-1,Radio Expresso Minga Guazú
@@ -159,6 +159,8 @@ https://dreamsiteradiocp2.com/proxy/rmparaguay2?mp=%2Fstream
 http://dreamsiteradiocp.com:8090/stream
 #EXTINF:-1,Radio Metro
 https://radio.host.com.py/8110/stream
+#EXTINF:-1,Radio Mix 90.1 FM
+https://rds3.desdeparaguay.net/movmix/movmix.stream/playlist.m3u8
 #EXTINF:-1,Radio Montecarlo
 https://cast1.asurahosting.com/proxy/montecarlonew/stream
 #EXTINF:-1,Radio Montecarlo 100.9 FM
@@ -183,10 +185,14 @@ https://stream.zeno.fm/uwe7qg4h6a0uv
 http://rps1.radiopop.com.py:8000/stream
 #EXTINF:-1,Radio Popular 103.1 FM
 http://cast1.asurahosting.com:7128/stream
+#EXTINF:-1,Radio Sagrados Online
+http://rds3.desdeparaguay.net/movsagrados/movsagrados.stream/playlist.m3u8
 #EXTINF:-1,Radio Sonica Paraguay
 https://streamsoymedios.com/8034/stream
 #EXTINF:-1,Radio Soy
 https://streamsoymedios.com/8008/stream
+#EXTINF:-1,Radio StudioFm 92.1
+https://rds3.desdeparaguay.net/movstudio/movstudio.stream/playlist.m3u8
 #EXTINF:-1,Radio Tapiracuai 88.7 FM
 https://tigocloud.desdeparaguay.net/movtapiracuai/movtapiracuai.stream/playlist.m3u8
 #EXTINF:-1,Radio Universo 92.5 Fm
@@ -209,6 +215,8 @@ https://s3.radio.co/s45d51c072/listen
 https://stream.zeno.fm/n7o0ckhslbdvv
 #EXTINF:-1,Reggaeton Exitos de Hoy
 https://stream.zeno.fm/z6hdhgcpq18uv
+#EXTINF:-1,RNPY
+https://rnpy.media/stream/rnpy.mp3
 #EXTINF:-1,Rock&Pop Paraguay
 https://cp9.serverse.com/proxy/rockandpop/stream
 #EXTINF:-1,Romanticas Del Ayer Radio
@@ -227,5 +235,3 @@ https://c32.radioboss.fm:8139/stream
 https://stream.zeno.fm/a0z8gjrlucluv
 #EXTINF:-1,Tereré Mix Radio Online
 https://stream.zeno.fm/dvmzwjv13azvv
-#EXTINF:-1,TOP 100 Reggaeton Exitos del Momento Radio
-https://stream.zeno.fm/46umbszyuxhvv
