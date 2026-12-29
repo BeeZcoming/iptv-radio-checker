@@ -55,20 +55,6 @@ https://sonicpanel.namehost.ro/8016/stream
 http://89.39.189.53:8000/stream
 #EXTINF:-1,Aria Ambient Radio
 https://malaimare.eu/listen/aria_ambient_radio/radio.mp3
-#EXTINF:-1,Aripi Spre Cer
-https://mobile.stream.aripisprecer.ro/radio.mp3
-#EXTINF:-1,Aripi Spre Cer Instrumental
-https://instrumental.aac.aripisprecer.ro/radio.mp3;
-#EXTINF:-1,Aripi Spre Cer International
-https://international.aac.aripisprecer.ro/radio.mp3
-#EXTINF:-1,Aripi Spre Cer Popular
-https://popular.stream.aripisprecer.ro/radio.mp3
-#EXTINF:-1,Aripi Spre Cer Predici
-https://predici.aac.aripisprecer.ro/radio.mp3
-#EXTINF:-1,Aripi Spre Cer Special
-https://special.aac.aripisprecer.ro/radio.mp3;
-#EXTINF:-1,Aripi Spre Cer Worship
-https://worship.aac.aripisprecer.ro/radio.mp3;
 #EXTINF:-1,ascultă-Radio Levi
 http://audio.radioleviro.bisericilive.com/radioleviro.mp3
 #EXTINF:-1,Autobaza Radio
@@ -201,8 +187,6 @@ https://live.radioclasic.com/listen/radio_clasic_top40/live.mp3
 https://live.radioclasic.com/listen/radio_clasic_vivaldi/live.mp3
 #EXTINF:-1,Cloud Radio Romania
 https://live.cloudradio.ro:9400/stream
-#EXTINF:-1,Club Radio
-https://live.clubradio.ro/listen/clubradio/live
 #EXTINF:-1,Colț De Suflet
 https://dattavolt.com/8056/stream
 #EXTINF:-1,ControL Radio
@@ -593,8 +577,6 @@ https://stream.zeno.fm/a0yocewsxm0uv
 https://streamer.airadiohost.com/listen/air/a2
 #EXTINF:-1,Ördöngösfüzes Rádió FM -Fizeșu Gherlii
 https://stream.zeno.fm/skwcpsuh60mvv
-#EXTINF:-1,Orion FM -Fetești 91,7 FM
-https://sonic2-rbx.cloud-center.ro/8070/stream
 #EXTINF:-1,Ortodox
 https://ortodoxradio.ro:8000/stream64
 #EXTINF:-1,OXO Radio
@@ -605,6 +587,8 @@ http://live.ozone.fm:8123/listen
 https://live.ozone.fm:8443/listen
 #EXTINF:-1,Party Mix
 https://play.discomix.ro/8004/stream
+#EXTINF:-1,Party Radio NetConnect
+https://radio.yabtab.com/live/live.m3u8
 #EXTINF:-1,Pescobar Radio
 https://play.radioking.io/pescobar
 #EXTINF:-1,Pescobar Radio
@@ -909,6 +893,8 @@ https://live.radiofolclorbuzaufm.ro:8910/stream
 https://live.radiofolclormuntenia.ro:8008/stream
 #EXTINF:-1,Radio Fulger FM
 https://radio.fulgerhost.ro/listen/radio-fulger-fm/radio.mp3
+#EXTINF:-1,Radio FX Net
+http://asculta.radiofxnet.ro:8458/;
 #EXTINF:-1,Radio G.V. Media
 http://a13.asurahosting.com:7210/stream
 #EXTINF:-1,Rádió GaGa 100% Magyar
@@ -1045,8 +1031,6 @@ https://s138.radiolize.com/radio/8070/radio.mp3
 https://s31.radiolize.com/radio/8020/radio.mp3
 #EXTINF:-1,Radio Marketescu Reggae&Trip-Hop
 https://s37.radiolize.com/radio/8100/radio.mp3
-#EXTINF:-1,Radio MehedintiAzi
-https://radio.mehedintiazi.ro/radio
 #EXTINF:-1,Radio Mellomania -Cluj Napoca 96,3 FM
 https://radio.sonicpanel.ro/8036/stream
 #EXTINF:-1,Radio Mioveni
@@ -1411,14 +1395,14 @@ https://live3.radioplay.ro/mp3
 https://trance.radioplay.ro/mp3
 #EXTINF:-1,RadioReintregirea Alba Iulia
 https://live.reintregirea.ro/
+#EXTINF:-1,RadioSON
+http://89.33.243.3:8000/
 #EXTINF:-1,Radiouri Manele
 https://play.wrhradios.com/8044/stream
 #EXTINF:-1,RadiovipFM.Ro Manele
 https://radio.sonicpanel.ro/8270/stream
 #EXTINF:-1,RadioWish Transylvania
 https://s101.radiolize.com/radio/8050/radio.mp3
-#EXTINF:-1,Ragnarok AI Music
-https://mpc.myradiostream.eu/stream/ragnarokaiinternationalradio
 #EXTINF:-1,RED Radio
 https://r2.mediastreaming.ro/listen/red_link/radio.mp3
 #EXTINF:-1,Régió Rádió
@@ -1443,6 +1427,12 @@ https://stream.zeno.fm/zbo7q3o5vaotv
 https://live.rockfm.ro/ballads.rock
 #EXTINF:-1,Rock FM
 https://live.rockfm.ro/rockfm.aacp#W
+#EXTINF:-1,Rock FM - Rock Extreme
+https://dc.digi.live.kissfm.ro/rockextreme
+#EXTINF:-1,Rock FM - Rock Românesc
+https://dc.digi.live.kissfm.ro/rockro
+#EXTINF:-1,Rock FM - Rock The Underground
+https://dc.digi.live.kissfm.ro/underground
 #EXTINF:-1,Rock Fm Blues
 https://live.rockfm.ro/blues
 #EXTINF:-1,Rock Now Radio
@@ -1493,6 +1483,8 @@ https://shamanu.live/stream
 http://46.214.17.202:8000/radioac3
 #EXTINF:-1,Sighet FM -Sighetu Marmației 89.3 FM
 https://radio.zifer.ro/SighetFM
+#EXTINF:-1,Simplu Radio
+http://asculta.radiosimplu.ro:7500/stream
 #EXTINF:-1,Sinaia Radio Forever
 https://ssl.asculta.live/8006/stream
 #EXTINF:-1,Sky FM - Radio Sky Constanța 101.1 FM
@@ -1533,6 +1525,8 @@ https://web.smartradio.ro:8443/smartstreet
 https://web.smartradio.ro:8443/smartfusion
 #EXTINF:-1,Smile FM Romania -Călărași-Oltenița
 https://stream.zeno.fm/eexnxpddu0hvv
+#EXTINF:-1,Son Radio -Târgu Mureș 105.6 FM
+http://89.33.243.3:8000/;
 #EXTINF:-1,Sonic România
 https://ssl.omegahost.ro:10958/;
 #EXTINF:-1,SONIQ Festival FM
@@ -1629,8 +1623,6 @@ http://live.radiotaraf.ro:9000/
 https://radio.sonicpanel.ro/8212/stream
 #EXTINF:-1,Tecuci Radio 106.1 FM
 http://5.2.208.222:8000/stream
-#EXTINF:-1,Tequila România -Radio 100% RO Romania
-http://romaneasca.radiotequila.ro:8989/
 #EXTINF:-1,Tequila România -Radio Dance
 https://dance.radiotequila.ro/7000/stream
 #EXTINF:-1,Tequila România -Radio Hip-Hop
@@ -1655,7 +1647,3 @@ https://e20.yesstreaming.net:7410/stream
 https://streaming12.elitecomunicacion.es:8102/stream3
 #EXTINF:-1,TimiBanat -Populară
 https://streaming12.elitecomunicacion.es:8096/stream3
-#EXTINF:-1,Titu Radio
-https://asculta.radiohitfm.net/8340/stream
-#EXTINF:-1,TLIG Radio Romania
-https://stream.tligradio.org/listen/romanian/radio.mp3

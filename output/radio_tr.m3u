@@ -591,8 +591,6 @@ http://yayin.yayindakiler.com:3028/
 https://icecast.netmedya.net/lalegulfm
 #EXTINF:-1,Lig Radyo
 https://ligradyo.radyotvonline.net/ligradyo
-#EXTINF:-1,Lig Radyo
-https://turkmedya.radyotvonline.com/turkmedya/ligradyo.stream/playlist.m3u8
 #EXTINF:-1,literal
 https://playerservices.streamtheworld.com/api/livestream-redirect/LITERAL128AAC.aac
 #EXTINF:-1,lokum fm
@@ -799,8 +797,6 @@ https://stream.coraxonline.com/rdcx128.mp3
 https://stream.coraxonline.com/rdcx128.aac
 #EXTINF:-1,Radio Fury Fusion
 https://radyo.turcloud.com.tr/listen/radio_fury_fusion/radio.mp3
-#EXTINF:-1,Radio Glamorize
-https://live.radioglamorize.com/stream1
 #EXTINF:-1,Radio Hayal
 https://anadolu.liderhost.com.tr/8058/stream
 #EXTINF:-1,Radio Life Kayseri
@@ -899,6 +895,8 @@ https://radyo70.80.yayin.com.tr/
 https://radyo.yayin.com.tr:5924/
 #EXTINF:-1,RADYO 75
 https://anadolu.liderhost.com.tr/8126/stream
+#EXTINF:-1,RADYO 80
+https://radyo.yayindakiler.com:4064/
 #EXTINF:-1,RADYO 9
 https://radyo.yayin.com.tr:4010/
 #EXTINF:-1,RADYO 90
@@ -945,10 +943,6 @@ https://stream.netradyom.com/listen/radyobilkent/radio.mp3
 https://canli.radyobir.com.tr:7002/;stream/1
 #EXTINF:-1,Radyo Bi̇tli̇s Eren
 https://sslyayin.netyayin.net/1313/stream
-#EXTINF:-1,RADYO BLACK
-https://anadolu.liderhost.com.tr:10966/
-#EXTINF:-1,RADYO BLACK LOVE
-https://anadolu.liderhost.com.tr:10964/
 #EXTINF:-1,Radyo Bora
 https://live.radyo.in/9116/stream
 #EXTINF:-1,Radyo Bozcaada
@@ -957,6 +951,8 @@ https://radyobozcaada.80.yayin.com.tr/stream
 https://radyo.yayindakiler.com:8006/
 #EXTINF:-1,Radyo C
 https://yayin.radyoc.com:8090/stream.mp3
+#EXTINF:-1,Radyo Çağdaş
+https://icecast.netmedya.net/radyocagdas
 #EXTINF:-1,Radyo Can
 http://yayin2.yayindakiler.com:4174/;stream.mp3
 #EXTINF:-1,Radyo Cem 95.5 Mhz.
@@ -1386,7 +1382,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER2_SC.mp3
 #EXTINF:-1,Super Fm
 https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC
 #EXTINF:-1,Süper FM
-http://28973.live.streamtheworld.com/SUPER_FMAAC_SC
+http://29043.live.streamtheworld.com/SUPER_FMAAC_SC
 #EXTINF:-1,Süper Fm
 https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER2_SC
 #EXTINF:-1,SUPER FM 2 TURKEY
@@ -1411,5 +1407,3 @@ https://icecasttgrt.ihlasdigitalassets.com/tgrtfm
 https://ssl4.radyotvonline.com/radyohome/therockradio.stream/playlist.m3u8
 #EXTINF:-1,TİME TÜRK
 https://radyo.yayindakiler.com:4195/
-#EXTINF:-1,TİRYAKİ FM
-https://yayin.turkhosted.com:6056/mp3

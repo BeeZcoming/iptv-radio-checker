@@ -331,8 +331,6 @@ https://laradiossl.online:10567/;
 https://secure.radiorama.mx:2170/
 #EXTINF:-1, LA KEBUENA 94.9 (Durango) - 94.9 FM - XHCCAV-FM - GPM Grupo Promomedios - Durango, Durango
 https://radioweb.stream/durango.durango/xhccav.aac/icecast.audio
-#EXTINF:-1, LA KEBUENA 95.5 (Colima) - 95.5 FM - XHCMM-FM - 95.5 FM - Luna Medios - Coalcomán, Michoacán
-https://radios.lunamedios.mx:8308/;
 #EXTINF:-1, LA KEBUENA 95.5 (Potrero del Llano) - 95.5 FM - XHCCCO-FM - Grupo Radio Cañón - Potrero del Llano, Veracruz
 https://streaming.servicioswebmx.com/8208/stream
 #EXTINF:-1, LA KEBUENA 96.1 (Taxco) - 96.1 FM - XHXC-FM - Grupo Radio Cañón - Taxco, Guerrero
@@ -413,6 +411,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/BESAMEAAC.aac
 https://stream.zeno.fm/69hk1a8x5rhvv
 #EXTINF:-1, LA RANCHERA DE MONTERREY 1050 (MTY) - 1050 AM - XEG-AM - Núcleo Radio Monterrey - Monterrey, Nuevo León
 http://streamingcwsradio20.com:9410/stream
+#EXTINF:-1, LA RANCHERA DE PAQUIMÉ 540 (Nuevo Casas Grandes) - 540 AM - XETX-AM - JB Multimedia - Nuevo Casas Grandes, Chihuahua
+https://stream.zeno.fm/8db4bm3xa84tv
 #EXTINF:-1, LA RANCHERITA 105.1 (León) - 105.1 FM - XHLEO-FM - Promomedios - León, Guanajuato
 https://stream.zeno.fm/wqmax4y0ra0uv
 #EXTINF:-1, LA RANCHERITA 89.1 (Ensenada) - 89.1 FM - XHEPF-FM - Radio Cadena Enciso (RCE) - Ensenada, Baja California
@@ -453,8 +453,6 @@ https://securestreams7.autopo.st/?uri=https://radios.inpi.gob.mx:8080/xeqin
 https://stream.zeno.fm/0q28d4beczctv
 #EXTINF:-1, LA Z 107.3 (CDMX) - 107.3 FM - XEQR-FM - Grupo Radio Centro - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/XEQR_FMAAC.aac
-#EXTINF:-1, LATIDOS FM 89.7 (Chetumal) - 89.7 FM - XHLAR-FM - Luna Medios - Chetumal, Quintana Roo
-https://radios.lunamedios.mx/8002/stream
 #EXTINF:-1, LG LA GRANDE 95.5 (León) - 95.5 FM - XHELG-FM - Promomedios - León, Guanajuato
 https://stream.zeno.fm/9ty3tty0ra0uv
 #EXTINF:-1, LIKE FM 101.3 (Delicias) - 101.3 FM - XHBN-FM - GRD Multimedia - Delicias, Chihuahua
@@ -685,6 +683,8 @@ https://sg.centrocibernetico.com/audiorama-xhkj
 https://stream.zeno.fm/ub9sy68zfkhvv
 #EXTINF:-1, VIDA ROMÁNTICA 105.5 (Piedras Negras) - 105.5 FM - XHRE-FM - Radiorama Piedras Negras - Piedras Negras, Coahuila
 https://stream.zeno.fm/8e2a8v35dkhvv
+#EXTINF:-1, VIOLETA RADIO 106.1 (CDMX) - 106.1 FM - XHCDMX-FM - Alianza por el Derecho Humano de las Mujeres a Comunicar, A.C. - Ciudad de México
+https://flujos.mazorca.org/violetaradio.mp3
 #EXTINF:-1, VIVE 106.1 (Morelia) - 106.1 FM - XHSCCN-FM - RM Morelia - Morelia, Michoacán
 https://s2.mexside.net/8080/vive
 #EXTINF:-1, VIVE FM 106.3 (Tehuacán) - 106.3 FM - XHETE-FM - Cinco Radio - Tehuacán, Puebla
@@ -769,8 +769,6 @@ https://streaming.exclusive.radio/er-app/onedirection/icecast.audio
 https://streaming.exclusive.radio/er-app/onedirectionhits/icecast.audio
 #EXTINF:-1,+Exclusively Shakira
 https://streaming.exclusive.radio/er-app/shakira/icecast.audio
-#EXTINF:-1,+Extasis Digital (Poza Rica) - Online - www.extasisdigital.mx - Radiorama Poza Rica - Poza Rica, Veracruz
-https://stream.zeno.fm/u3pd78exzuhvv
 #EXTINF:-1,+Instrumental Hits Radio (MTY) - Online - www.instrumentalhitsradio.com - Grupo Digital Retroland - Monterrey, Nuevo León
 http://162.244.81.98:8130/listen
 #EXTINF:-1,+La Fogonera (Matehuala) - Online - www.radiolafogonera.com - Matehuala, San Luis Potosí
@@ -785,6 +783,8 @@ https://stream.tronica.fm:8000/radio.mp3
 https://stream.anticlub.net/listen/anticlub_fm_-_main_signal/radio.mp3
 #EXTINF:-1,+Universal Stereo Online (CDMX) - Online - www.universalstereoonline.com - Grupo Radio Centro - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/XERC_FMAAC.aac
+#EXTINF:-1,+Violeta Radio (CDMX) - Online - www.violetaradio.org - Salud Integral para la Mujer (SIPAM) - Ciudad de México
+http://flujos.mazorca.org/violetaradio.mp3
 #EXTINF:-1,+Wow (Mérida) - Online - www.cadenarasa.com - Cadena RASA - Mérida, Yucatán
 https://stream.zeno.fm/jf0uuhbqekguv
 #EXTINF:-1,100.1 Hits (Huajuapan) - 100.1 FM - XHPHUA-FM - Enza Telecom - Huajuapan de León, Oaxaca
@@ -1067,6 +1067,8 @@ https://stream.zeno.fm/reqz9p23gd0uv
 https://stream.zeno.fm/2r1xxtznq68uv
 #EXTINF:-1,90.9 Ibero (CDMX) - 90.9 FM - XHUIA-FM - Universidad Iberoamericana - Ciudad de México
 https://noasrv.caster.fm:10182/stream
+#EXTINF:-1,90.9 Tabasco Hoy Radio (Villahermosa) - 90.9 FM - XHJAP-FM - Grupo Cantón Radio - Villahermosa, Tabasco
+https://s34.myradiostream.com:16810/listen.mp3
 #EXTINF:-1,91.1 Candela (Uruapan) - 91.1 FM - XHFN-FM - Cadena RASA - Uruapan, Michoacán
 http://sp3.servidorrprivado.com:3334/stream
 #EXTINF:-1,91.3 Alfa (CDMX) - 91.3 FM - XHFAJ-FM - Grupo Radio Centro - Ciudad de México
@@ -1089,8 +1091,6 @@ https://stream.zeno.fm/0w7y1mu0ra0uv
 https://stream.promomedios.com:8002/stream
 #EXTINF:-1,92.5 Amor (Toluca) - 92.5 FM - XHRJ-FM - Grupo ACIR - Toluca, Estado de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHRJFMAAC.aac
-#EXTINF:-1,92.5 W Radio (Durango) - 92.5 FM - XHCCAU-FM - Grupo Radio Cañón - Durango, Durango
-https://streaming.servicioswebmx.com/8264/stream
 #EXTINF:-1,92.7 Conexión (Aguascalientes) - 92.7 FM - XHCPDI-FM - Radio y Televisión de Aguascalientes - Aguascalientes, Aguascalientes
 https://streamingcwsradio30.com:7008/stream
 #EXTINF:-1,92.9 FM (Xalapa) - 92.9 FM - XHJH-FM - Radio Cañón / NTR Medios de Comunicación - Xalapa, VE
@@ -1231,8 +1231,6 @@ https://stream.zeno.fm/tum8yewbwymuv
 http://www.tuasesorweb.com:8032/
 #EXTINF:-1,Activa Radio Online
 https://reynosonika.online:8020/radio.mp3
-#EXTINF:-1,Adictiva 95.5 FM
-https://radios.lunamedios.mx/8396/stream
 #EXTINF:-1,Adictivo radio - 90.3 FM
 http://s22.myradiostream.com:9504/stream
 #EXTINF:-1,Adictivo Radio (Torreón) - 90.3 FM - XHBP-FM - GPS Media - Torreón, CO / Gómez Palacio, DG
@@ -1247,6 +1245,8 @@ https://airosafm-mayeutica.radioca.st/stream
 https://stream.zeno.fm/8zdtzypwyozuv
 #EXTINF:-1,Al Fin Radio
 https://stream.zeno.fm/e97vtkkuhchvv
+#EXTINF:-1,Alabanzas Católicas - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/alabanza-catolica/d/radiobrowser.mp3
 #EXTINF:-1,Aldo Radio 
 https://stream.zeno.fm/2tywf0qdtrutv
 #EXTINF:-1,ALFA 91.3 FM: Donde todo nace
@@ -1281,8 +1281,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR21_s01AAC.
 https://cast.zuperdns.net/8002/stream/
 #EXTINF:-1,Amor es 95.1 FM Ciudad Guzmán
 https://cast.zuperdns.net/9510/stream/;stream.mp3?nochache=0.3735909454220301
-#EXTINF:-1,Amor Guadalajara - 93.1 FM - XHPI-FM - Grupo ACIR - Guadalajara, JC
-https://playerservices.streamtheworld.com/api/livestream-redirect/XHPIFMAAC.aac
 #EXTINF:-1,Amor Querétaro - 97.9 FM - XHQTO-FM - Grupo ACIR - Querétaro, QT
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHQTOAAC.aac
 #EXTINF:-1,Anai Mx - Internacional
@@ -1319,6 +1317,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR24_s01AAC.
 https://miradiost.com/listen/azulradio/radio.mp3
 #EXTINF:-1,B-B-T
 https://stream.zeno.fm/6rxz6uc0dtzuv
+#EXTINF:-1,Bachata Católica - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/bachata-catolica/d/radiobrowser.mp3
 #EXTINF:-1,Baladas del Recuerdo
 https://stream-165.zeno.fm/g7vk70rqr68uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJnN3ZrNzBycXI2OHV2IiwiaG9zdCI6InN0cmVhbS0xNjUuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IkRjREZrSkpzUmZHMGVuUGxaRzRxQUEiLCJpYXQiOjE3NTk3NjYwNzEsImV4cCI6MTc1OTc2NjEzMX0.pAurlXoSheL8O5TAQ3
 #EXTINF:-1,BAMOS Radio
@@ -1347,6 +1347,8 @@ https://radio.radiomx.com.mx/listen/bellos_recuerdos/radio.aac
 https://stream.zeno.fm/9ep9qg3za6quv
 #EXTINF:-1,bibra fm los mochis
 https://sp3.servidorrprivado.com:10828/stream
+#EXTINF:-1,BLEM FM
+https://panel-eu-2.radiocast.net/listen/blem-fm-481/radio.mp3
 #EXTINF:-1,Blues In Time
 https://stream.zeno.fm/8q9wak26s8quv
 #EXTINF:-1,BOLLOCKS Rock & Metal Radio
@@ -1361,6 +1363,8 @@ https://stream.zeno.fm/hfh9i6lnx51vv
 https://cast1.asurahosting.com/proxy/bnavista/;
 #EXTINF:-1,Cabo Mil - 96.3 FM - XHSJS-FM - San José del Cabo, Baja California
 https://streamingcwsradio30.com:7070/stream
+#EXTINF:-1,Cadena Azul (Atlacomulco) - 95.7 FM - XHATF-FM - Grupo Rotativo - Atlacomulco, Estado de México
+https://01.solumedia.com.ar:10023/stream
 #EXTINF:-1,Café Costura & Bohemia
 https://grupoentornonoticias.xyz/listen/cafe-costura-bohemia-911/stream
 #EXTINF:-1,Café Costura & Rock
@@ -1379,6 +1383,20 @@ https://stream.zeno.fm/kg0w97kc4p8uv
 https://us10a.serverse.com/proxy/72fitnmvk?mp=/stream
 #EXTINF:-1,Candela Zamora 94.1 FM
 https://stream.zeno.fm/9t73skxn8k8uv
+#EXTINF:-1,Canto Arameo Católico - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/canto-arameo/d/radiobrowser.mp3
+#EXTINF:-1,Canto Bizantino Católico - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/canto-bizantino/d/radiobrowser.mp3
+#EXTINF:-1,Canto Franciscano Católico - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/canto-franciscano/d/radiobrowser.mp3
+#EXTINF:-1,Canto Gregoriano de Monjas - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/gregoriano-monjas/d/radiobrowser.mp3
+#EXTINF:-1,Canto Gregoriano de Monjes - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/gregoriano-monjes/d/radiobrowser.mp3
+#EXTINF:-1,Canto Maronita Católico - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/canto-maronita/d/radiobrowser.mp3
+#EXTINF:-1,Canto Náhuatl Católico - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/canto-nahuatl/d/radiobrowser.mp3
 #EXTINF:-1,Capital Del Rock
 https://stream.zeno.fm/rhaz2fzug98uv
 #EXTINF:-1,Cartoonito Latinoamerica
@@ -1439,6 +1457,10 @@ https://stream.zeno.fm/sef7y7qa9yzuv
 https://usa10.fastcast4u.com/dunradio
 #EXTINF:-1,Corazón Romántico
 https://stream.zeno.fm/ih4hxocijvqvv
+#EXTINF:-1,Coro Católico - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/coro-catolico/d/radiobrowser.mp3
+#EXTINF:-1,Coro de Niños Católico - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/coro-ninos-catolico/d/radiobrowser.mp3
 #EXTINF:-1,Creo Radio (Guachochi) - 1620 AM - XECSCGU-AM - Guachochi, Chihuahua
 https://stream.zeno.fm/xeyg49wb038uv
 #EXTINF:-1,Cristiana Bíblica
@@ -1451,6 +1473,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/XHEDTFMAAC.aac
 https://d3ctxlq1ktw2nl.cloudfront.net/production/2020-8-15/107446848-48000-2-57a7742be08bd.mp3
 #EXTINF:-1,Cumbia - La Musica Que Nos Gusta
 http://stream-142.zeno.fm/9y6n2h9v2ehvv?zs=haS8YwG0TXWB3MU9AdJVjA
+#EXTINF:-1,Cumbia Católica - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/cumbia-catolica/d/radiobrowser.mp3
 #EXTINF:-1,Cumbia Sonidera Radio
 https://jm8n.net:7039/
 #EXTINF:-1,Cumbia Total (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México
@@ -1489,6 +1513,8 @@ https://stream.zeno.fm/rpueoo0qnu0tv
 http://stream.zeno.fm/1nx2aume9zquv
 #EXTINF:-1,Discos Guardados
 http://stream-151.zeno.fm/1nx2aume9zquv?zs=_wOIfEHbRUueCOW9I8aUNg
+#EXTINF:-1,Disney Junior México
+http://190.14.10.19:16000/play/a02d/index.m3u8
 #EXTINF:-1,Doctor Radio FM
 https://panel-eu-2.radiocast.net/listen/doctor-radio-fm-264/radio.mp3
 #EXTINF:-1,Downtown Tulum Radio
@@ -1775,6 +1801,8 @@ https://stream.zeno.fm/cltpbd1wwacvv
 http://jpdofunk3.com.br:8098/stream
 #EXTINF:-1,https://strcdn.klm99.com/8010/stream
 https://bajhiada.r.af.d.sendibt2.com/tr/cl/7zLg1tHobCVgQR40mbl5C18aJOam0YmDXkAid6RpMsYvs4uTJccuMcnTjBMUH_XiXNcbrHfV1BOpvmbTYnB60xN2Hrdqq-XXwKe3n1_bnY8bmudL0ONEhgZxJOB8gAmuiQz9P-kfl9IrzZ2UqrwMcAQPmbTo3IXfePbkC2Ct8BSvLhOTnImUhGGvJfhE6XHnZSFHAxtxQV-vB-uHrxwUKdRhCeCn2c8k9-IfwC_1FVPFDUSL8SX7VlgZvt74k6Gu5Tyzxq3DDORvAjtUkCUenBZsZJXZLdGHSp8eH6NWPVqoecB_
+#EXTINF:-1,Huapango Católico - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/huapango-catolico/d/radiobrowser.mp3
 #EXTINF:-1,Hueyotlipan Radio
 https://stream.zeno.fm/6ra2xds3bzzuv
 #EXTINF:-1,Ideas Radio
@@ -2239,6 +2267,8 @@ http://streamingcwsradio30.com:8264/
 https://stream.zeno.fm/u1q3a220974tv
 #EXTINF:-1,La Ranchera de Monterrey
 https://streamingcwsradio30.com/8242/stream
+#EXTINF:-1,La Ranchera de Paquimé
+https://stream.zenolive.com/6prqcguy9s5tv
 #EXTINF:-1,La Rancherita 104.9 FM
 https://stream.zeno.fm/n6gxegbyliruv
 #EXTINF:-1,La Rancherita 106.3 FM Ciudad Guzmán
@@ -2311,16 +2341,12 @@ https://streamingcwsradio30.com:7027/stream?type=http&nocache=1
 https://streamingcwsradio30.com:7032/stream
 #EXTINF:-1,Laboratorio 75FM
 https://stream.zeno.fm/0sev4nu3a0quv
-#EXTINF:-1,Laredos Classic Hits (Nuevo Laredo) - 107.3 FM - XHGTS-FM - Nuevo Laredo, Tamaulipas
-https://radiorepeater.wink.mx/xhgts
 #EXTINF:-1,Laredos Classic Hits (Nuevo Laredo) 107.3 XHGTS-FM
 http://216.251.65.78:8000/stream
 #EXTINF:-1,Laredos Classic Hits 107.3 XHGTS-FM (Nuevo Laredo)
 http://216.251.65.78:8000/
 #EXTINF:-1,Las Brasas Radio
 https://stream.zeno.fm/zsvwcafhy38uv
-#EXTINF:-1,Latidos FM - Online - www.lunamedios.com - Luna Medios - Colima, Colima
-https://rr5100.globalhost1.com/8002/stream
 #EXTINF:-1,Lazus anime radio
 https://stream.zeno.fm/e0u986nbbxhvv
 #EXTINF:-1,Legacy FM - "La Dimensión de Tus Sentidos".
@@ -2379,6 +2405,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR29_S01AAC.
 https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_MEXICO_SC
 #EXTINF:-1,Los40 Acapulco 102.3 FM
 https://streaming.servicioswebmx.com/8258/stream
+#EXTINF:-1,Los40 Ciudad de México 101.7 FM (Stream alternativo)
+https://streaming.servicioswebmx.com/8220/stream
 #EXTINF:-1,LOS40 Coatzacoalcos - 100.1 FM - XHNE-FM - Liberal del Sur - Coatzacoalcos, Veracruz
 https://streaming.servicioswebmx.com/8104/stream
 #EXTINF:-1,LOS40 Comitán - 95.7 FM - XHCTS-FM - Radio Cañón / NTR Medios de Comunicación - Comitán, Chiapas
@@ -2415,6 +2443,8 @@ https://streaming.servicioswebmx.com/8290/stream
 https://stream.freepi.io/8308/live
 #EXTINF:-1,LOS40 Uruapan - 93.7 FM - XHENI-FM - Grupo AS Comunicación - Uruapan, Michoacán
 https://stream-153.zeno.fm/he3k1e4ar8cuv
+#EXTINF:-1,LOS40 Xalapa - 104.1 FM - XHGR-FM - Xalapa, VE
+https://streaming.servicioswebmx.com/8138/stream
 #EXTINF:-1,LOS40 Zamora - 88.1 FM - XHZN-FM - Grupo Radio Zamora - Zamora, MI
 https://stream.zeno.fm/071em957am8uv
 #EXTINF:-1,LOUD! Metal Radio (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México
@@ -2447,8 +2477,6 @@ https://s5.mexside.net:8000/stream?type=http&nocache=3/;type=mp3
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHCNAFMAAC.aac
 #EXTINF:-1,Match Culiacán - 100.1 FM - XHCNA-FM - Grupo ACIR - Culiacán, SI
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHCNAFM_SC.aac
-#EXTINF:-1,Match Guadalajara - 90.3 FM - XHEMIA-FM - Grupo ACIR - Guadalajara, JC
-https://playerservices.streamtheworld.com/api/livestream-redirect/XEMIAAAC.aac
 #EXTINF:-1,Match León - 97.5 FM - XHPQ-FM - Grupo ACIR - León, GT
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHPQFMAAC.aac
 #EXTINF:-1,Matehuas Radio
@@ -2485,6 +2513,8 @@ https://stream.zeno.fm/rks5ag8p2w9uv
 https://stream.zeno.fm/ignqlnschasuv
 #EXTINF:-1,melyh radio
 https://stream.zeno.fm/e2gvuhrbvmavv
+#EXTINF:-1,Merengue Católico - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/merengue-catolico/d/radiobrowser.mp3
 #EXTINF:-1,Mexican Rarities Radio
 https://streaming.live365.com/a87032
 #EXTINF:-1,MEXICANÍSIMA (Mérida) - 98.9 FM - XHYW-FM - Grupo Radio Digital - Mérida, YU
@@ -2539,6 +2569,8 @@ https://hosting.radioenlinea.org/listen/mlo_radio/radio.mp3
 https://stream.zeno.fm/afw4fcfcreruv
 #EXTINF:-1,Mundo Vaquero Radio
 https://stream.zeno.fm/5xp7c1mm0d0uv
+#EXTINF:-1,Música Católica Instrumental - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/instrumental-catolica/d/radiobrowser.mp3
 #EXTINF:-1,MVS 102.5 (CDMX) - 102.5 FM - XHMVS-FM - MVS Radio - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHMVSFMAAC.aac
 #EXTINF:-1,MVS Noticias - 102.5 FM - XHMVS-FM - MVS Radio - Ciudad de México
@@ -2583,6 +2615,8 @@ https://sonic01.instainternet.com/8130/stream
 https://novaradio-megacaster.radioca.st/stream/1/
 #EXTINF:-1,NovaIA Radio
 https://novaiaradio.com/listen/novaiaradio/radio.mp3
+#EXTINF:-1,Nube9FM
+https://radio.nube9fm.com/listen/nube9fm/radio.mp3
 #EXTINF:-1,Núcleo FM
 https://listen.openstream.co/7485/audio
 #EXTINF:-1,Oldies Internet Radio
@@ -2725,6 +2759,8 @@ https://stream.zeno.fm/wghfypuxfq5tv
 https://stream.zenolive.com/6cgw1pbuuueuv
 #EXTINF:-1,Radio Católica
 https://stream.zenolive.com/smctf84agy5tv
+#EXTINF:-1,Radio Católica de Oración - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/soldadosenoracion/radio.mp3
 #EXTINF:-1,Radio Centro Deportes - 1030 AM - XEQR-AM - Grupo Radio Centro - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/XEQR_AMAAC.aac
 #EXTINF:-1,Radio Centro San Luis 93.9 FM
@@ -2733,6 +2769,8 @@ https://radios.blumhost.es/8132/;
 https://playerservices.streamtheworld.com/api/livestream-redirect/XEN_AMAAC_SC.aac
 #EXTINF:-1,Radio Chetumal - 860 AM - XECTL-AM - SQCS (Sistema Quintanarroense de Comunicación Social) - Chetumal, Quintana Roo
 https://sp2.servidorrprivado.com/9132/stream
+#EXTINF:-1,Radio Chiapas 93.9 FM Tuxtla Gutiérrez
+http://streamingcwsradio10.com:9340/;
 #EXTINF:-1,Radio Chureya
 https://stream.zeno.fm/0hg3ff8wsf9uv
 #EXTINF:-1,Radio Clasicos FM
@@ -2851,8 +2889,12 @@ https://stream.zeno.fm/eesyxk27u7zuv
 https://as100.globalhost1.com:8158/
 #EXTINF:-1,Radio IMER (Comitán) - 107.9 FM / 540 AM - XHEMIT-FM / XEMIT-AM - IMER - Comitán, CS
 https://s2.mexside.net/8050/stream
+#EXTINF:-1,radio indecente
+http://indecentes.duckdns.org:8000/live
 #EXTINF:-1,Radio InterDigital
 https://stream.zeno.fm/rfew2rh8ytzuv
+#EXTINF:-1,Radio Jamia
+https://panel.radiocast.net/listen/radio-jamia-218/radio.mp3
 #EXTINF:-1,Radio Jerez (Jerez) - 89.1 FM - XHXM-FM - Grupo Radiofónico ZER - Jerez, ZA
 https://cast.zuperdns.net/8016/stream/
 #EXTINF:-1,Radio Jerez (Zac) XHXM 89.1
@@ -2897,6 +2939,8 @@ http://usa19.fastcast4u.com:4840/live
 https://s2.yesstreaming.net:9088/stream?1730862902633
 #EXTINF:-1,Radio Mexicana
 https://stream.zeno.fm/qc1qwnz3gd0uv
+#EXTINF:-1,Radio Mexicana (Villahermosa) - 98.3 FM - XHLI-FM - Valanci Media Group - Villahermosa, Tabasco
+https://stream.zeno.fm/gq6g1vp3gd0uv
 #EXTINF:-1,Radio Mexicana Nuestras Noticias (Ciudad Juárez) - 1300 AM - XEP-AM - Radiorama - Ciudad Juárez, Chihuahua
 https://stream.zeno.fm/9b3xff05dkhvv
 #EXTINF:-1,Radio Mexiquense
@@ -3079,6 +3123,8 @@ https://stream.zeno.fm/hw81hb898a0uv
 https://stream.zeno.fm/hzurtmuux7zuv
 #EXTINF:-1,Recuerdos Aferrados Radio
 https://stream.zeno.fm/vdvjydw4r3buv
+#EXTINF:-1,Reggae Católico - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/reggae-catolico/d/radiobrowser.mp3
 #EXTINF:-1,Reggae en Español: Cafres, Pericos, Gondwana, Cultura y más
 https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR44_S01AAC.aac
 #EXTINF:-1,Región 88.3 FM
@@ -3087,6 +3133,8 @@ https://streamingcwsradio30.com/8078/stream
 https://streamingcwsradio30.com/8086/stream
 #EXTINF:-1,Region 91.1 FM (Capital Maxima) - XHMZI-FM - Monclova, Coahuila
 https://mdstrm.com/audio/6938af3cfdae1b250c077887/icecast.audio
+#EXTINF:-1,Reguetón Católico - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/reggaeton-catolico/d/radiobrowser.mp3
 #EXTINF:-1,Retro 103.1 FM
 https://stream.zeno.fm/4swephmc4p8uv
 #EXTINF:-1,Retro 90.5 HD
@@ -3123,6 +3171,8 @@ http://sigmaradio.stream:9000/index
 https://stream.zeno.fm/wfz2auypu98uv
 #EXTINF:-1,Romantica 102.1 FM
 https://ssl.sigmaradio.stream:9000/stream
+#EXTINF:-1,Romántica Ciudad Victoria 96.1 FM
+https://stream.zeno.fm/g1uslmxk9j4vv
 #EXTINF:-1,Romatica
 https://streaming.servicioswebmx.com/8064/stream
 #EXTINF:-1,Rondallas y Romance
@@ -3133,10 +3183,14 @@ https://live.zuperdns.net/8950/stream/;stream.mp3?nochache=0.7584312150692858
 https://streamingcwsradio30.com/8276/stream
 #EXTINF:-1,SABROSITA 590 AM: La Más Caliente
 http://playerservices.streamtheworld.com/api/livestream-redirect/XEPHAMAAC.aac
+#EXTINF:-1,Salsa Católica - Soldados en Alabanza
+https://radiosoldadosenalabanza.com/listen/salsa-catolica/d/radiobrowser.mp3
 #EXTINF:-1,Salsa Clásica
 https://stream.zeno.fm/jepsiojbklltv
 #EXTINF:-1,Salsa México
 https://a8.asurahosting.com/listen/salsamexico/radio.mp3
+#EXTINF:-1,SalvePlay - Televisión Católica
+https://salveplay.com/envivo/d/radiobrowser.m3u8
 #EXTINF:-1,Señal 90 - 90.7 FM - XHOY-FM - Grupo Unidifusión - Guadalajara, Jalisco
 https://s2.yesstreaming.net:17042/stream
 #EXTINF:-1,Sensación 95.5 (Xalapa) - 95.5 FM - XHTP-FM - Oliva Radio - Banderilla / Xalapa, VE
@@ -3273,6 +3327,8 @@ https://radio.mierp.uk/listen/sur_de_jalisco_y_colima/sur_de_jalisco_y_colima.mp
 https://stream.zeno.fm/xgb5q6s71rhvv
 #EXTINF:-1,Switch 88.9 FM Mazatlán
 https://stream.zeno.fm/bqerr3t91rhvv
+#EXTINF:-1,Tabasco Hoy Radio Villahermosa - 90.9 FM - XHJAP-FM - Grupo Cantón Radio - Villahermosa, Tabasco
+http://s34.myradiostream.com:16810/listen.mp3
 #EXTINF:-1,Tec Sounds Radio 94.9 FM
 https://mdstrm.com/audio/66884c4a98f03fecbe37a347/icecast.audio?property=onlinetingfm
 #EXTINF:-1,TejanoPower Radio
@@ -3299,7 +3355,3 @@ https://radio.themaestroradio.com/listen/maestro_mexico/radio.mp3
 https://stream.zeno.fm/fxtv107ecd0uv
 #EXTINF:-1,TikTokers Radio
 https://stream.zeno.fm/5evm188wfy8uv
-#EXTINF:-1,Titán (Villahermosa) - 106.3 FM - XHRVI-FM - PubliLu Medios - Villahermosa, Tabasco
-http://master.shoutcast.com:8000/titan-fm-106-3
-#EXTINF:-1,TLX Satellite Radio
-https://ec1.yesstreaming.net:2695/stream

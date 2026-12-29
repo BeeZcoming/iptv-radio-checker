@@ -197,8 +197,12 @@ http://www.team-data.ba:8030/stream/
 https://team-data.ba:9032//;
 #EXTINF:-1,Radio M Cafe
 https://team-data.ba:9032/play?sid=1&t=1781439858301
+#EXTINF:-1,radio m caffe
+https://team-data.ba:9032/
 #EXTINF:-1,Radio M plus
 https://team-data.ba:10000/stream
+#EXTINF:-1,Radio M Plus
+https://team-data.ba:10000/
 #EXTINF:-1,Radio Magic
 http://stream.iradio.pro:8034/radiomagic
 #EXTINF:-1,Radio Magic Milići
@@ -279,6 +283,8 @@ https://webtvstream.bhtelecom.ba/radio_valentino.m3u8
 https://otv.ovh/live_radio/orv/icecast.audio
 #EXTINF:-1,Radio Veseli Bosanac
 http://opportunity.shoutca.st:8038/
+#EXTINF:-1,Radio Visoko
+http://188.40.62.20:8080/
 #EXTINF:-1,Radio Vitez
 http://solid41.streamupsolutions.com:8073/stream
 #EXTINF:-1,Radio Vogošća
@@ -313,5 +319,3 @@ http://rvk2021.radioca.st:8206/stream
 http://31.47.0.130:88/broadwavehigh.mp3?src=1;
 #EXTINF:-1,Thrash Metal
 http://79.120.77.11:8000/thrashmetal
-#EXTINF:-1,TNT Radio Tuzla
-https://server1.tnt.ba/proxy/tnttuzla?mp=/stream1

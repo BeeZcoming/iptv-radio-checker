@@ -124,7 +124,7 @@ http://streams.80s80s.de/wave/mp3-192/streams.80s80s.de/
 #EXTINF:-1,89.0 RTL
 https://stream.89.0rtl.de/live/mp3-128/surfmusik/
 #EXTINF:-1,89.0 RTL
-http://fhhalle.streamabc.net/fhhal-rtllive-mp3-256-6495671?sABC=6o316o86%230%23815p2o5642oq6o530n6pqop2582r6rnq%23qverxgyvaxUC&aw_0_1st.playerid=direktlinkHP&amsparams=playerid:direktlinkHP;skey:1798400902
+http://fhhalle.streamabc.net/fhhal-rtllive-mp3-256-6495671?sABC=6o323op8%230%236q8s7o7o3p7411o9n0871834qs5r90so%23qverxgyvaxUC&aw_0_1st.playerid=direktlinkHP&amsparams=playerid:direktlinkHP;skey:1798454216
 #EXTINF:-1,89.0 RTL - 2000er
 http://stream.89.0rtl.de/2000er/mp3-256
 #EXTINF:-1,89.0 RTL - Chill Zone
@@ -307,6 +307,10 @@ http://directradios.net:8235/stream?type=http&nocache=419
 http://hagfm.streamakaci.com/parole-de-dieu.mp3
 #EXTINF:-1,Bassdrive
 http://ice.bassdrive.net/stream32
+#EXTINF:-1,Basstime
+https://laut.fm/basstime
+#EXTINF:-1,Bavarias Rock Ballads
+https://laut.fm/bavarias-rock-ballads
 #EXTINF:-1,bavarias-best-ballads
 http://stream.laut.fm/bavarias-best-ballads
 #EXTINF:-1,BB Radio 2000er
@@ -449,20 +453,6 @@ http://streams.bigfm.de/bigfm-rockamring-128-aac
 http://streams.bigfm.de/bigfm-rockamring-64-aac
 #EXTINF:-1,BigFM Sunset Lounge
 http://streams.bigfm.de/bigfm-sunsetlounge-64-aac
-#EXTINF:-1,BigFM Sunset Lounge
-http://streams.bigfm.de/bigfm-sunsetlounge-128-aac
-#EXTINF:-1,bigFM Urban Club Beats
-http://streams.bigfm.de/bigfm-urbanclubbeats-128-mp3
-#EXTINF:-1,bigFM Urban Club Beats
-http://streams.bigfm.de/bigfm-urbanclubbeats-128-aac
-#EXTINF:-1,bigFM Urban Club Beats
-http://streams.bigfm.de/bigfm-urbanclubbeats-64-aac
-#EXTINF:-1,bigFM US Rap
-http://streams.bigfm.de/bigfm-usrap-128-aac
-#EXTINF:-1,bigFM Worldbeats
-http://streams.bigfm.de/bigfm-worldbeats-64-aac
-#EXTINF:-1,bigFM Worldbeats
-http://streams.bigfm.de/bigfm-worldbeats-128-mp3
 #EXTINF:-1,Bizwebradio
 http://us1.streamingpulse.com:7104/stream
 #EXTINF:-1,BMRADIO.DE - 24/7 The finest in Black Music
@@ -977,6 +967,8 @@ http://streams.ilovemusic.de/iloveradio10.mp3
 http://ibizaglobalradio.streaming-pro.com:8024/listen.pls
 #EXTINF:-1,icefmrap
 http://stream.laut.fm/icefmrap
+#EXTINF:-1,icefmrap1
+https://laut.fm/icefmrap
 #EXTINF:-1,icefmrap2
 http://icefmrap.stream.laut.fm/icefmrap
 #EXTINF:-1,Idobi
@@ -1097,6 +1089,8 @@ http://stream.laut.fm/greyarea
 http://stream.laut.fm/shamanic_tunes
 #EXTINF:-1,laut.fm 007
 http://stream.laut.fm/007
+#EXTINF:-1,laut.fm Epicsounds FM
+http://stream.laut.fm/epicsoundsfm
 #EXTINF:-1,laut.fm germanyrock
 http://germanyrock.stream.laut.fm/germanyrock?t302=2018-04-25_21-00-40&uuid=b0bd3fc9-eb85-4e51-9d3d-d2b122095be8
 #EXTINF:-1,laut.fm Gta Classics
@@ -1107,8 +1101,6 @@ http://media-sov.musicradio.com/LBCUK?
 https://icecast.thisisdax.com/LBCLondonMP3
 #EXTINF:-1,Life Channel
 https://stream1.lifechannel.ch/LIFECHANNEL
-#EXTINF:-1,LISTEN.moe Jpop (Opus)
-https://listen.moe/opus
 #EXTINF:-1,LORA München
 http://live.lora924.de:8000/lora-hq.mp3
 #EXTINF:-1,LOS 40
@@ -1290,7 +1282,7 @@ http://213.251.190.165/puls90HD.mp3
 #EXTINF:-1,Q104.3
 https://stream.revma.ihrhls.com/zc1465
 #EXTINF:-1,QUB
-http://14843.live.streamtheworld.com/QUB_RADIO_SC
+http://26353.live.streamtheworld.com/QUB_RADIO_SC
 #EXTINF:-1,R.SA - Country
 http://streams.rsa-sachsen.de/country/mp3-192
 #EXTINF:-1,R.SA - Sclager
@@ -1601,6 +1593,12 @@ http://streams.regenbogen.de/rr-unplugged-64-aac
 http://streams.regenbogen.de/rr-workout-64-aac
 #EXTINF:-1,Radio Regenbogen 100.4 Karlsruhe
 http://streams.regenbogen.de/rr-karlsruhe-64-aac
+#EXTINF:-1,Radio Regenbogen 101.1 Freiburg
+http://streams.regenbogen.de/rr-freiburg-64-aac
+#EXTINF:-1,Radio Regenbogen 102.8 Mannheim
+http://streams.regenbogen.de/rr-mannheim-64-aac
+#EXTINF:-1,Radio Regenbogen in the Mix
+http://streams.regenbogen.de/rr-inthemix-128-mp3
 #EXTINF:-1,radio rociana
 http://streaming.radiorociana.com:8000/;stream.mp3
 #EXTINF:-1,Radio Rur
@@ -1795,20 +1793,60 @@ http://streams.rpr1.de/rpr-70er-128-mp3
 http://streams.rpr1.de/rpr-70er-64-aac
 #EXTINF:-1,RPR1.90er
 http://streams.rpr1.de/rpr-90er-64-aac
+#EXTINF:-1,RPR1.90er
+http://streams.rpr1.de/rpr-90er-128-mp3
+#EXTINF:-1,RPR1.Country
+http://streams.rpr1.de/rpr-country-64-aac
+#EXTINF:-1,RPR1.Country
+http://streams.rpr1.de/rpr-country-128-mp3
+#EXTINF:-1,RPR1.Deutsch-Pop
+http://streams.rpr1.de/rpr-deutschpop-128-mp3
+#EXTINF:-1,RPR1.Deutsch-Pop
+http://streams.rpr1.de/rpr-deutschpop-64-aac
+#EXTINF:-1,RPR1.Heavy Metal
+http://streams.rpr1.de/rpr-metal-64-aac
+#EXTINF:-1,RPR1.Heavy Metal
+http://streams.rpr1.de/rpr-metal-128-mp3
+#EXTINF:-1,RPR1.Kinderlieder
+http://streams.rpr1.de/rpr-kinder-128-mp3
+#EXTINF:-1,RPR1.Kinderlieder
+http://streams.rpr1.de/rpr-kinder-64-aac
+#EXTINF:-1,RPR1.Neue Deutsche Welle
+http://streams.rpr1.de/rpr-ndw-64-aac
+#EXTINF:-1,RPR1.Neue Deutsche Welle
+http://streams.rpr1.de/rpr-ndw-128-mp3
+#EXTINF:-1,RPR1.Old School Hip-Hop
+http://streams.rpr1.de/rpr-hiphop-128-mp3
+#EXTINF:-1,RPR1.Old School Hip-Hop
+http://streams.rpr1.de/rpr-hiphop-64-aac
+#EXTINF:-1,RPR1.Oldies
+http://streams.rpr1.de/rpr-oldies-128-mp3
+#EXTINF:-1,RPR1.Oldies
+http://streams.rpr1.de/rpr-oldies-64-aac
+#EXTINF:-1,RPR1.Pappnasen-Playlist
+http://streams.rpr1.de/rpr-pappnasen-64-aac
+#EXTINF:-1,RPR1.Pappnasen-Playlist
+http://streams.rpr1.de/rpr-pappnasen-128-mp3
+#EXTINF:-1,RPR1.Schlagerhits
+http://streams.rpr1.de/rpr-schlagerhits-64-aac
+#EXTINF:-1,RPR1.Schlagerhits
+http://streams.rpr1.de/rpr-schlagerhits-128-mp3
+#EXTINF:-1,RPR1.Sommerhits
+http://streams.rpr1.de/rpr-summerfeeling-128-mp3
+#EXTINF:-1,RPR1.Sommerhits
+http://streams.rpr1.de/rpr-summerfeeling-64-aac
+#EXTINF:-1,RPR1.Tanzbar
+http://streams.rpr1.de/rpr-tanzbar-128-mp3
+#EXTINF:-1,RPR1.Tanzbar
+http://streams.rpr1.de/rpr-tanzbar-64-aac
+#EXTINF:-1,RPR1.Weihnachtslieder
+http://streams.rpr1.de/rpr-weihnachten-128-mp3
+#EXTINF:-1,RPR1.Weihnachtslieder
+http://streams.rpr1.de/rpr-weihnachten-64-aac
 #EXTINF:-1,rpsfm2
 https://www.radioking.com/play/rpsfm
-#EXTINF:-1,RSH Live
-http://streams.rsh.de/rsh-live/mp3-128/streams.rsh.de
-#EXTINF:-1,RTL -  Deutschlands Hit-Radio
-https://stream.rtlradio.de/rtl-de-national/mp3-128/surfmusikDE/
-#EXTINF:-1,RTL - Deutschlands Hit-Radio
-http://stream.rtlradio.de/rtl-de-national/mp3-192
-#EXTINF:-1,RTL - Deutschlands Hit-Radio
-http://stream.rtlradio.de/rtl-de-national/aac-64
-#EXTINF:-1,RTL - Deutschlands Hit-Radio / Regional
-http://stream.rtlradio.de/rtl-de-ukw/aac-64
-#EXTINF:-1,RTL - Deutschlands Hit-Radio / Regional
-http://stream.rtlradio.de/rtl-de-ukw/mp3-192
+#EXTINF:-1,RSA-Sachsen
+http://streams.rsa-sachsen.de/rsa-live/mp3-192/mediaplayerrsa
 #EXTINF:-1,RTL Radio Lëtzebuerg
 http://sc-rtllive.newmedia.lu/;stream.nvs
 #EXTINF:-1,RTS La Première
@@ -1868,7 +1906,7 @@ http://sine-music.stream.laut.fm/sine-music
 #EXTINF:-1,Skaianet Radio
 http://stream.skaia.net/radio.mp3
 #EXTINF:-1,Sky Radio
-http://28993.live.streamtheworld.com/SKYRADIO_SC
+http://25533.live.streamtheworld.com/SKYRADIO_SC
 #EXTINF:-1,SLAM! HARDSTYLE
 http://streaming.slam.nl/web11_mp3
 #EXTINF:-1,Slayradio

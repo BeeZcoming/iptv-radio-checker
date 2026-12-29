@@ -1,62 +1,62 @@
 # 流媒体源检测报告
 
-生成时间: 2026-12-28 09:30:59 UTC
-耗时: 33.2 分钟
+生成时间: 2026-12-29 09:26:00 UTC
+耗时: 31.3 分钟
 
 ## 摘要
-- 电视源总数: **11106**
-- 电视有效源 (含 CORS): **719**
-- 电视因 CORS 被拦截: 84
+- 电视源总数: **11134**
+- 电视有效源 (含 CORS): **746**
+- 电视因 CORS 被拦截: 92
 - 电台总数: **60000**
-- 电台有效源: **58538**
+- 电台有效源: **58505**
 
 ## 电视按分类统计 (Top 20)
 | 分类 | 数量 | 文件 |
 | :--- | ---: | :--- |
-| General | 189 | `tv_general.m3u` |
-| Music | 61 | `tv_music.m3u` |
-| Undefined | 59 | `tv_undefined.m3u` |
-| News | 59 | `tv_news.m3u` |
-| Entertainment | 46 | `tv_entertainment.m3u` |
-| Religious | 37 | `tv_religious.m3u` |
-| Movies | 36 | `tv_movies.m3u` |
-| Sports | 33 | `tv_sports.m3u` |
+| General | 194 | `tv_general.m3u` |
+| News | 61 | `tv_news.m3u` |
+| Music | 60 | `tv_music.m3u` |
+| Undefined | 57 | `tv_undefined.m3u` |
+| Entertainment | 48 | `tv_entertainment.m3u` |
+| Movies | 41 | `tv_movies.m3u` |
+| Sports | 40 | `tv_sports.m3u` |
+| Religious | 39 | `tv_religious.m3u` |
 | Series | 28 | `tv_series.m3u` |
 | Kids | 22 | `tv_kids.m3u` |
-| Documentary | 18 | `tv_documentary.m3u` |
-| Animation;Kids | 13 | `tv_animation_kids.m3u` |
+| Documentary | 19 | `tv_documentary.m3u` |
+| Animation;Kids | 15 | `tv_animation_kids.m3u` |
 | Animation | 12 | `tv_animation.m3u` |
 | Business | 11 | `tv_business.m3u` |
-| Lifestyle | 9 | `tv_lifestyle.m3u` |
+| Lifestyle | 10 | `tv_lifestyle.m3u` |
 | Education | 9 | `tv_education.m3u` |
-| Culture | 7 | `tv_culture.m3u` |
 | General;Public | 7 | `tv_general_public.m3u` |
+| Culture | 6 | `tv_culture.m3u` |
 | Outdoor | 6 | `tv_outdoor.m3u` |
-| Shop | 5 | `tv_shop.m3u` |
+| Comedy | 5 | `tv_comedy.m3u` |
 
 ## 电台按分类统计 (Top 20)
 | 分类 | 数量 | 文件 |
 | :--- | ---: | :--- |
-| US | 9609 | `radio_us.m3u` |
-| DE | 6254 | `radio_de.m3u` |
-| FR | 2977 | `radio_fr.m3u` |
-| BR | 2509 | `radio_br.m3u` |
-| GB | 2481 | `radio_gb.m3u` |
-| ES | 1706 | `radio_es.m3u` |
-| IT | 1693 | `radio_it.m3u` |
-| MX | 1652 | `radio_mx.m3u` |
-| CA | 1575 | `radio_ca.m3u` |
-| AU | 1542 | `radio_au.m3u` |
+| US | 9602 | `radio_us.m3u` |
+| DE | 6324 | `radio_de.m3u` |
+| FR | 2976 | `radio_fr.m3u` |
+| BR | 2505 | `radio_br.m3u` |
+| GB | 2476 | `radio_gb.m3u` |
+| ES | 1707 | `radio_es.m3u` |
+| IT | 1695 | `radio_it.m3u` |
+| MX | 1678 | `radio_mx.m3u` |
+| AU | 1579 | `radio_au.m3u` |
+| CA | 1568 | `radio_ca.m3u` |
 | GR | 1518 | `radio_gr.m3u` |
-| RU | 1404 | `radio_ru.m3u` |
-| CO | 1233 | `radio_co.m3u` |
-| NL | 1213 | `radio_nl.m3u` |
-| AR | 1140 | `radio_ar.m3u` |
-| General | 972 | `radio_general.m3u` |
-| IN | 941 | `radio_in.m3u` |
+| RU | 1402 | `radio_ru.m3u` |
+| CO | 1227 | `radio_co.m3u` |
+| NL | 1212 | `radio_nl.m3u` |
+| AR | 1138 | `radio_ar.m3u` |
+| General | 991 | `radio_general.m3u` |
+| IN | 938 | `radio_in.m3u` |
 | PL | 937 | `radio_pl.m3u` |
-| RO | 830 | `radio_ro.m3u` |
-| TR | 707 | `radio_tr.m3u` |
+| RO | 824 | `radio_ro.m3u` |
+| TR | 704 | `radio_tr.m3u` |
 
 ## 电视源详细结果 (前 50 条)
 | 频道 | 状态 | 原因 | UA |
