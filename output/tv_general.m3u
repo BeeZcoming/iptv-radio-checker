@@ -33,8 +33,6 @@ http://38.250.174.39:8199/play/a017/index.m3u8
 http://138.59.177.78:9999/play/a08q/index.m3u8
 #EXTINF:-1,Antofagasta TV (1080p)
 https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
-#EXTINF:-1,Ardeal TV (1080p)
-https://kick.n4ri.xyz/ardealtv/index.m3u8
 #EXTINF:-1,Asi es mi Pueblo TV (720p)
 http://190.181.61.93:8000/play/a00g/index.m3u8
 #EXTINF:-1,AT5 (1080p)
@@ -73,6 +71,8 @@ http://45.186.106.207:8000/play/a09t/index.m3u8
 http://45.5.118.152:8000/play/a03i/index.m3u8
 #EXTINF:-1,Canal 7 (720p)
 http://181.119.177.253:8000/play/a03n/index.m3u8
+#EXTINF:-1,Canal 7 TeleValencia (576p)
+https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8
 #EXTINF:-1,Canal 8 (Costa Rica) (720p) [Not 24/7]
 https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
 #EXTINF:-1,Canal 8 Sincelejo (720p)
@@ -111,8 +111,6 @@ https://amg00312-amg00312c49-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playli
 https://fuel-streaming-prod01.fuelmedia.io/v1/sem/e48409e7-672d-42f2-b5e0-ebb6744b0425.m3u8
 #EXTINF:-1,CBS KZTV (720p)
 https://content.uplynk.com/channel/d1f868588ae5476dadaeff450170a183.m3u8
-#EXTINF:-1,CBS WANF (1080p) [Geo-blocked]
-https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8
 #EXTINF:-1,CBS WDBJ (1080p) [Geo-blocked]
 https://amg00312-amg00312c40-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c40-amgplt0022/playlist.m3u8
 #EXTINF:-1,CBS WFSB (1080p) [Geo-blocked]
@@ -135,10 +133,12 @@ https://unlimited1-cl-isp.dps.live/coopetv/coopetv.smil/playlist.m3u8
 http://190.181.61.93:8000/play/a005/index.m3u8
 #EXTINF:-1,Cubavision Internacional (1080p)
 http://90.183.52.46:4000/play/a04a/index.m3u8
+#EXTINF:-1,Decima TV (720p)
+https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8
 #EXTINF:-1,Distrito TV (1080p)
 https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
-#EXTINF:-1,Ecos Canal 57 (1080p)
-https://live.obitv.com.do/canal57.m3u8
+#EXTINF:-1,Durangaldeko Telebista (576p)
+https://nlb2-live.emitstream.com/hls/5f9asjsehd7gmyxsdpzu/master.m3u8
 #EXTINF:-1,Ecuavisa Guayaquil (1080p) [Not 24/7]
 https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
 #EXTINF:-1,En Vivo TV (1080p)
@@ -203,8 +203,6 @@ http://200.115.120.1:8000/play/ca128/index.m3u8
 http://181.78.211.244:8000/play/a0a2/index.m3u8
 #EXTINF:-1,Global TV (Peru) (1080p)
 http://38.250.174.39:8199/play/a03z/index.m3u8
-#EXTINF:-1,Gorj TV (720p)
-https://kick.n4ri.xyz/gorjtvlive247/index.m3u8
 #EXTINF:-1,Guada TV (720p) [Not 24/7]
 https://cloud.streamingconnect.tv/hls/guadatv/guadatv.m3u8
 #EXTINF:-1,HLKJ-DTV
@@ -297,16 +295,10 @@ http://181.78.14.26:4000/play/a07m/index.m3u8
 http://190.181.61.93:8000/play/a003/index.m3u8
 #EXTINF:-1,RNE para todos (720p)
 https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8
-#EXTINF:-1,Roman TV (720p)
-https://twitch.n4ri.xyz/romantv__/index.m3u8
-#EXTINF:-1,Salajeanul INFO (720p)
-https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8
 #EXTINF:-1,STV (Belarus) HD (720p)
 https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8
 #EXTINF:-1,SUR TV Itapua
 http://45.170.130.224:8000/play/a036/index.m3u8?hls
-#EXTINF:-1,Suram TV (720p)
-https://us.streaminghd.cl/suramtv/index.m3u8
 #EXTINF:-1,T18 (1080p)
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8
 #EXTINF:-1,Teleangol (720p)

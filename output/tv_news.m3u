@@ -81,10 +81,6 @@ http://31.131.141.195:8000/play/a006/index.m3u8
 https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8
 #EXTINF:-1,Reuters TV (1080p)
 https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8
-#EXTINF:-1,RNN (720p) [Not 24/7]
-https://live.obitv.com.do/canal27.m3u8
-#EXTINF:-1,RNN DOS (1080p)
-https://live.obitv.com.do/canal67.m3u8
 #EXTINF:-1,RPP TV (1080p)
 http://38.250.174.39:8199/play/a03y/index.m3u8
 #EXTINF:-1,Salem News Channel (1080p)
@@ -109,6 +105,8 @@ https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8
 https://redirector.dps.live/hls/turno/playlist.m3u8
 #EXTINF:-1,UN Web TV (540p)
 https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
+#EXTINF:-1,UNE TV (1080p)
+http://45.166.93.156:9999/play/a0jo/index.m3u8
 #EXTINF:-1,USA TODAY (1080p)
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoinc-usatodaynews-plex/playlist.m3u8
 #EXTINF:-1,VoA TV (1080p)

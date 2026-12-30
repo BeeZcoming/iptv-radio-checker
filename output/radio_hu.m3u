@@ -9,6 +9,8 @@ https://radio.adventnet.hu:8443/stream
 http://aktivradio.hu:8000/aktiv.mp3
 #EXTINF:-1,All-Star Radio 70's
 https://a2.asurahosting.com:7620/radio.mp3
+#EXTINF:-1,All-Star Radio 80's
+https://a3.asurahosting.com/listen/all-star_radio_80s_disco/radio.mp3
 #EXTINF:-1,AnikoFmClub
 https://radio.bekescomputer.hu/anikoradioja
 #EXTINF:-1,Argentine Tango Radio
@@ -23,14 +25,6 @@ http://balatonica.hu:8000/stream_high
 http://mr-stream.mediaconnect.hu/4742/mr3hq.mp3
 #EXTINF:-1,Base FM
 https://icast.connectmedia.hu/5401/live.mp3
-#EXTINF:-1,BDPST ROCK
-https://bdpstrock.hu/live_HiFi.mp3
-#EXTINF:-1,BDPST ROCK -  192 kbit/s
-https://bdpstrock.hu/live.mp3
-#EXTINF:-1,BDPST ROCK -  320 kbit/s
-https://bdpstrock.hu/live_320.mp3
-#EXTINF:-1,BDPST ROCK -  96 kbit/s;
-https://bdpstrock.hu/live_128.mp3
 #EXTINF:-1,BDPST ROCK Rádió (Hi-Fi / Lossless / FLAC)
 http://s2.audiostream.hu:8091/bdpstrock_FLAC
 #EXTINF:-1,Best FM - Budapest
@@ -164,8 +158,6 @@ http://s9.myradiostream.com:35944/stream
 #EXTINF:-1,Dankó Rádió
 http://mr-stream.mediaconnect.hu/4747/mr7.aac
 #EXTINF:-1,Danubius
-https://danubiusradio.hu/live.mp3
-#EXTINF:-1,Danubius
 https://stream.danubiusradio.hu/danubius_320k
 #EXTINF:-1,Danubius
 https://stream.danubiusradio.hu/danubius_128k
@@ -253,10 +245,6 @@ https://stream.frekvenci.com/romance
 https://stream.frekvenci.com/space
 #EXTINF:-1,Friss FM 93.4
 http://stream.frissfm.hu:10050/;
-#EXTINF:-1,Groove Cafe (192kbps)
-https://www.radiogroove.hu/cafe.mp3
-#EXTINF:-1,Groove City
-https://www.radiogroove.hu/city.mp3/
 #EXTINF:-1,H�r FM
 https://stream.rcs.revma.com/ar1n48k8b2uvv
 #EXTINF:-1,Halas
@@ -271,8 +259,6 @@ https://n17-eu.rcs.revma.com/g39qb3n8b2uvv?rj-ttl=5&rj-tok=AAABnyvvjQIApncyNC72K
 https://n23-eu.rcs.revma.com/3zbwnap8b2uvv
 #EXTINF:-1,Hit Rádió
 https://streamer.radio.co/s47952d7c4/listen
-#EXTINF:-1,Hobby Rádió
-http://www.hobbyradio.hu:8000/hobbyradio.mp3
 #EXTINF:-1,Hujujuj
 http://radionova.hujujuj.com:8000/main
 #EXTINF:-1,I Love Pécs Rádió
@@ -305,8 +291,6 @@ https://hu-stream03.klubradio.hu:8443/bpstream
 https://stream.zebradio.hu:8443/zebradio
 #EXTINF:-1,Klubrádió 95,3
 https://a7.asurahosting.com:8160/radio.mp3
-#EXTINF:-1,KoronaFM100
-https://www.koronafm100.hu/live.mp3
 #EXTINF:-1,Kossuth
 https://icast.connectmedia.hu/4736/mr1.mp3
 #EXTINF:-1,Kossuth Radio
@@ -503,8 +487,6 @@ http://icast.connectmedia.hu/5201/live.mp3
 https://icast.connectmedia.hu/5039/live.mp3
 #EXTINF:-1,Rádió 1 Debrecen
 http://91.82.85.44:8080/debrecenradiofm95
-#EXTINF:-1,Rádió 1 Eger
-https://www.radio1eger.hu/radio1eger.mp3
 #EXTINF:-1,Rádió 1 Gong
 https://icast.connectmedia.hu/5241/live.mp3
 #EXTINF:-1,Rádió 1 Miskolc
@@ -623,10 +605,6 @@ https://icast.connectmedia.hu/5001/live.mp3
 https://icast.connectmedia.hu/5301/live.mp3/
 #EXTINF:-1,Rock Paradicsom
 http://stream1.virtualisan.net:6590/live.mp3
-#EXTINF:-1,Rocker Rádió
-http://rockerradio.online/live.mp3
-#EXTINF:-1,Rocker Rádió
-https://rockerradio.online/live.mp3
 #EXTINF:-1,RockNet Rádió
 https://stream.zeno.fm/0ucrqn442rhvv
 #EXTINF:-1,RockRadio32
@@ -701,13 +679,3 @@ http://live.taskaradio.com:7070/;stream.nsv#.mp3
 http://79.139.60.24:8000/telstar
 #EXTINF:-1,Tempomax Rádió
 http://94.23.169.250:2060/live.mp3
-#EXTINF:-1,Tilos Radio
-https://stream.tilos.hu/tilos_128.mp3
-#EXTINF:-1,Tilos Rádió
-http://stream.tilos.hu/tilos
-#EXTINF:-1,Tilos Rádió 32 kbit/sec
-http://stream.tilos.hu/tilos_32.mp3
-#EXTINF:-1,Tilos Rádió FM 90.3
-http://stream.tilos.hu:8000/tilos
-#EXTINF:-1,Tilos Rádió FM 90.3
-http://stream.tilos.hu/tilos_128.mp3

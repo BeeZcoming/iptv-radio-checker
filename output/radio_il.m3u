@@ -35,6 +35,10 @@ https://icecast.live/proxy/livegreece/livegreece_aac
 https://icy.cloudrad.io/1975a353
 #EXTINF:-1,DizGraf Radio
 https://radio.dizgraf.com/listen/dizgraf_radio/radio.mp3
+#EXTINF:-1,Eco 99fm 
+https://eco01.livecdn.biz/ecolive/99fm_aac/icecast.audio?hash=1559501510715.m4a
+#EXTINF:-1,ECO99FM
+https://eco-live.mediacast.co.il/99fm_aac
 #EXTINF:-1,ELI NISMAN
 http://listen6.myradio24.com:9000/25715
 #EXTINF:-1,Eli Nisman Radio
@@ -183,8 +187,6 @@ https://cast.radionahariya.com:8443/main.mp3
 https://cdna.streamgates.net/RadioNas/Live-Audio/icecast.audio
 #EXTINF:-1,Radio Neto
 https://live.ecast.co.il/stream/radioneto1
-#EXTINF:-1,Radio Orenu
-https://myradio24.org/orenu
 #EXTINF:-1,Radio Qualita
 https://www.radioking.com/play/radio-qualita
 #EXTINF:-1,Radio Sahar
@@ -285,11 +287,5 @@ https://cdna.streamgates.net/radios-audio/Nostalgia_963fm/icecast.audio
 https://play.radioking.io/rak-musica/670240
 #EXTINF:-1,Reichmann AudioVersity
 https://1062onair.runi.ac.il/idc123.mp3
-#EXTINF:-1,Star 33 Radiostation
-https://online.star33radio.com:1115/stream
 #EXTINF:-1,Tandem Radio Israël
 https://studio21.radiolize.com/radio/8190/radio.mp3
-#EXTINF:-1,TIMBR RADIO 24/7
-https://radio.betteradio.live/listen/better_radio/live
-#EXTINF:-1,TIMBR RADIO 24/7
-https://stream.timbr.music/live
