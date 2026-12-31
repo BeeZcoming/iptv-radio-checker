@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1,90beat
+https://stream.fancymg.com/listen/90beat/live.mp3
 #EXTINF:-1,Active 107.4
 https://securestreams3.autopo.st:1417/active
 #EXTINF:-1,ANT1 Cyprus
@@ -11,6 +13,8 @@ http://radio.dialogos.com.cy:8000/stream
 https://cyprus.radioantennaweb.com/Larnaca
 #EXTINF:-1,BFBS Cyprus
 https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs8.aac
+#EXTINF:-1,BFBS Cyprus
+https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs8.mp3
 #EXTINF:-1,BitrRcord
 https://c10.radioboss.fm:18095/stream
 #EXTINF:-1,Butterfly Radio Cyprus
@@ -21,6 +25,10 @@ https://stream.zeno.fm/qq324f8k3uhvv
 https://radyo1.radyo-dinle.tc/8256/stream
 #EXTINF:-1,Capital Turk
 https://radyo1.radyo-dinle.tc/8210/stream
+#EXTINF:-1,Chill FM
+https://stream.fancymg.com/listen/chill/radio.mp3
+#EXTINF:-1,Club FM
+https://stream.fancymg.com/listen/club_fm/radio.mp3
 #EXTINF:-1,Cool Radio 91.6 
 http://live3.istoikona.net/proxy/cooleradio/stream
 #EXTINF:-1,CYBC 1
@@ -35,14 +43,20 @@ https://live.enerjiplay.com/stream/dancefm
 http://r1.cloudskep.com/radio/diesi/icecast.audio
 #EXTINF:-1,Enerji
 https://live.enerjiplay.com/stream/enerji
+#EXTINF:-1,Fancy Euro
+https://stream.fancymg.com/listen/euro/radio.mp3
+#EXTINF:-1,Fancy Lounge
+https://stream.fancymg.com/listen/lounge/radio.mp3
+#EXTINF:-1,Fancy Radio
+https://stream.fancymg.com/listen/fancy_radio/radio.mp3
 #EXTINF:-1,FEELGOOD.FM
 https://radio.feelgood.fm/mp3
-#EXTINF:-1,Greek Laika Nonstop Radio
-https://radio.greeklaika.com/listen/greek_laika_nonstop_radio/radio.mp3
 #EXTINF:-1,Guaba Radio
 https://eco.onestreaming.com/proxy/guaba/stream
 #EXTINF:-1,Habibi FM
 https://stream.zeno.fm/3mpx1mjmusctv
+#EXTINF:-1,Habits Radio
+https://live.vblcast.com/proxy/habitsradio/stream
 #EXTINF:-1,Jujube Radio Chinese Classics
 https://jujuberadio.com/chinese
 #EXTINF:-1,Jujube Radio Classic Rock
@@ -65,6 +79,8 @@ http://live.kanali7.com:4010/;
 https://securestreams3.autopo.st:1417/89FM
 #EXTINF:-1,Kiss fm Cyprus 89.0
 http://r1.phileradio.com:8193/89FM
+#EXTINF:-1,Kıbrıs FM
+https://play.kibrisfm.com/stream
 #EXTINF:-1,Kıbrıs Sim Radyo
 http://88.255.211.12:8000/stream.mp3
 #EXTINF:-1,Klik FM - Paphos
@@ -85,8 +101,12 @@ https://link.radiojar.com/c27wx6pdh8vtv
 https://stream.radiojar.com/mg7kftnzka3vv
 #EXTINF:-1,NRG Türkçe Rap
 https://live.nrgplay.com/stream/turkcerap
+#EXTINF:-1,OLA 97.0 FM
+https://live3.istoikona.net/proxy/ola97/stream
 #EXTINF:-1,Old Town Radio
 https://stream.radiojar.com/3emwf2xgam8uv
+#EXTINF:-1,PãpaRadio
+https://stream.radiojar.com/y3tgenqvtrcwv
 #EXTINF:-1,PIK Sat TV
 http://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
 #EXTINF:-1,Play FM
@@ -95,6 +115,12 @@ https://radyo.playfm.com.tr/listen/playfm/playfm.mp3
 https://cdn.istoikona.com/politis/live/icecast.audio
 #EXTINF:-1,Proto Live
 http://r1.cloudskep.com/cybcr/cybc1/icecast.audio
+#EXTINF:-1,Radio Cosmos FM 95.2
+https://sonic.streamhost.gr/8018/stream
+#EXTINF:-1,Radio Monte Carlo Cyprus
+https://live.vblcast.com/proxy/montecarlo/stream
+#EXTINF:-1,Radio Pafos
+https://stream.radiojar.com/qyhsg46zcccwv
 #EXTINF:-1,Radio ReyMod
 https://server.streamcasthd.com:7092/;
 #EXTINF:-1,Radio RockLineWorld
@@ -109,21 +135,3 @@ https://live3.istoikona.net/proxy/radiotoa/stream
 https://radioturbo21.com/radio/stream
 #EXTINF:-1,Radio Δίεση 101.1 FM
 https://r1.cloudskep.com/radio/diesi/icecast.audio
-#EXTINF:-1,RadioSama
-https://radio.radiosama.org/sama_64
-#EXTINF:-1,Radyo Sim
-https://live.enerjiplay.com/stream/radyosim
-#EXTINF:-1,Rock FM Cyprus
-https://live3.istoikona.net/proxy/rockfm/stream
-#EXTINF:-1,Rock FM Cyprus
-http://live3.istoikona.net:8278/;
-#EXTINF:-1,Sport FM Cyprus
-http://sportfm-cyprus.live24.gr/sportfm-cyprus
-#EXTINF:-1,Studio64 Ραδιόφωνο
-https://c16.radioboss.fm:8459/stream
-#EXTINF:-1,SUPER FM 104.8
-http://eco.onestreaming.com:8175/
-#EXTINF:-1,Super Sport FM
-https://r1.cloudskep.com/radio3/supersportfm/icecast.audio
-#EXTINF:-1,Tetarto Live
-http://r1.cloudskep.com/cybcr/cybc4/icecast.audio

@@ -1,10 +1,18 @@
 #EXTM3U
+#EXTINF:-1,=KECO=70s ROCK 
+http://jfm1.hostingradio.ru:14536/rock70.mp3
 #EXTINF:-1,=KECO=ROCK BALLADS
 http://online.radioroks.ua/RadioROKS_Ballads_HD
 #EXTINF:-1,103
 http://radiostream.neotel.mk/kanal103
 #EXTINF:-1,Antenna 5
+https://antenna5stream.neotel.mk/live64
+#EXTINF:-1,Antenna 5
 https://fms.off.net.mk:8000/antenna5.stream
+#EXTINF:-1,Bikers Garage Radio
+https://radio.gonet.mk/live
+#EXTINF:-1,Bravo Radio
+https://stream.bravoradio.mk/bravo.mp3
 #EXTINF:-1,Bum Kumanovo
 http://iandonov.radioca.st/;stream/1
 #EXTINF:-1,City Radio 94.7 FM
@@ -13,12 +21,22 @@ https://fms.off.net.mk:8000/city.stream
 http://176.9.117.123:9996/;
 #EXTINF:-1,Club Radio - Skopje, Macedonia
 https://stream.clubradio.mk/club.mp3
+#EXTINF:-1,Diamond Radio
+https://cast6.asurahosting.com/proxy/nikola/stream
+#EXTINF:-1,Ekspres Radio 101.1 FM
+https://fms.off.net.mk:8000/express.stream
+#EXTINF:-1,Gradski Media Service
+https://solid48.streamupsolutions.com/proxy/lnymxkhg/stream
 #EXTINF:-1,Hits Sky Radio 102.5 FM Macedonia (MP3 128 kbps)
 https://s1.skyradio.com.mk/hits.mp3
+#EXTINF:-1,Impuls Folk Radio
+https://media.radioexs.com/stream/impulsfolkradio
 #EXTINF:-1,Jazz FM
 https://radio.jazzfm.mk/listen/jazzfm/live
 #EXTINF:-1,Jon Radio
 https://fms.off.net.mk:8000/jon.stream
+#EXTINF:-1,Kiss FM Radio
+https://kissfmradionet.radioca.st/;
 #EXTINF:-1,Lider FM 107,4
 https://liderfm.ipradio.mk/
 #EXTINF:-1,Life Radio
@@ -31,12 +49,32 @@ http://liferadio.ddns.net:8000/;
 https://vod-c57.interspace.com/channel_abr/47/playlist.m3u8
 #EXTINF:-1,Makedonsko Radio 2
 https://vod-c57.interspace.com/channel_abr/48/playlist.m3u8
+#EXTINF:-1,Makedonsko Radio 3
+https://vod-c57.interspace.com/channel_abr/49/playlist.m3u8
+#EXTINF:-1,Merak Radio Bitola
+https://a13.asurahosting.com/listen/merak_radio/radio.aac
 #EXTINF:-1,Metropolis Radio Network
 https://eu4.fastcast4u.com/proxy/metradio?mp=/1
+#EXTINF:-1,Moe Radio Skopje
+https://cast3.my-control-panel.com/proxy/moeradio/stream
+#EXTINF:-1,MRT - MR2
+http://135.181.114.106/8002/stream
+#EXTINF:-1,Nadir Radio
+https://hq3.yesstreaming.net:7475/stream
+#EXTINF:-1,Ohrid24
+https://stream.iradio.pro/proxy/ohrid24?mp=/stream
 #EXTINF:-1,Play Radio
 https://live.playfm.mk:8046/live
+#EXTINF:-1,Pulse Radio
+https://player.pulseradio.mk/live
+#EXTINF:-1,Radio 105 Bombarder
+https://radio105bombarder.com:21010/
 #EXTINF:-1,Radio 106
 https://fms.off.net.mk:8000/radio106.stream
+#EXTINF:-1,Radio 5FM
+https://5fm.mk:8000/stream/1/?type=http/;?d=
+#EXTINF:-1,Radio Aleksandar Makedonski
+https://s2.free-shoutcast.com/stream/18138;
 #EXTINF:-1,Radio Bravo Smooth Jazz Mix Radio
 http://server.webnetradio.net:5490/stream?
 #EXTINF:-1,Radio Bubamara 105.2 Skopje, Macedonia
@@ -45,8 +83,18 @@ https://stream.bubamara.com.mk/live
 https://radiofortuna.ipradio.mk/;*.mp3
 #EXTINF:-1,Radio Fortuna 96.8 Skopje, Macedonia
 https://radiofortuna.ipradio.mk/;*.mp3%22
+#EXTINF:-1,Radio Galaxy FM 102.2
+https://stream.uhost.mk:8004/;stream.mp3
+#EXTINF:-1,Radio Gostivarski Biser
+https://hq3.yesstreaming.net:7460/stream
+#EXTINF:-1,Radio Holidej
+https://str.mkdstream.com/stream/holidej
+#EXTINF:-1,Radio Jehona
+http://s26.myradiostream.com:10030/;
 #EXTINF:-1,Radio Kanal 77 Skopje, Macedonia
 https://radiocnd.mms.mk/proxy/offnet/stream
+#EXTINF:-1,Radio Kavadarci
+https://stream.zeno.fm/a5ffd4skgg0uv
 #EXTINF:-1,Radio Maria Macedonia
 http://dreamsiteradiocp.com:8118/stream
 #EXTINF:-1,Radio Meff
@@ -55,21 +103,9 @@ https://s32.myradiostream.com:16040/;?type=http&nocache=1688299470?0.59104452231
 https://fms.off.net.mk:8000/mof.stream
 #EXTINF:-1,Radio Rosa
 https://s3.free-shoutcast.com/stream/18032
+#EXTINF:-1,Radio Sportsko
+https://streaming.zemi.mk:8080/1;
+#EXTINF:-1,Radio TIM Bitola
+http://hydra.shoutca.st:8108/;
 #EXTINF:-1,Radio VMRO 1
 https://radiovmro.radioca.st/;*.mp3
-#EXTINF:-1,RadioBar
-https://visual.shoutca.st:8122/stream
-#EXTINF:-1,Retro Sky Radio 102.5 FM Macedonia (MP3 128 kbps)
-https://s1.skyradio.com.mk/retro.mp3
-#EXTINF:-1,Samo MK
-https://radiostream.neotel.mk/samomk
-#EXTINF:-1,SamoMK
-http://radiostream.neotel.mk/samomk
-#EXTINF:-1,SKY FOLK
-https://eu.live.skyfolk.mk/live.m3u8
-#EXTINF:-1,Sky Radio 102.5 Skopje, Macedonia
-https://s1.skyradio.com.mk/;*.mp3
-#EXTINF:-1,StereoLab Radio
-https://radiostream.neotel.mk/stereolab
-#EXTINF:-1,Stil Radio Live Macedonia
-https://eu4.fastcast4u.com/proxy/stilradiomk?mp=/1

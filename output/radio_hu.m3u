@@ -9,8 +9,6 @@ https://radio.adventnet.hu:8443/stream
 http://aktivradio.hu:8000/aktiv.mp3
 #EXTINF:-1,All-Star Radio 70's
 https://a2.asurahosting.com:7620/radio.mp3
-#EXTINF:-1,All-Star Radio 80's
-https://a3.asurahosting.com/listen/all-star_radio_80s_disco/radio.mp3
 #EXTINF:-1,AnikoFmClub
 https://radio.bekescomputer.hu/anikoradioja
 #EXTINF:-1,Argentine Tango Radio
@@ -213,8 +211,6 @@ https://a12.asurahosting.com/listen/euromusic/radio.mp3
 https://europaradio.hu/miskolc
 #EXTINF:-1,Ez az a nap! rádió
 https://www.radioking.com/play/ez-az-a-nap-radio
-#EXTINF:-1,Fezen Radio
-https://radioe.net:8443/fezen_bk
 #EXTINF:-1,FluxWave Radio
 https://www.live.fluxwaveradio.com/main-mp3
 #EXTINF:-1,FM 103.9 A Rock
@@ -245,6 +241,10 @@ https://stream.frekvenci.com/romance
 https://stream.frekvenci.com/space
 #EXTINF:-1,Friss FM 93.4
 http://stream.frissfm.hu:10050/;
+#EXTINF:-1,Groove Cafe (192kbps)
+https://www.radiogroove.hu/cafe.mp3
+#EXTINF:-1,Groove City
+https://www.radiogroove.hu/city.mp3/
 #EXTINF:-1,H�r FM
 https://stream.rcs.revma.com/ar1n48k8b2uvv
 #EXTINF:-1,Halas
@@ -355,8 +355,6 @@ https://melody-trail.online/listen/melody_trail/radio.mp3
 https://stream.zeno.fm/skm3k46p7yzuv
 #EXTINF:-1,Mera
 https://stream.radio.co/s3fd8d173f/listen
-#EXTINF:-1,Mercy Rádió
-http://stream.mercyradio.eu/mercyradio.mp3
 #EXTINF:-1,Mercy Rádió - Kabaré
 http://stream.mercyradio.eu/kabare.mp3
 #EXTINF:-1,Mercy Rádió - Mulatós
@@ -385,6 +383,8 @@ https://mr-stream.connectmedia.hu/4746/mr5.mp3
 https://mr-stream.connectmedia.hu/4748/mr7.mp3
 #EXTINF:-1,Mulassunk
 https://stream.zeno.fm/btekhvvwifuuv
+#EXTINF:-1,Music Mind Journey
+http://icy.aweradio.app/musicmindjourne/music
 #EXTINF:-1,Mustár Rádió
 http://193.138.125.14:8500/;
 #EXTINF:-1,Nemzetiségi adások
@@ -411,6 +411,8 @@ https://oxygenmusic.hu:8443/blackmusic_128
 https://oxygenmusic.hu:8443/oxygenclassicrock
 #EXTINF:-1,Oxygen Classics
 https://oxygenmusic.hu:8443/Classic_128
+#EXTINF:-1,Oxygen Fitness
+https://oxygenmusic.hu:8443/oxygenfitness
 #EXTINF:-1,Oxygen Happy
 https://oxygenmusic.hu:8443/oxygenhappy_128
 #EXTINF:-1,Oxygen Indie
@@ -487,6 +489,8 @@ http://icast.connectmedia.hu/5201/live.mp3
 https://icast.connectmedia.hu/5039/live.mp3
 #EXTINF:-1,Rádió 1 Debrecen
 http://91.82.85.44:8080/debrecenradiofm95
+#EXTINF:-1,Rádió 1 Eger
+https://www.radio1eger.hu/radio1eger.mp3
 #EXTINF:-1,Rádió 1 Gong
 https://icast.connectmedia.hu/5241/live.mp3
 #EXTINF:-1,Rádió 1 Miskolc
@@ -559,6 +563,8 @@ https://smile.str.42net.hu/stream/;
 https://s03.diazol.hu:7172/stream
 #EXTINF:-1,Rádió Teszmi
 https://radioteszmi.hu/radio
+#EXTINF:-1,Radio Trabigo
+https://radio.trabigo.cloud/listen/pilot1/radio.mp3
 #EXTINF:-1,Radio-D - Jazz
 http://radio-d.hu:8000/jazz
 #EXTINF:-1,Radio-D - Magyar Nóta
@@ -571,111 +577,3 @@ http://radio-d.hu:8000/opera
 http://radio-d.hu:8000/operett
 #EXTINF:-1,Radio-D - Pop Rock
 http://radio-d.hu:8000/poprock
-#EXTINF:-1,Radio1
-https://icast.connectmedia.hu/5202/live.mp3
-#EXTINF:-1,Radio1 - Paks
-http://icast.connectmedia.hu/5222/live.mp3
-#EXTINF:-1,Radiobrand
-http://radiobrand.es:8084/
-#EXTINF:-1,radiocafé - 98
-https://radio.radiocafe98.hu/radiocafe98_192k
-#EXTINF:-1,Radiocafe 98 zene
-https://music.radiocafe98.hu/music_radiocafe98_192k.mp3
-#EXTINF:-1,radiocafé 98.0
-https://radio.radiocafe98.hu/radiocafe98_192k.mp3
-#EXTINF:-1,RadioOne - Arabesk
-https://stream.radioone.hu/ch3
-#EXTINF:-1,RadioOne - Chillout
-https://stream.radioone.hu/ch4
-#EXTINF:-1,RadioOne - Italo Disco
-https://stream.radioone.hu/ch2
-#EXTINF:-1,RadioOne - Lo-Fi Nyelvtanuló
-https://stream.radioone.hu/ch5
-#EXTINF:-1,RadioOne - Trance
-https://stream.radioone.hu/ch1
-#EXTINF:-1,RadiOzora
-http://trance.out.airtime.pro:8000/trance_a
-#EXTINF:-1,RadiOzora Chill
-http://chill.out.airtime.pro:8000/chill_a
-#EXTINF:-1,RadiOzora Chill
-https://chill.out.airtime.pro/chill_a
-#EXTINF:-1,Retro Rádió
-https://icast.connectmedia.hu/5001/live.mp3
-#EXTINF:-1,ROCK FM: 103.9
-https://icast.connectmedia.hu/5301/live.mp3/
-#EXTINF:-1,Rock Paradicsom
-http://stream1.virtualisan.net:6590/live.mp3
-#EXTINF:-1,RockNet Rádió
-https://stream.zeno.fm/0ucrqn442rhvv
-#EXTINF:-1,RockRadio32
-https://rockradio32.com/listen/rockradio32/radio.mp3
-#EXTINF:-1,Roxy Rádió
-https://s2.audiostream.hu/roxy_192k
-#EXTINF:-1,Sárvár Rádió
-https://stream.42netmedia.com:8443/sarvar
-#EXTINF:-1,Shine FM Radio
-https://s01.diazol.hu:10042/stream/;
-#EXTINF:-1,Sirius
-https://icast.connectmedia.hu/5034/live.mp3
-#EXTINF:-1,Sláger FM
-http://92.61.114.159:7812/slagerfm256.mp3
-#EXTINF:-1,Sláger FM - Budapest
-https://slagerfm.netregator.hu:7813/slagerfm128.mp3
-#EXTINF:-1,Sola Rádió
-http://188.165.11.30:7000/live.mp3
-#EXTINF:-1,Sola Rádió
-https://stream1.virtualisan.net/prx/7000/live.mp3
-#EXTINF:-1,Sola Rádió
-http://188.165.11.30:7000/
-#EXTINF:-1,Spirit FM
-http://s01.diazol.hu:10050/spweb1.mp3
-#EXTINF:-1,StreamX Radio
-https://radio.streamxradio.live/listen/streamx_radio/radio.mp3
-#EXTINF:-1,Sunshine Dance
-http://195.56.193.129:8120/;stream/1?icy=http
-#EXTINF:-1,Sunshine FM
-http://195.56.193.129:8100/;stream/1?icy=http
-#EXTINF:-1,Sunshine FM
-http://195.56.193.129:8100/;stream/1
-#EXTINF:-1,Sunshine FM POP
-https://sunshine2.stream.composeit.hu/sunshine
-#EXTINF:-1,SunshineFM DANCE
-https://sunshine3.stream.composeit.hu/sunshine
-#EXTINF:-1,SunshineFM Debrecen
-https://sundeb.stream.composeit.hu/SunshineDebrecen
-#EXTINF:-1,SunshineFM Nyíregyháza
-https://sunshine1.stream.composeit.hu/sunshine
-#EXTINF:-1,Super DJ Radio
-http://s03.diazol.hu:35150/live
-#EXTINF:-1,SuperDj Radio
-http://stream.diazol.hu:35150/autodj
-#EXTINF:-1,superdj radio
-http://stream.diazol.hu:35150/stream
-#EXTINF:-1,SuperDj Rádió
-https://s03.diazol.hu:35152/stream
-#EXTINF:-1,SuperDJ Rádió - Magyar
-https://s03.diazol.hu:35152/stream3
-#EXTINF:-1,Szabadkai Magyar Radio
-http://stream2.nmih.hu:4110/live.mp3
-#EXTINF:-1,Szakcsi rádió
-https://mr-stream.connectmedia.hu/4691/mr9.mp3
-#EXTINF:-1,Szent István Rádió
-http://online.szentistvanradio.hu:7000/adas
-#EXTINF:-1,Szent Korona Rádió
-https://szkrcast.ddns.net/radio/8000/radio.mp3
-#EXTINF:-1,Szent Korona Rádió - Forrás
-https://szkrcast.ddns.net/radio/8010/radio.mp3
-#EXTINF:-1,Sztráda Rádió
-https://s03.diazol.hu:35082/live.mp3?_=1
-#EXTINF:-1,Szünet rádió
-https://stream.szunetrad.io/listen/szunetradio/stream_sq.mp3
-#EXTINF:-1,Tamási Radio
-https://stream.42netmedia.com:8443/sc_tamas
-#EXTINF:-1,Tarján Rádió
-https://stream.tarjanradio.hu:8000/live
-#EXTINF:-1,Táska Rádió
-http://live.taskaradio.com:7070/;stream.nsv#.mp3
-#EXTINF:-1,TelStar
-http://79.139.60.24:8000/telstar
-#EXTINF:-1,Tempomax Rádió
-http://94.23.169.250:2060/live.mp3

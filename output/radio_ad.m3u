@@ -1,13 +1,27 @@
 #EXTM3U
+#EXTINF:-1,Andorra Música
+https://livesg.rtva.hiway.media/restreamer/rtva_client/gpu-g-c0-3/restreamer/outgest/e2b4dcb0-7ae3-4335-992a-23ba82e529b3/manifest.m3u8
+#EXTINF:-1,Andorra1 Clàssics
+https://streaming.giraweb.com/8122/stream
 #EXTINF:-1,Flaix FM Andorra
 https://streaming.giraweb.com/8020/stream
 #EXTINF:-1,Flaixbac Andorra
 https://streaming.giraweb.com/8010/stream
+#EXTINF:-1,LOS40 Andorra
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_ANDORRA.mp3
 #EXTINF:-1,PlixSend Andorre
 https://plixsend.eu/listen/andorre/stream
+#EXTINF:-1,Pròxima FM 94.6
+http://91.187.93.115:8000/;stream/1
+#EXTINF:-1,RAC1 Andorra
+https://mars.streamerr.co/8384/stream
 #EXTINF:-1,Ràdio 24 Andorra
 https://stream.radio24andorra.com/8020/stream
 #EXTINF:-1,Rádio Ondas de Portugal
 https://ssl.ndvendas.eu:9538/stream.mp3/;
-#EXTINF:-1,tch
-http://node-01.zeno.fm/bwrw9xcgqeruv
+#EXTINF:-1,Ràdio SER Principat d'Andorra
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ANDORRA.mp3
+#EXTINF:-1,Ràdio Valira
+https://mars.streamerr.co/8378/stream
+#EXTINF:-1,Ràdio Valira 93.3
+http://91.187.93.115:8020/stream

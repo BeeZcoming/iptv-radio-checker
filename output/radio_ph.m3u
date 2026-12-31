@@ -101,6 +101,8 @@ http://us1.amfmph.com:8644/live
 https://azura.easyrock.com.ph/listen/easy_rock_manila/radio.mp3
 #EXTINF:-1,96.3 Radyo Natin FM HD
 https://azura.yesfm.com.ph/listen/yes_fm_manila/radio.mp3
+#EXTINF:-1,96.7 iFM News Pagadian
+http://livestream.rmn.ph:8000/ifmpagadian
 #EXTINF:-1,96.9 POWER FM Naga City 
 https://stream.zeno.fm/n4q1s7r4qzzuv
 #EXTINF:-1,97.7 Sweet Radio Santiago
@@ -141,8 +143,6 @@ http://192.53.113.120:8000/stream
 http://5.9.13.39:8110/stream
 #EXTINF:-1,Aksyon Radyo Cebu
 https://a9.asurahosting.com:8260/radio.mp3
-#EXTINF:-1,Aksyon Radyo Davao
-http://5.9.13.39:8140/stream
 #EXTINF:-1,Aksyon Radyo La Union
 http://176.9.76.61:8004/stream
 #EXTINF:-1,Aksyon Radyo Laoag
@@ -192,7 +192,7 @@ http://stream.zeno.fm/etwbrrdrf6cuv?1721286162242
 #EXTINF:-1,AWR Zamboanga Peninsula
 https://awrzpm.radio.fm:8000/radio.mp3
 #EXTINF:-1,AXR Manila
-http://22253.live.streamtheworld.com/AXR_SC
+http://28103.live.streamtheworld.com/AXR_SC
 #EXTINF:-1,AXR Manila
 http://22253.live.streamtheworld.com/AXR_MANILA_SC
 #EXTINF:-1,B 107.9 FM Tacloban
@@ -242,14 +242,12 @@ https://stream.zenolive.com/0psak3m29heuv
 http://stream.zenolive.com/cc4d8bbnz9duv
 #EXTINF:-1,Bombo Radyo Iloilo
 https://stream.zenolive.com/gzudz59nz9duv
-#EXTINF:-1,Bombo Radyo Kalibo
-http://stream.zenolive.com/s10z665mz9duv
-#EXTINF:-1,Bombo Radyo Kalibo
-https://stream.zeno.fm/s10z665mz9duv
 #EXTINF:-1,Bombo Radyo Koronadal
 http://stream.zenolive.com/s81g7zfnz9duv
 #EXTINF:-1,Bombo Radyo La Union
 https://stream.zenolive.com/n6wgdtu78heuv
+#EXTINF:-1,Bombo Radyo Laoag
+https://stream.zenolive.com/gzvmgtp78heuv
 #EXTINF:-1,Bombo Radyo Legazpi
 http://stream.zenolive.com/u0uugg5mz9duv
 #EXTINF:-1,Bombo Radyo Malaybalay
@@ -262,6 +260,8 @@ https://stream.zeno.fm/w8pcsam29heuv?_t=1797571693166
 http://stream.zenolive.com/wg8yn4cnz9duv
 #EXTINF:-1,Boracay Beach Radio
 http://s2.viastreaming.net:8390/;stream/
+#EXTINF:-1,Boracay FM
+https://boracayfm.stream.laut.fm/boracayfm
 #EXTINF:-1,Bound FM
 https://cast1.typicalmedia.net/listen/boundfm/mp3
 #EXTINF:-1,Bread Radio Cebu
@@ -626,6 +626,8 @@ http://islamicbulletin.site:8030/stream
 https://radio.jagmusic.com/listen/jag_music_jazz/radio.mp3
 #EXTINF:-1,JAG Music Radio
 https://radio.jagmusic.com/listen/romyaj_rom_radio/radio.mp3
+#EXTINF:-1,Jam 88.3
+http://sg-icecast.eradioportal.com:8000/jam883
 #EXTINF:-1,Jeepney Pinoy Radio
 https://usa5.fastcast4u.com/proxy/mcbnjpr?mp=/1
 #EXTINF:-1,JESUS IS LORD
@@ -634,8 +636,6 @@ https://stream.zeno.fm/ygy55015e4duv
 http://122.53.61.251:8000/webilecaraga.ogg
 #EXTINF:-1,Joy FM North Cotabato
 http://122.53.61.251:8000/webilekidapawan.ogg
-#EXTINF:-1,Joy FM Tangub
-http://122.53.61.251:8000/tangub.ogg
 #EXTINF:-1,Jungle Radio
 https://dj.radyoph.com:8020/jungleradio
 #EXTINF:-1,Jungle Radio Taytay
@@ -758,6 +758,8 @@ https://stream-171.zeno.fm/67srwcmawgqtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI
 https://usa5.fastcast4u.com/proxy/mcbnradio?mp=/1
 #EXTINF:-1,Mellow 94.7 BFM Manila
 https://streamer.radio.co/sec36cd5f1/listen
+#EXTINF:-1,Monster BT105.9 Cebu
+http://icecast.eradioportal.com:8000/rxcebu
 #EXTINF:-1,MOR 93.9 Legazpi
 http://streamnavs.net:8089/live
 #EXTINF:-1,MOR 97.1 Cebu
@@ -789,7 +791,7 @@ http://das-edge11-live365-dal03.cdnstream.com/a63316
 #EXTINF:-1,MYX P-POP Radio  
 http://ais-edge50-live365-dal02.cdnstream.com/a63316
 #EXTINF:-1,MYX Philippines
-http://22243.live.streamtheworld.com/MYXFM_SC
+http://27223.live.streamtheworld.com/MYXFM_SC
 #EXTINF:-1,Newsline Central Luzon 105.5 FM
 https://makatistream.brigadanews.ph/
 #EXTINF:-1,NewsRadio Buletin Southern Luzon
@@ -804,8 +806,6 @@ https://stream.zeno.fm/r14c219day8uv
 https://stream.zeno.fm/s20ub6e1zf9uv
 #EXTINF:-1,OFW TAMBAYAN Legends FM
 https://azura.ofwtambayan-legendsradiofm.com/listen/ofwtambayan/radio.mp3?1796018429533
-#EXTINF:-1,OK-FM Legazpi
-https://s2.netradiostation.com/proxy/dwgb?mp=/stream
 #EXTINF:-1,OK-FM Sorsogon
 http://s20.reliastream.com:18178/stream
 #EXTINF:-1,OK-FM Sorsogon
@@ -860,325 +860,3 @@ http://57.129.49.167:8052/stream
 http://dreamsiteradiocp.com:8028/stream
 #EXTINF:-1,Radio Maria Philippines 
 https://dreamsiteradiocp2.com/proxy/rmphilippine?mp=/stream?ver=748140
-#EXTINF:-1,Radiopilipinas
-https://a12.asurahosting.com/listen/radiopilipinas/radio.mp3
-#EXTINF:-1,Radyo 630
-http://209.126.124.126:8852/stream
-#EXTINF:-1,Radyo Alternatibo Ilonggo
-http://de3.amfmph.com:8245/high_live
-#EXTINF:-1,RADYO BAGTING 756
-http://209.126.124.126:8901/stream
-#EXTINF:-1,Radyo Bandera Malaybalay
-https://dj.radyoph.com:8000/bandera64
-#EXTINF:-1,Radyo Bandera Olongapo
-https://sound.amfm.link:8030/banderaolongapo
-#EXTINF:-1,Radyo Bandera Puerto Princesa Palawan
-https://bandera.radyoph.com:8000/895hq
-#EXTINF:-1,Radyo Bandera Sweet FM
-https://us1.amfmph.com/ssl/sweetfmbacolod?mp=%2Fstream
-#EXTINF:-1,Radyo Bandera Sweet FM Iloilo
-https://us1.amfmph.com/ssl/sweetfmiloilo?mp=/stream
-#EXTINF:-1,Radyo Bandera Trento
-https://cd.amfm.link:8010/bandera_trento
-#EXTINF:-1,Radyo Bandera Valencia
-https://xcite.radyoph.com:8000/rbvalencia64
-#EXTINF:-1,Radyo Bandilyo DYWC 801 AM Dumaguete
-https://stream.surfernetwork.com/y44vjussapdvv
-#EXTINF:-1,Radyo Kaibigan Valencia
-http://148.72.153.65:8119/high
-#EXTINF:-1,Radyo Kidlat 91.3 FM
-https://stream.zeno.fm/t3bvque9fc9uv
-#EXTINF:-1,Radyo Merkado Aklan
-http://rmstream.todostreamcast.com:8000/rmaklan
-#EXTINF:-1,Radyo Natin Agoo
-https://pinas.radyonatinfm.com:8000/agoo
-#EXTINF:-1,Radyo Natin Alaminos
-https://pinas.radyonatinfm.com:8010/alaminos
-#EXTINF:-1,Radyo Natin Argao
-https://sound.radyonatinfm.com:8030/argao
-#EXTINF:-1,Radyo Natin Baao
-https://xcite.radyonatinfm.com:8030/baao
-#EXTINF:-1,Radyo Natin Baler
-https://wave.radyonatinfm.com:8010/baler
-#EXTINF:-1,Radyo Natin Bangued
-http://tx.radyonatinfm.com:8030/bangued
-#EXTINF:-1,Radyo Natin Bayombong
-https://web.radyonatinfm.com:8030/bayombong
-#EXTINF:-1,Radyo Natin Bislig
-https://audio.radyonatinfm.com:8020/bislig
-#EXTINF:-1,Radyo Natin Boac
-https://phils.radyonatinfm.com:8010/boac
-#EXTINF:-1,Radyo Natin Bongabong
-https://sound.radyonatinfm.com:8010/bongabong
-#EXTINF:-1,Radyo Natin BonPen
-https://stream.radyonatinfm.com:8020/bonpen
-#EXTINF:-1,Radyo Natin Borongan
-https://fx.radyonatinfm.com:8020/borongan
-#EXTINF:-1,Radyo Natin Brooke's Point
-https://xcite.radyonatinfm.com:8010/brookespoint
-#EXTINF:-1,Radyo Natin Bugasong
-https://net.radyonatinfm.com:8020/bugasong
-#EXTINF:-1,Radyo Natin Buhi
-https://ph.radyonatinfm.com:8030/buhi
-#EXTINF:-1,Radyo Natin Buug
-https://rx.radyonatinfm.com:8000/buug
-#EXTINF:-1,Radyo Natin Calapan
-https://sound.radyonatinfm.com:8000/calapan
-#EXTINF:-1,Radyo Natin Calbayog
-http://net.radyonatinfm.com:8010/calbayog
-#EXTINF:-1,Radyo Natin Caluag
-https://dj.radyonatinfm.com:8000/calauag
-#EXTINF:-1,Radyo Natin Candon
-https://io.radyonatinfm.com:8030/candon
-#EXTINF:-1,Radyo Natin CDO
-https://wave.radyonatinfm.com:8030/cdo
-#EXTINF:-1,Radyo Natin CDO
-http://wave.radyonatinfm.com:8030/cdo
-#EXTINF:-1,Radyo Natin Coron
-https://xcite.radyonatinfm.com:8000/coron
-#EXTINF:-1,Radyo Natin Cotabato
-https://amp.radyonatinfm.com:8000/cotabato
-#EXTINF:-1,Radyo Natin Daanbantayan
-https://ph.radyonatinfm.com:8020/daanbantayan
-#EXTINF:-1,Radyo Natin Dipolog
-https://mbc.radyonatinfm.com:8010/dipolog
-#EXTINF:-1,Radyo Natin Guiuan
-https://air.radyonatinfm.com:8030/guiuan
-#EXTINF:-1,Radyo Natin Gumaca
-https://cd.radyonatinfm.com:8000/gumaca
-#EXTINF:-1,Radyo Natin Hamtic
-https://link.radyonatinfm.com:8000/hamtic
-#EXTINF:-1,Radyo Natin Iba
-https://phils.radyonatinfm.com:8000/iba
-#EXTINF:-1,Radyo Natin Infanta
-https://cd.radyonatinfm.com:8010/infanta
-#EXTINF:-1,Radyo Natin Iriga
-https://mbc.radyonatinfm.com:8030/iriga
-#EXTINF:-1,Radyo Natin Isulan
-https://amp.radyonatinfm.com:8010/isulan
-#EXTINF:-1,Radyo Natin Jagna
-https://stream.radyonatinfm.com:8030/jagna
-#EXTINF:-1,Radyo Natin Kiamba
-https://hifi.radyonatinfm.com:8030/kiamba
-#EXTINF:-1,Radyo Natin Kidapawan
-https://phils.radyonatinfm.com/listen/ch4/kidapawan
-#EXTINF:-1,Radyo Natin Laguna
-https://wave.radyonatinfm.com:8020/laguna
-#EXTINF:-1,Radyo Natin Laoang
-https://io.radyonatinfm.com:8000/laoang
-#EXTINF:-1,Radyo Natin Lebak
-https://hifi.radyonatinfm.com:8000/lebak
-#EXTINF:-1,Radyo Natin Lemery
-https://xcite.radyonatinfm.com:8020/lemery
-#EXTINF:-1,Radyo Natin Looc
-https://audio.radyonatinfm.com:8030/looc
-#EXTINF:-1,Radyo Natin Lucban
-https://link.radyonatinfm.com:8010/lucban
-#EXTINF:-1,Radyo Natin Lupon
-https://link.radyonatinfm.com:8030/lupon
-#EXTINF:-1,Radyo Natin Madridejos
-https://tx.radyonatinfm.com:8010/madridejos
-#EXTINF:-1,Radyo Natin Malita
-https://link.radyonatinfm.com:8020/malita
-#EXTINF:-1,Radyo Natin Maramag
-https://air.radyonatinfm.com:8010/maramag
-#EXTINF:-1,Radyo Natin Margosatubig
-https://pinas.radyonatinfm.com:8030/margosatubig
-#EXTINF:-1,Radyo Natin Masbate
-https://net.radyonatinfm.com:8030/masbate
-#EXTINF:-1,Radyo Natin Mati
-https://io.radyonatinfm.com:8010/mati
-#EXTINF:-1,Radyo Natin Mindanao
-https://mindanao.radyonatinfm.com:8000/stream
-#EXTINF:-1,Radyo Natin Moalboal
-https://fx.radyonatinfm.com:8030/moalboal
-#EXTINF:-1,Radyo Natin Nabunturan
-https://web.radyonatinfm.com:8020/nabunturan
-#EXTINF:-1,Radyo Natin Naga
-https://web.radyonatinfm.com:8010/naga
-#EXTINF:-1,Radyo Natin Naval
-https://dj.radyonatinfm.com:8010/naval
-#EXTINF:-1,Radyo Natin Odiongan
-https://ph.radyonatinfm.com:8010/odiongan
-#EXTINF:-1,Radyo Natin Padre Garcia
-https://amp.radyonatinfm.com:8030/padregarcia
-#EXTINF:-1,Radyo Natin Pagadian
-https://dj.radyonatinfm.com:8030/pagadian
-#EXTINF:-1,Radyo Natin Paracale
-https://mbc.radyonatinfm.com:8000/paracale
-#EXTINF:-1,Radyo Natin Pilar
-https://mbc.radyonatinfm.com:8020/pilar
-#EXTINF:-1,Radyo Natin Pinamungajan
-https://audio.radyonatinfm.com:8010/pinamungajan
-#EXTINF:-1,Radyo Natin Roxas (Oriental Mindoro)
-http://hifi.radyonatinfm.com:8020/roxas
-#EXTINF:-1,Radyo Natin Roxas, Palawan
-https://cd.radyonatinfm.com:8020/roxaspalawan
-#EXTINF:-1,Radyo Natin Sablayan
-https://air.radyonatinfm.com:8020/sablayan
-#EXTINF:-1,Radyo Natin Sagay
-https://cd.radyonatinfm.com:8030/sagay
-#EXTINF:-1,Radyo Natin San Jose de Buenavista Antique
-https://hifi.radyonatinfm.com:8010/sja
-#EXTINF:-1,Radyo Natin San Jose Occ. Mindoro
-https://fx.radyonatinfm.com:8010/sanjose
-#EXTINF:-1,Radyo Natin Santiago
-https://pinas.radyonatinfm.com:8020/santiago
-#EXTINF:-1,Radyo Natin Sipalay
-https://tx.radyonatinfm.com:8020/sipalay
-#EXTINF:-1,Radyo Natin Sorsogon
-https://stream.radyonatinfm.com:8010/sorsogon
-#EXTINF:-1,Radyo Natin Sta. Cruz
-https://audio.radyonatinfm.com:8000/stacruz
-#EXTINF:-1,Radyo Natin Sta. Elena
-https://web.radyonatinfm.com:8000/sta.elena
-#EXTINF:-1,Radyo Natin Sto. Tomas
-https://stream.radyonatinfm.com:8000/santotomas
-#EXTINF:-1,Radyo Natin Tabuk
-https://net.radyonatinfm.com:8000/tabuk
-#EXTINF:-1,Radyo Natin Tagum
-https://ph.radyonatinfm.com:8000/tagum
-#EXTINF:-1,Radyo Natin Tiwi
-https://io.radyonatinfm.com:8020/tiwi
-#EXTINF:-1,Radyo Natin Victoria
-https://wave.radyonatinfm.com:8000/victoria
-#EXTINF:-1,Radyo Natin Visayas
-https://visayas.radyonatinfm.com:8000/stream
-#EXTINF:-1,Radyo Ni Sano
-https://cd.radyoph.com:8000/rns128
-#EXTINF:-1,Radyo Pilipinas 1 (RP1 News)
-http://58.97.187.52:5001/rp1
-#EXTINF:-1,Radyo Pilipinas Davao
-http://148.72.153.65:9210/stream
-#EXTINF:-1,Radyo Primera
-https://us1.amfmph.com:8838/live
-#EXTINF:-1,Radyo Sincero Valencia
-http://stream.zeno.fm/vzrt2visttbvv
-#EXTINF:-1,Radyo Todo 88.5 FM
-http://rmstream.todostreamcast.com/radyotodoaklan
-#EXTINF:-1,Radyo Todo Aklan 88.5
-https://radyotodoaklan.vonnhost.workers.dev/radyotodoaklan
-#EXTINF:-1,Rage Music Philippines 
-https://stream.zeno.fm/yu9dryfs7x8uv.mp3
-#EXTINF:-1,Raudio Bai FM
-https://usa8.fastcast4u.com/proxy/kokici5956?mp=%2Fstream&type=.aac
-#EXTINF:-1,RAYSLAND CEBU
-http://173.208.146.230:8002/stream
-#EXTINF:-1,Raysland Radio
-https://stream.hornhost.com:8002/stream
-#EXTINF:-1,Reborn Kada 91.3 Fm
-https://usa2.server2028.com/listen/rebornkada_91.3_fm/radio.mp3
-#EXTINF:-1,Republika ni Juan 87.5
-http://58.97.187.52:5001/fm1
-#EXTINF:-1,Retro 95.5 Davao
-http://148.72.153.65:9235/stream
-#EXTINF:-1,Retro House Radio
-https://listen.streamaudio.co/proxy/retrohouseradio/house
-#EXTINF:-1,RGMA Asian Pop 101.9 - DWAP
-http://22283.live.streamtheworld.com/MYXFM_SC
-#EXTINF:-1,RJ FM 100.3
-http://111.125.87.226:8000/rjfm
-#EXTINF:-1,RMN Cotabato
-http://livestream.rmn.ph:8000/dxmycotabato
-#EXTINF:-1,RMN DXDC Davao
-https://stream.zeno.fm/qrrgyy1hyuatv
-#EXTINF:-1,RMN DXDR 981 Dipolog
-https://livestream.rmn.ph/dxdrdipolog
-#EXTINF:-1,RMN DYHB Bacolod
-http://148.72.153.65:8848/stream
-#EXTINF:-1,RMN DYHB Bacolod
-http://us2.amfmph.com:8848/live
-#EXTINF:-1,RMN DYRI 774 Iloilo
-https://livestream.rmn.ph/rmniloilo
-#EXTINF:-1,RMN DYRI Iloilo
-https://us1.amfmph.com/ssl/rmniloilo?mp=/stream
-#EXTINF:-1,RMN Iloilo
-http://209.126.124.126:8011/stream
-#EXTINF:-1,RMN Tacloban
-https://livestream.rmn.ph/rmntacloban
-#EXTINF:-1,RPN DXKS Surigao
-http://dxks-rpnradio.radioca.st:8448/stream
-#EXTINF:-1,RPN DXKS Surigao
-https://dxks-rpnradio.radioca.st/stream?1729944678085
-#EXTINF:-1,RPN DYKC Cebu
-http://88.198.70.25:8236/stream
-#EXTINF:-1,RPN DZBS Baguio
-http://88.198.70.25:8169/stream
-#EXTINF:-1,RPN DZKB Radyo Ronda 990 AM Manila
-http://dwizmanila.radioca.st:9079/stream
-#EXTINF:-1,RPN DZRL Batac
-http://88.198.70.25:8956/stream
-#EXTINF:-1,San Jose City Hottest Online Radio
-https://usa13.fastcast4u.com/proxy/itunerworldwide?mp=/1
-#EXTINF:-1,SANIB PWERSA 101.7 YLFM & 90.5 HFM
-https://chloreign.com/listen/sanibpwersa/radio.mp3
-#EXTINF:-1,Saudi TV English
-http://104.7.66.64:8010/;?icy=http
-#EXTINF:-1,Scream Radio
-https://stream.zeno.fm/us9zu5w8zxhvv
-#EXTINF:-1,Scream Radio
-https://stream.zeno.fm/c3z135w8zxhvv.mp3
-#EXTINF:-1,Shakey's Radio
-https://play.radioking.io/shakeys-radio1
-#EXTINF:-1,SIGAW 96.7 FM
-https://stream.zeno.fm/zz4urrfhjzovv
-#EXTINF:-1,SPC's COOL 106.7
-https://cast.spcscool1067fm.com/listen/cool_106.7_-_fm/radio.mp3
-#EXTINF:-1,Spirit FM Gumaca
-https://stream.zeno.fm/ybdnwr4ws4zuv
-#EXTINF:-1,Spirit FM Legazpi
-https://stream.zeno.fm/dkeieomtv0ruv
-#EXTINF:-1,Spirit FM Lucena
-http://stream.zeno.fm/fz4z4r8sty8uv
-#EXTINF:-1,Spirit FM Lucena
-http://stream.zeno.fm/fp689r8sty8uv
-#EXTINF:-1,Spirit FM Masbate
-https://us4new.listen2myradio.com:12373/;
-#EXTINF:-1,Spotlight Radio FM
-https://cast2.my-control-panel.com/proxy/dennis/stream
-#EXTINF:-1,Spotlight Radio FM
-http://65.21.202.84:8184/stream
-#EXTINF:-1,Star FM 92.7 Pampanga
-https://stream-13.zeno.fm/g1pmt17nz9duv
-#EXTINF:-1,Star FM 94.5 La Union
-https://stream-144.zeno.fm/sa27v4d29heuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzYTI3djRkMjloZXV2IiwiaG9zdCI6InN0cmVhbS0xNDQuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjAzWkd2TktFVFk2ZDBYMjlQQk9WVUEiLCJpYXQiOjE3MzkxNDI4MjEsImV4cCI6MTczOTE0Mjg4MX0.k1L24899hTkQMsVjbACkzzfi8EpFurlfG1OJlkXpJiA
-#EXTINF:-1,Star FM Bacolod
-https://stream.zeno.fm/kg6tx8w4t9duv
-#EXTINF:-1,Star FM Baguio
-https://stream.zeno.fm/sa27v4d29heuv
-#EXTINF:-1,Star FM Cebu
-https://stream.zeno.fm/60cb36c29heuv
-#EXTINF:-1,Star FM Cotabato
-https://stream.zeno.fm/hf1yubc29heuv
-#EXTINF:-1,Star FM Dagupan
-https://stream.zeno.fm/kw40qqc29heuv
-#EXTINF:-1,Star FM Davao
-https://stream.zeno.fm/sdtv271nz9duv
-#EXTINF:-1,Star FM Manila
-https://stream.zeno.fm/536cwdq78heuv
-#EXTINF:-1,Star FM Manila
-https://stream.zeno.fm/g1pmt17nz9duv
-#EXTINF:-1,Star FM Roxas
-https://stream.zeno.fm/6qehcpd29heuv
-#EXTINF:-1,STARR Radio Tayasan
-http://cast5.asurahosting.com/proxy/mosfet/stream
-#EXTINF:-1,Sweet 97.7 FM Santiago
-https://stream.zeno.fm/ja3azzofj40tv?_t=mx904xjd
-#EXTINF:-1,Sweet 97.7 FM Santiago
-https://radio.garden/api/ara/content/listen/Cf0PBMJg/channel.mp3?1783643725859
-#EXTINF:-1,Sweet FM 90.1 Governor Generoso, Davao Oriental
-https://sweetfm901.tail6f5939.ts.net/stream
-#EXTINF:-1,Switch FM
-http://stream.zeno.fm/st932y9xs98uv
-#EXTINF:-1,TAPS RADIO ALICIA
-https://us1.amfmph.com/ssl/tapsradi?mp=/stream&1642337283814
-#EXTINF:-1,TAPS RADIO ALICIA
-http://209.126.124.126:8593/stream
-#EXTINF:-1,TAPS RADIO ILAGAN
-https://us1.amfmph.com/ssl/tapsradioilagan?mp=/stream
-#EXTINF:-1,TAPS RADIO ILAGAN
-http://209.126.124.126:8608/stream
-#EXTINF:-1,Tee Radio
-https://stream.zeno.fm/7neg6f1hbm0uv
-#EXTINF:-1,TGON KoolFM 106.7
-https://stream-31.zeno.fm/2ss1hgnu6hhvv

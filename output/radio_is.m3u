@@ -5,14 +5,22 @@ https://stream.zeno.fm/a9ydz10hsxltv
 http://ice-11.spilarinn.is/80flashback
 #EXTINF:-1,80's Bylgjan
 http://icecast.365net.is:8000/orb80s.aac
+#EXTINF:-1,80s Bylgjan
+https://live.visir.is/hls-radio/80s/playlist.m3u8
 #EXTINF:-1,80s BYLGJAN
 https://icecast.visir.is/orb80s.aac
 #EXTINF:-1,Antenna Web Akureyri
 https://islanda.radioantennaweb.com/Akureyri
 #EXTINF:-1,Apparatid
 http://icecast.365net.is:8000/orbApparatid.aac
+#EXTINF:-1,Apparatið
+https://icecast.visir.is/orbApparatid.aac
+#EXTINF:-1,Bylgjan
+https://icecast.visir.is/orbbylgjan.aac
 #EXTINF:-1,Bylgjan 98.9 Reykjavik
 http://icecast.365net.is:8000/orbbylgjan.aac
+#EXTINF:-1,Country Bylgjan
+https://icecast.visir.is/orbFmExtra.aac
 #EXTINF:-1,Country Bylgjan
 http://icecast.365net.is:8000/orbFmExtra.aac
 #EXTINF:-1,Flashback 60s
@@ -25,45 +33,41 @@ https://ice-11.spilarinn.is/80flashback
 https://ice-11.spilarinn.is/90flashback
 #EXTINF:-1,FlashBack 91.9 FM
 https://ice-11.spilarinn.is/flashback
+#EXTINF:-1,FM Trölli
+https://hb.trolli.is/;
 #EXTINF:-1,FM Xtra
 https://ice-11.spilarinn.is/zfmextra
+#EXTINF:-1,FM957
+https://icecast.visir.is/orbFm957.aac
 #EXTINF:-1,FM957
 https://live.visir.is/hls-radio/fm957/playlist.m3u8
 #EXTINF:-1,Fred Film Radio-26 Íslenska
 https://s10.webradio-hosting.com/proxy/fredradiois/stream
+#EXTINF:-1,Gull Bylgjan
+https://icecast.visir.is/orbGullBylgjan.aac
 #EXTINF:-1,Gull Bylgjan 90.9 Reykjavik
 http://icecast.365net.is:8000/orbGullBylgjan.aac
+#EXTINF:-1,Íslenska Bylgjan
+https://live.visir.is/hls-radio/islenska/playlist.m3u8
 #EXTINF:-1,Íslenska Bylgjan
 https://live.visir.is/hls-radio/fmx/playlist.m3u8
 #EXTINF:-1,K 100
 https://ice-11.spilarinn.is/kaninnmobile
 #EXTINF:-1,KissFM 104.5
 https://ice-11.spilarinn.is/kissfm
+#EXTINF:-1,KissFM Xtra
+https://ice-11.spilarinn.is/fmxtra
+#EXTINF:-1,Létt Bylgjan
+https://live.visir.is/hls-radio/lettbylgjan/playlist.m3u8
 #EXTINF:-1,Létt Bylgjan
 http://icecast.365net.is:8000/orbLettBylgjan.aac
 #EXTINF:-1,Létt Bylgjan 96.7 FM
 https://icecast.visir.is/orbLettBylgjan.aac
+#EXTINF:-1,Lindin
+https://ice-11.spilarinn.is/zlindin
 #EXTINF:-1,RADIO AKI ASGEIRSSON : Tonlist / Music by Aki Asgeirsson
 https://kast.aki.is/radio
 #EXTINF:-1,Radio Bodun 105.5 Reykjavik
 http://radio.bodun.is:8000/stream
 #EXTINF:-1,Radio Klumpaland
 https://utvarp.klumpaland.de/hls/live.m3u8
-#EXTINF:-1,Rás 1
-http://netradio.ruv.is/ras1.aac
-#EXTINF:-1,Rás2
-http://netradio.ruv.is/ras2.aac
-#EXTINF:-1,Restro 89,5
-http://ice-11.spilarinn.is/retromobile
-#EXTINF:-1,Retro
-https://ice-11.spilarinn.is/retromobile
-#EXTINF:-1,Rondó
-https://ruv-radio-live.akamaized.net/streymi/rondo/rondo.m3u8
-#EXTINF:-1,Rúv Rás 1
-http://netradio.ruv.is/ras1.mp3
-#EXTINF:-1,RÚV Rás 2
-http://netradio.ruv.is/ras2.mp3
-#EXTINF:-1,RÚV Rondó
-http://netradio.ruv.is/rondo.mp3
-#EXTINF:-1,Seyðisfjörður Community Radio
-https://seyisfjorur-community-radio.radiocult.fm/stream

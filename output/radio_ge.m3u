@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1,adio Hereti FM 102.8 / რადიო ჰერეთი
 http://stream.iis.ge:8000/hereti.mp3
+#EXTINF:-1,Georgian Radio (Radio 1)
+https://tv.cdn.xsg.ge/gpb-radio1/tracks-a1/mono.m3u8
 #EXTINF:-1,Hereti FM
 http://iis.ge:8000/hereti.mp3
 #EXTINF:-1,JUKEBOX 94.3
@@ -9,6 +11,8 @@ https://stream.radiojukebox.ge/stream.ogg
 https://stream.zeno.fm/ydlthtqj9fkvv
 #EXTINF:-1,LF Radio
 https://rtn.cdnstream1.com/2582_96.aac
+#EXTINF:-1,Mtverifm Radio
+https://mtverifmradio.stream.laut.fm/mtverifmradio
 #EXTINF:-1,Mutant Radio
 https://listen.radioking.com/radio/282820/stream/328621
 #EXTINF:-1,Radio 2 - Tbilisi FM 100,9 
@@ -17,13 +21,9 @@ https://tv.cdn.xsg.ge/gpb-radio2/tracks-a1/index.m3u8
 https://streamer.radio.co/s34b5469e0/listen
 #EXTINF:-1,Radio Citrus FM 97.3 / რადიო ციტრუსი
 http://stream.iis.ge:8000/CitrusFm.mp3
+#EXTINF:-1,Radio Old City 107.9
+http://iis.ge:8000/radiodk.mp3
 #EXTINF:-1,Radio Punjab
 https://stream.zeno.fm/c30rk1318s5tv
 #EXTINF:-1,Radio Tbilisi FM 93.5 / რადიო თბილისი
 http://stream.iis.ge:8000/radiotbilisi.mp3
-#EXTINF:-1,Relax Web Radio
-http://stream.iis.ge:8000/relax.mp3
-#EXTINF:-1,Soothing jazz
-http://213.238.180.199:8020/soothingjazz
-#EXTINF:-1,South 93.5
-https://ais-sa1.streamon.fm/7081_24k.aac

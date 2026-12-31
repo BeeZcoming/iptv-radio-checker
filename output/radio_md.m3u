@@ -1,6 +1,10 @@
 #EXTM3U
 #EXTINF:-1,Aquarelle FM
 http://93.115.137.75:8000/aquarellefm.mp3
+#EXTINF:-1,Aquarelle FM 90.7
+https://www.radio.md/stream/aquarellefm
+#EXTINF:-1,Beat FM 96.2 (Rîbnița)
+https://drh-node-02.dline-media.com/beatfm
 #EXTINF:-1,CITY FM
 https://live.cityfm.md:8001/cityfm
 #EXTINF:-1,Crucial Velocity Radio
@@ -9,44 +13,94 @@ http://ais-sa2.cdnstream1.com/1369_128
 https://stream.mmgmoldova.md:8443/dancefm
 #EXTINF:-1,Dance Fm Moldova
 http://37.233.41.76:8000/dancefm
+#EXTINF:-1,Dance FM Moldova (256 kbps)
+https://stream.mmgmoldova.md:8443/dfm
+#EXTINF:-1,DANCE FOR LIFE RADIO
+https://radio.dflradio.com/listen/dflradio/radio.mp3
 #EXTINF:-1,DeepNova Radio
 https://a8.asurahosting.com:8820/radio.mp3
-#EXTINF:-1,DeepNova Radio - DanceNova
-https://a3.asurahosting.com/listen/dance_house_hits/radio-192.mp3%20(320kbps%20MP3)
+#EXTINF:-1,DeepNova Radio - AfroNova
+https://a12.asurahosting.com/listen/afronova/radio.mp3
+#EXTINF:-1,DeepNova Radio (320 kbps)
+https://a8.asurahosting.com:8820/radio-320.mp3
 #EXTINF:-1,Eco FM
 http://188.138.204.98:8080/ecoFM
 #EXTINF:-1,Focul din Vatră
 https://aiciascult.eu/radio
 #EXTINF:-1,Glowwave-FM
 https://wavehub.uk/api/functions/stationStream?uuid=1cf33481-5bc1-4e66-a95f-9d5278542df1
+#EXTINF:-1,GRT FM (Gagauz Radiosu)
+https://radio.nfthost.net/live
 #EXTINF:-1,Haliz Gagauz Radiosu - GRT
 http://s02.radio-tochka.com:8020/radio?type=.mp3
 #EXTINF:-1,Hit FM 2000s HITS
 https://radio3.dixi.md/listen/hit_fm_2000s_hits/hitfm2000hit128.aac
+#EXTINF:-1,HIT FM 2010's Hits
+https://radio7.dixi.md/listen/2010s_hits/2010hits.aac
+#EXTINF:-1,HIT FM 70-80's Hits
+https://radio7.dixi.md/listen/retro_hits_70-80s/hitfm_retrohits7080.aac
+#EXTINF:-1,HIT FM 90's Hits
+https://radio4.dixi.md/listen/hit_fm_90s_hits/90s_hits128.aac
+#EXTINF:-1,HIT FM Acoustic Hits
+https://radio7.dixi.md/listen/hit_fm_acoustic_hits/hitfm_acoustichits128.aac
+#EXTINF:-1,HIT FM Afro House Hits
+https://radio7.dixi.md/listen/afrohouse_hits/afrohousehits.aac
 #EXTINF:-1,Hit FM Best Hits
 https://radio3.dixi.md/listen/hit_fm_best_hits/hitfm_besthits128.aac
+#EXTINF:-1,HIT FM Carla's Dreams
+https://radio3.dixi.md/listen/carlas_dreams/carlas_dreams.aac
 #EXTINF:-1,Hit FM Chișinău 101.7 fm
 https://stream.dixi.md:9443/HitFM
+#EXTINF:-1,HIT FM Christmas Hits
+https://radio4.dixi.md/listen/hit_fm_christmas_hits/hitfmchristmashits128.aac
 #EXTINF:-1,Hit FM Dance
 https://radio4.dixi.md/listen/hit_fm_dance_hits/hitfmdancehits128.aac
+#EXTINF:-1,HIT FM David Guetta
+https://radio7.dixi.md/listen/david_guetta/david_guetta.aac
+#EXTINF:-1,HIT FM Dopamine
+https://radio3.dixi.md/listen/dopamine/dopamine.aac
 #EXTINF:-1,Hit Fm Drive Mode
 https://radio7.dixi.md/listen/hit_fm_drive_mode/hitfmdrivemode128.aac
+#EXTINF:-1,HIT FM EDM Hits
+https://radio7.dixi.md/listen/edm-hits/EDMhits.aac
 #EXTINF:-1,HIT FM Eurovision Hits
 https://radio7.dixi.md/listen/hit_fm_eurovision_hits/eurovisionhits.aac
+#EXTINF:-1,HIT FM Gym Hits
+https://radio3.dixi.md/listen/hit_fm_gym_hits/gymhits.aac
+#EXTINF:-1,HIT FM HammAli & Navai
+https://radio7.dixi.md/listen/hammali_navai/hammali_navai.aac
 #EXTINF:-1,Hit FM Hot Hits
 https://radio3.dixi.md/listen/hit_fm_hot_hits/hitfm_hothits128.aac
+#EXTINF:-1,HIT FM Inna
+https://radio3.dixi.md/listen/hit_fm_inna_playlists/Inna_playlsit.aac
+#EXTINF:-1,HIT FM Irina Rimes
+https://radio4.dixi.md/listen/hit_fm_irina/irina_rimes.acc
+#EXTINF:-1,HIT FM Jony
+https://radio4.dixi.md/listen/hit_fm_jony/jony.aac
 #EXTINF:-1,HIT FM K-Pop Hits
 https://radio3.dixi.md/listen/kpop_hits/kpop_hits.aac
 #EXTINF:-1,HIT FM Latino Hits
 https://radio4.dixi.md/listen/hit_fm_latino_hits/radio.mp3
+#EXTINF:-1,HIT FM Lo-Fi Mode
+https://radio3.dixi.md/listen/hit_fm_lo-fi_mode/LO_FI_HITS.aac
+#EXTINF:-1,HIT FM Movie Hits
+https://radio4.dixi.md/listen/movie-hits/moviehits.aac
 #EXTINF:-1,HIT FM Orchestral Classics
 https://radio7.dixi.md/listen/orchestral-classics/orchestral-classics.aac
+#EXTINF:-1,HIT FM Rap Hits
+https://radio4.dixi.md/listen/hit_fm_rap_hits/rap_hits128.aac
+#EXTINF:-1,HIT FM Rock Hits
+https://radio4.dixi.md/listen/hit_fm_rock_hits/rock_hits128.aac
+#EXTINF:-1,HIT FM Romantic Hits
+https://radio7.dixi.md/listen/romantic_hits/hitfm_romantichits128.aac
 #EXTINF:-1,Hit FM Summer Hits
 https://radio4.dixi.md/listen/hit_fm_summer_hits/hitfmsummerhits128.aac
 #EXTINF:-1,HIT FM Trance Hits
 https://radio3.dixi.md/listen/hit_fm_trance/trance128.aac
 #EXTINF:-1,HIT FM Tricolor de Hituri
 https://radio3.dixi.md/listen/hit_fm_tricolour/hitfmtricolor128.aac
+#EXTINF:-1,HIT FM Zivert
+https://radio7.dixi.md/listen/zivert/zivert.aac
 #EXTINF:-1,HIT FM Русский Хит
 https://radio3.dixi.md/listen/hit_fm_russkoe_hitovoe/hitfm_ruhit128.aac
 #EXTINF:-1,IMAGO.FM
@@ -65,6 +119,14 @@ http://live.prodjradio.net:8000/;
 https://stream.mmgmoldova.md:8443/lovefm
 #EXTINF:-1,Love Radio Moldova
 http://37.233.41.76:8000/lovefm
+#EXTINF:-1,Loznik FM
+https://radio.sonicpanel.ro/8060/loznikfm
+#EXTINF:-1,Loznik Mix
+https://sdn-1.loznik.club:8000/radio.mp3
+#EXTINF:-1,Loznik Muzică Populară
+https://sdn-1.loznik.club:8010/radio.mp3
+#EXTINF:-1,Loznik Shanson
+https://sdn-1.loznik.club:8030/radio.mp3
 #EXTINF:-1,Master Class FM
 https://myradio24.org/master1
 #EXTINF:-1,Master Class FM (MD)
@@ -77,14 +139,26 @@ http://live.muzfm.md:8000/muzfm
 https://live.muzfm.md/muzfm
 #EXTINF:-1,Nebula-Radio
 http://myradio24.org/donsergio
+#EXTINF:-1,PRO DJ Radio (Moldova)
+https://live.prodjradio.net/320
+#EXTINF:-1,PRO DJ Radio (Moldova) FLAC
+https://live.prodjradio.net/flac
+#EXTINF:-1,Radio 7 Moldova
+https://stream-radio7.stagegridsystems.com/stream/mountr7.mp3
 #EXTINF:-1,Radio Ai Noștri
 https://s5.radio.co/sfd9f42d1d/listen
+#EXTINF:-1,Radio Bomba (Moldova)
+https://c42.radioboss.fm:8062/stream
+#EXTINF:-1,Radio Cafe Moldova
+https://play.radiocafe.md:7000/radio.mp3
 #EXTINF:-1,Radio Chișinău
 https://radiochisinau.md/hls/RChisinau.m3u8
 #EXTINF:-1,Radio Fresh MD
 https://stream-151.zeno.fm/ttofovumhg1vv?zs=3vmFlLhiROOIFik2GUoxgw
 #EXTINF:-1,Radio Logos
 http://asculta.logos.md:10000/live
+#EXTINF:-1,Radio Micul Samaritean
+https://online.miculsamaritean.com:8000/radio.mp3
 #EXTINF:-1,Radio Moldova
 http://radiolive.trm.md:8000/RC-Actualitati
 #EXTINF:-1,Radio Moldova Comrat
@@ -93,6 +167,8 @@ https://radiolive.trm.md/hls_comrat/comrat.m3u8
 http://radiolive.trm.md:8000/RM-muzical-256
 #EXTINF:-1,Radio Moldova Tineret
 https://radiolive.trm.md:8001/hls_rmt/tineret.m3u8
+#EXTINF:-1,Radio Moldova Tineret (320 kbps)
+http://radiolive.trm.md:8000/RC-Tineret
 #EXTINF:-1,RADIO MUZFM
 https://live.muzfm.md//muzfmhd
 #EXTINF:-1,Radio Noroc
@@ -101,20 +177,48 @@ https://stream.noroc.tv/radionoroc_128
 https://stream.noroc.tv/radionoroc_aac
 #EXTINF:-1,Radio ONE
 https://radio1.md/r1
+#EXTINF:-1,Radio Plai
+https://stream.radioplai.md/live
 #EXTINF:-1,Radio Record Moldova
 http://212.56.220.74:8000/RecordMD
+#EXTINF:-1,Radio Record Moldova (192 kbps)
+https://air.radiorecord.md/recordmdhd
 #EXTINF:-1,Radio Relax - à la Paris
 https://radio2.dixi.md/listen/a_la_paris/stream.aac
+#EXTINF:-1,Radio Relax - Balade de Dragoste
+https://radio2.dixi.md/listen/relax_oasis/relaxoasis128.aac
+#EXTINF:-1,Radio Relax - Best 2000
+https://radio1.dixi.md/listen/relax_best_of_00s/best_00s.aac
+#EXTINF:-1,Radio Relax - Chill & Lounge
+https://radio8.dixi.md/listen/relax_chill__lounge_2/relax_candl.aac
 #EXTINF:-1,Radio Relax - Christmas
 https://radio2.dixi.md/listen/relax_christmas/relaxchristmas128.aac
+#EXTINF:-1,Radio Relax - Classica
+https://radio1.dixi.md/listen/classica/classica.aac
+#EXTINF:-1,Radio Relax - Contemporan
+https://radio1.dixi.md/listen/relax_contemporan/relaxcontemporan128.aac
 #EXTINF:-1,Radio Relax - Funk & Soul
 https://radio1.dixi.md/listen/relax_funk_soul/relaxfunkandsoul128.aac
+#EXTINF:-1,Radio Relax - Golden 90's
+https://radio1.dixi.md/listen/relax_international/relaxinternational128.aac
+#EXTINF:-1,Radio Relax - Instrumental
+https://radio1.dixi.md/listen/relax_instrumental/relaxinstrumental128.aac
+#EXTINF:-1,Radio Relax - Invitro Diagnostics
+https://radio8.dixi.md/listen/relax_ice_story/relax_icestory128.aac
 #EXTINF:-1,Radio Relax - Jazz & Blues
 https://radio2.dixi.md/listen/relax_jazz__blues/relaxjazzblues128.aac
+#EXTINF:-1,Radio Relax - Librarius
+https://radio2.dixi.md/listen/relax_librarius/relaxlibrarius128.aac
 #EXTINF:-1,Radio Relax - lo-fi
 https://radio8.dixi.md/listen/relax_lofi/relax_lofi128.aac
+#EXTINF:-1,Radio Relax - Miami 80's
+https://radio1.dixi.md/listen/relax_miami_80s/miami.aac
 #EXTINF:-1,Radio Relax - Nature
 https://radio8.dixi.md/listen/relax_ice_arena/relaxicearena128.aac
+#EXTINF:-1,Radio Relax - Office & Work
+https://radio8.dixi.md/listen/weekend/weekend128.mp3
+#EXTINF:-1,Radio Relax - R&B
+https://radio1.dixi.md/listen/relax_rnb/relaxrnb128.aac
 #EXTINF:-1,Radio Relax - SanRemo
 https://radio8.dixi.md/listen/relax_sanromero/relax_sanromero128.aac
 #EXTINF:-1,Radio Relax - Sweet Dreams
@@ -125,8 +229,12 @@ https://radio1.dixi.md/listen/relax_tricolor/relaxtricolor128.aac
 https://radio8.dixi.md/listen/relax_acoustic_version/relax_acousticversion128.aac
 #EXTINF:-1,Radio Relax - VinoPizza
 https://radio2.dixi.md/listen/relax_vinopizza/vinopizza.aac
+#EXTINF:-1,Radio Relax - Vinyl Collection
+https://radio2.dixi.md/listen/relax_vintage/relaxvintage128.aac
 #EXTINF:-1,Radio Relax - Weekend fără griji
 https://radio8.dixi.md/listen/relax_weekend/relax_weekend.aac
+#EXTINF:-1,Radio Relax - Wine Park
+https://radio8.dixi.md/listen/relax_wine_park/wine_park.aac
 #EXTINF:-1,RADIO RELAX MOLDOVA
 https://stream.dixi.md:9443/RadioRelax
 #EXTINF:-1,Radio Retro FM
@@ -135,8 +243,14 @@ https://radio5.dixi.md/listen/station3/radio_retro128.aac
 https://asculta.radiorfi.ro/live.mp3
 #EXTINF:-1,Radio ROKS - Acoustic Rock
 https://radio6.dixi.md/listen/acoustic/radio.aac
+#EXTINF:-1,Radio ROKS (Moldova) - After Hours
+https://radio6.dixi.md/listen/after_hours/after_hours128.aac
+#EXTINF:-1,Radio ROKS (Moldova) - Blues Rock
+https://radio5.dixi.md/listen/blues_rock/blues.aac
 #EXTINF:-1,Radio ROKS (Moldova) - Classic Rock
 https://radio5.dixi.md/listen/classic_rock/roks_classic_rock128.aac
+#EXTINF:-1,Radio ROKS (Moldova) - Glintwine Rock (Christmas)
+https://radio5.dixi.md/listen/glintwine/stream.aac
 #EXTINF:-1,Radio ROKS (Moldova) - Hard'n'Heavy
 https://radio5.dixi.md/listen/roks_hardnheavy/roks_hardnheavy.aac
 #EXTINF:-1,Radio ROKS (Moldova) - Indie Rock
@@ -147,6 +261,8 @@ https://radio6.dixi.md/listen/new_rock/new_rock128.aac
 https://radio6.dixi.md/listen/pop_rock/pop_rock.acc
 #EXTINF:-1,Radio ROKS (Moldova) - Rock Ballads
 https://radio6.dixi.md/listen/rock_ballads/rockballads128.aac
+#EXTINF:-1,Radio ROKS (Moldova) - Rock Concert
+https://radio6.dixi.md/listen/roks_concert/roks_concert128.aac
 #EXTINF:-1,Radio ROKS (Moldova) - Rock Tricolor
 https://radio5.dixi.md/listen/roks_tricolor/roks_tricolor128.aac
 #EXTINF:-1,Radio ROKS (Moldova) - Workout
@@ -155,31 +271,17 @@ https://radio6.dixi.md/listen/workout_rock/workout.aac
 https://stream.dixi.md:9443/Roks
 #EXTINF:-1,Radio Studentus
 http://radiolive.studentus.md:8000/live
+#EXTINF:-1,Radio Studentus 99.0 FM
+https://rlive.studentus.md/live
 #EXTINF:-1,Radio Vintage
 https://live.radiovintage.md/vintage_main
+#EXTINF:-1,Radio Vocea Speranței (Moldova)
+https://air.rvs.md:8443/rvsmoldova
+#EXTINF:-1,Radio Vocea Speranței (Moldova) (320 kbps)
+https://air.rvs.md:8443/rvs_mp3
 #EXTINF:-1,Radio ZUM 1
 https://streams.radiozum.md/listen/zum1/ZUM1
 #EXTINF:-1,Radio ZUM 2
 https://streams.radiozum.md/listen/zum2/ZUM2
 #EXTINF:-1,Radio ZUM4
 https://streams.radiozum.md/listen/zum4/ZUM4
-#EXTINF:-1,RadioBEAT
-https://ssl.omegahost.ro/9998/stream
-#EXTINF:-1,Realitatea FM
-https://radio.realitatea.group/realitatea
-#EXTINF:-1,RECORD
-https://air.radiorecord.md/RecordMD
-#EXTINF:-1,RECORD 80'S
-https://air.radiorecord.md/record80.aacp
-#EXTINF:-1,RECORD Big Hits
-https://air.radiorecord.md/bighits.aacp
-#EXTINF:-1,RECORD ROCK
-https://air.radiorecord.md/rock.aacp
-#EXTINF:-1,Retro FM Moldova
-https://efir.retrofm.md:8000/retro
-#EXTINF:-1,Sex Sound Radio
-https://sexsoundradio.com:8000/radio.mp3
-#EXTINF:-1,Smile FM
-https://sonicssl.namehost.ro/8050/;
-#EXTINF:-1,SoundAds
-https://radio-soundads.webdelo.com/listen/soundads/radio.mp3

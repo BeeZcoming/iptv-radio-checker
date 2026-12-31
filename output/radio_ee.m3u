@@ -21,10 +21,14 @@ http://router.euddn.net/8103046e16b71d15d692b57c187875c7/hitmix.aac
 https://router.euddn.net/8103046e16b71d15d692b57c187875c7/duodance.aac
 #EXTINF:-1,Duo Rock
 http://router.euddn.net/8103046e16b71d15d692b57c187875c7/rokk.aac
+#EXTINF:-1,Duo Softmix
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/DS_softmix.aac
 #EXTINF:-1,Elmari ballaadid
 https://router.euddn.net/8103046e16b71d15d692b57c187875c7/EB_elmariballaadid.aac
 #EXTINF:-1,Elmari Kuld
 https://le11.euddn.net/d15d071d4f73afad16807c29a8cfe7447ef9fb6dc8928de64be3300e8ca0f3ca5c5b547137da3e2640917468e13ac1d7701b052f6ec9a2a3e207246d31ad7e936db6e1331b35e581cf1c988b303c617e81caf69b44a4afdcaceb809a218d0a9dd4aec230d75e57587a911bdb0faaaaa126ba9f040b7014729c340e2ab241ccfc0af5a1112d14756b8f322bf7a153eace53f699eeebaffdff8ab7ca1c91e4b2505f8f7dee05e2d8150305addddea91bd3/elmarikuld.aac
+#EXTINF:-1,Elmari Kuld
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/elmarikuld.aac
 #EXTINF:-1,Elmari tantsuõhtu
 https://router.euddn.net/8103046e16b71d15d692b57c187875c7/elmaritantsuohtu.aac
 #EXTINF:-1,Elmari tantsuõhtu 24/7
@@ -67,22 +71,36 @@ https://stream.skymedia.ee/live/KISS
 https://icecast.err.ee/klarajazz.mp3
 #EXTINF:-1,Klara Jazz
 http://icecast.err.ee/klarajazz.opus
+#EXTINF:-1,Klara Jazz (320 kbps)
+https://icecast.err.ee/klarajazzkorge.mp3
 #EXTINF:-1,KlaRa Klassika
 https://icecast.err.ee/klaraklassika.mp3
 #EXTINF:-1,Klara Klassika (128 kbps Ogg Opus) | Eesti Rahvusringhääling | err.ee
 http://icecast.err.ee/klaraklassika.opus
+#EXTINF:-1,Klara Klassika (320 kbps)
+https://icecast.err.ee/klaraklassikakorge.mp3
+#EXTINF:-1,Klara Meditatsioon (320 kbps)
+https://icecast.err.ee/klarameditatsioonkorge.mp3
 #EXTINF:-1,KlaRa Nostalgia
 https://icecast.err.ee/klaranostalgia.mp3
 #EXTINF:-1,Klara Nostalgia (128 kbps Ogg Opus) | Eesti Rahvusringhääling | err.ee
 http://icecast.err.ee/klaranostalgia.opus
+#EXTINF:-1,Klara Nostalgia (320 kbps)
+https://icecast.err.ee/klaranostalgiakorge.mp3
 #EXTINF:-1,Klassikaraadio (128 kbps Ogg Opus) | Eesti Rahvusringhääling | klassikaraadio.err.ee
 http://icecast.err.ee/klassikaraadio.opus
+#EXTINF:-1,Klassikaraadio (320 kbps)
+https://icecast.err.ee/klassikaraadiokorge.mp3
 #EXTINF:-1,Legendaarne Raadio
 https://stream.skymedia.ee/live/Legendaarne
 #EXTINF:-1,MyHits
 http://router.euddn.net/8103046e16b71d15d692b57c187875c7/myhits.aac
+#EXTINF:-1,MyHits (320 kbps)
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/myhits_high.mp3
 #EXTINF:-1,MyHits Dance
 https://router.euddn.net/8103046e16b71d15d692b57c187875c7/md_mhdance.aac
+#EXTINF:-1,MyHits K-Pop
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/MHKPop.aac
 #EXTINF:-1,MyHits Rock
 https://router.euddn.net/8103046e16b71d15d692b57c187875c7/MHR_myhitsrock.aac
 #EXTINF:-1,NEUROSCOPE FM
@@ -103,14 +121,24 @@ http://icecast.pereraadio.ee:8000/Tallinn
 http://icecast.pereraadio.ee:8000/Tartu
 #EXTINF:-1,Power Hit Radio
 https://ice.leviracloud.eu/phr96-aac?
+#EXTINF:-1,Power Hit Radio Estonia (320 kbps)
+https://ice.leviracloud.eu/phr320-mp3
 #EXTINF:-1,PUNK FM
 https://sapircast.caster.fm:11309/OsZpV
+#EXTINF:-1,R2 Altpop (320 kbps)
+https://icecast.err.ee/r2alternatiivkorge.mp3
+#EXTINF:-1,R2 Chill (320 kbps)
+https://icecast.err.ee/r2chillkorge.mp3
 #EXTINF:-1,R2 Eesti
 https://icecast.err.ee/r2eestikorge.mp3
 #EXTINF:-1,R2 Pop
 http://icecast.err.ee/r2pop.opus
+#EXTINF:-1,R2 Pop (320 kbps)
+https://icecast.err.ee/r2popkorge.mp3
 #EXTINF:-1,R2 Rock
 http://icecast.err.ee/r2rock.mp3
+#EXTINF:-1,R2 Rock (320 kbps)
+https://icecast.err.ee/r2rockkorge.mp3
 #EXTINF:-1,R2Altpop
 http://icecast.err.ee/r2alternatiiv.opus
 #EXTINF:-1,r2chill
@@ -129,6 +157,8 @@ https://live.err.ee/live/r2pop.m3u8?short=true
 https://icecast.err.ee/r2p.opus
 #EXTINF:-1,R2Rock
 http://icecast.err.ee/r2rock.opus
+#EXTINF:-1,R4 Retro (320 kbps)
+https://icecast.err.ee/r4retrokorge.mp3
 #EXTINF:-1,Raadio 2 (128 kbps Ogg Opus) | Eesti Rahvusringhääling | r2.err.ee
 http://icecast.err.ee/raadio2.opus
 #EXTINF:-1,Raadio 2 (HQ)
@@ -139,10 +169,14 @@ http://icecast.err.ee/raadio2korge.mp3
 http://icecast.err.ee/r4retro.mp3
 #EXTINF:-1,Raadio 4 - ER4
 https://icecast.err.ee/raadio4madal.mp3
+#EXTINF:-1,Raadio 4 (320 kbps)
+https://icecast.err.ee/raadio4korge.mp3
 #EXTINF:-1,Raadio 7
 https://stream.skymedia.ee/live/R7
 #EXTINF:-1,Raadio Duo
 https://le03.euddn.net/643e1d6549b37ef476e9291c8a2416f4c7a26fd8c57720075bfc75e9f8989cec756cd63e9bedeab335cb6d27c3cf06643a3b5e57c811be0e6789ef0d2b81e1d1a37bb18b37f32cd4af628f7044d43fa5f323de0c4edf8f1019b07a3fdeb4bac2410fbbe27a31a7c3f9c3d63da38af0935a770bf4447693219bf8317e70ab02c958b988455d7b1b47dc0715c9eaf503c9ecccde7213c5b4c9a328e2377aeac41517a186c7148f9b516b9cd799b32b8d8c/radioduo.aac
+#EXTINF:-1,Raadio Duo
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/radioduo.aac
 #EXTINF:-1,Raadio Elmar
 https://router.euddn.net/8103046e16b71d15d692b57c187875c7/elmar.aac
 #EXTINF:-1,Raadio Kadi
@@ -159,6 +193,8 @@ http://icecast.err.ee/raadiotallinn.mp3
 http://icecast.err.ee/raadiotallinn.mp3?type=.mp3/;stream.mp3
 #EXTINF:-1,Raadio Tallinn (128 kbps Ogg Opus) | Eesti Rahvusringhääling | raadiotallinn.err.ee
 http://icecast.err.ee/raadiotallinn.opus
+#EXTINF:-1,Raadio Tallinn (320 kbps)
+https://icecast.err.ee/raadiotallinnkorge.mp3
 #EXTINF:-1,Radio Azathoth Revival
 https://cast4.asurahosting.com/proxy/aadu/stream
 #EXTINF:-1,Radio DRUZI
@@ -173,49 +209,3 @@ https://stream.radiomaximum.ee/stream
 https://c16.radioboss.fm:8327/stream
 #EXTINF:-1,Radio Pangea
 https://eu4.fastcast4u.com/proxy/r123312/stream
-#EXTINF:-1,Rahvaraadio
-http://streamer.tt.ee:8000/rahvaraadio
-#EXTINF:-1,Relax cafe
-https://stream.relaxfm.ee/cafe
-#EXTINF:-1,Relax FM Eesti
-https://stream.relaxfm.ee/relax
-#EXTINF:-1,Relax Instrumental
-https://stream.relaxfm.ee/instrumental
-#EXTINF:-1,Retro FM
-https://stream.skymedia.ee/live/RETRO
-#EXTINF:-1,Retro FM - Jõulud
-https://stream.skymedia.ee/live/RetroJ6ulud
-#EXTINF:-1,Retro FM Eestikas
-https://stream.skymedia.ee/live/retro2.mp3
-#EXTINF:-1,Retro FM Estonia
-https://stream.skymedia.ee/live/RETRO_AAC
-#EXTINF:-1,Ring FM
-https://sc2.treraadio.ee/ringfm
-#EXTINF:-1,RUUT FM
-https://a1.asurahosting.com/listen/ruut_fm/radio.mp3
-#EXTINF:-1,Semeinoje Radio
-http://icecast.pereraadio.ee:8000/Semeinoje
-#EXTINF:-1,Sky Plus
-https://skymedia-live.bitflip.ee/SKYPLUS
-#EXTINF:-1,Sky Plus
-https://stream.skymedia.ee/live/SKYPLUS
-#EXTINF:-1,Sky-Radio
-https://stream.skymedia.ee/live/SKY
-#EXTINF:-1,Sooviraadio
-https://play.sooviraadio.net/stream.mp3
-#EXTINF:-1,SSS-Radio
-https://uvn-67-97.tll01.zonevs.eu/sss-radio
-#EXTINF:-1,Star Fm
-https://ice.leviracloud.eu/star96-aac
-#EXTINF:-1,Star FM
-https://ice.leviracloud.eu/star320-mp3
-#EXTINF:-1,Star FM Eesti
-https://ice.leviracloud.eu/starFMEesti96-aac
-#EXTINF:-1,Super Ретро
-https://stream.skymedia.ee/live/rrretro
-#EXTINF:-1,Super Рок
-https://stream.skymedia.ee/live/rrock
-#EXTINF:-1,Tagatuba FM
-https://mcr.streams.gr:10416/stream
-#EXTINF:-1,Taifuun FM
-https://eagle.streemlion.com/proxy/taifuunfm?mp=/stream

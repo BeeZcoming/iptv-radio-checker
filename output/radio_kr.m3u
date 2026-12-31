@@ -39,14 +39,14 @@ http://btn.nowcdn.co.kr/btn/btnlive01/playlist.m3u8
 https://m-aac.cbs.co.kr/mweb_cbscmc/_definst_/cbscmc.stream/playlist.m3u8
 #EXTINF:-1,CBS 음악 FM
 https://m-aac.cbs.co.kr/cbs939/_definst_/cbs939.stream/playlist.m3u8
+#EXTINF:-1,CBS 파워라디오 [Music FM]
+https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3
 #EXTINF:-1,CBS 표준FM 98.1
 https://m-aac.cbs.co.kr/mweb_cbs981/_definst_/cbs981.stream/playlist.m3u8
 #EXTINF:-1,Classic Odyssey
 http://live07.inlive.co.kr:21110/
 #EXTINF:-1,Classic Odyssey
 http://live07.inlive.co.kr:21110/
-#EXTINF:-1,CPBC
-https://cdn-radio-seoul.cpbc.co.kr/cpbcseoul/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2MzMzNDEsInBhdGgiOiIvY3BiY3Nlb3VsIiwiZHVyYXRpb24iOi0xLCJ1bm8iOiI3N2UzNzQ2NS1jOTFlLTQ3YTUtOGZmMC05ODgxYWM0NzBkMWMiLCJpYXQiOjE3OTg1OTAxNDF9.s-653wOAv763YSUbzyHrhjHkUZ_C76AI4my-6Tt-Yfs
 #EXTINF:-1,CPBC TV
 http://onair1.cpbc.co.kr:1935/tv/mp4:live720/playlist.m3u8
 #EXTINF:-1,EBS FM 104.5
@@ -94,7 +94,7 @@ https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cm
 #EXTINF:-1,KBS Classic FM
 https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjM5Mzd9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=AW~dUTyT8ZYD8q3FooekJ6siH6yamyl03hfnsZS~eV-JsktLeYy60KjUs4x0PGCEV~bz2lbxA5lSuUJNeXGeROfAD7fE2N2LxHQaa61imp~vT5iuAYyfEDJOMnnjYi1t3B03QVPT~vnlulaxzwwIpLwrVTLOoNBnT3y0GKimUi-XGmzndqUlZW45c1WJassUcHyP5zFEEpIjSlOxBPtwpsmtoaT~oHXLlyq7AHy1qTlYTYQazfeJSmI8NcrBxvLlwp-xdoJ1cfYh1PA6Db2Y0jdVDzulMF5M2AQmIHHYt95ph0Jp95N0WKzjOAVtCwDNLLTZoBLB-LI5qVoX6cTwtw__
 #EXTINF:-1,kbs classic fm
-https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NDcxOTd9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=n~GKHBPsCqd4bbMj-wkCbvRgWmvz9XsgWGx-qC1Z9NbRItUr1u02a09HxrdEO1Xz8efEZouGnjYb3I2BVj40VYLRGJ084vJ4jH~cBDTPfv1G9JDUuS38JDIe1DXatrRES-Ha68nep4isnpQIBWDauYH0nWdjLUgSfRwBo4P2u6c4E34Z~I1xbEDa89FtTdp4cU8XP-nQC~d9m2m~~aHFhCj9KA7fiuqM8-dzLw7-xEzALB53CXgglNpoPrpoAX0jZWmBxEkHZYmHjwAI~8C36YfuCosCRRVdYedf~leNlZkya-~yGjJcsviDZd9zZjlEhdMAdqZ76ufCtxyT4X5jSQ__
+https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4NTg3ODh9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=HklUsK5IxhMyhUbyHY44lIeP4QH-TgqIqcHc9TTw3O~J7lcdSPWghGxG4UOMOdnqLi1VlbueFBSch8OWxP9iGrUNsdRJGcP7KsG2QzOO2bTwp8aUgdlFhR1ZNKTf37dS6RG7PUGQZyfPJCyrEbN65~P7nkdOmGpYhmVIrQkA3MP93eGM9GU~cF7YgSM5sKp8NfghymIQJUQoxb9LbdTFJ-PTWQ064n-TIu6sfUTJdpnfcv25V39lTB2DFZaNlJegMUmv54DqhjWDhZob8mXVybI~Q3i~4JyvJaZeMZQj-c5wlnc8-udlx2OYUTytpUxBrdPk~IsnD1DDVhguI5YCbg__
 #EXTINF:-1,KBS Cool FM
 https://2fm-ad.gscdn.kbs.co.kr/2fm_ad_192_1.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8yZm0tYWQuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NDk2OTd9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=cTogFKx7ExLmkQuSdSyjWCJt0xBEed~tZik1CPd-zF7OdnF-qZkKbwfLcQgZAPDL8TvqgH340-NJ5jd83L~i49I2IYtfOibmS51ez1cTpHbkqDdCAPm~pMb~ta2JBFzDgc1x9MJc-u20zFCouoIrEUHyzMSwqefaSsZrhOYIU3XajnWWrCUFG6ME3R0jkOKl87XGdgZkr5e6B5uTvvbDOWl7BJu5T7xsuzsITQyMo08zqUzRsXh9fahLYPcLEc8BND7HMNuEwe8Ob4qGI~bHAApTtXMGFEsD~~S0xIQeOdL6LRBT5836e-Je8G~Ezt13FnBwzmqsVMdB2afBOzIUwg__
 #EXTINF:-1,KBS_kor
@@ -121,29 +121,3 @@ https://vod3.obs.co.kr:444/live/obsstream1/radio.stream/playlist.m3u8
 http://cast.oldpopcafe.net:7080/
 #EXTINF:-1,Radio IA Seúl
 https://audio.kimkj.com/radio/es.mp3
-#EXTINF:-1,REPLAY NEWS - 한국어   5분마다 뉴스 라디오
-https://replaynewskr.ice.infomaniak.ch/replaynewskr-128.mp3
-#EXTINF:-1,SBS Love FM
-https://radiolive.sbs.co.kr/lovepc/lovefm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2MjM3MzksInBhdGgiOiIvbG92ZWZtLnN0cmVhbSIsImR1cmF0aW9uIjotMSwidW5vIjoiNDliNWNjOWUtNjFkYi00ZDM3LThmMDMtNDJlYWYwYWUzMTlhIiwiaWF0IjoxNzk4NTgwNTM5fQ.Ml2DCY0kixTsyDnPHsMy1wp7A8bkPL1nnVuCeblouAA
-#EXTINF:-1,SBS Power FM
-https://radiolive.sbs.co.kr/powerpc/powerfm.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2MzU2MDQsInBhdGgiOiIvcG93ZXJmbS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjgwMzRhODZhLWU2MGMtNDY5Ny05N2I2LTA5OWExYTE3NDQ0OCIsImlhdCI6MTc5ODU5MjQwNH0.nO3VLVwi020cpBW3PzZqdUwjLKTxMixlaK_1wdmvSgs
-#EXTINF:-1,SCN - Seongseo Community FM
-http://115.85.182.39/scnfm
-#EXTINF:-1,Seoul AI Radio
-https://audio.kimkj.com/radio/en.mp3
-#EXTINF:-1,SoneFM (SuwonFM)
-http://115.85.182.39/sonefm
-#EXTINF:-1,Soshi-Subs
-https://092007.xyz/radio/soshisubs
-#EXTINF:-1,TBN 교통방송
-http://radio2.tbn.or.kr:1935/gyeongin/myStream/playlist.m3u8
-#EXTINF:-1,TBN 울산교통방송
-http://radio2.tbn.or.kr:1935/ulsan/myStream/playlist.m3u8
-#EXTINF:-1,TBS eFM
-https://cdnefm.tbs.seoul.kr/tbs/_definst_/tbs_efm_web_360.smil/playlist.m3u8
-#EXTINF:-1,TBS eFM 101.3
-https://cdnefm.tbs.seoul.kr/tbs/_definst_/tbs_efm_web_360.smil/chunklist.m3u8
-#EXTINF:-1,TBS FM 95.1
-https://cdnfm.tbs.seoul.kr/tbs/_definst_/tbs_fm_web_360.smil/chunklist.m3u8
-#EXTINF:-1,The Maestro Radio – Korea
-https://radio.themaestroradio.com/listen/maestro_korea/radio.mp3
