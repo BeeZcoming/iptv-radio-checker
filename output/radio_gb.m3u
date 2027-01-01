@@ -55,14 +55,6 @@ http://fr2.1mix.co.uk:9000/192h
 http://fr2.1mix.co.uk:9000/320h
 #EXTINF:-1,1Mix Radio - EDM (UK) 32kb aac+
 http://fr2.1mix.co.uk:9000/aach
-#EXTINF:-1,1Mix Radio - House (UK) 128kb mp3
-http://fr2.1mix.co.uk:9000/128hb
-#EXTINF:-1,1Mix Radio - House (UK) 192kb mp3
-http://fr2.1mix.co.uk:9000/192hb
-#EXTINF:-1,1Mix Radio - House (UK) 320kb mp3
-http://fr2.1mix.co.uk:9000/320hb
-#EXTINF:-1,1Mix Radio - House (UK) 32kb aac+
-http://fr2.1mix.co.uk:9000/aachb
 #EXTINF:-1,1Mix Radio - Trance (UK) 128kb mp3
 http://fr2.1mix.co.uk:9000/128b
 #EXTINF:-1,1Mix Radio - Trance (UK) 192kb mp3
@@ -151,6 +143,8 @@ https://s4.radio.co/s3e324f4f5/listen
 https://streaming.broadcast.radio/crh3tfm
 #EXTINF:-1,4 To The Floor - Infinite Mixtapes | NTS
 https://stream-mixtape-geo.ntslive.net/mixtape5
+#EXTINF:-1,43 Essen 12
+https://43essen12.stream.laut.fm/43essen12
 #EXTINF:-1,45 Radio
 https://stream1.themediasite.co.uk:7009/stream
 #EXTINF:-1,4Tune FM
@@ -193,8 +187,6 @@ https://aaja.radiocult.fm/stream
 https://aaja-2.radiocult.fm/stream
 #EXTINF:-1,Abbey104
 http://streaming04.liveboxstream.uk:8051/;
-#EXTINF:-1,Absolute 80’s
-http://live-absolute.sharp-stream.com/absolute80s.aac?aw_0_1st.skey=1798704219&aw_0_1st.playerid=BMUK_RPi
 #EXTINF:-1,Absolute Chillout
 https://streaming.live365.com/b05055_128mp3
 #EXTINF:-1,Absolute Classic Rock
@@ -347,8 +339,6 @@ https://stream4.themediasite.co.uk:8042/
 https://stream4.themediasite.co.uk:8042/Server
 #EXTINF:-1,Attila1 FM
 https://stream.zeno.fm/k1mqxcqj9jruv
-#EXTINF:-1,Audio Force Radio
-https://global2.citrus3.com:2020/stream/audioforceradio
 #EXTINF:-1,Avondale Radio
 http://stream.aiir.com/nkysgoj7udxuv
 #EXTINF:-1,Awaz FM
@@ -798,7 +788,7 @@ https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs13.aac
 #EXTINF:-1,BFBS Beats
 https://edge-audio-01-cr.sharp-stream.com/ssvcbfbs20.aac?device=bfbs_beats
 #EXTINF:-1,BFBS Edge
-http://edge-audio-w2-01.sharp-stream.com/ssvcbfbs22.mp3
+http://edge-audio-w2-03.sharp-stream.com/ssvcbfbs22.mp3
 #EXTINF:-1,BFBS UK
 https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs1.aac
 #EXTINF:-1,BGfm
@@ -817,6 +807,8 @@ https://s2.streamer1.com/listen/bigl/biglTEST.mp3
 http://stream4.nsupdate.info:8100/biglh.mp3
 #EXTINF:-1,Big L 2
 http://eastlondonradio.com:8100/bigl2h.mp3
+#EXTINF:-1,Big London
+https://biglondon.stream.laut.fm/biglondon
 #EXTINF:-1,Biggles FM
 http://uk1.internet-radio.com:8092/bigglesfm?1769754004926
 #EXTINF:-1,BigglesFM 104.8
@@ -851,6 +843,8 @@ http://stream3.themediasite.co.uk:8068//stream
 https://stream.radio.co/s9e1625f13/listen
 #EXTINF:-1,Blues Radio UK
 https://blues-radio-uk-3f77be5c.radiocult.fm/stream
+#EXTINF:-1,BluesRadio UK
+https://streaming06.liveboxstream.uk/proxy/david125/stream
 #EXTINF:-1,Bolton FM
 https://radio.canstream.co.uk:8083/live.mp3
 #EXTINF:-1,Bombshell Radio
@@ -1248,7 +1242,7 @@ https://stream.cotswoldgrp.com:8018/corby-main
 #EXTINF:-1,Cornwall's Rewind Radio
 https://stream.rcs.revma.com/zknvxxetem3vv
 #EXTINF:-1,COSMIC FUZZ FM
-https://26343.live.streamtheworld.com/SAM04AAC335_SC
+https://15113.live.streamtheworld.com/SAM04AAC335_SC
 #EXTINF:-1,COSMIC FUZZ FM
 https://26343.live.streamtheworld.com/SAM04AAC335_SC
 #EXTINF:-1,Cosoro Afrobeats
@@ -1791,8 +1785,6 @@ https://media-ssl.musicradio.com/Global-M-Pride
 https://media-the.musicradio.com/Global-M-Pride
 #EXTINF:-1,Global Pride
 https://media-ice.musicradio.com/Global-M-Pride
-#EXTINF:-1,Globl Funk Radio
-https://securestreams2.autopo.st:1148/stream
 #EXTINF:-1,GLOSS FM
 http://s42.myradiostream.com:29400/
 #EXTINF:-1,Glow Radio 106.5
@@ -1813,8 +1805,6 @@ https://media-ssl.musicradio.com/Gold
 https://media-ice.musicradio.com/GoldMP3
 #EXTINF:-1,Gold Radio UK/Metal Radio UK
 https://celicatr7-ccc438e6.radiocult.fm/stream
-#EXTINF:-1,Golden Radio
-https://stream.dulcet.cloud/golden
 #EXTINF:-1,Gorgeous Radio
 https://listen-gorgeousfm.sharp-stream.com/45_gorgeous_fm_128_mp3?device=aiir
 #EXTINF:-1,GRACE UNVEILED RADIO
@@ -2747,6 +2737,8 @@ https://azuracast.hifiradio.net/radio/8020/radio.mp3?1735160261
 https://stream3.themediasite.co.uk:8260/stream
 #EXTINF:-1,Hillz FM
 https://radio.canstream.co.uk:8156/live.mp3
+#EXTINF:-1,Hitradio 70
+https://hitradio-70.stream.laut.fm/hitradio-70
 #EXTINF:-1,Hits hull & East York
 https://listen-nation.sharp-stream.com/hull.mp3?aw_0_1st.playerid=BMUK_html5
 #EXTINF:-1,Hits Radio (Ayrshire)
@@ -2945,6 +2937,8 @@ http://janus.shoutca.st:9245/stream
 http://pegasus.nucast.co.uk/stream/8076
 #EXTINF:-1,IconicExtra
 https://ukbeatz.radioca.st/stream
+#EXTINF:-1,ILR Network
+http://stream2.hippynet.co.uk:8222/stream
 #EXTINF:-1,Impact Digital Radio
 https://de4.streamingpulse.com/stream/impactdi
 #EXTINF:-1,Impact-Digital-Radio
@@ -3421,6 +3415,8 @@ https://uk3.internet-radio.com/proxy/majesticjukebox/live
 https://cast2.asurahosting.com/proxy/radiomalvernint/stream
 #EXTINF:-1,Malvern Radio JRS - Pumpkin FM
 https://cast2.asurahosting.com/proxy/malvernradiojrs/stream
+#EXTINF:-1,Mano Service
+https://mano-service.stream.laut.fm/mano-service
 #EXTINF:-1,Mansfield 103.2
 https://n08-eu.rcs.revma.com/dnxt9hasz42vv
 #EXTINF:-1,Margate Radio
@@ -3998,7 +3994,7 @@ https://stream.radioalbion.com/listen/radio_albion/radio.mp3
 #EXTINF:-1,Radio Alty
 https://streams.radio.co/s4d51ef3bf/listen
 #EXTINF:-1,Radio Amelia
-http://radioamelia.duckdns.org:8282/radioamelia
+http://stream.radioamelia.uk:8282/radioamelia
 #EXTINF:-1,Radio Asian Air
 https://s2.citrus3.com:8282/stream
 #EXTINF:-1,Radio Biafra
@@ -4061,215 +4057,3 @@ https://radio.rodnuk.com/hls/radio_damblagii/Radio-Damblagii.m3u8
 https://radiodance.streamingmedia.it/uk.aac
 #EXTINF:-1,Radio Dawn 107.6 FM
 https://radiodawn.radioca.st/stream
-#EXTINF:-1,Radio Drake UK
-http://quasar.shoutca.st:8015/stream
-#EXTINF:-1,Radio Dream
-http://ec5.yesstreaming.net:3590/stream
-#EXTINF:-1,Radio Elton John
-https://hq3.yesstreaming.net/5/stream
-#EXTINF:-1,Radio Elton John • REJ.World
-https://radio.rej.world/57018431
-#EXTINF:-1,Radio England - Pumpkin FM
-https://cast2.asurahosting.com/proxy/radioengland/stream
-#EXTINF:-1,Radio ENRG
-https://edge.mixlr.com/channel/xssdg
-#EXTINF:-1,Radio Essentials
-http://stream3.themediasite.co.uk:8032/stream
-#EXTINF:-1,Radio Essex
-https://stream.aiir.com/ujzy590c3stvv
-#EXTINF:-1,Radio Exe Devon
-http://n08-eu1.rcs.revma.com/rkefvzqakm3vv
-#EXTINF:-1,Radio Eyesee
-https://icecast.bkwsu.eu/radio-eyesee.mp3
-#EXTINF:-1,Radio Frimley Park
-https://frimleypark.radioca.st/stream?icy=http
-#EXTINF:-1,Radio General (Warrington Hospital Radio)
-http://46.4.40.213:8462/stream
-#EXTINF:-1,Radio Gibraltar Plus
-http://s2.myradiostream.com:32910/;
-#EXTINF:-1,Radio Grapevine
-https://streaming06.liveboxstream.uk/proxy/radiogra?mp=/stream
-#EXTINF:-1,Radio Groovy
-http://stream.radio.co/s560edbdb7/listen
-#EXTINF:-1,Radio Groovy
-https://stream.radio.co/s560edbdb7/listen
-#EXTINF:-1,Radio Harrow
-http://listen.radioharrow.org/live.mp3
-#EXTINF:-1,Radio Hartlepool
-https://server.radiohartlepool.co.uk:8443/hartlepool-mp3
-#EXTINF:-1,Radio Heart 80s
-https://ice-sov.musicradio.com/Heart80sMP3
-#EXTINF:-1,Radio Heart London
-https://media-ice.musicradio.com/HeartLondon
-#EXTINF:-1,Radio Hillingdon
-https://uksoutha.streaming.broadcast.radio/hrhillingdonmp3
-#EXTINF:-1,Radio Hillingdon
-https://streaming.broadcast.radio/hrhillingdonaac?1699805800701=
-#EXTINF:-1,Radio Horton
-https://radiohorton.radioca.st/;
-#EXTINF:-1,Radio Hospitals Blackburn
-http://5.9.13.39:8238/stream
-#EXTINF:-1,Radio Imaan One
-https://streaming.radio.co/sdc1941ff2/low
-#EXTINF:-1,Radio In The Mix
-http://ukbeatz.radioca.st:8293/stream
-#EXTINF:-1,Radio Jackie
-http://media.radiojackie.com:5873/
-#EXTINF:-1,Radio Jackie
-http://media.radiojackie.com/redirector/frontend.m3u8
-#EXTINF:-1,Radio Jupiter
-https://s10.myradiostream.com/:7946/listen.mp3?nocache=1686498616
-#EXTINF:-1,Radio LaB 97.1FM
-https://radio.canstream.co.uk:9043/live.mp3
-#EXTINF:-1,Radio Le Mans
-https://direct-radioshow.sharp-stream.com/radioshow.mp3
-#EXTINF:-1,Radio LEAR
-https://icecast.maxxwave.co.uk/lear
-#EXTINF:-1,RADIO LEGACY
-https://hello.citrus3.com:2020/9012/stream
-#EXTINF:-1,Radio Leyland
-https://streaming06.liveboxstream.uk/proxy/leyland2?mp=/stream
-#EXTINF:-1,Radio Maesteg
-https://halo.streamerr.co/listen/radiomaesteg/livehi.mp3
-#EXTINF:-1,Radio Margaret
-https://radiomargaret.co.uk/station/live.mp3
-#EXTINF:-1,Radio Maria England
-https://dreamsiteradiocp5.com/proxy/rmengland?mp=/stream
-#EXTINF:-1,Radio Mason
-https://listen.radiomason.com/radio.mp3
-#EXTINF:-1,Radio Mount Vernon
-https://n12.radiojar.com/ku02q7d2mewtv.m4a?1692523176=&rj-tok=AAABihJHf8oAqyE3VoN0H-CC_Q&rj-ttl=5
-#EXTINF:-1,Radio MTV Madagascar
-https://a9.asurahosting.com/listen/radio_mtv_madagacar/radio.mp3
-#EXTINF:-1,Radio New Springs
-http://stream.aiir.com/snlfrauztitvv
-#EXTINF:-1,Radio Newark
-https://stream.rcs.revma.com/5wamde34h5uvv
-#EXTINF:-1,Radio Newquay
-https://s46.myradiostream.com/8816/listen.mp3
-#EXTINF:-1,Radio Newquay
-http://s46.myradiostream.com:8816/stream
-#EXTINF:-1,Radio Ninesprings
-https://stream.radioninesprings.com/ninesprings-high?_=293441
-#EXTINF:-1,Radio North Angus
-https://uk3-vn.mixstream.net/8192/listen.mp3
-#EXTINF:-1,Radio Northsea UK
-https://listentomystream.com:8008/;
-#EXTINF:-1,Radio Northumberland
-https://northumberland.radioca.st/;
-#EXTINF:-1,Radio Northwich
-https://stream.radio.co/s98163f694/listen
-#EXTINF:-1,Radio One - Mallorca
-https://pegasus.nucast.co.uk:8004/stream
-#EXTINF:-1,Radio Panj
-http://s3.voscast.com:11264/stream
-#EXTINF:-1,Radio Pembrokeshire
-https://listen-nation.sharp-stream.com/tcpembrokeshire.mp3
-#EXTINF:-1,Radio Platfform
-https://streaming.broadcastradio.com/wmcorg
-#EXTINF:-1,Radio Plus
-http://stream.radioplus.org.uk:8000/plus320k
-#EXTINF:-1,Radio Pro Music 90s
-http://88.198.70.25:8414/;
-#EXTINF:-1,Radio Ramadan Glasgow 87.7 FM
-https://s2.radio.co/sce5b3016e/listen
-#EXTINF:-1,Radio Ramadhan World
-https://ramadhan786.radioca.st/
-#EXTINF:-1,Radio Redhill
-http://live2.radioredhill.co.uk:8080/live
-#EXTINF:-1,Radio Redhill mp3
-https://radioredhill.uk/stream/live.mp3
-#EXTINF:-1,Radio Reigate
-http://radio-reigate.com:8000/RR.aac
-#EXTINF:-1,Radio RSP
-https://betelgeuse.nucast.co.uk/stream/8010/stream
-#EXTINF:-1,Radio Rudy
-https://stream-55.zeno.fm/21y1sqfvkm0uv
-#EXTINF:-1,Radio Saltire
-https://ukwestb.streaming.broadcast.radio/radiosaltire
-#EXTINF:-1,Radio Santa - London (MP3)
-http://stream.zeno.fm/dpdd77k99f0uv
-#EXTINF:-1,Radio Scarborough
-https://s3.radio.co/s201b7a9d0/listen
-#EXTINF:-1,Radio Seerah
-https://icecast.maxxwave.co.uk/radioseerah
-#EXTINF:-1,Radio Skye
-https://streaming.broadcast.radio/radioskye
-#EXTINF:-1,Radio Sudd
-https://radio-sudd.radiocult.fm/stream
-#EXTINF:-1,Radio Tamworth
-https://securestreams.autopo.st:2602/live
-#EXTINF:-1,Radio TV Pater
-https://play.radioking.io/radio-tv-pater
-#EXTINF:-1,Radio Tyneside
-http://stream.radiotyneside.co.uk/tyneside128.mp3
-#EXTINF:-1,Radio UTSAV
-https://icecast.maxxwave.co.uk/utsav
-#EXTINF:-1,Radio Vibe UK
-https://s11.citrus3.com:8134/stream
-#EXTINF:-1,Radio Victory
-https://stream3.themediasite.co.uk:8380/stream
-#EXTINF:-1,Radio W5
-https://sonic.mediacp.eu/8100/stream
-#EXTINF:-1,Radio Warrington
-http://n17a-eu.rcs.revma.com/zfkwftp52wuvv
-#EXTINF:-1,Radio Waters
-https://uk5.internet-radio.com/proxy/radiowaters/stream
-#EXTINF:-1,Radio Wave: Deluge
-http://www.leviathan-network.com:8000/stream/2/
-#EXTINF:-1,Radio Wave: Lifeline
-http://www.leviathan-network.com:8000/stream/1/
-#EXTINF:-1,Radio West Fife
-http://stream4.themediasite.co.uk:8108/stream
-#EXTINF:-1,Radio West Middlesex
-https://uk6.internet-radio.com/proxy/radiowestmiddlesex?mp=/stream;
-#EXTINF:-1,Radio West Norfolk
-https://securestreams6.autopo.st:2201/RWN
-#EXTINF:-1,Radio Wester Ross
-https://stream.rcs.revma.com/96z3d1qs5bcwv
-#EXTINF:-1,Radio Wigwam
-https://streaming.broadcast.radio/radio-wigwam
-#EXTINF:-1,Radio Wimborne
-https://radio.canstream.co.uk:8057/live.mp3
-#EXTINF:-1,Radio Winchcombe
-https://radio.canstream.co.uk:8014/live.mp3
-#EXTINF:-1,Radio Woking
-http://hyades.shoutca.st:8034/wokinglow
-#EXTINF:-1,Radio Woking
-http://hyades.shoutca.st:8034/stream
-#EXTINF:-1,Radio Wyvern
-https://stream.aiir.com/9mn5ipsigh5vv
-#EXTINF:-1,Radio X
-http://icecast.thisisdax.com/RadioXUKMP3
-#EXTINF:-1,Radio X
-http://media-the.musicradio.com/RadioXUK
-#EXTINF:-1,Radio X
-https://media-ssl.musicradio.com/RadioXLondonMP3
-#EXTINF:-1,Radio X 00s
-https://media-ice.musicradio.com/RadioX00sMP3
-#EXTINF:-1,Radio X 00s
-http://media-ice.musicradio.com/RadioX00sMP3
-#EXTINF:-1,Radio X 90s
-https://media-ice.musicradio.com/RadioX90sMP3
-#EXTINF:-1,Radio X 90s
-http://media-ice.musicradio.com/RadioX90sMP3
-#EXTINF:-1,Radio X Chilled
-http://media-ice.musicradio.com/RadioXChilledMP3
-#EXTINF:-1,Radio X Chilled
-https://media-ice.musicradio.com/RadioXChilledMP3
-#EXTINF:-1,Radio X Classic Rock
-https://media-ice.musicradio.com/RadioXClassicRockMP3
-#EXTINF:-1,Radio X London
-http://media-the.musicradio.com/RadioXLondon
-#EXTINF:-1,Radio X London (MP3)
-http://media-the.musicradio.com/RadioXLondonMP3
-#EXTINF:-1,Radio X Manchester
-http://media-the.musicradio.com/RadioXManchester
-#EXTINF:-1,Radio X Manchester (MP3)
-https://media-ssl.musicradio.com/RadioXManchesterMP3
-#EXTINF:-1,Radio XL 1296
-https://xlradio.co.uk:8000/
-#EXTINF:-1,Radio Xtra
-https://n18a-eu.rcs.revma.com/nye22yatz42vv?rj-ttl=5&rj-tok=AAABm86No4cAj3cUwHekQ5GQLQ
-#EXTINF:-1,Radio Xtra Dance
-https://c30.radioboss.fm:8613/stream

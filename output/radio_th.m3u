@@ -5,6 +5,8 @@ http://media.login.in.th:1100/
 https://radio11.plathong.net/7138/;stream.mp3
 #EXTINF:-1,106 Yes radio
 https://4096.radio2.thzhost.com/;stream
+#EXTINF:-1,18K
+http://112.121.151.133:8147/live
 #EXTINF:-1,8090 Music
 https://8090music.duckdns.org/listen/8090_music/radio.mp3
 #EXTINF:-1,88 nice peak
@@ -13,6 +15,8 @@ http://rcp2.plathong.net:9924/
 http://rcp.plathong.net:7346/;?type=http&nocache=283
 #EXTINF:-1,89.75 Radio Trip
 http://media.login.in.th:1150/
+#EXTINF:-1,90.5 Delight
+https://cdn-th2.livestreaming.in.th/shoutcast/8895
 #EXTINF:-1,90.5 Smart News มิติข่าว
 http://live3.smartbomb.co.th:8624/;stream.mp3
 #EXTINF:-1,91.5 FM Panzer Radio Station
@@ -27,8 +31,6 @@ https://play-fm965.mcot.net/fm965/fm965.m3u8
 https://cdn-th2.livestreaming.in.th/shoutcast/8610
 #EXTINF:-1,AM 1053 KHz มทบ.11 สวนมิสกวัน
 http://media.login.in.th:8180/;
-#EXTINF:-1,AM 1386 KHz สถานีวิทยุเพื่อการเกษตร
-http://media.login.in.th:8145/;
 #EXTINF:-1,AM 1458 kHz. ภูเก็ต สถานีวิทยุเสียงจากทหารเรือ
 http://radio12.plathong.net:7354/;
 #EXTINF:-1,AM 675 KHz สทร บางนา
@@ -109,8 +111,6 @@ https://fastly.live.brightcove.com/6392745120112/ap-southeast-1/6415628290001/ey
 https://streaming.live365.com/a94344
 #EXTINF:-1,Good fm Thailand
 https://a.hostpleng.cloud/8062/live.mp3
-#EXTINF:-1,Great 93 FM
-https://radio.vpsthai.net/proxy/chydhnxz/stream/1/
 #EXTINF:-1,Green Wave 106.5
 https://atimehd2.smartclick.co.th/greenwave/hls/greenwave.m3u8
 #EXTINF:-1,HS1JS 657 จส.1 กองทัพบก กรุงเทพมหานคร
@@ -217,9 +217,3 @@ https://cdn-th2.livestreaming.in.th/shoutcast/8775
 http://radio1.serverradio.net:8592/;?type=http
 #EXTINF:-1,Radio BTR
 https://cp11.serverse.com/proxy/radiohappyplus?mp=%2Fstream&1697437438930=
-#EXTINF:-1,Radio Red Phuket
-https://stream.chiliradio.app/radiored
-#EXTINF:-1,Radio Samui Online
-https://stream.mixadance.fm/radiosamui
-#EXTINF:-1,Radio Trip Phuket 89.75
-http://media.login.in.th:1150/stream.nsv

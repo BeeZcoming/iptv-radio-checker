@@ -12,6 +12,8 @@ https://puma.streemlion.com:1830/stream
 #EXTINF:-1,Cool FM
 http://94.130.105.20/listen/coolfm/radio.mp3
 #EXTINF:-1,Duo Country
+https://router.euddn.net/8103046e16b71d15d692b57c187875c7/dc_duocountry.aac
+#EXTINF:-1,Duo Country
 http://router.euddn.net/8103046e16b71d15d692b57c187875c7/dc_duocountry.aac
 #EXTINF:-1,Duo Gold (Estonia)
 https://router.euddn.net/8103046e16b71d15d692b57c187875c7/kuld.aac
@@ -131,10 +133,14 @@ https://icecast.err.ee/r2alternatiivkorge.mp3
 https://icecast.err.ee/r2chillkorge.mp3
 #EXTINF:-1,R2 Eesti
 https://icecast.err.ee/r2eestikorge.mp3
+#EXTINF:-1,R2 Music
+https://icecast.err.ee/r2musickorge.mp3
 #EXTINF:-1,R2 Pop
 http://icecast.err.ee/r2pop.opus
 #EXTINF:-1,R2 Pop (320 kbps)
 https://icecast.err.ee/r2popkorge.mp3
+#EXTINF:-1,R2 Rap
+https://icecast.err.ee/r2pkorge.mp3
 #EXTINF:-1,R2 Rock
 http://icecast.err.ee/r2rock.mp3
 #EXTINF:-1,R2 Rock (320 kbps)
@@ -159,6 +165,8 @@ https://icecast.err.ee/r2p.opus
 http://icecast.err.ee/r2rock.opus
 #EXTINF:-1,R4 Retro (320 kbps)
 https://icecast.err.ee/r4retrokorge.mp3
+#EXTINF:-1,Raadio 2
+https://icecast.err.ee/raadio2korge.mp3
 #EXTINF:-1,Raadio 2 (128 kbps Ogg Opus) | Eesti Rahvusringhääling | r2.err.ee
 http://icecast.err.ee/raadio2.opus
 #EXTINF:-1,Raadio 2 (HQ)
@@ -197,15 +205,3 @@ http://icecast.err.ee/raadiotallinn.opus
 https://icecast.err.ee/raadiotallinnkorge.mp3
 #EXTINF:-1,Radio Azathoth Revival
 https://cast4.asurahosting.com/proxy/aadu/stream
-#EXTINF:-1,Radio DRUZI
-https://stream.druzi.media/192mp3
-#EXTINF:-1,Radio Eli
-http://icecast.pereraadio.ee:8000/RadioEli
-#EXTINF:-1,Radio Europe Network
-https://listen.teekonda.media/europeradio.mp3
-#EXTINF:-1,Radio Maximum
-https://stream.radiomaximum.ee/stream
-#EXTINF:-1,Radio Nostalgia Estonia
-https://c16.radioboss.fm:8327/stream
-#EXTINF:-1,Radio Pangea
-https://eu4.fastcast4u.com/proxy/r123312/stream

@@ -41,6 +41,12 @@ https://sc.dansbandsradio.se/dbr96.aac
 http://icy.aweradio.app/delusions/music
 #EXTINF:-1,DistFM
 https://ams1.reliastream.com/proxy/distfmsam192?mp=%2Fstream
+#EXTINF:-1,Dunken FM
+http://stream.nsp.se:8000/DFM_AAC_Hi
+#EXTINF:-1,Dunken FM
+http://stream.nsp.se:8000/DFM_MP3_Hi
+#EXTINF:-1,Dunken FM
+https://stream.nsp.se/DFM_AAC_Lo
 #EXTINF:-1,ericade.radio
 https://radio.ericade.net/sc/stream/1/
 #EXTINF:-1,FUN RADIO 95,3 Sweden
@@ -99,6 +105,8 @@ http://lyssna.ljungbykanalen.se/lkweb
 https://play.radiorivendell.com/radio/8020/radio.mp3
 #EXTINF:-1,Magic Radio
 http://stream.magicradio.se/magic
+#EXTINF:-1,meanwhile
+https://meanwhile.stream.laut.fm/meanwhile
 #EXTINF:-1,Mittradion
 http://stream.ueteknik.se:8000/mittradion/
 #EXTINF:-1,Mix Megapol 104,3
@@ -161,8 +169,6 @@ http://stream.ueteknik.se:8000/poporock
 http://master.shoutcast.com:8000/popradio-stockholm
 #EXTINF:-1,Popradio Stockholm
 https://popradiostream.se/streamIn
-#EXTINF:-1,Psy Radio - Alternative
-http://streamer.psyradio.org:8040/listen.mp3
 #EXTINF:-1,Puls FM Borås
 http://stream.pulsfm.se:8908/stream
 #EXTINF:-1,Puls FM Varberg
@@ -191,113 +197,3 @@ https://streams.radiomast.io/0cf89221-143e-4e91-8c1a-3668a99404ac
 https://rb.enson.se/rb1
 #EXTINF:-1,Radio bubb.la
 http://live.radio.bubb.la/stream.mp3
-#EXTINF:-1,Radio Euvropa
-https://radio-euvropa.fablesh.com/radio.mp3
-#EXTINF:-1,Radio Fablesh
-https://radio.mediarosenqvist.com/listen/radio-fablesh/radio.mp3
-#EXTINF:-1,Radio Faceit FM
-https://stream.zeno.fm/c6ufpty9w1ctv
-#EXTINF:-1,Radio Falköping
-http://lyssna.fnf.nu:8080/fnf.mp3
-#EXTINF:-1,Radio Fryksdalen
-https://webradio.radiofryksdalen.se/RF_Live
-#EXTINF:-1,Radio Gällivare
-https://stream.radiogellivare.se/listen/977mhz/radio.mp3
-#EXTINF:-1,Radio Gävle
-http://kepler.shoutca.st:8271/stream
-#EXTINF:-1,Radio Gbg LAGANINI
-https://stream.radiogbg.se:8050/relay3
-#EXTINF:-1,Radio Gbg NARODNA
-https://stream.radiogbg.se:8050/relay2
-#EXTINF:-1,Radio Gbg Sevdah
-https://stream.radiogbg.se:8050/relay4
-#EXTINF:-1,Radio Gbg ZABAVNA
-https://stream.radiogbg.se:8050/relay
-#EXTINF:-1,Radio Globe
-https://radio-globe.fablesh.com/radio.mp3
-#EXTINF:-1,Radio Gold Sweden
-https://streaming.943.se/radiogold
-#EXTINF:-1,Radio Halmstad
-https://s26.myradiostream.com:23322/listen.mp3
-#EXTINF:-1,Radio Haninge Direkt
-http://213.115.49.175:1157/;
-#EXTINF:-1,Radio Hope
-https://s2.radio.co/sfbf5f5b85/listen
-#EXTINF:-1,Radio Hope
-http://s2.radio.co/sfbf5f5b85/listen
-#EXTINF:-1,Radio Hope Classic
-https://s5.radio.co/sf8ef6db2b/listen
-#EXTINF:-1,Radio Hugin - 24/7 Viking & Nordic Folk
-https://stream.radiohugin.com/live.m3u8
-#EXTINF:-1,Radio Kinnekulle
-https://radio.fnf.nu/radiokinnekulle.mp3
-#EXTINF:-1,Radio Krokom
-http://radiokrokom.ddns.net/
-#EXTINF:-1,Radio Laholm
-http://stream.zeno.fm/tf8vczzxrg0uv
-#EXTINF:-1,Radio Lidköping
-https://radio.fnf.nu/lidkoping.mp3
-#EXTINF:-1,Radio Malmokanalen
-http://stream.nsp.se:8000/MNR89_AAC_Hi
-#EXTINF:-1,Radio MNF
-https://radio.fnf.nu/gnf102.mp3
-#EXTINF:-1,Radio Nacka 
-http://radiostreamone.mine.nu/9990MHz
-#EXTINF:-1,Radio Nattsudd
-https://listen.radioking.com/radio/405787/stream/458038
-#EXTINF:-1,Radio Nord 98,3
-http://radio.tabyenskilda.se:8050/
-#EXTINF:-1,Radio Nostalgi
-https://live-bauerse-fm.sharp-stream.com/nostalgi_aacp
-#EXTINF:-1,Radio Nostalgi SE
-https://live-bauerse-fm.sharp-stream.com/nostalgi_mp3
-#EXTINF:-1,Radio Nybro
-http://deb.patrikmalmgrenrask.se:8020/;
-#EXTINF:-1,Radio Öckerö
-https://radio.darub.se/ockero.mp3
-#EXTINF:-1,radio öland
-https://gra16-eu-icy.clrd.net/5c040def?_ic2=1797027187016&fbclid=IwVERFWAWJVOhleHRuA2FlbQIxMQBwZG9mAWZkaWQWUT6ca7DVtQk5sjBNfJw7me7whwvg9HNydGMGYXBwX2lkDzE3Mzg0NzY0MjY3MDM3MAABH2FKkcyh1zPkSDjZ2bte2vJTKZYd0Zq-Q4VxlCSgO2nO3cyehilIFThQ8JoQ_aem_xSsvFkPO4yUa4-UKY66xxw
-#EXTINF:-1,Radio Orinoco
-https://icecast.radio-orinoco.com/orinoco
-#EXTINF:-1,Radio Osteraker
-http://lyssna.osteraker.se/live-mp3-128
-#EXTINF:-1,Radio P5
-https://stream.nsp.se/P5
-#EXTINF:-1,Radio Payam
-https://stream.radiopayam.se:8443/;
-#EXTINF:-1,Radio pE20
-https://streaming.943.se/radiope20
-#EXTINF:-1,Radio Rivendell
-https://play.radiorivendell.com/radio/8000/radio.mp3
-#EXTINF:-1,Radio Sandviken
-https://shout.rs8990.com/;
-#EXTINF:-1,Radio Sotenäs
-http://sc1.radiosotenas.se/
-#EXTINF:-1,Radio Strömsund
-https://stream.radiostromsund.se/stream
-#EXTINF:-1,Radio Sydvast
-http://radiosydvast.duckdns.org:12932/stream
-#EXTINF:-1,Radio Sydväst Närradio Stockholm FM 88.9
-http://radiosydvast.duckdns.org:12932/stream
-#EXTINF:-1,Radio Treby
-http://streaming.943.se/treby878
-#EXTINF:-1,Radio Trelleborg
-https://stream.nsp.se/RaTbg_AAC_Hi
-#EXTINF:-1,Radio Trelleborg
-https://stream.nsp.se/RaTbg_MP3_Lo
-#EXTINF:-1,Radio Trollhättan
-https://radio.fnf.nu/radiotrollhattan.mp3
-#EXTINF:-1,Radio Uppsala
-https://radio.mediarosenqvist.com/listen/radio-uppsala/radio.mp3
-#EXTINF:-1,Radio Vara
-https://radio.fnf.nu/radiovara.mp3
-#EXTINF:-1,Radio Vättervåg
-https://uk5.internet-radio.com/proxy/radiovattervag?mp=/stream
-#EXTINF:-1,Radio Viking
-https://stream.rcs.revma.com/qp6w2wzrruhvv
-#EXTINF:-1,Radio Viking 101.4
-https://n25-eu.rcs.revma.com/qp6w2wzrruhvv?rj-ttl=5&amp
-#EXTINF:-1,Radio Wix
-https://s2.radio.co/s74d4d7992/listen
-#EXTINF:-1,Radio Yalla
-https://listen.radioking.com/radio/838281/stream/907696

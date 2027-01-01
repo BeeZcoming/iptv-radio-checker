@@ -49,6 +49,8 @@ https://streams.badrockradio.net/national
 https://streams.badrockradio.net/national?station=badrock-national
 #EXTINF:-1,BadRock Radio National
 https://radiocp.jump.bg/proxy/stan1?mp=/live
+#EXTINF:-1,Balkan Party Radio
+https://a13.my-control-panel.com/listen/balkan_party_radio_/radio.mp3
 #EXTINF:-1,Balkan Radio
 https://home.radionrg.com/listen/balkanradio/radio.mp3
 #EXTINF:-1,Bar Friends Pernik
@@ -73,8 +75,6 @@ https://listen.nobexradio.com/station_bladeradio
 https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8
 #EXTINF:-1,BNR Horizont
 https://play.global.audio/testb.aac?dist=RADIOPLAY
-#EXTINF:-1,BNR Stara Zagora
-http://82.103.99.99:8000/radiosz
 #EXTINF:-1,Braille FM
 https://radio.jump.bg:7181/live
 #EXTINF:-1,Braille FM
@@ -151,6 +151,8 @@ https://eilo.org/streamer.php?ch=hard
 https://eilo.org/streamer.php?ch=house
 #EXTINF:-1,EILO Jazz, Funk & Soul Radio
 https://eilo.org/streamer.php?ch=jazzfunksoul
+#EXTINF:-1,EILO Mixotic Radio
+https://eilo.org/streamer.php?ch=mixotic
 #EXTINF:-1,EILO Psychedelic Radio
 https://eilo.org/streamer.php?ch=psychedelic
 #EXTINF:-1,Eilo Radio - Progressive Radio
@@ -209,6 +211,8 @@ https://s10.webradio-hosting.com/proxy/fredradiobg/stream
 http://193.108.24.21:8000/fresh
 #EXTINF:-1,Fusion7
 https://radio.palamarka.com/listen/fusion7/radio.mp3
+#EXTINF:-1,Glarus Retro FM
+https://radio.comnet.bg:12301/radio-glarus-retro.mp3
 #EXTINF:-1,Hit FM Bulgaria
 https://play.hitfmbg.com/hitfm-high
 #EXTINF:-1,Hot FM Vratsa
@@ -219,6 +223,8 @@ http://77.76.184.254:8000/tx320
 https://live.hothitsfm.com/stream
 #EXTINF:-1,House Music Radio
 https://home.radionrg.com/hls/housemusic/live.m3u8
+#EXTINF:-1,House Radio Wave
+https://stream.zeno.fm/t6sudsu00f8uv
 #EXTINF:-1,House Venture Radio
 https://imperia.dedyn.io/stream2.aac
 #EXTINF:-1,Interhit
@@ -311,10 +317,12 @@ https://offbeat.out.airtime.pro/offbeat_a
 http://play-radio11.jump.bg:8000/stream64_autodj
 #EXTINF:-1,onlineDJradio
 https://play.onlinedjradio.com:7000/live
+#EXTINF:-1,Party FM
+https://solid48.streamupsolutions.com:2199/proxy/mwyoslyl?mp=/partyfm.aac
 #EXTINF:-1,PetiPolk Radio
 https://cast4.my-control-panel.com/proxy/anatoli1/stream
-#EXTINF:-1,Power FM 91.1
-http://a1.virtualradio.eu:8000/powerfm.mp3
+#EXTINF:-1,R.NOSTALGIA BKP
+https://icy1.mpbnl.nl/radionostalgia.mp3
 #EXTINF:-1,R1 Melodic Dubstep
 https://stream.zeno.fm/xcaubmtj5dquv
 #EXTINF:-1,Radio 1
@@ -349,6 +357,8 @@ http://62.204.158.5:8081/live
 https://c32.radioboss.fm:8853/stream
 #EXTINF:-1,Radio AXE Project 
 http://79.98.108.170:8004/autodj
+#EXTINF:-1,Radio Bansko
+https://stream.radiobansko.bg/listen/radio_bansko/radio.mp3
 #EXTINF:-1,Radio Beatport
 http://79.98.108.170:8014/autodj
 #EXTINF:-1,Radio Beinsa Duno
@@ -359,6 +369,8 @@ https://online.radiobella.com/listen/radio.bella/radio.mp3
 https://play.global.audio/bgradio128
 #EXTINF:-1,Radio Big Boss
 https://141.147.25.113:8000/radio.mp3
+#EXTINF:-1,Radio Bizonio
+https://azura.radiobizonio.com/listen/radio_bizonio/radio.mp3
 #EXTINF:-1,Radio Chanove
 http://radio.chanove.com:8000/stream
 #EXTINF:-1,RADIO CITY
@@ -373,165 +385,3 @@ https://listen.radioking.com/radio/490082/stream/546899
 http://g5.turbohost.eu:8002/stream128
 #EXTINF:-1,Radio Dance With Me (MP3 320)
 http://g5.turbohost.eu:8002/stream320
-#EXTINF:-1,Radio Dobrudja
-http://5.104.174.128:8000/radiodobrudja
-#EXTINF:-1,Radio Dolce Vita
-https://streamer2.atlantis.bg:8443/dolcevita
-#EXTINF:-1,Radio El Shada
-https://stream-40.zeno.fm/hku46gxdexquv?zs=d8gnzJrzS0GpfjuXp_Lx_Q
-#EXTINF:-1,Radio El Shadai
-https://stream.zeno.fm/hku46gxdexquv
-#EXTINF:-1,Radio El Shadai
-https://stream.zenolive.com/hku46gxdexquv
-#EXTINF:-1,Radio Energy
-https://play.global.audio/nrj.aac
-#EXTINF:-1,Radio Energy
-https://play.global.audio/nrj.opus
-#EXTINF:-1,Radio Energy NRJ Bulgaria
-https://29003.live.streamtheworld.com/RADIO_ENERGYAAC_L.aac?dist=WEBSITEBG&dist=DESKTOP
-#EXTINF:-1,Radio Euronews Bulgaria
-https://play.euronews.bg/euronews-high
-#EXTINF:-1,Radio Evangelie
-http://79.98.108.170:8078/autodj
-#EXTINF:-1,Radio Family
-http://a1.virtualradio.eu:8000/family.mp3
-#EXTINF:-1,Radio Favorit
-http://79.98.108.170:8235/stream
-#EXTINF:-1,Radio FM +
-http://193.108.24.21:8000/fmplus?file=.mp3
-#EXTINF:-1,Radio FM+
-http://31.13.223.148:8000/fmplus.ogg
-#EXTINF:-1,Radio Focus
-http://213.91.195.242:2524/stream
-#EXTINF:-1,Radio Fresh
-http://31.13.223.148:8000/fresh.ogg
-#EXTINF:-1,Radio Fresh -Ruse 93,6 FM
-https://streamer2.atlantis.bg:8443/fresh
-#EXTINF:-1,Radio Fresh!
-https://streamer.atlantis.bg:8443/fresh
-#EXTINF:-1,Radio Fresh!
-http://193.108.24.21:8000/fresh
-#EXTINF:-1,Radio Gamma
-http://g5.turbohost.eu:8003/gama128
-#EXTINF:-1,Radio Globe
-http://79.98.108.170:8019/autodj
-#EXTINF:-1,Radio Hashove
-http://79.98.108.173:8006/radioxashove
-#EXTINF:-1,Radio Helikon
-http://87.121.90.229:9000/live_128
-#EXTINF:-1,Radio Helikon
-http://radio.helikon.bg:9000/live_128
-#EXTINF:-1,Radio Horo
-http://g5.turbohost.eu:8020/stream256
-#EXTINF:-1,Radio Hushove
-http://79.98.108.173:8006/radioxaschove
-#EXTINF:-1,Radio Jega
-http://g5.turbohost.eu:8004/stream
-#EXTINF:-1,Radio Jugomania
-https://s8.yesstreaming.net:17051/autodj
-#EXTINF:-1,Radio K2
-http://stream.radiok2.bg:8000/rk2
-#EXTINF:-1,radio kesarevo 
-https://ssl22.radyotelekom.com/8136/stream
-#EXTINF:-1,Radio Lele Male
-http://79.98.108.170:8332/
-#EXTINF:-1,Radio Magic Fm
-https://bss1.neterra.tv/magicfm/magicfm.m3u8
-#EXTINF:-1,radio Maia
-https://radio.rn-tv.com:8000/stream/1/
-#EXTINF:-1,Radio Maxx FM Bulgaria
-https://play.radiomaxxfm.com/maxx-lo
-#EXTINF:-1,Radio Maxx FM Bulgaria
-http://play.radiomaxxfm.com:8000/maxx-high?ver=583633
-#EXTINF:-1,Radio Mega Hit
-http://sunaer-stream.com:7824/
-#EXTINF:-1,Radio Melodia Silistra
-http://g5.turbohost.eu:8010/stream128
-#EXTINF:-1,Radio Melody
-http://193.108.24.6:8000/melody?file=.mp3
-#EXTINF:-1,Radio Metronom
-http://radiometronom.com:8010/
-#EXTINF:-1,Radio Milena BG
-https://stream.zeno.fm/a3xmp50makhvv
-#EXTINF:-1,Radio Music BG
-http://79.98.108.170:8243/stream
-#EXTINF:-1,Radio N-JOY
-https://web.static.btv.bg/radio/njoy-radio-proxy/index.php
-#EXTINF:-1,Radio NET
-https://icecast.haskovo.net:9443/
-#EXTINF:-1,Radio Nova
-https://25453.live.streamtheworld.com/RADIO_NOVAAAC_H.aac
-#EXTINF:-1,Radio Nova
-https://25453.live.streamtheworld.com/RADIO_NOVAAAC_L.aac
-#EXTINF:-1,Radio Nova 101.7
-https://29053.live.streamtheworld.com/RADIO_NOVAAAC_L_SC?dist=DESKTOP
-#EXTINF:-1,Radio Nova Bulgaria
-https://play.global.audio/nova.opus
-#EXTINF:-1,Radio NRG
-https://home.radionrg.com/hls/live/live.m3u8
-#EXTINF:-1,Radio Orgazam Folk
-https://ams-pioneer02.dedicateware.com:1185/stream
-#EXTINF:-1,Radio ORV
-http://radio.orvmedia.com:8005/stream
-#EXTINF:-1,Radio OxFM
-https://mpc.my-control-panel.eu:8002/stream;
-#EXTINF:-1,Radio OxFM
-https://mpc.my-control-panel.eu:8002/stream
-#EXTINF:-1,Radio Party Mix
-https://cast6.asurahosting.com/proxy/iliyan12/stream.mp3
-#EXTINF:-1,Radio Powerplay
-http://player.radio-powerplay.com:1300/stream
-#EXTINF:-1,Radio Rashi online
-https://s2.free-shoutcast.com/stream/18214
-#EXTINF:-1,Radio Retro Folk
-http://79.98.108.170:8053/
-#EXTINF:-1,Radio Retro Samokov
-https://radio.jump.bg/proxy/stanimi1/radioRETRO
-#EXTINF:-1,Radio Rezonans
-http://88.87.10.53:8000/*.ogg
-#EXTINF:-1,Radio Romantic
-https://g5.turbohost.eu/proxy/romantic/stream
-#EXTINF:-1,Radio Ruse
-https://radio.ruse.bg:8010/radioruse
-#EXTINF:-1,Radio Sladko Izkushenie
-http://g5.turbohost.eu:8006/autodj
-#EXTINF:-1,Radio Slavianska Parodia
-http://79.98.108.170:8033/autodj
-#EXTINF:-1,Radio Strimonika
-https://play-radio0.jump.bg:7666/stream
-#EXTINF:-1,Radio Teteven
-http://g5.turbohost.eu:8001/teteven
-#EXTINF:-1,Radio The Voice
-https://bss1.neterra.tv/thevoicefm/thevoicefm.m3u8
-#EXTINF:-1,Radio Tomeko
-http://79.98.108.170:8024/live
-#EXTINF:-1,Radio Tuturutka 97.4 Evropa
-https://stream.zeno.fm/uc2rmbyhvd5uv
-#EXTINF:-1,Radio Ultra Pernik
-http://88.80.96.25:8020/;
-#EXTINF:-1,Radio Vega +
-http://88.80.96.25:3050/;?1705023133784
-#EXTINF:-1,Radio Vega Plus
-http://88.80.96.25:40070/vega.mp3
-#EXTINF:-1,RADIO VERONIKA
-https://play.global.audio/veronika64
-#EXTINF:-1,Radio Veronika
-http://play.global.audio/veronikahi.aac
-#EXTINF:-1,Radio Veselina Bulgaria
-https://bss1.neterra.tv/veselina/veselina.m3u8
-#EXTINF:-1,Radio Victoria Bulgaria
-http://play.radiomaxxfm.com:8000/victoriafm
-#EXTINF:-1,Radio Vitosha
-https://bss1.neterra.tv/vitosha/vitosha.m3u8
-#EXTINF:-1,Radio Viva - Ruse (MP3 192)
-http://stream.radioextra-bg.net:8000/viva
-#EXTINF:-1,Radio Viva -Ruse
-http://stream.radioextra-bg.net:8000/viva-eurodance
-#EXTINF:-1,Radio Winbet
-http://79.98.108.170:8010/autodj
-#EXTINF:-1,Radio ZARA
-https://www.radiozara.bg/play
-#EXTINF:-1,Radio Zone Mix
-http://79.98.108.170:8036/autodj
-#EXTINF:-1,Radio Zorana Sofia
-https://radio.jump.bg/proxy/radio12/stream

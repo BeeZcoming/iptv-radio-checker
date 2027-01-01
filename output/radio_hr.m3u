@@ -228,49 +228,49 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM3.mp3
 #EXTINF:-1,HRT Drugi program
 https://25453.live.streamtheworld.com/PROGRAM2AAC.aac
 #EXTINF:-1,HRT Glas Hrvatske
-http://27793.live.streamtheworld.com/VOICEOFCROATIAAAC_SC
+http://22653.live.streamtheworld.com/VOICEOFCROATIAAAC_SC
 #EXTINF:-1,HRT Glas Hrvatske
 https://playerservices.streamtheworld.com/api/livestream-redirect/VOICEOFCROATIAAAC.aac
 #EXTINF:-1,HRT HR 1 - Prvi program
 http://25603.live.streamtheworld.com/PROGRAM1AAC_SC
 #EXTINF:-1,HRT HR 1 - Prvi program
-http://22193.live.streamtheworld.com/PROGRAM1_SC
+http://27753.live.streamtheworld.com/PROGRAM1_SC
 #EXTINF:-1,HRT HR 2
 https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM2.mp3
 #EXTINF:-1,HRT HR 2 - Drugi program
 http://27913.live.streamtheworld.com/PROGRAM2AAC_SC
 #EXTINF:-1,HRT HR 3 - Treći program
-http://25503.live.streamtheworld.com/PROGRAM3AAC_SC
+http://20103.live.streamtheworld.com/PROGRAM3AAC_SC
 #EXTINF:-1,HRT Radio Dubrovnik
-http://27913.live.streamtheworld.com/DUBROVNIKAAC_SC
+http://25643.live.streamtheworld.com/DUBROVNIKAAC_SC
 #EXTINF:-1,HRT Radio Dubrovnik
 https://playerservices.streamtheworld.com/api/livestream-redirect/DUBROVNIKAAC.aac
 #EXTINF:-1,HRT Radio Knin
-http://25683.live.streamtheworld.com/KNINAAC_SC
+http://23613.live.streamtheworld.com/KNINAAC_SC
 #EXTINF:-1,HRT Radio Knin
 https://playerservices.streamtheworld.com/api/livestream-redirect/KNINAAC.aac
 #EXTINF:-1,HRT Radio Osijek
-http://25553.live.streamtheworld.com/OSIJEKAAC_SC
+http://27913.live.streamtheworld.com/OSIJEKAAC_SC
 #EXTINF:-1,HRT Radio Osijek
 https://playerservices.streamtheworld.com/api/livestream-redirect/OSIJEKAAC.aac
 #EXTINF:-1,HRT Radio Pula
 https://playerservices.streamtheworld.com/api/livestream-redirect/PULAAAC.aac
 #EXTINF:-1,HRT Radio Pula
-http://25703.live.streamtheworld.com/PULAAAC_SC
+http://25683.live.streamtheworld.com/PULAAAC_SC
 #EXTINF:-1,HRT Radio Rijeka
 https://playerservices.streamtheworld.com/api/livestream-redirect/RIJEKAAAC.aac
 #EXTINF:-1,HRT Radio Rijeka
-http://25683.live.streamtheworld.com/RIJEKAAAC_SC
+http://20103.live.streamtheworld.com/RIJEKAAAC_SC
 #EXTINF:-1,HRT Radio Sljeme
-http://25603.live.streamtheworld.com/SLJEMEAAC_SC
+http://27873.live.streamtheworld.com/SLJEMEAAC_SC
 #EXTINF:-1,HRT Radio Sljeme (mp3)
 https://playerservices.streamtheworld.com/api/livestream-redirect/SLJEME.mp3
 #EXTINF:-1,HRT Radio Split
-http://20043.live.streamtheworld.com/SPLITAAC_SC
+http://28033.live.streamtheworld.com/SPLITAAC_SC
 #EXTINF:-1,HRT Radio Split
 https://playerservices.streamtheworld.com/api/livestream-redirect/SPLITAAC.aac
 #EXTINF:-1,HRT Radio Zadar
-http://25603.live.streamtheworld.com/ZADARAAC_SC
+http://27913.live.streamtheworld.com/ZADARAAC_SC
 #EXTINF:-1,HRT Radio Zadar
 https://playerservices.streamtheworld.com/api/livestream-redirect/ZADARAAC.aac
 #EXTINF:-1,Hrvatska 1
@@ -278,13 +278,13 @@ https://hrvatska-1.stream.laut.fm/hrvatska-1
 #EXTINF:-1,Hrvatski katolicki radio
 https://stream.hkr.hr/hkr.mp3
 #EXTINF:-1,Hrvatski radio - Klasik
-http://22653.live.streamtheworld.com/HR_CLASSICS_SC
+http://25633.live.streamtheworld.com/HR_CLASSICS_SC
 #EXTINF:-1,Hrvatski radio - Klasik (HRT)
-http://28933.live.streamtheworld.com/HR_CLASSICSAAC_SC
+http://22593.live.streamtheworld.com/HR_CLASSICSAAC_SC
 #EXTINF:-1,Hrvatski radio - Pop glazba
-http://29053.live.streamtheworld.com/HR_POP_SC
+http://25633.live.streamtheworld.com/HR_POP_SC
 #EXTINF:-1,Hrvatski radio - Rock
-http://20133.live.streamtheworld.com/HR_ROCK_SC
+http://27943.live.streamtheworld.com/HR_ROCK_SC
 #EXTINF:-1,Hrvatski radio Čakovec
 https://c8.hostingcentar.com/streams/radiocakovec/
 #EXTINF:-1,Hrvatski radio Čakovec d.o.o. Stream
@@ -335,6 +335,8 @@ https://cast5.asurahosting.com/proxy/soundset/stream
 http://sky.doscast.com:8331/stream?
 #EXTINF:-1,Live Radio
 https://cast3.asurahosting.com/proxy/igor/stream
+#EXTINF:-1,luriaxfm
+https://luriaxfm.stream.laut.fm/luriaxfm
 #EXTINF:-1,Medulin FM
 https://de1.streamingpulse.com/ssl/MedulinFM
 #EXTINF:-1,mojRADIO
@@ -401,6 +403,8 @@ http://matrix-server.hr:8010/live.mp3
 https://ec2s.crolive.com.hr:2665/stream
 #EXTINF:-1,Prigorski radio
 http://s8.iqstreaming.com:8048/stream
+#EXTINF:-1,Prolaznik Evergreen Lepoglava
+https://s8.ssl-stream.com/prolaznik
 #EXTINF:-1,PRVI KARLOVACKI
 http://s8.iqstreaming.com:8002/stream
 #EXTINF:-1,Prvi karlovački
@@ -511,243 +515,3 @@ https://mcp1.mydataknox.com:8020/live.mp3
 https://c2.hostingcentar.com/streams/radiodj/
 #EXTINF:-1,Radio Deejay HR
 http://live.deejay.hr:7002/;
-#EXTINF:-1,Radio Delta 97.0
-https://ec2s.crolive.com.hr:1815/stream
-#EXTINF:-1,Radio DJ Grga
-http://cmr-hosting.com:8430/stream?type=http&nocache=343
-#EXTINF:-1,Radio Donji Miholjac
-https://s8.iqstreaming.com:8032/stream
-#EXTINF:-1,Radio Drava
-https://streaming.radio-drava.hr/live
-#EXTINF:-1,Radio Drniš 89,0 MHz
-https://ec2s.crolive.com.hr:2415/stream
-#EXTINF:-1,Radio Dunav (Vukovar)
-https://radio.shoutcheap.com/proxy/nernjako/stream
-#EXTINF:-1,Radio Đakovo
-https://ec2s.crolive.com.hr:8305/stream
-#EXTINF:-1,Radio Eurostar Umag
-http://mcp1.mydataknox.com:8012/stream
-#EXTINF:-1,Radio Glas Podravine
-https://sonic.brziserver.com/8002/stream
-#EXTINF:-1,Radio Gorski kotar
-http://rgk.hc.hr:9500/stream
-#EXTINF:-1,Radio Gospić
-https://sonic.brzioblak.eu/8002/stream
-#EXTINF:-1,Radio Grubišno Polje
-https://ec2s.crolive.com.hr:8215/stream
-#EXTINF:-1,Radio Hrvatsko zagorje Krapina
-https://s8.iqstreaming.com:2020/stream/rhzk1/stream
-#EXTINF:-1,RADIO HRVATSKO ZAGORJE KRAPINA
-http://s8.iqstreaming.com:8072/stream
-#EXTINF:-1,Radio Ilok
-https://eu8.fastcast4u.com/proxy/radioilok/stream
-#EXTINF:-1,Radio Iskrica
-https://server4p.com/8010/stream/
-#EXTINF:-1,Radio Istra
-https://uk1.streamingpulse.com/ssl/RadioIstra
-#EXTINF:-1,Radio Istra
-http://de4.streamingpulse.com:7117/stream
-#EXTINF:-1,Radio Istra
-http://uk1.streamingpulse.com:7117/stream
-#EXTINF:-1,Radio Italo Disco Net
-http://65.21.202.84:8356/stream
-#EXTINF:-1,Radio Jaska
-http://uk1.streamingpulse.com:7041/stream
-#EXTINF:-1,Radio Jaska
-https://uk1.streamingpulse.com/ssl/RadioJaska
-#EXTINF:-1,Radio Kaj
-http://s8.iqstreaming.com:8050/stream
-#EXTINF:-1,Radio Kaj
-https://s8.iqstreaming.com:2020/stream/radio-kaj2/stream
-#EXTINF:-1,Radio Kaj
-http://s8.iqstreaming.com:8050/stream
-#EXTINF:-1,Radio Kampus
-https://audio.alter-media.hr:7016/stream
-#EXTINF:-1,RADIO KASTAV
-http://proxima.shoutca.st:8559/stream
-#EXTINF:-1,Radio Kastav
-https://radiokastav.radioca.st/stream
-#EXTINF:-1,Radio Kaštel
-https://kastel2020.radioca.st/stream
-#EXTINF:-1,Radio Kaštela
-https://streams.radio.co/s1b59a32d7/listen
-#EXTINF:-1,RADIO KOPRIVNICA
-https://ec2s.crolive.com.hr/RadioKoprivnica?t=1793293979587
-#EXTINF:-1,Radio Korcula
-http://shoutcast.pondi.hr:8005/Title1=Radio
-#EXTINF:-1,Radio Korčula 107,5FM
-http://shoutcast.pondi.hr:8005/;
-#EXTINF:-1,Radio Korzo
-https://c8.hostingcentar.com/streams/radiokorzo/
-#EXTINF:-1,Radio Križevci
-https://s8.iqstreaming.com:8048/stream
-#EXTINF:-1,Radio Krka
-http://cmr-hosting.com/9700/stream
-#EXTINF:-1,Radio Labin
-http://radiolabin.streamradio.com.hr:9100/
-#EXTINF:-1,Radio Lucky (Osijek)
-https://cmr-hosting.com:8470/;
-#EXTINF:-1,Radio Ludbreg
-https://a1.asurahosting.com/listen/radioludbreg/radio.mp3
-#EXTINF:-1,Radio Ludnica
-http://patmos.cdnstream.com:8222/stream
-#EXTINF:-1,Radio M 90.1
-http://radiomvelaluka.ddns.net:8000/stream
-#EXTINF:-1,Radio Maestral
-http://ec2s.crolive.com.hr:1630/stream
-#EXTINF:-1,Radio Maestral
-https://ec2s.crolive.com.hr:1635/stream
-#EXTINF:-1,Radio Makarska Rivijera
-https://radio.pa-hosting.de:1080/;
-#EXTINF:-1,Radio Mali Lošinj - Radio Jadranka
-https://stream.radiojar.com/ppdr62bnmrhvv
-#EXTINF:-1,RADIO MARIA
-http://dreamsiteradiocp.com:8026/stream?type=http&nocache=215
-#EXTINF:-1,RADIO MARIA CROATIA
-http://dreamsiteradiocp4.com:8080/stream
-#EXTINF:-1,Radio Marija
-http://dreamsiteradiocp4.com:8080/
-#EXTINF:-1,Radio Marija Bistrica
-http://178.218.163.171:8024/stream
-#EXTINF:-1,Radio Marija Hrvatska
-https://dreamsiteradiocp2.com/proxy/rmcroatia?mp=/stream
-#EXTINF:-1,Radio Max
-https://azuracast.novi-net.net/radio/8010/radiomax.aac
-#EXTINF:-1,Radio Max
-https://azuracast.novi-net.net/listen/radiomax/radiomax.mp3
-#EXTINF:-1,Radio Max 99.3 (Cerje Nebojse, Maruševec)
-https://azuracast.novi-net.net/listen/radiomax/radiomax.aac?refresh=1676766574706
-#EXTINF:-1,Radio Media Servis
-http://live.mediaservis.hr:8084/stream?type=http&nocache=557757
-#EXTINF:-1,Radio Megaton
-https://chopin.bizmusic.net/radio/8030/radio.mp3
-#EXTINF:-1,Radio More
-https://s5.radio.co/s8cf5effc6/listen
-#EXTINF:-1,Radio Moslavina
-https://s8.iqstreaming.com:2020/stream/rmoslavina/stream
-#EXTINF:-1,Radio Mreznica
-https://stream3.dns69it.com/*.mp3
-#EXTINF:-1,Radio Nasice
-https://s8.iqstreaming.com:8038/stream
-#EXTINF:-1,Radio Nova Gradiška
-http://comet.shoutca.st:8050/
-#EXTINF:-1,Radio Nova Gradiška
-https://radiong.radioca.st/stream
-#EXTINF:-1,Radio Novi Marof
-https://ec2s.crolive.com.hr:1295/stream
-#EXTINF:-1,Radio Novi Val (Varaždin)
-https://live.novi-val.com/listen/radio_novi_val/radio.mp3
-#EXTINF:-1,Radio Novska
-http://strim.duckdns.org:8686/;
-#EXTINF:-1,Radio Ogulin
-http://144.76.172.23:8002/stream.mp3
-#EXTINF:-1,Radio Orahovica
-https://ec2s.crolive.com.hr:2595/stream
-#EXTINF:-1,Radio Otok Krk
-https://s8.iqstreaming.com:8014/stream
-#EXTINF:-1,Radio Pag
-https://s8.iqstreaming.com:2020/stream/radio-pag1/stream
-#EXTINF:-1,Radio Ploče 94.5 FM
-https://stream2.plusvps.com:8110/ploce
-#EXTINF:-1,Radio Ploče 94.5 FM
-http://178.218.163.171:8010/ploce
-#EXTINF:-1,Radio Posavina
-https://cmr-hosting.com/8500/stream
-#EXTINF:-1,Radio Posavina
-http://cmr-hosting.com:8500/
-#EXTINF:-1,Radio Privrednik
-https://radio.privrednik.hr/radio.mp3
-#EXTINF:-1,Radio Prkos
-http://eu7.fastcast4u.com:6124/stream
-#EXTINF:-1,Radio Prkos
-https://eu7.fastcast4u.com/proxy/radioprk?mp=/stream
-#EXTINF:-1,Radio Prolaznik Evergreen Lepoglava
-https://s8.ssl-stream.com:1195/stream
-#EXTINF:-1,Radio Quirinus - RSM
-https://s8.iqstreaming.com:2020/stream/radio_quirinus/stream
-#EXTINF:-1,Radio Quirinus 91.7
-http://s8.iqstreaming.com:8064/stream
-#EXTINF:-1,Radio Ritam
-https://ec2s.crolive.com.hr:8455/stream
-#EXTINF:-1,Radio Ritam Klanjec
-https://a11.asurahosting.com:7730/radio.mp3
-#EXTINF:-1,Radio Ritam Šibenik - Zabavni
-https://ec2s.crolive.com.hr:1095/stream
-#EXTINF:-1,Radio Rojc
-https://cf.widecastcdn.live/Z07ww1NUNl/live.m3u8
-#EXTINF:-1,Radio Roža
-https://radio.radio-roza.org/listen/radioroza/live.mp3
-#EXTINF:-1,Radio Samobor
-http://185.150.235.162/
-#EXTINF:-1,Radio Šibenik
-http://144.76.219.22:8215/stream.mp3?ver=421911
-#EXTINF:-1,Radio Sisak
-http://c5.hostingcentar.com:8092/stream
-#EXTINF:-1,Radio Sjeverni FM
-https://live.sjeverni.fm/radio/8000/radio.mp3?utm_source=chatgpt.com
-#EXTINF:-1,Radio Sjeverozapad
-https://a4.asurahosting.com:7840/radio.mp3
-#EXTINF:-1,Radio Slavonija
-http://s8.iqstreaming.com:8026/;
-#EXTINF:-1,Radio Slavonija
-http://s8.iqstreaming.com:8026/stream
-#EXTINF:-1,Radio Slavonija
-https://s8.iqstreaming.com:2020/stream/1radio_slavonija
-#EXTINF:-1,Radio Slunj
-http://s8.iqstreaming.com:8070/
-#EXTINF:-1,Radio Slunj
-https://s8.iqstreaming.com:2020/stream/radio-slunj1/stream
-#EXTINF:-1,Radio Sova
-http://evcast.mediacp.eu:1960/stream
-#EXTINF:-1,Radio Srce Posavine
-http://s2.free-shoutcast.com:18246/
-#EXTINF:-1,Radio Stream 37
-https://s28.myradiostream.com/23774/listen.mp3
-#EXTINF:-1,Radio stubica
-http://radiostubica.hc.hr:7006/stream
-#EXTINF:-1,Radio Stubica
-https://c8.hostingcentar.com/streams/radiostubica/
-#EXTINF:-1,Radio Student
-http://stream.radiostudent.hr/audio
-#EXTINF:-1,Radio Student 100.5
-http://161.53.122.184:8000/AAC128.aac
-#EXTINF:-1,Radio Student 100.5
-https://stream.radiostudent.hr/audio
-#EXTINF:-1,Radio Sunce
-https://shoutcast.pondi.hr:8002/;
-#EXTINF:-1,Radio Sunce
-http://shoutcast.pondi.hr:8002/;*.mp3
-#EXTINF:-1,Radio Svirajka
-https://stream.zeno.fm/29c91ysennruv
-#EXTINF:-1,Radio SVN (Sveta Nedelja)
-https://ec2s.crolive.com.hr:2205/stream
-#EXTINF:-1,Radio Techno Dance Kneginec
-http://stream.zeno.fm/8d2pyzm5wp8uv
-#EXTINF:-1,Radio Techno Dance Kneginec
-https://stream.zeno.fm/apz7qzm5wp8uv
-#EXTINF:-1,Radio Techno Zagreb
-http://mercury.reliastream.com:8085/stream.mp3
-#EXTINF:-1,Radio Terezija
-https://ec2s.crolive.com.hr:2315/stream
-#EXTINF:-1,Radio Tvornica Zagreb
-https://cast5.asurahosting.com/proxy/tvornica_main/stream
-#EXTINF:-1,Radio Vallis Aurea
-https://ec2s.crolive.com.hr:2265/stream
-#EXTINF:-1,Radio Velika Gorica
-https://s8.iqstreaming.com:2020/stream/rvg
-#EXTINF:-1,Radio Veseljak Ivanec
-https://solid55.streamupsolutions.com/proxy/evugvmri/stream
-#EXTINF:-1,Radio Vinkovci
-https://onlineradiobox.com/json/hr/vinkovci/play?platform=web
-#EXTINF:-1,Radio Vinkovci
-https://radio.orbis.hr/8006/stream
-#EXTINF:-1,Radio Vrbovec
-https://c8.hostingcentar.com/proxy/vrbovec1/stream
-#EXTINF:-1,Radio Zagora
-https://azuracast.myautodj.com/listen/radio_zagora/radio.mp3
-#EXTINF:-1,Radio Zelina
-https://ec2s.crolive.com.hr:1690/stream
-#EXTINF:-1,Radio Zlatar
-https://audio.alter-media.hr:7025/stream
-#EXTINF:-1,Radio Županja
-https://audio.alter-media.hr:7019/stream
