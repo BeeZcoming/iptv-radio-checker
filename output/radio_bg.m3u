@@ -75,6 +75,8 @@ https://listen.nobexradio.com/station_bladeradio
 https://lb-hls.cdn.bg/2032/fls/HrBotev.stream/playlist.m3u8
 #EXTINF:-1,BNR Horizont
 https://play.global.audio/testb.aac?dist=RADIOPLAY
+#EXTINF:-1,BNR Stara Zagora
+http://82.103.99.99:8000/radiosz
 #EXTINF:-1,Braille FM
 https://radio.jump.bg:7181/live
 #EXTINF:-1,Braille FM
@@ -381,7 +383,3 @@ http://play.global.audio/city128
 http://play.global.audio/city_low.ogg
 #EXTINF:-1,Radio Contact
 https://listen.radioking.com/radio/490082/stream/546899
-#EXTINF:-1,Radio Dance With Me
-http://g5.turbohost.eu:8002/stream128
-#EXTINF:-1,Radio Dance With Me (MP3 320)
-http://g5.turbohost.eu:8002/stream320

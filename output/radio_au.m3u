@@ -269,14 +269,10 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/3MDRAAC.aac
 http://realtime.rrr.org.au/p1l
 #EXTINF:-1,3RRR Melbourne
 http://realtime.rrr.org.au/p1h
-#EXTINF:-1,3RW FM 87.6
-https://streamer5.rightclickitservices.com:19030/aac
 #EXTINF:-1,3WAY FM Warrnambool 103.7
 http://120.151.226.109:88/broadwave.mp3
 #EXTINF:-1,3WBC - Box Hill, Melbourne - 94.1 FM (AAC+)
 https://stream.tcom.net.au/3wbc
-#EXTINF:-1,3XY Hellas Radio AM 1422
-https://streamer5.rightclickitservices.com:19770/aac
 #EXTINF:-1,3ZZZ - Melbourne - 92.3 FM (AAC+)
 http://playerservices.streamtheworld.com/api/livestream-redirect/3ZZZAAC.aac
 #EXTINF:-1,3ZZZ - Melbourne - 92.3 FM (MP3)
@@ -427,6 +423,8 @@ https://stream.radio889.org.au:9400/listen.ogg
 https://stream.sigile.net/gulffm-64-aac
 #EXTINF:-1,89.5 2GF Grafton
 https://usa3.fastcast4u.com/proxy/radio2gf?mp=/1
+#EXTINF:-1,89.7FM Perth
+https://ice8.securenetsystems.net/897FM
 #EXTINF:-1,89.9 4DDD Dalby
 https://27263.live.streamtheworld.com/4DDDAAC.aac
 #EXTINF:-1,891 ABC Adelaide
@@ -455,6 +453,8 @@ https://stream.rcs.revma.com/128n3ctdwhruv
 https://tls3.coastdev.net/6mm-mp3
 #EXTINF:-1,92.3FM 4TVR Mareeba
 https://listen.923.com.au:13098/stream.mp3
+#EXTINF:-1,92.7 Mix FM
+https://stream.rcs.revma.com/z06q4stdwhruv
 #EXTINF:-1,92.9 FM Tamworth
 http://167.114.131.90:1328/stream
 #EXTINF:-1,93.7 Edge FM Bega
@@ -881,6 +881,8 @@ http://abm21.com.au:8000/CONTAINER77
 http://abm21.com.au:8000/CONTAINER83
 #EXTINF:-1,Australian Digital Radio Network - 1970s Pop Charting (MP3)
 http://abm21.com.au:8000/CONTAINER82
+#EXTINF:-1,Australian Digital Radio Network - 1980s Alternative (MP3)
+http://abm21.com.au:8000/CONTAINER87
 #EXTINF:-1,Australian Digital Radio Network - 1980s Dance (MP3)
 http://abm22.com.au:8000/CONTAINER24
 #EXTINF:-1,Australian Digital Radio Network - 1980s Film Music (MP3)
@@ -923,12 +925,16 @@ http://abm21.com.au:8000/CONTAINER170
 http://abm22.com.au:8000/CONTAINER1
 #EXTINF:-1,Australian Digital Radio Network - African Music (MP3)
 http://abm21.com.au:8000/CONTAINER105
+#EXTINF:-1,Australian Digital Radio Network - Afro House (MP3)
+http://abm22.com.au:8000/CONTAINER53
 #EXTINF:-1,Australian Digital Radio Network - Alan Jackson
 http://abm22.com.au:8000/CONTAINER108
 #EXTINF:-1,Australian Digital Radio Network - Alan Jackson (MP3)
 http://abm22.com.au:8000/CONTAINER108
 #EXTINF:-1,Australian Digital Radio Network - Anthems (MP3)
 http://abm22.com.au:8000/CONTAINER3
+#EXTINF:-1,Australian Digital Radio Network - Asian Music (MP3)
+http://abm21.com.au:8000/CONTAINER106
 #EXTINF:-1,Australian Digital Radio Network - Aussie Classic Pop (MP3)
 http://abm21.com.au:8000/CONTAINER74
 #EXTINF:-1,Australian Digital Radio Network - Aussie Country Radio
@@ -981,20 +987,24 @@ http://abm22.com.au:8000/CONTAINER113
 http://abm22.com.au:8000/CONTAINER121
 #EXTINF:-1,Australian Digital Radio Network - Cat Stevens (MP3)
 http://abm22.com.au:8000/CONTAINER95
+#EXTINF:-1,Australian Digital Radio Network - Celine Dion (MP3)
+http://abm21.com.au:8000/CONTAINER168
 #EXTINF:-1,Australian Digital Radio Network - Chicago (MP3)
 http://abm22.com.au:8000/CONTAINER105
 #EXTINF:-1,Australian Digital Radio Network - Chill and Ambient (MP3)
 http://abm22.com.au:8000/CONTAINER2
 #EXTINF:-1,Australian Digital Radio Network - Christian (MP3)
 http://abm21.com.au:8000/CONTAINER126
+#EXTINF:-1,Australian Digital Radio Network - Christmas Channel (MP3)
+http://abm21.com.au:8000/CONTAINER124
 #EXTINF:-1,Australian Digital Radio Network - Christmas Country (MP3)
 http://abm22.com.au:8000/CONTAINER173
 #EXTINF:-1,Australian Digital Radio Network - Christmas Dance (MP3)
 http://abm22.com.au:8000/CONTAINER50
 #EXTINF:-1,Australian Digital Radio Network - Circuit House (MP3)
 http://abm22.com.au:8000/CONTAINER9
-#EXTINF:-1,Australian Digital Radio Network - Classical (MP3)
-http://abm21.com.au:8000/CONTAINER8
+#EXTINF:-1,Australian Digital Radio Network - Classic House (MP3)
+http://abm22.com.au:8000/CONTAINER10
 #EXTINF:-1,Australian Digital Radio Network - Cliff Richard (MP3)
 http://abm22.com.au:8000/CONTAINER96
 #EXTINF:-1,Australian Digital Radio Network - Club House (MP3)
@@ -1003,8 +1013,6 @@ http://abm22.com.au:8000/CONTAINER11
 http://abm22.com.au:8000/CONTAINER12
 #EXTINF:-1,Australian Digital Radio Network - Coldplay (MP3)
 http://abm22.com.au:8000/CONTAINER127
-#EXTINF:-1,Australian Digital Radio Network - Comedy Channel - Music (MP3)
-http://abm21.com.au:8000/CONTAINER130
 #EXTINF:-1,Australian Digital Radio Network - Comedy Channel - Stand up and Skits (MP3)
 http://abm21.com.au:8000/CONTAINER131
 #EXTINF:-1,Australian Digital Radio Network - Corporate Training (MP3)
@@ -1015,22 +1023,20 @@ http://abm22.com.au:8000/CONTAINER54
 http://abm21.com.au:8000/CONTAINER134
 #EXTINF:-1,Australian Digital Radio Network - Country - 1970s (MP3)
 http://abm21.com.au:8000/CONTAINER135
+#EXTINF:-1,Australian Digital Radio Network - Country - 1980s (MP3)
+http://abm21.com.au:8000/CONTAINER136
 #EXTINF:-1,Australian Digital Radio Network - Country - 1990s (MP3)
 http://abm21.com.au:8000/CONTAINER137
 #EXTINF:-1,Australian Digital Radio Network - Country - 2000s Noughties (MP3)
 http://abm21.com.au:8000/CONTAINER138
 #EXTINF:-1,Australian Digital Radio Network - Country - 2010s (MP3)
 http://abm21.com.au:8000/CONTAINER141
-#EXTINF:-1,Australian Digital Radio Network - Country - Crossover (MP3)
-http://abm21.com.au:8000/CONTAINER132
 #EXTINF:-1,Australian Digital Radio Network - Country - Mix (MP3)
 http://abm21.com.au:8000/CONTAINER140
 #EXTINF:-1,Australian Digital Radio Network - Country - Traditional (MP3)
 http://abm21.com.au:8000/CONTAINER133
 #EXTINF:-1,Australian Digital Radio Network - Country - Unsigned (MP3)
 http://abm21.com.au:8000/CONTAINER139
-#EXTINF:-1,Australian Digital Radio Network - Country Hits of 2010 (MP3)
-http://abm21.com.au:8000/CONTAINER53
 #EXTINF:-1,Australian Digital Radio Network - Country Hits of 2011 (MP3)
 http://abm21.com.au:8000/CONTAINER54
 #EXTINF:-1,Australian Digital Radio Network - Country Hits of 2013 (MP3)
@@ -1075,8 +1081,12 @@ http://abm21.com.au:8000/CONTAINER36
 http://abm21.com.au:8000/CONTAINER37
 #EXTINF:-1,Australian Digital Radio Network - Dance Hits of 2015 (MP3)
 http://abm21.com.au:8000/CONTAINER38
+#EXTINF:-1,Australian Digital Radio Network - Dance Hits of 2016 (MP3)
+http://abm21.com.au:8000/CONTAINER39
 #EXTINF:-1,Australian Digital Radio Network - Dance Hits of 2017 (MP3)
 http://abm21.com.au:8000/CONTAINER40
+#EXTINF:-1,Australian Digital Radio Network - Dance Hits of 2019 (MP3)
+http://abm21.com.au:8000/CONTAINER42
 #EXTINF:-1,Australian Digital Radio Network - Dance Hits of 2020 (MP3)
 http://abm22.com.au:8000/CONTAINER171
 #EXTINF:-1,Australian Digital Radio Network - Dance Hits of 2021 (MP3)
@@ -1105,6 +1115,8 @@ http://abm22.com.au:8000/CONTAINER101
 http://abm22.com.au:8000/CONTAINER80
 #EXTINF:-1,Australian Digital Radio Network - Detroit House (MP3)
 http://abm22.com.au:8000/CONTAINER55
+#EXTINF:-1,Australian Digital Radio Network - Disco (MP3)
+http://abm22.com.au:8000/CONTAINER21
 #EXTINF:-1,Australian Digital Radio Network - DJ Mixes (MP3)
 http://abm21.com.au:8000/CONTAINER1
 #EXTINF:-1,Australian Digital Radio Network - Donna Summer (MP3)
@@ -1151,6 +1163,8 @@ http://abm21.com.au:8000/CONTAINER102
 http://abm21.com.au:8000/CONTAINER101
 #EXTINF:-1,Australian Digital Radio Network - Eurovision - Today (MP3)
 http://abm21.com.au:8000/CONTAINER103
+#EXTINF:-1,Australian Digital Radio Network - Eurovision Dance (MP3)
+http://abm22.com.au:8000/CONTAINER57
 #EXTINF:-1,Australian Digital Radio Network - Experimental (MP3)
 http://abm21.com.au:8000/CONTAINER125
 #EXTINF:-1,Australian Digital Radio Network - Film Music (MP3)
@@ -1181,6 +1195,8 @@ http://abm22.com.au:8000/CONTAINER130
 http://abm21.com.au:8000/CONTAINER67
 #EXTINF:-1,Australian Digital Radio Network - Grunge (MP3)
 http://abm21.com.au:8000/CONTAINER92
+#EXTINF:-1,Australian Digital Radio Network - Guns N' Roses (MP3)
+http://abm22.com.au:8000/CONTAINER109
 #EXTINF:-1,Australian Digital Radio Network - Happy Hardcore (MP3)
 http://abm22.com.au:8000/CONTAINER31
 #EXTINF:-1,Australian Digital Radio Network - Hard House (MP3)
@@ -1233,12 +1249,8 @@ http://abm22.com.au:8000/CONTAINER114
 http://abm22.com.au:8000/CONTAINER116
 #EXTINF:-1,Australian Digital Radio Network - Kenny Rogers (MP3)
 http://abm21.com.au:8000/CONTAINER166
-#EXTINF:-1,Australian Digital Radio Network - Kids Christmas Music (MP3)
-http://abm21.com.au:8000/CONTAINER22
 #EXTINF:-1,Australian Digital Radio Network - Kids Music (MP3)
 http://abm21.com.au:8000/CONTAINER21
-#EXTINF:-1,Australian Digital Radio Network - Kylie Minogue (MP3)
-http://abm21.com.au:8000/CONTAINER175
 #EXTINF:-1,Australian Digital Radio Network - Lady Gaga (MP3)
 http://abm21.com.au:8000/CONTAINER154
 #EXTINF:-1,Australian Digital Radio Network - Latin House (MP3)
@@ -1273,8 +1285,6 @@ http://abm21.com.au:8000/CONTAINER176
 http://abm21.com.au:8000/CONTAINER152
 #EXTINF:-1,Australian Digital Radio Network - Motown (MP3)
 http://abm21.com.au:8000/CONTAINER64
-#EXTINF:-1,Australian Digital Radio Network - Musicals (MP3)
-http://abm21.com.au:8000/CONTAINER13
 #EXTINF:-1,Australian Digital Radio Network - Nat King Cole (MP3)
 http://abm22.com.au:8000/CONTAINER86
 #EXTINF:-1,Australian Digital Radio Network - National Pride (MP3)
@@ -1325,8 +1335,6 @@ http://abm22.com.au:8000/CONTAINER46
 http://abm21.com.au:8000/CONTAINER43
 #EXTINF:-1,Australian Digital Radio Network - Pop Hits of 2011 (MP3)
 http://abm21.com.au:8000/CONTAINER44
-#EXTINF:-1,Australian Digital Radio Network - Pop Hits of 2012 (MP3)
-http://abm21.com.au:8000/CONTAINER45
 #EXTINF:-1,Australian Digital Radio Network - Pop Hits of 2013 (MP3)
 http://abm21.com.au:8000/CONTAINER46
 #EXTINF:-1,Australian Digital Radio Network - Pop Hits of 2014 (MP3)
@@ -1337,12 +1345,12 @@ http://abm21.com.au:8000/CONTAINER48
 http://abm21.com.au:8000/CONTAINER49
 #EXTINF:-1,Australian Digital Radio Network - Pop Hits of 2017 (MP3)
 http://abm21.com.au:8000/CONTAINER50
-#EXTINF:-1,Australian Digital Radio Network - Pop Hits of 2018 (MP3)
-http://abm21.com.au:8000/CONTAINER51
 #EXTINF:-1,Australian Digital Radio Network - Pop Hits of 2019 (MP3)
 http://abm21.com.au:8000/CONTAINER52
 #EXTINF:-1,Australian Digital Radio Network - Pop Hits of 2020 (MP3)
 http://abm22.com.au:8000/CONTAINER172
+#EXTINF:-1,Australian Digital Radio Network - Pop Hits of 2021 (MP3)
+http://abm22.com.au:8000/CONTAINER178
 #EXTINF:-1,Australian Digital Radio Network - Pop Hits of 2022 (MP3)
 http://abm22.com.au:8000/CONTAINER181
 #EXTINF:-1,Australian Digital Radio Network - Pop Hits of 2023 (MP3)
@@ -1389,12 +1397,14 @@ http://abm22.com.au:8000/CONTAINER140
 http://abm22.com.au:8000/CONTAINER140
 #EXTINF:-1,Australian Digital Radio Network - Radio Perth
 http://abm22.com.au:8000/CONTAINER139
+#EXTINF:-1,Australian Digital Radio Network - Radio Perth (MP3)
+http://abm22.com.au:8000/CONTAINER139
 #EXTINF:-1,Australian Digital Radio Network - Radio Sydney (MP3)
 http://abm21.com.au:8000/CONTAINER29
+#EXTINF:-1,Australian Digital Radio Network - Red Hot Chili Peppers (MP3)
+http://abm22.com.au:8000/CONTAINER129
 #EXTINF:-1,Australian Digital Radio Network - Reggae (MP3)
 http://abm21.com.au:8000/CONTAINER114
-#EXTINF:-1,Australian Digital Radio Network - Rhythm & Blues (MP3)
-http://abm21.com.au:8000/CONTAINER65
 #EXTINF:-1,Australian Digital Radio Network - Rihanna (MP3)
 http://abm22.com.au:8000/CONTAINER81
 #EXTINF:-1,Australian Digital Radio Network - Robbie Williams (MP3)
@@ -1437,6 +1447,8 @@ http://abm22.com.au:8000/CONTAINER19
 http://abm21.com.au:8000/CONTAINER98
 #EXTINF:-1,Australian Digital Radio Network - The Beach Boys (MP3)
 http://abm22.com.au:8000/CONTAINER89
+#EXTINF:-1,Australian Digital Radio Network - The Beatles (MP3)
+http://abm21.com.au:8000/CONTAINER142
 #EXTINF:-1,Australian Digital Radio Network - The Bee Gees (MP3)
 http://abm21.com.au:8000/CONTAINER177
 #EXTINF:-1,Australian Digital Radio Network - The Black Eyed Peas (MP3)
@@ -1465,12 +1477,16 @@ http://abm22.com.au:8000/CONTAINER93
 http://abm22.com.au:8000/CONTAINER132
 #EXTINF:-1,Australian Digital Radio Network - Tony Bennett (MP3)
 http://abm22.com.au:8000/CONTAINER94
+#EXTINF:-1,Australian Digital Radio Network - Top 200 Country (MP3)
+http://abm21.com.au:8000/CONTAINER23
 #EXTINF:-1,Australian Digital Radio Network - Top 40 Dance 1 (MP3)
 http://abm21.com.au:8000/CONTAINER28
 #EXTINF:-1,Australian Digital Radio Network - Top 40 Dance 2 (MP3)
 http://abm22.com.au:8000/CONTAINER72
 #EXTINF:-1,Australian Digital Radio Network - Top 40 Pop (MP3)
 http://abm21.com.au:8000/CONTAINER30
+#EXTINF:-1,Australian Digital Radio Network - Trance (MP3)
+http://abm22.com.au:8000/CONTAINER13
 #EXTINF:-1,Australian Digital Radio Network - Trap (MP3)
 http://abm22.com.au:8000/CONTAINER48
 #EXTINF:-1,Australian Digital Radio Network - Tribal House (MP3)
@@ -1481,6 +1497,8 @@ http://abm22.com.au:8000/CONTAINER67
 http://abm22.com.au:8000/CONTAINER66
 #EXTINF:-1,Australian Digital Radio Network - Truck Driving Country (MP3)
 http://abm21.com.au:8000/CONTAINER24
+#EXTINF:-1,Australian Digital Radio Network - U2 (MP3)
+http://abm21.com.au:8000/CONTAINER169
 #EXTINF:-1,Australian Digital Radio Network - UK Dub (MP3)
 http://abm22.com.au:8000/CONTAINER65
 #EXTINF:-1,Australian Digital Radio Network - UK Garage (MP3)
@@ -1489,10 +1507,14 @@ http://abm22.com.au:8000/CONTAINER15
 http://abm22.com.au:8000/CONTAINER64
 #EXTINF:-1,Australian Digital Radio Network - Uplifting Trance (MP3)
 http://abm22.com.au:8000/CONTAINER63
+#EXTINF:-1,Australian Digital Radio Network - Usher (MP3)
+http://abm21.com.au:8000/CONTAINER156
 #EXTINF:-1,Australian Digital Radio Network - Van Halen (MP3)
 http://abm22.com.au:8000/CONTAINER112
 #EXTINF:-1,Australian Digital Radio Network - Vocal House (MP3)
 http://abm22.com.au:8000/CONTAINER62
+#EXTINF:-1,Australian Digital Radio Network - Warehouse House (MP3)
+http://abm22.com.au:8000/CONTAINER16
 #EXTINF:-1,Australian Digital Radio Network - Whitney Houston (MP3)
 http://abm22.com.au:8000/CONTAINER74
 #EXTINF:-1,Australian Digital Radio Network - Worldwide Indie Music (MP3)
@@ -1529,8 +1551,6 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/4BAY.mp3
 http://159.196.206.218:88/broadwave.mp3?src=1&rate=1&ref=http%3A%2F%2Fradiobayfm.com.au%2F
 #EXTINF:-1,Bay FM Byron
 https://playerservices.streamtheworld.com/api/livestream-redirect/2BAY_FM999.mp3
-#EXTINF:-1,Bay Islands Radio
-https://usa2.fastcast4u.com/proxy/kevinsch?mp=%2F1
 #EXTINF:-1,BBBfm 89.1 Barossa
 https://playerservices.streamtheworld.com/api/livestream-redirect/5BBBAAC.aac
 #EXTINF:-1,Beach Soul Sounds
@@ -1579,6 +1599,12 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/2BAY_FM999AAC.a
 http://playerservices.streamtheworld.com/api/livestream-redirect/2BAY_FM999.mp3
 #EXTINF:-1,C3R Community Radio
 https://23193.live.streamtheworld.com/3CRAAC.aac
+#EXTINF:-1,C91.3
+https://c913.com.au/livestream
+#EXTINF:-1,C91.3 FM - Macarthur's Radio Station
+https://ice9.securenetsystems.net/C913
+#EXTINF:-1,c91.3FM - Campbelltown - 91.3 FM (AAC)
+http://ice9.securenetsystems.net/C913
 #EXTINF:-1,Caama Radio
 https://streamer.radio.co/sa67d9a81d/listen
 #EXTINF:-1,CADA (AAC+)
@@ -1743,12 +1769,8 @@ http://usa7.fastcast4u.com/proxy/curtinfm?mp=%2F1
 https://sa46.scastream.com.au/live/2dance_128.stream/playlist.m3u8?
 #EXTINF:-1,Dance Radio
 https://stream1.noxradio.com.au/listen/dance-radio/radio.mp3
-#EXTINF:-1,Darwin FM 91.5 FM
-http://stream.radiolarrakia.org:8000/darwinfm
 #EXTINF:-1,DBCR Donnybrook Balingup Community Radio 102.1
 https://28853.live.streamtheworld.com/DBCRAAC.aac
-#EXTINF:-1,DCFM 88.0
-http://streamserver.dcfm88.net:8001/dcfm88
 #EXTINF:-1,DCFM 88.9 - Dubbo - 88.9 FM (AAC)
 http://cast1.asurahosting.com/proxy/dcfmandr/stream
 #EXTINF:-1,Denmark FM 99.7
@@ -1815,8 +1837,6 @@ https://n02-us2.rcs.revma.com/88h6r9dusd3vv?rj-ttl=5&rj-tok=AAABodN-JoIAMZcb36uY
 https://stream.dulcet.cloud/fifo
 #EXTINF:-1,First Nations Radio
 https://stream.larrakiatv.org/studio1
-#EXTINF:-1,First Nations Radio - Darwin - 94.5 FM (MP3)
-http://stream.radiolarrakia.org:8000/radiolarrakia
 #EXTINF:-1,Five Finger Death Punch
 https://stream.pcradio.ru/five_finger_death_punch-hi
 #EXTINF:-1,FIVEAA - Adelaide - 1395 AM (AAC+ 128k)
@@ -2033,6 +2053,10 @@ http://stream.zeno.fm/4g7rhtv2zf9uv
 https://listen.howdyfm.com/listen/howdyfm/stream.aac
 #EXTINF:-1,i Heart Radio Countdown Australia
 https://playerservices.streamtheworld.com/api/livestream-redirect/ARN_IHRT11AAC.aac
+#EXTINF:-1,i98FM
+https://i98fm.com.au/livestream
+#EXTINF:-1,i98FM - Wollongong - 98.1 FM (MP3)
+http://ice10.securenetsystems.net/I98FM
 #EXTINF:-1,iHeart Country Australia
 https://ais-arn.streamguys1.com/au_027/playlist.m3u8
 #EXTINF:-1,iHeart dance Australia
@@ -2055,8 +2079,6 @@ https://28803.live.streamtheworld.com/INDIANLINKAAC.aac
 https://sa46.scastream.com.au/live/7indieandalternative_128.stream/playlist.m3u8?
 #EXTINF:-1,Indie Pop
 https://wz0liw.scahw.com.au/live/indie-pop.stream/playlist.m3u8?
-#EXTINF:-1,Islamic Voice
-http://streamer3.rightclickitservices.com:9755/
 #EXTINF:-1,Island FM Whitsundays 88.0MHz Airlie Beach Central Queensland
 https://onlineradiobox.com/json/au/islandwhitsundays/play?platform=web
 #EXTINF:-1,Island Radio
@@ -2137,8 +2159,6 @@ http://cc.net2streams.com:8565/kissfm.mp3
 http://playerservices.streamtheworld.com/api/livestream-redirect/KIXCOUNTRYAAC.aac
 #EXTINF:-1,KIX Country (MP3)
 http://playerservices.streamtheworld.com/api/livestream-redirect/KIXCOUNTRY.mp3
-#EXTINF:-1,KLFM Bendigo 96.5 
-https://streamer5.rightclickitservices.com:18006/aac
 #EXTINF:-1,Kool FM Innisfail 98.3 
 https://stream03.syd.hostgeek.com.au/koolfm/stream
 #EXTINF:-1,KOOOL Digital

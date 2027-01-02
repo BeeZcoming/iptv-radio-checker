@@ -70,7 +70,7 @@ https://ml02.cdn.eurozet.pl/ant-kat.mp3
 #EXTINF:-1,Antyradio Made In Poland
 https://an04.cdn.eurozet.pl/ANTPOL.mp3?t=1668748669557?redirected=04
 #EXTINF:-1,Antyradio Makak
-http://an.cdn.eurozet.pl/ANTMAK.mp3
+http://an03.cdn.eurozet.pl/ANTMAK.mp3?redirected=03
 #EXTINF:-1,Antyradio Unplugged
 https://an05.cdn.eurozet.pl/ANTUNP.mp3
 #EXTINF:-1,Antyradio Warszawa
@@ -189,6 +189,8 @@ https://s3.slotex.pl/shoutcast/7448/stream
 https://s3.slotex.pl/shoutcast/7442/stream?sid=1
 #EXTINF:-1,Distracted Flow Radio AI
 https://radio.distractedflow.pl/live
+#EXTINF:-1,Dr Zen Focus Radio
+https://radio.castpol.pl:8250/radio.mp3
 #EXTINF:-1,Dubstep24h
 https://stream.24dubstep.pl/listen/dubstep24h/live
 #EXTINF:-1,DzikieRadio
@@ -391,8 +393,6 @@ http://idzpodprad.out.airtime.pro:8000/idzpodprad_a
 http://144.91.118.54:8000/ignisway.mp3
 #EXTINF:-1,Informatics Productions Radio
 http://radio.lttstore.pl:8000/radio
-#EXTINF:-1,Internetowe Radio Skoczow
-https://azuracast.radio.skoczow.pl/listen/radior1/radio.mp3
 #EXTINF:-1,InterStacja
 https://radio.castpol.pl:8140/;
 #EXTINF:-1,Italo4you
@@ -755,9 +755,3 @@ http://4stream.pl:18272/stream
 https://play.clubbeat.eu/listen/club_beat/radio.mp3
 #EXTINF:-1,Radio Cmolas
 http://195.181.214.106:8250/master
-#EXTINF:-1,Radio Cyfrowa Moja
-https://stream.zeno.fm/vf0bdbyvedatv
-#EXTINF:-1,Radio Cyganeczka
-https://s1.slotex.pl/shoutcast/7474/stream
-#EXTINF:-1,Radio Danielka
-http://s3.slotex.pl:7088/

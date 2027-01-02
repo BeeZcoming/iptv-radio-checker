@@ -1,29 +1,29 @@
 # 流媒体源检测报告
 
-生成时间: 2027-01-01 09:39:35 UTC
-耗时: 40.7 分钟
+生成时间: 2027-01-02 09:09:48 UTC
+耗时: 31.6 分钟
 
 ## 摘要
-- 电视源总数: **11192**
-- 电视有效源 (含 CORS): **784**
-- 电视因 CORS 被拦截: 94
+- 电视源总数: **11084**
+- 电视有效源 (含 CORS): **772**
+- 电视因 CORS 被拦截: 90
 - 电台总数: **60000**
-- 电台有效源: **57728**
+- 电台有效源: **58550**
 
 ## 电视按分类统计 (Top 20)
 | 分类 | 数量 | 文件 |
 | :--- | ---: | :--- |
-| General | 212 | `tv_general.m3u` |
-| News | 64 | `tv_news.m3u` |
-| Music | 62 | `tv_music.m3u` |
-| Undefined | 59 | `tv_undefined.m3u` |
-| Entertainment | 49 | `tv_entertainment.m3u` |
-| Sports | 44 | `tv_sports.m3u` |
-| Movies | 44 | `tv_movies.m3u` |
-| Religious | 42 | `tv_religious.m3u` |
+| General | 207 | `tv_general.m3u` |
+| News | 65 | `tv_news.m3u` |
+| Music | 59 | `tv_music.m3u` |
+| Undefined | 57 | `tv_undefined.m3u` |
+| Entertainment | 51 | `tv_entertainment.m3u` |
+| Sports | 43 | `tv_sports.m3u` |
+| Movies | 42 | `tv_movies.m3u` |
+| Religious | 41 | `tv_religious.m3u` |
 | Series | 27 | `tv_series.m3u` |
 | Kids | 22 | `tv_kids.m3u` |
-| Documentary | 19 | `tv_documentary.m3u` |
+| Documentary | 18 | `tv_documentary.m3u` |
 | Animation;Kids | 14 | `tv_animation_kids.m3u` |
 | Animation | 12 | `tv_animation.m3u` |
 | Business | 10 | `tv_business.m3u` |
@@ -37,26 +37,26 @@
 ## 电台按分类统计 (Top 20)
 | 分类 | 数量 | 文件 |
 | :--- | ---: | :--- |
-| DE | 10282 | `radio_de.m3u` |
-| US | 8122 | `radio_us.m3u` |
-| ZZ | 3277 | `radio_zz.m3u` |
-| FR | 2697 | `radio_fr.m3u` |
-| BR | 2512 | `radio_br.m3u` |
-| GB | 2029 | `radio_gb.m3u` |
-| MX | 1691 | `radio_mx.m3u` |
-| CO | 1633 | `radio_co.m3u` |
-| CA | 1442 | `radio_ca.m3u` |
-| ES | 1441 | `radio_es.m3u` |
-| AU | 1410 | `radio_au.m3u` |
-| GR | 1306 | `radio_gr.m3u` |
-| RU | 1114 | `radio_ru.m3u` |
-| AR | 1029 | `radio_ar.m3u` |
-| NL | 888 | `radio_nl.m3u` |
-| IT | 858 | `radio_it.m3u` |
-| IN | 762 | `radio_in.m3u` |
-| General | 715 | `radio_general.m3u` |
+| DE | 10285 | `radio_de.m3u` |
+| US | 8853 | `radio_us.m3u` |
+| ZZ | 3257 | `radio_zz.m3u` |
+| FR | 2687 | `radio_fr.m3u` |
+| BR | 2481 | `radio_br.m3u` |
+| GB | 2025 | `radio_gb.m3u` |
+| MX | 1693 | `radio_mx.m3u` |
+| ES | 1648 | `radio_es.m3u` |
+| CO | 1622 | `radio_co.m3u` |
+| CA | 1453 | `radio_ca.m3u` |
+| AU | 1420 | `radio_au.m3u` |
+| GR | 1299 | `radio_gr.m3u` |
+| RU | 1113 | `radio_ru.m3u` |
+| AR | 1016 | `radio_ar.m3u` |
+| NL | 881 | `radio_nl.m3u` |
+| IT | 849 | `radio_it.m3u` |
+| IN | 773 | `radio_in.m3u` |
+| General | 726 | `radio_general.m3u` |
 | AE | 695 | `radio_ae.m3u` |
-| CL | 607 | `radio_cl.m3u` |
+| CL | 600 | `radio_cl.m3u` |
 
 ## 电视源详细结果 (前 50 条)
 | 频道 | 状态 | 原因 | UA |
@@ -108,6 +108,6 @@
 | 4TV News (576p) | ❌ | No segments | - |
 | 4U TV (720p) | ❌ | No segments | - |
 | 5AAB TV (720p) [Not  | ❌ | No segments | - |
-| 5Action (1080p) | ❌ | Timeout | - |
 | 5 Cops | ❌ | Playlist HTTP 429 | - |
 | 5Dias TV | ❌ | No segments | - |
+| 5Gold (1080p) | ❌ | No segments | - |
